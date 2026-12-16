@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.oci/
+.aws/
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+automlv2_runs/
+*.csv
