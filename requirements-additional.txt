@@ -1,0 +1,6 @@
+boto3>=1.43,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+Pillow>=10
+pytest>=8,<10
+nbformat>=5,<6

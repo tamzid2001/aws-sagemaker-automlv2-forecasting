@@ -18,7 +18,28 @@ from botocore.exceptions import ClientError
 from botocore.validate import validate_parameters
 
 ALGORITHMS = ["cnn-qr", "deepar", "prophet", "npts", "arima", "ets"]
-QUANTILES = ["p10", "p25", "p50", "p75", "p90"]
+from decimal import Decimal, InvalidOperation
+
+DEFAULT_QUANTILE_LEVELS = (0.01, 0.10, 0.50, 0.90, 0.99)
+
+def quantile_labels(levels=DEFAULT_QUANTILE_LEVELS):
+    levels = list(levels)
+    if not 1 <= len(levels) <= 5:
+        raise ValueError("AWS supports one to five quantiles")
+    values = []
+    for level in levels:
+        try:
+            value = Decimal(str(level)) * 100
+        except InvalidOperation as exc:
+            raise ValueError("Invalid decimal quantile") from exc
+        if not value.is_finite() or not 1 <= value <= 99 or value != value.to_integral_value():
+            raise ValueError("Quantiles must be 0.01–0.99 in 0.01 increments")
+        values.append(int(value))
+    if values != sorted(set(values)):
+        raise ValueError("Quantiles must be unique and ascending")
+    return [f"p{x}" for x in values]
+
+QUANTILES = quantile_labels()
 DEFAULT_INSTANCE = "ml.m5.12xlarge"
 BASE = Path(os.environ.get("AUTOMLV2_RUNS", "automlv2_runs"))
 JOB_TERMINAL = {"Completed", "Failed", "Stopped"}
@@ -145,7 +166,7 @@ def prepare(ticker, start, end, horizon, custom_csv=None, calendar="XNYS"):
     dense = frame.set_index("Date").reindex(grid).ffill().rename_axis("Date").reset_index()[["Item_Id", "Date", "Price"]]
     return dense, future, steps
 
-def build_request(name, bucket, role, steps, max_seconds=86400):
+def build_request(name, bucket, role, steps, max_seconds=86400, quantile_levels=DEFAULT_QUANTILE_LEVELS):
     if not 1 <= steps <= 500:
         raise ValueError("Invalid AWS horizon")
     root = f"s3://{bucket}/quantura-automlv2/{name}"
@@ -156,14 +177,15 @@ def build_request(name, bucket, role, steps, max_seconds=86400):
         "OutputDataConfig": {"S3OutputPath": root + "/artifacts/"},
         "RoleArn": role,
         "AutoMLProblemTypeConfig": {"TimeSeriesForecastingJobConfig": {
-            "ForecastFrequency": "D", "ForecastHorizon": steps, "ForecastQuantiles": QUANTILES.copy(),
+            "ForecastFrequency": "D", "ForecastHorizon": steps, "ForecastQuantiles": quantile_labels(quantile_levels),
             "TimeSeriesConfig": {"TargetAttributeName": "Price", "TimestampAttributeName": "Date", "ItemIdentifierAttributeName": "Item_Id"},
             "CandidateGenerationConfig": {"AlgorithmsConfig": [{"AutoMLAlgorithms": ALGORITHMS.copy()}]},
             "CompletionCriteria": {"MaxAutoMLJobRuntimeInSeconds": max_seconds}}},
         "AutoMLJobObjective": {"MetricName": "AverageWeightedQuantileLoss"},
         "Tags": [{"Key": "Project", "Value": "QuanturaAutoMLV2"}]}
 
-def parse_predictions(raw, dates, item):
+def parse_predictions(raw, dates, item, quantile_levels=DEFAULT_QUANTILE_LEVELS):
+    quantiles = quantile_labels(quantile_levels)
     # Request CSV explicitly; fail closed rather than guess undocumented JSON layouts.
     out = pd.read_csv(io.StringIO(raw.decode("utf-8-sig")))
     aliases = {str(c).lower().strip().replace("_", ""): c for c in out.columns}
@@ -173,16 +195,25 @@ def parse_predictions(raw, dates, item):
     if "itemid" in aliases:
         out = out[out[aliases["itemid"]].astype(str).str.lower() == str(item).lower()].copy()
     result = pd.DataFrame({"Date": pd.to_datetime(out[date], errors="raise").dt.tz_localize(None).dt.normalize()})
-    for q in QUANTILES:
-        if q not in aliases:
-            raise ValueError(f"Missing quantile {q}")
-        result[q] = pd.to_numeric(out[aliases[q]], errors="raise")
+    for q in quantiles:
+        matches = []
+        for key, column in aliases.items():
+            if key == q:
+                matches.append(column)
+            elif not key.startswith("p"):
+                try:
+                    if quantile_labels([key]) == [q]:
+                        matches.append(column)
+                except ValueError:
+                    pass
+        if len(matches) != 1:
+            raise ValueError(f"Missing or ambiguous quantile {q}")
+        result[q] = pd.to_numeric(out[matches[0]], errors="raise")
     result = result[result.Date.isin(dates)].sort_values("Date")
-    if result.Date.duplicated().any() or set(result.Date) != set(dates) or not np.isfinite(result[QUANTILES]).all().all():
+    if result.Date.duplicated().any() or set(result.Date) != set(dates) or not np.isfinite(result[quantiles]).all().all():
         raise ValueError("Incomplete or invalid forecast")
-    if (np.diff(result[QUANTILES].to_numpy(), axis=1) < 0).any():
+    if (np.diff(result[quantiles].to_numpy(), axis=1) < 0).any():
         raise ValueError("Quantile crossing; review raw response")
-    result.insert(0, "Item_Id", item)
     return result
 
 def dump(path, data):
@@ -263,12 +294,44 @@ def cleanup(session, account, state, stop=False):
     journal(session, state)
     return errors
 
+def save_ml_metrics(job, candidates, path, state, listing_error=None):
+    best = job['BestCandidate']
+    by_name = {c['CandidateName']: c for c in candidates if c.get('CandidateName')}
+    by_name[best['CandidateName']] = best
+    rows = []
+    for name, candidate in by_name.items():
+        props = candidate.get('CandidateProperties') or {}
+        common = {'CandidateName': name, 'IsBest': name == best['CandidateName'],
+                  'CandidateStatus': candidate.get('CandidateStatus'), 'ObjectiveStatus': candidate.get('ObjectiveStatus')}
+        for metric in props.get('CandidateMetrics') or []:
+            rows.append({**common, 'MetricName': metric.get('MetricName'), 'StandardMetricName': metric.get('StandardMetricName'),
+                         'Value': metric.get('Value'), 'Set': metric.get('Set'), 'Source': 'CandidateMetrics'})
+        objective = candidate.get('FinalAutoMLJobObjectiveMetric') or {}
+        if objective:
+            rows.append({**common, 'MetricName': objective.get('MetricName'), 'StandardMetricName': objective.get('StandardMetricName'),
+                         'Value': objective.get('Value'), 'Set': None, 'Source': 'FinalAutoMLJobObjectiveMetric'})
+    cols = ['CandidateName','IsBest','CandidateStatus','ObjectiveStatus','MetricName','StandardMetricName','Value','Set','Source']
+    table = pd.DataFrame(rows, columns=cols)
+    table.to_csv(path/'ml_metrics.csv', index=False)
+    table[table.IsBest == True].to_csv(path/'best_candidate_metrics.csv', index=False)
+    report = {'job_name': job.get('AutoMLJobName'), 'best_candidate': best['CandidateName'],
+              'objective': best.get('FinalAutoMLJobObjectiveMetric'), 'quantile_levels': state['quantile_levels'],
+              'forecast_quantiles': state['forecast_quantiles'], 'candidate_listing_error': listing_error,
+              'candidate_artifact_locations': {name: (c.get('CandidateProperties') or {}).get('CandidateArtifactLocations', {}) for name,c in by_name.items()},
+              'candidate_metrics': rows, 'partial_failure_reasons': job.get('PartialFailureReasons', []),
+              'note': 'AWS-reported evaluation metrics; absent values are not estimated. These are not future forecast errors.'}
+    (path/'ml_metrics.json').write_text(json.dumps(report, indent=2, default=str))
+    return table
+
+
 def run(session, account, ticker="AAPL", start="2020-01-01", end=None, horizon=20,
-        mode="endpoint", instance=DEFAULT_INSTANCE, custom_csv=None, calendar="XNYS", allow_paid=False):
+        mode="endpoint", instance=DEFAULT_INSTANCE, custom_csv=None, calendar="XNYS", allow_paid=False, quantile_levels=DEFAULT_QUANTILE_LEVELS):
     if not allow_paid:
         raise RuntimeError("Paid execution disabled; review account, role, quotas and costs first")
     if mode not in {"endpoint", "batch"}:
         raise ValueError("Invalid inference mode")
+    labels = quantile_labels(quantile_levels)
+    levels = [int(q[1:]) / 100 for q in labels]
     history, dates, steps = prepare(ticker, start, end, horizon, custom_csv, calendar)
     csv = history.to_csv(index=False, date_format="%Y-%m-%d").encode()
     if mode == "endpoint" and len(csv) > 5_500_000:
@@ -280,7 +343,7 @@ def run(session, account, ticker="AAPL", start="2020-01-01", end=None, horizon=2
     path = run_path(name)
     state = {"name": name, "account": account, "region": session.region_name, "bucket": bucket,
              "archive": f"quantura-archive/{name}/", "mode": mode, "ticker": ticker,
-             "instance": instance, "archive_complete": False}
+             "instance": instance, "archive_complete": False, "quantile_levels": levels, "forecast_quantiles": labels}
     prefix = f"quantura-automlv2/{name}/"
     sm, s3 = session.client("sagemaker"), session.client("s3")
     def archive(filename):
@@ -288,7 +351,7 @@ def run(session, account, ticker="AAPL", start="2020-01-01", end=None, horizon=2
     def mark(flag):
         state[flag] = True
         journal(session, state)
-    req = build_request(name, bucket, role, steps)
+    req = build_request(name, bucket, role, steps, quantile_levels=levels)
     validate_parameters(req, sm.meta.service_model.operation_model("CreateAutoMLJobV2").input_shape)
     print(f"Recovery: {name} | {bucket} | {session.region_name}", flush=True)
     journal(session, state)
@@ -303,12 +366,18 @@ def run(session, account, ticker="AAPL", start="2020-01-01", end=None, horizon=2
         job = wait(lambda: sm.describe_auto_ml_job_v2(AutoMLJobName=name), "AutoMLJobStatus", {"Completed"}, {"Failed", "Stopped"})
         dump(path / "job.json", job)
         archive("job.json")
+        candidates = []
+        listing_error = None
         try:
             candidates = [c for page in sm.get_paginator("list_candidates_for_auto_ml_job").paginate(AutoMLJobName=name) for c in page.get("Candidates", [])]
             dump(path / "candidates.json", candidates)
             archive("candidates.json")
         except ClientError as exc:
-            print("Candidate listing unavailable:", exc.response["Error"]["Code"])
+            listing_error = exc.response["Error"]["Code"]
+            print("Candidate listing unavailable:", listing_error)
+        save_ml_metrics(job, candidates, path, state, listing_error)
+        for filename in ("ml_metrics.csv", "best_candidate_metrics.csv", "ml_metrics.json"):
+            archive(filename)
         candidate = job["BestCandidate"]
         mark("model")
         sm.create_model(ModelName=name, ExecutionRoleArn=role, Containers=candidate["InferenceContainers"])
@@ -332,7 +401,7 @@ def run(session, account, ticker="AAPL", start="2020-01-01", end=None, horizon=2
             raw = s3.get_object(Bucket=bucket, Key=prefix + "batch/history.csv.out")["Body"].read()
         (path / "raw_predictions").write_bytes(raw)
         archive("raw_predictions")
-        pred = parse_predictions(raw, dates, history.Item_Id.iloc[0])
+        pred = parse_predictions(raw, dates, history.Item_Id.iloc[0], levels)
         pred.to_csv(path / "predictions.csv", index=False, date_format="%Y-%m-%d")
         archive("predictions.csv")
         state["archive_complete"] = True
@@ -441,6 +510,7 @@ def main():
         s.add_argument("--start", default="2020-01-01")
         s.add_argument("--end")
         s.add_argument("--horizon", type=int, default=20)
+        s.add_argument("--quantiles", nargs="+", default=DEFAULT_QUANTILE_LEVELS, help="One to five ascending decimal probabilities")
         s.add_argument("--csv")
         s.add_argument("--calendar", default="XNYS")
         s.add_argument("--mode", choices=["endpoint", "batch"], default="endpoint")
@@ -456,7 +526,7 @@ def main():
     if a.cmd == "plan":
         h, dates, steps = prepare(a.ticker, a.start, a.end, a.horizon, a.csv, a.calendar)
         print(json.dumps({"observations": len(h), "aws_horizon": steps, "output_dates": [str(x.date()) for x in dates],
-                          "algorithms": ALGORITHMS, "quantiles": QUANTILES, "mode": a.mode, "instance": a.instance}, indent=2))
+                          "algorithms": ALGORITHMS, "quantiles": quantile_labels(a.quantiles), "mode": a.mode, "instance": a.instance}, indent=2))
         return
     session, account = connect(a.region)
     if a.bucket:
@@ -464,7 +534,7 @@ def main():
     if a.cmd == "inspect":
         print(json.dumps(inspect_account(session), default=str, indent=2))
     elif a.cmd == "run":
-        print(json.dumps(run(session, account, a.ticker, a.start, a.end, a.horizon, a.mode, a.instance, a.csv, a.calendar, a.allow_paid), indent=2))
+        print(json.dumps(run(session, account, a.ticker, a.start, a.end, a.horizon, a.mode, a.instance, a.csv, a.calendar, a.allow_paid, a.quantiles), indent=2))
     else:
         state = load_state(session, account, a.name, a.bucket)
         if a.cmd == "status":

@@ -24,7 +24,7 @@ flowchart LR
 |---|---|
 | Algorithm portfolio | CNN-QR, DeepAR+, Prophet, NPTS, ARIMA, ETS explicitly requested |
 | Objective | Average Weighted Quantile Loss |
-| Forecast distribution | p10, p25, p50, p75, p90 |
+| Forecast distribution | p1, p10, p50, p90, p99 |
 | Inference | Endpoint by default; batch optional |
 | AWS discovery | STS identity, regional S3 bucket, SageMaker role discovery, service quotas, recent jobs |
 | Recovery | Unique run identifier, S3 journal before cloud resource creation, explicit cleanup |
@@ -101,3 +101,12 @@ Codex, Claude Code, Cursor, or any agent with Python execution can read AGENTS.m
 - [Quantura](https://quantura.studio/marketplace)
 
 Independent reference project; not affiliated with AWS. Public source is not a license grant; choose a license before redistribution.
+
+
+## Complete AutoML V2 suite
+
+Seven task notebooks are available: [time-series forecasting](time_series/AWS-Time-Series-Forecasting-SageMaker-AutoMLV2.ipynb), [tabular regression](tabular/01-regression.ipynb), [binary classification](tabular/02-binary-classification.ipynb), [multiclass classification](tabular/03-multiclass-classification.ipynb), [image classification](image/04-image-classification.ipynb), [text classification](text/05-text-classification.ipynb), and [LLM fine-tuning](llm/06-llm-fine-tuning.ipynb). The additional notebooks embed the shared implementation and are standalone; see [additional tasks](docs/additional-jobs.md) and [agent guidance](docs/additional-agents.md). Install the requirements before running tests. All cloud runs require explicit cost approval; live AWS inference validation remains outstanding.
+
+### Configurable quantiles
+
+Forecast defaults: 0.01, 0.10, 0.50, 0.90, 0.99. Edit QUANTILE_LEVELS in the notebook or pass decimal probabilities to forecast.py plan/run --quantiles 0.05 0.5 0.95. AWS accepts up to five unique ascending values from 0.01 through 0.99 in hundredth increments. Output CSV is Date followed by selected p-labels, no Item_Id; state and metrics archive the selected levels. A different selection requires a new training job. Do not mix independent forecasts into a single uncertainty distribution.
