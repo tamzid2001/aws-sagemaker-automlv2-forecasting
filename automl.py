@@ -1,5 +1,6 @@
 """AutoML V2 supervised-learning workflows. No cloud mutations on import."""
-import csv, io, json, os, re, time, uuid
+import csv, io, json, os, re, time, uuid, hashlib, zipfile, pathlib
+from datetime import datetime, timezone
 from pathlib import Path
 from collections import Counter
 import boto3
@@ -23,50 +24,37 @@ def secret(name):
         return userdata.get(name)
     except Exception: return None
 
-def connect(region=None):
-    kw = {'region_name': region or secret('AWS_REGION') or 'us-east-1'}
-    key, value, token = [secret(x) for x in ('AWS_ACCESS_KEY_ID','AWS_SECRET_ACCESS_KEY','AWS_SESSION_TOKEN')]
+REGION = 'us-east-1'
+LAST_RUN_STATE = None
+
+def log(message, level='INFO'):
+    print(f"[{datetime.now(timezone.utc).isoformat(timespec='seconds')}] [{level}] {message}", flush=True)
+
+def connect(region=REGION, use_temporary=False):
+    # Region is configuration, not a secret. Explicitly supplied keys or SDK default chain.
+    kw = {'region_name': region}
+    key, value = (secret(x) for x in ('AWS_ACCESS_KEY_ID','AWS_SECRET_ACCESS_KEY'))
     if bool(key) != bool(value): raise ValueError('Both AWS key fields are required')
-    if key: kw.update(aws_access_key_id=key,aws_secret_access_key=value,aws_session_token=token)
+    if key:
+        kw.update(aws_access_key_id=key,aws_secret_access_key=value)
+        if use_temporary:
+            token=secret('AWS_SESSION_TOKEN')
+            if not token: raise ValueError('Temporary credentials require AWS_SESSION_TOKEN')
+            kw['aws_session_token']=token
+    elif use_temporary: raise ValueError('Explicit temporary keys are required')
     s = boto3.Session(**kw)
-    return s, s.client('sts').get_caller_identity()['Account']
-
-def role_for(s):
-    if secret('SAGEMAKER_ROLE_ARN'): return secret('SAGEMAKER_ROLE_ARN')
-    roles=[]
-    for p in s.client('iam').get_paginator('list_roles').paginate():
-        for r in p['Roles']:
-            for st in r['AssumeRolePolicyDocument'].get('Statement',[]):
-                principal=st.get('Principal',{})
-                svc=principal.get('Service',[]) if isinstance(principal,dict) else []
-                if st.get('Effect')=='Allow' and 'sagemaker.amazonaws.com' in ([svc] if isinstance(svc,str) else svc):
-                    roles.append(r['Arn']); break
-    if len(set(roles))!=1: raise ValueError('Set SAGEMAKER_ROLE_ARN to an approved existing role; discovery ambiguous')
-    return roles[0]
-
-def bucket_for(s,account): return secret('SAGEMAKER_BUCKET') or f'sagemaker-{s.region_name}-{account}'
-
-def ensure_bucket(s, account, bucket):
-    c=s.client('s3')
-    try: c.head_bucket(Bucket=bucket,ExpectedBucketOwner=account)
-    except ClientError as e:
-        if e.response['Error']['Code'] not in ('404','NotFound','NoSuchBucket'): raise
-        kw={'Bucket':bucket}
-        if s.region_name!='us-east-1': kw['CreateBucketConfiguration']={'LocationConstraint':s.region_name}
-        c.create_bucket(**kw)
-        c.put_public_access_block(Bucket=bucket,PublicAccessBlockConfiguration=dict(BlockPublicAcls=True,IgnorePublicAcls=True,BlockPublicPolicy=True,RestrictPublicBuckets=True))
-    reg=c.get_bucket_location(Bucket=bucket,ExpectedBucketOwner=account)['LocationConstraint'] or 'us-east-1'
-    if ('eu-west-1' if reg=='EU' else reg)!=s.region_name: raise ValueError('Bucket must be in selected region')
-    pab=c.get_public_access_block(Bucket=bucket,ExpectedBucketOwner=account)['PublicAccessBlockConfiguration']
-    if not all(pab.values()): raise ValueError('Use a private bucket with all public access blocks enabled')
+    identity=s.client('sts').get_caller_identity()
+    log(f"STS identity verified | region={s.region_name} | account={identity['Account']}")
+    return s, identity['Account']
 
 def inspect(s):
-    sm=s.client('sagemaker'); result={}
+    log('Read-only SageMaker inventory and applied quota inspection'); sm=s.client('sagemaker'); result={}
     for method in ('list_auto_ml_jobs','list_training_jobs','list_endpoints','list_transform_jobs'):
         try: result[method]=getattr(sm,method)(MaxResults=20)
         except ClientError as e: result[method]={'error':e.response['Error']['Code']}
     try: result['quotas']=[{k:q[k] for k in ('QuotaName','QuotaCode','Value','Adjustable')} for p in s.client('service-quotas').get_paginator('list_service_quotas').paginate(ServiceCode='sagemaker') for q in p['Quotas']]
     except ClientError as e: result['quotas']={'error':e.response['Error']['Code']}
+    log(f'Quota rows: {len(result.get("quotas",[]))}; inspect exact instance and operation before paid execution')
     return result
 
 def validate_csv(path,task,target='target',content='text',training=True,features=None):
@@ -162,84 +150,297 @@ def upload_images(s3,bucket,prefix,folder):
 def wait(fn,key,success,fail,seconds):
     end=time.monotonic()+seconds
     while time.monotonic()<end:
-        v=fn(); st=v[key]; print(st,v.get('AutoMLJobSecondaryStatus',''),flush=True)
+        v=fn(); st=v[key]; log(f'{key}: {st} | {v.get("AutoMLJobSecondaryStatus","")}')
         if st in success: return v
         if st in fail: raise RuntimeError(f'{st}: {v.get("FailureReason","")}')
         time.sleep(30)
     raise TimeoutError('Operation not confirmed complete')
 
-def missing(e):
-    err=e.response['Error']; msg=err.get('Message','').lower()
-    return err['Code'] in ('ResourceNotFound','ResourceNotFoundException','404') or (err['Code']=='ValidationException' and any(x in msg for x in ('could not find','does not exist','not found')))
-
-def attempt(fn,**kw):
-    try: return fn(**kw)
-    except ClientError as e:
-        if not missing(e): raise
-        return None
-
 def path_for(name):
     if not re.fullmatch(r'qt-ml-[a-f0-9]{20}',name): raise ValueError('Invalid run ID')
     p=BASE/name; p.mkdir(parents=True,exist_ok=True); return p
 
+def persist_state(state):
+    p=path_for(state['name'])/'state.json'
+    temp=p.with_suffix('.tmp')
+    temp.write_text(json.dumps(state,default=str,indent=2))
+    temp.replace(p)
+
+def journal(s,state):
+    persist_state(state)
+    if state.get('bucket_tagged') and not state.get('bucket_deleted'):
+        check_bucket_owned(s.client('s3'),state)
+        s.client('s3').upload_file(str(path_for(state['name'])/'state.json'),state['bucket'],state['archive']+'state.json')
+
 def save(s,state,filename,value,raw=False):
+    if Path(filename).name!=filename or filename in ('.','..'): raise ValueError('Invalid output name')
     p=path_for(state['name'])/filename
     if raw: p.write_bytes(value)
     else: p.write_text(json.dumps(value,default=str,indent=2))
+    check_bucket_owned(s.client('s3'),state)
     s.client('s3').upload_file(str(p),state['bucket'],state['archive']+filename)
+    log(f'Saved {filename} ({p.stat().st_size:,} bytes)')
     return p
-
-def journal(s,state): save(s,state,'state.json',state)
 
 def load(s,account,bucket,name):
-    path_for(name); a=f'{ROOT}/archive/{name}/'
-    state=json.loads(s.client('s3').get_object(Bucket=bucket,Key=a+'state.json',ExpectedBucketOwner=account)['Body'].read())
-    if (state['name'],state['account'],state['region'],state['bucket'],state['archive'])!=(name,account,s.region_name,bucket,a): raise ValueError('Recovery mismatch')
+    # Use a retained local state first, or the exact tagged dedicated S3 journal.
+    p=path_for(name)/'state.json'
+    if p.is_file(): state=json.loads(p.read_text())
+    else:
+        expected=f"qt-automlv2-{account}-{name[6:]}"
+        if bucket!=expected: raise ValueError('Unexpected dedicated bucket')
+        provisional={'name':name,'account':account,'bucket':bucket}
+        check_bucket_owned(s.client('s3'),provisional)
+        uri=f'{ROOT}/archive/{name}/state.json'
+        state=json.loads(s.client('s3').get_object(Bucket=bucket,Key=uri,ExpectedBucketOwner=account)['Body'].read())
+    if (state['name'],state['account'],state['region'],state['bucket'],state['archive'])!=(name,account,s.region_name,bucket,f'{ROOT}/archive/{name}/'):
+        raise ValueError('Recovery mismatch')
+    assert_run_context(s,state)
+    persist_state(state)
     return state
 
-def cleanup(s,account,state,confirm,stop=False):
-    name=state['name']; path_for(name)
-    if confirm!=name or account!=state['account'] or s.region_name!=state['region'] or state['archive']!=f'{ROOT}/archive/{name}/': raise ValueError('Recovery mismatch')
-    sm=s.client('sagemaker'); errors=[]
-    for flag,desc,stopfn,arg,key in [('training',sm.describe_auto_ml_job_v2,sm.stop_auto_ml_job,'AutoMLJobName','AutoMLJobStatus'),('batch',sm.describe_transform_job,sm.stop_transform_job,'TransformJobName','TransformJobStatus')]:
-        if not state.get(flag): continue
-        try:
-            j=attempt(desc,**{arg:name})
-            if j and j[key] not in TERMINAL:
-                if not stop: raise RuntimeError('Active job; explicit stop required')
-                if j[key]!='Stopping': attempt(stopfn,**{arg:name})
-                wait(lambda:desc(**{arg:name}),key,TERMINAL,set(),3600)
-        except Exception as e: errors.append(f'{flag}: {e}')
-    if state.get('endpoint'):
-        try:
-            e=attempt(sm.describe_endpoint,EndpointName=name)
-            if e:
-                if e['EndpointStatus']!='Deleting': attempt(sm.delete_endpoint,EndpointName=name)
-                sm.get_waiter('endpoint_deleted').wait(EndpointName=name,WaiterConfig={'Delay':30,'MaxAttempts':120})
-        except Exception as e: errors.append(f'endpoint: {e}')
-    if not errors:
-        for flag,fn,arg in [('config',sm.delete_endpoint_config,'EndpointConfigName'),('model',sm.delete_model,'ModelName')]:
-            if state.get(flag):
-                try: attempt(fn,**{arg:name})
-                except Exception as e: errors.append(f'{flag}: {e}'); break
-    state.update(cleanup_confirmed=not errors,cleanup_errors=errors); journal(s,state)
-    return errors
-
 def fetch(s,state):
+    assert_run_context(s,state)
     p=path_for(state['name']); s3=s.client('s3')
-    for page in s3.get_paginator('list_objects_v2').paginate(Bucket=state['bucket'],Prefix=state['archive']):
+    check_bucket_owned(s3,state)
+    for page in s3.get_paginator('list_objects_v2').paginate(Bucket=state['bucket'],Prefix=state['archive'],ExpectedBucketOwner=state['account']):
         for obj in page.get('Contents',[]):
             rel=obj['Key'][len(state['archive']):]
-            if rel and rel not in ('.','..') and '/' not in rel and '\\' not in rel: s3.download_file(state['bucket'],obj['Key'],str(p/rel))
+            # Keep newer local state; do not replace it with an older journal.
+            if rel and rel not in ('.','..','state.json') and '/' not in rel and chr(92) not in rel:
+                s3.download_file(state['bucket'],obj['Key'],str(p/rel),ExtraArgs={'ExpectedBucketOwner':state['account']})
+    persist_state(state)
+    log(f'Archive retrieved: {p}')
     return p
 
-def purge(s,account,state,confirm):
-    if not state.get('archive_complete') or cleanup(s,account,state,confirm,stop=False): raise RuntimeError('Archive or cleanup unconfirmed')
-    s3=s.client('s3'); b=state['bucket']; prefix=f'{ROOT}/work/{state["name"]}/'
-    if s3.get_bucket_versioning(Bucket=b).get('Status'): raise RuntimeError('Versioned bucket requires manual version review')
-    for p in s3.get_paginator('list_objects_v2').paginate(Bucket=b,Prefix=prefix):
-        objects=[{'Key':x['Key']} for x in p.get('Contents',[])]
-        if objects and s3.delete_objects(Bucket=b,Delete={'Objects':objects}).get('Errors'): raise RuntimeError('Partial S3 deletion')
+# Run-scoped, fail-closed infrastructure. Never adopt an existing bucket or role.
+RUN_TAG_KEY = 'QuanturaAutoMLRun'
+PROJECT_TAG='QuanturaAutoMLV2'
+
+def run_tags(state):
+    return [{'Key':'Project','Value':PROJECT_TAG},{'Key':RUN_TAG_KEY,'Value':state['name']}]
+
+def assert_run_context(session,state):
+    who=session.client('sts').get_caller_identity()
+    if who['Account']!=state['account'] or session.region_name!=state['region']:
+        raise RuntimeError('Refusing operation: AWS account or region differs from recorded run')
+    name=state['name']
+    if not re.fullmatch(r'qt-ml-[0-9a-f]{20}',name):
+        raise ValueError('Invalid generated run name')
+    if state['bucket']!=f"qt-automlv2-{state['account']}-{name[6:]}" or state['role_name']!=name+'-exec':
+        raise ValueError('Unexpected resource name; refusing operation')
+    if state.get('ownership_schema')!=1:
+        raise ValueError('Not a dedicated-resource run; refusing automatic teardown')
+    return who
+
+def generate_run_state(s,account,task,mode):
+    who=s.client('sts').get_caller_identity()
+    if who['Account']!=account: raise RuntimeError('Authenticated account mismatch')
+    token=uuid.uuid4().hex[:20]; name='qt-ml-'+token
+    state={'name':name,'bucket':f"qt-automlv2-{account}-{token}",'role_name':name+'-exec',
+           'account':account,'region':s.region_name,'partition':who['Arn'].split(':')[1],
+           'ownership_schema':1,'archive':f'{ROOT}/archive/{name}/','task':task,'mode':mode,
+           'archive_complete':False,'phase':'planned'}
+    persist_state(state)
+    log(f"Recovery: run={name} | bucket={state['bucket']} | role={state['role_name']} | region={s.region_name}")
+    return state
+
+def error_code(exc):
+    return str(exc.response.get('Error',{}).get('Code','')) if isinstance(exc,ClientError) else type(exc).__name__
+
+def missing_resource(exc):
+    code=error_code(exc); msg=str(exc.response.get('Error',{}).get('Message','')).lower() if isinstance(exc,ClientError) else ''
+    return code in ('404','NoSuchBucket','NoSuchEntity','ResourceNotFound','ResourceNotFoundException','NotFound') or (code=='ValidationException' and any(x in msg for x in ('could not find','does not exist','not found')))
+
+def tag_matches(tags,state):
+    return {t['Key']:t['Value'] for t in tags}.get(RUN_TAG_KEY)==state['name']
+
+def check_bucket_owned(s3,state):
+    b=state['bucket']; owner=state['account']
+    s3.head_bucket(Bucket=b,ExpectedBucketOwner=owner)
+    tags=s3.get_bucket_tagging(Bucket=b,ExpectedBucketOwner=owner)['TagSet']
+    if not tag_matches(tags,state):
+        raise RuntimeError('Refusing bucket operation: run ownership tag missing or incorrect')
+    return True
+
+def provision_run(session,state,allow_paid=False):
+    if not allow_paid: raise RuntimeError('Paid resource creation disabled')
+    assert_run_context(session,state)
+    s3=session.client('s3'); iam=session.client('iam'); b=state['bucket']; role_name=state['role_name']
+    owner=state['account']; tags=run_tags(state)
+    # us-east-1 CreateBucket is not safe to use as an existence test.
+    try: s3.head_bucket(Bucket=b,ExpectedBucketOwner=owner)
+    except ClientError as e:
+        if not missing_resource(e): raise
+    else: raise RuntimeError('Generated bucket already exists; refusing to adopt it')
+    try: iam.get_role(RoleName=role_name)
+    except ClientError as e:
+        if error_code(e)!='NoSuchEntity': raise
+    else: raise RuntimeError('Generated IAM role already exists; refusing to adopt it')
+    log(f'Creating dedicated private S3 bucket {b}')
+    args={'Bucket':b,'ObjectOwnership':'BucketOwnerEnforced'}
+    if state['region']!='us-east-1': args['CreateBucketConfiguration']={'LocationConstraint':state['region']}
+    s3.create_bucket(**args)
+    state['bucket_created']=True; persist_state(state)
+    s3.put_bucket_tagging(Bucket=b,ExpectedBucketOwner=owner,Tagging={'TagSet':tags})
+    s3.put_public_access_block(Bucket=b,ExpectedBucketOwner=owner,PublicAccessBlockConfiguration=
+        dict(BlockPublicAcls=True,IgnorePublicAcls=True,BlockPublicPolicy=True,RestrictPublicBuckets=True))
+    s3.put_bucket_encryption(Bucket=b,ExpectedBucketOwner=owner,ServerSideEncryptionConfiguration=
+        {'Rules':[{'ApplyServerSideEncryptionByDefault':{'SSEAlgorithm':'AES256'}}]})
+    check_bucket_owned(s3,state)
+    state['bucket_tagged']=True; persist_state(state)
+    log('S3 bucket ownership, public-access blocking and SSE-S3 encryption configured')
+    # AWS-documented SageMaker execution policy, not AdministratorAccess.
+    trust={'Version':'2012-10-17','Statement':[{'Effect':'Allow','Principal':{'Service':'sagemaker.amazonaws.com'},
+           'Action':'sts:AssumeRole','Condition':{'StringEquals':{'aws:SourceAccount':owner},
+            'ArnLike':{'aws:SourceArn':f"arn:{state['partition']}:sagemaker:{state['region']}:{owner}:*"}}}]}
+    log(f'Creating dedicated SageMaker service role {role_name}')
+    role=iam.create_role(RoleName=role_name,AssumeRolePolicyDocument=json.dumps(trust),
+        Description='Temporary dedicated Quantura AutoML V2 execution role',Tags=tags)['Role']
+    state['role_arn']=role['Arn']; state['role_created']=True; journal(session,state)
+    managed=f"arn:{state['partition']}:iam::aws:policy/AmazonSageMakerFullAccess"
+    state['managed_policy_arn']=managed; persist_state(state)
+    iam.attach_role_policy(RoleName=role_name,PolicyArn=managed)
+    bucket_arn=f"arn:{state['partition']}:s3:::{b}"
+    scoped={'Version':'2012-10-17','Statement':[
+        {'Effect':'Allow','Action':['s3:GetBucketLocation','s3:ListBucket','s3:GetBucketAcl','s3:ListBucketMultipartUploads'],'Resource':bucket_arn},
+        {'Effect':'Allow','Action':['s3:GetObject','s3:PutObject','s3:DeleteObject','s3:AbortMultipartUpload','s3:ListMultipartUploadParts'],'Resource':bucket_arn+'/*'}]}
+    iam.put_role_policy(RoleName=role_name,PolicyName='QuanturaRunBucket',PolicyDocument=json.dumps(scoped))
+    iam.get_waiter('role_exists').wait(RoleName=role_name,WaiterConfig={'Delay':5,'MaxAttempts':24})
+    state['phase']='provisioned'; journal(session,state)
+    log(f"Generated SageMaker role ARN: {state['role_arn']} | IAM propagation may require additional time")
+    return state['role_arn']
+
+def submit_automl(session,state,req):
+    sm=session.client('sagemaker', config=Config(retries={'total_max_attempts':1}))
+    # Retry only a definitive IAM propagation rejection, not a network/ambiguous failure.
+    for attempt in range(1,7):
+        try:
+            result=sm.create_auto_ml_job_v2(**req)
+            state['automl_arn']=result['AutoMLJobArn']; persist_state(state)
+            return result
+        except ClientError as e:
+            msg=e.response.get('Error',{}).get('Message','').lower()
+            if error_code(e)!='ValidationException' or 'role' not in msg or not any(x in msg for x in ('assume','trust','propagat')) or attempt==6:
+                raise
+            delay=min(60,10*attempt)
+            log(f'Execution role not yet assumable; retry {attempt}/6 after {delay}s','WARN')
+            time.sleep(delay)
+
+def owned_description(sm,state,describe,arg,arnkey):
+    try: desc=describe(**{arg:state['name']})
+    except ClientError as e:
+        if missing_resource(e): return None
+        raise
+    arn=desc[arnkey]; tags=[]; token=None
+    while True:
+        kw={'ResourceArn':arn}
+        if token: kw['NextToken']=token
+        page=sm.list_tags(**kw); tags.extend(page.get('Tags',[])); token=page.get('NextToken')
+        if not token: break
+    if not tag_matches(tags,state):
+        raise RuntimeError(f'Refusing {arg} operation: resource is not tagged to this run')
+    return desc
+
+def cleanup_serving(session,state):
+    assert_run_context(session,state)
+    sm=session.client('sagemaker'); name=state['name']; failures=[]
+    log(f'Checking exact run-owned serving resources: {name}')
+    for describe,delete,arg,arnkey,waiter in [
+        (sm.describe_endpoint,sm.delete_endpoint,'EndpointName','EndpointArn','endpoint_deleted'),
+        (sm.describe_endpoint_config,sm.delete_endpoint_config,'EndpointConfigName','EndpointConfigArn',None),
+        (sm.describe_model,sm.delete_model,'ModelName','ModelArn',None)]:
+        try:
+            desc=owned_description(sm,state,describe,arg,arnkey)
+            if desc is None: continue
+            if not (arg=='EndpointName' and desc.get('EndpointStatus')=='Deleting'):
+                log(f'Deleting verified run-owned {arg}: {name}'); delete(**{arg:name})
+            if waiter: sm.get_waiter(waiter).wait(**{arg:name},WaiterConfig={'Delay':30,'MaxAttempts':120})
+            # Confirm all resources absent rather than treating request acceptance as deletion.
+            if owned_description(sm,state,describe,arg,arnkey) is not None:
+                raise RuntimeError('Deletion not confirmed; retry cleanup later')
+            log(f'Deletion verified: {arg}')
+        except Exception as e:
+            failures.append(f'{arg}: {type(e).__name__}/{error_code(e)}')
+            break  # preserve dependent resources if deletion unconfirmed
+    state['cleanup_errors']=failures; persist_state(state)
+    log(f'Serving cleanup: {failures or "verified absent"}','WARN' if failures else 'INFO')
+    return not failures
+
+def stop_active(session,state,wait_for_terminal=False):
+    assert_run_context(session,state)
+    sm=session.client('sagemaker'); name=state['name']
+    for describe,stop,arg,key,arnkey in [
+      (sm.describe_auto_ml_job_v2,sm.stop_auto_ml_job,'AutoMLJobName','AutoMLJobStatus','AutoMLJobArn'),
+      (sm.describe_transform_job,sm.stop_transform_job,'TransformJobName','TransformJobStatus','TransformJobArn')]:
+        d=owned_description(sm,state,describe,arg,arnkey)
+        if d is None: continue
+        status=d[key]; log(f'{arg}={name} | status={status}')
+        if status in ('Starting','InProgress'):
+            stop(**{arg:name}); log(f'Stop requested for owned {arg}', 'WARN')
+        if wait_for_terminal and status not in ('Completed','Failed','Stopped'):
+            wait(lambda: owned_description(sm,state,describe,arg,arnkey),key,TERMINAL,set(),3600)
+
+def delete_run_bucket(session,state):
+    s3=session.client('s3'); b=state['bucket']; owner=state['account']
+    try: check_bucket_owned(s3,state)
+    except ClientError as e:
+        if missing_resource(e): log('Dedicated bucket already absent'); return
+        raise
+    log(f'Emptying verified owned bucket: {b}', 'WARN')
+    # Re-list from the head after each deletion batch; does not skip keys during pagination.
+    for _ in range(100000):
+        v=s3.list_object_versions(Bucket=b,ExpectedBucketOwner=owner,MaxKeys=1000)
+        objects=[{'Key':o['Key'],'VersionId':o['VersionId']} for o in v.get('Versions',[])+v.get('DeleteMarkers',[])]
+        if not objects: break
+        r=s3.delete_objects(Bucket=b,ExpectedBucketOwner=owner,Delete={'Objects':objects,'Quiet':True})
+        if r.get('Errors'): raise RuntimeError('Some object versions could not be deleted; inspect S3')
+        log(f'Deleted {len(objects)} object version(s)/marker(s)')
+    else: raise RuntimeError('Bucket version cleanup exceeded bounded iteration count')
+    for _ in range(100000):
+        page=s3.list_objects_v2(Bucket=b,ExpectedBucketOwner=owner,MaxKeys=1000)
+        objects=[{'Key':o['Key']} for o in page.get('Contents',[])]
+        if not objects: break
+        r=s3.delete_objects(Bucket=b,ExpectedBucketOwner=owner,Delete={'Objects':objects,'Quiet':True})
+        if r.get('Errors'): raise RuntimeError('Some objects could not be deleted')
+    else: raise RuntimeError('Bucket object cleanup exceeded bounded iteration count')
+    for _ in range(10000):
+        page=s3.list_multipart_uploads(Bucket=b,ExpectedBucketOwner=owner,MaxUploads=1000)
+        uploads=page.get('Uploads',[])
+        if not uploads: break
+        for u in uploads: s3.abort_multipart_upload(Bucket=b,ExpectedBucketOwner=owner,Key=u['Key'],UploadId=u['UploadId'])
+    else: raise RuntimeError('Multipart cleanup exceeded bounded iteration count')
+    check_bucket_owned(s3,state)
+    s3.delete_bucket(Bucket=b,ExpectedBucketOwner=owner)
+    try: s3.head_bucket(Bucket=b,ExpectedBucketOwner=owner)
+    except ClientError as e:
+        if not missing_resource(e): raise
+    else: raise RuntimeError('Bucket deletion not yet verified')
+    log('Dedicated bucket deletion verified')
+
+def delete_run_role(session,state):
+    iam=session.client('iam'); name=state['role_name']
+    try: role=iam.get_role(RoleName=name)['Role']
+    except ClientError as e:
+        if error_code(e)=='NoSuchEntity': log('Dedicated execution role already absent'); return
+        raise
+    if not tag_matches(role.get('Tags',[]),state) or role['Arn']!=state.get('role_arn'):
+        raise RuntimeError('Refusing IAM deletion: role ARN or ownership tag does not match')
+    # Fail closed if someone else modified the role after provisioning.
+    allowed_managed={f"arn:{state['partition']}:iam::aws:policy/AmazonSageMakerFullAccess"}
+    attached=[p['PolicyArn'] for page in iam.get_paginator('list_attached_role_policies').paginate(RoleName=name) for p in page['AttachedPolicies']]
+    inline=[p for page in iam.get_paginator('list_role_policies').paginate(RoleName=name) for p in page['PolicyNames']]
+    instances=[p for page in iam.get_paginator('list_instance_profiles_for_role').paginate(RoleName=name) for p in page['InstanceProfiles']]
+    if set(attached)-allowed_managed or set(inline)-{'QuanturaRunBucket'} or instances:
+        raise RuntimeError('Role has unexpected policies or instance profiles; refusing automatic deletion')
+    for p in inline: iam.delete_role_policy(RoleName=name,PolicyName=p)
+    for p in attached: iam.detach_role_policy(RoleName=name,PolicyArn=p)
+    iam.delete_role(RoleName=name)
+    try: iam.get_role(RoleName=name)
+    except ClientError as e:
+        if error_code(e)!='NoSuchEntity': raise
+    else: raise RuntimeError('IAM role deletion not yet verified')
+    log('Dedicated role deletion verified')
 
 def select_containers(best,instance,task):
     defs=best.get('InferenceContainerDefinitions') or {}
@@ -252,6 +453,7 @@ def select_containers(best,instance,task):
 
 def run(s,account,task,train,*,test=None,validation=None,target='target',content='text',mode='endpoint',training_mode='ENSEMBLING',instance=None,base_model='Falcon7BInstruct',accept_eula=False,max_seconds=86400,max_candidates=10,allow_paid=False,raw_payloads=None):
     if not allow_paid: raise RuntimeError('Paid run disabled')
+    if task not in {*TABULAR, 'image','text','llm'}: raise ValueError('Unknown task')
     if mode not in ('endpoint','batch','train_only'): raise ValueError('Invalid mode')
     if mode=='batch' and task not in TABULAR: raise ValueError('Batch adapter limited to tabular tasks')
     if mode!='train_only' and not instance: raise ValueError('Choose a supported inference instance after quota and price review')
@@ -270,9 +472,21 @@ def run(s,account,task,train,*,test=None,validation=None,target='target',content
             if list(val.columns)!=list(train_df.columns): raise ValueError('Validation schema differs')
         if test and task in TABULAR: validate_csv(test,task,target,content,False,features)
         if test and task=='text': validate_csv(test,task,target,content,False)
-    bucket=bucket_for(s,account); role=role_for(s); ensure_bucket(s,account,bucket)
-    name='qt-ml-'+uuid.uuid4().hex[:20]; work=f'{ROOT}/work/{name}/'; archive=f'{ROOT}/archive/{name}/'; state=dict(name=name,account=account,region=s.region_name,bucket=bucket,archive=archive,task=task,mode=mode,archive_complete=False)
-    sm=s.client('sagemaker'); s3=s.client('s3'); print('Recovery:',name,bucket,s.region_name,flush=True); journal(s,state)
+    preflight=build_request(task,'qt-ml-preflight','s3://preflight-bucket/input','s3://preflight-bucket/output','arn:aws:iam::123456789012:role/Preflight',target,content,training_mode,'s3://preflight-bucket/validation' if validation else None,max_seconds=max_seconds,max_candidates=max_candidates,base_model=base_model,accept_eula=accept_eula)
+    validate_request(s.client('sagemaker'),preflight)
+    if task=='image':
+        if not Path(train).is_dir(): raise ValueError('Image training directory missing')
+        if len([p for p in Path(train).iterdir() if p.is_dir()])<2: raise ValueError('At least two image class folders required')
+        if test and not raw_payloads and mode=='endpoint':
+            from PIL import Image
+            with Image.open(test) as im:
+                if im.format not in ('JPEG','PNG'): raise ValueError('JPEG or PNG required')
+                im.verify()
+    global LAST_RUN_STATE
+    log(f'Validated task={task} | mode={mode} | training_mode={training_mode} | instance={instance} | max_runtime={max_seconds}s')
+    state=generate_run_state(s,account,task,mode); LAST_RUN_STATE=state
+    name=state['name']; bucket=state['bucket']; work=f'{ROOT}/work/{name}/'
+    sm=s.client('sagemaker'); s3=s.client('s3')
     def mark(flag): state[flag]=True; journal(s,state)
     def stage(p,channel):
         prefix=work+channel+'/'
@@ -280,30 +494,37 @@ def run(s,account,task,train,*,test=None,validation=None,target='target',content
         key=prefix+'data.csv'; s3.upload_file(str(p),bucket,key); return f's3://{bucket}/{key}'
     ok=False
     try:
+        role=provision_run(s,state,allow_paid=allow_paid)
+        log('Staging validated training and validation data in dedicated bucket')
         uri=stage(train,'train'); vu=stage(validation,'validation') if validation else None
         req=build_request(task,name,uri,f's3://{bucket}/{work}artifacts/',role,target,content,training_mode,vu,max_seconds=max_seconds,max_candidates=max_candidates,base_model=base_model,accept_eula=accept_eula)
-        validate_request(sm,req); save(s,state,'request.json',req); mark('training'); sm.create_auto_ml_job_v2(**req)
+        req['Tags']=run_tags(state)
+        validate_request(sm,req); save(s,state,'request.json',req); mark('training')
+        log(f'Submitting exactly one AutoML V2 job: {name}')
+        submit_automl(s,state,req); journal(s,state)
         job=wait(lambda:sm.describe_auto_ml_job_v2(AutoMLJobName=name),'AutoMLJobStatus',{'Completed'},{'Failed','Stopped'},max_seconds+7200)
-        save(s,state,'job.json',job); best=job['BestCandidate']; candidates={best['CandidateName']:best}
+        save(s,state,'job.json',job); best=job['BestCandidate']; candidates={best['CandidateName']:best}; log(f'Best candidate: {best["CandidateName"]}')
         try:
             for p in sm.get_paginator('list_candidates_for_auto_ml_job').paginate(AutoMLJobName=name):
                 for c in p.get('Candidates',[]): candidates.setdefault(c['CandidateName'],c)
         except ClientError as e: state['candidate_list_error']=e.response['Error']['Code']
+        log(f'Collected {len(candidates)} candidate(s); preserving actual AWS-reported metrics')
         save(s,state,'candidates.json',list(candidates.values())); rows=metric_rows(candidates.values(),best['CandidateName']); save(s,state,'ml_metrics.json',rows)
+        if not rows: log('AWS returned no candidate-level metrics; preserving raw descriptions and empty metric table','WARN')
         cols=['candidate','is_best','source','metric','standard_metric','value','dataset']; metrics=pd.DataFrame(rows,columns=cols)
         save(s,state,'ml_metrics.csv',metrics.to_csv(index=False).encode(),True); save(s,state,'best_candidate_metrics.csv',metrics[metrics.is_best==True].to_csv(index=False).encode(),True)
         # Preserve actual report references. Copy exact objects only when accessible; never invent reports.
         refs=(best.get('CandidateProperties') or {}).get('CandidateArtifactLocations') or {}; save(s,state,'report_references.json',refs)
         for label,uri in refs.items():
             try:
-                b,k=s3split(uri); obj=s3.get_object(Bucket=b,Key=k); save(s,state,'report_'+label+'.bin',obj['Body'].read(),True)
+                b,k=s3split(uri); obj=s3.get_object(Bucket=b,Key=k); save(s,state,'report_'+re.sub(r'[^A-Za-z0-9_-]','_',label)+'.bin',obj['Body'].read(),True)
             except Exception as e: state.setdefault('report_copy_errors',{})[label]=type(e).__name__
         if mode!='train_only':
-            containers=select_containers(best,instance,task); mark('model'); sm.create_model(ModelName=name,ExecutionRoleArn=role,Containers=containers)
+            containers=select_containers(best,instance,task); mark('model'); sm.create_model(ModelName=name,ExecutionRoleArn=role,Containers=containers,Tags=run_tags(state)); log(f'Created tagged model: {name}')
             if mode=='endpoint':
                 variant=dict(VariantName='AllTraffic',ModelName=name,InitialInstanceCount=1,InstanceType=instance)
                 if task=='llm': variant.update(ModelDataDownloadTimeoutInSeconds=3600,ContainerStartupHealthCheckTimeoutInSeconds=3600)
-                mark('config'); sm.create_endpoint_config(EndpointConfigName=name,ProductionVariants=[variant]); mark('endpoint'); sm.create_endpoint(EndpointName=name,EndpointConfigName=name)
+                mark('config'); sm.create_endpoint_config(EndpointConfigName=name,ProductionVariants=[variant],Tags=run_tags(state)); mark('endpoint'); sm.create_endpoint(EndpointName=name,EndpointConfigName=name,Tags=run_tags(state)); log(f'Endpoint requested: {name}')
                 wait(lambda:sm.describe_endpoint(EndpointName=name),'EndpointStatus',{'InService'},{'Failed','OutOfService'},10800)
                 runtime=s.client('sagemaker-runtime',config=Config(read_timeout=75,retries={'total_max_attempts':1})); outputs=[]
                 if raw_payloads: payloads=raw_payloads
@@ -318,6 +539,7 @@ def run(s,account,task,train,*,test=None,validation=None,target='target',content
                     if fmt not in ('JPEG','PNG'): raise ValueError('JPEG or PNG required')
                     payloads=[(p.read_bytes(),'image/jpeg' if fmt=='JPEG' else 'image/png','application/json')]
                 else: raise ValueError('LLM requires explicit model-specific raw_payloads')
+                log(f'Invoking temporary endpoint for {len(payloads)} payload(s)')
                 for i,(body,ct,accept) in enumerate(payloads):
                     if len(body)>5_500_000: raise ValueError('Payload too large for real-time endpoint')
                     res=runtime.invoke_endpoint(EndpointName=name,Body=body,ContentType=ct,Accept=accept); raw=res['Body'].read(); response_type=res.get('ContentType',''); save(s,state,f'inference_{i:06d}.bin',raw,True)
@@ -325,12 +547,100 @@ def run(s,account,task,train,*,test=None,validation=None,target='target',content
                 save(s,state,'predictions.csv',pd.DataFrame(outputs).to_csv(index=False).encode(),True)
             else:
                 df=validate_csv(test,task,target,content,False,features); key=work+'batch_input/test.csv'; s3.put_object(Bucket=bucket,Key=key,Body=df.to_csv(index=False,header=False).encode()); mark('batch')
-                sm.create_transform_job(TransformJobName=name,ModelName=name,TransformInput={'DataSource':{'S3DataSource':{'S3DataType':'S3Prefix','S3Uri':f's3://{bucket}/{key}'}},'ContentType':'text/csv','SplitType':'Line'},TransformOutput={'S3OutputPath':f's3://{bucket}/{work}batch_out/','Accept':'text/csv','AssembleWith':'Line'},TransformResources={'InstanceType':instance,'InstanceCount':1})
+                sm.create_transform_job(TransformJobName=name,ModelName=name,TransformInput={'DataSource':{'S3DataSource':{'S3DataType':'S3Prefix','S3Uri':f's3://{bucket}/{key}'}},'ContentType':'text/csv','SplitType':'Line'},TransformOutput={'S3OutputPath':f's3://{bucket}/{work}batch_out/','Accept':'text/csv','AssembleWith':'Line'},TransformResources={'InstanceType':instance,'InstanceCount':1},Tags=run_tags(state)); log(f'Batch Transform requested: {name}')
                 b=wait(lambda:sm.describe_transform_job(TransformJobName=name),'TransformJobStatus',{'Completed'},{'Failed','Stopped'},14400); save(s,state,'batch_job.json',b); raw=s3.get_object(Bucket=bucket,Key=work+'batch_out/test.csv.out')['Body'].read(); save(s,state,'predictions.csv',raw,True)
-        state['archive_complete']=True; journal(s,state); ok=True
+        state['archive_complete']=True; state['phase']='completed'; journal(s,state); ok=True
+        log('Result and metrics archive complete. Export the ZIP before full teardown.')
     finally:
         try:
-            errors=cleanup(s,account,state,name,stop=not ok)
-            if errors: print('Cleanup not confirmed:',errors,flush=True)
-        except Exception as e: print('Cleanup not confirmed:',type(e).__name__,flush=True)
+            if not ok and state.get('training'):
+                stop_active(s,state,wait_for_terminal=True)
+            if state.get('role_created'):
+                if not cleanup_serving(s,state): log('Serving deletion incomplete; retry teardown','WARN')
+            if state.get('bucket_tagged'): journal(s,state)
+        except Exception as e:
+            state['cleanup_error']=type(e).__name__+'/'+error_code(e); persist_state(state)
+            log(f"Cleanup not confirmed: {state['cleanup_error']}. Use recovery/teardown cell.",'ERROR')
+        log(f"Run state: {path_for(state['name'])/'state.json'}; retain recovery identifiers outside Colab")
+
     return state
+
+import zipfile
+
+def export_run_bundle(session,state,allow_incomplete=False):
+    assert_run_context(session,state)
+    path=path_for(state['name'])
+    if state.get('bucket_tagged'):
+        check_bucket_owned(session.client('s3'),state)
+        fetch(session,state)
+    required={'job.json','candidates.json','ml_metrics.csv','best_candidate_metrics.csv','ml_metrics.json','request.json'}
+    if state['mode']!='train_only': required.add('predictions.csv')
+    missing=sorted(f for f in required if not (path/f).is_file())
+    if not state.get('archive_complete'): missing.append('completed-run marker')
+    if missing and not allow_incomplete:
+        raise RuntimeError(f'Refusing final export: missing {missing}. For failed runs, explicitly use allow_incomplete=True.')
+    files_to_pack=sorted(p for p in path.iterdir() if p.is_file() and p.name!='state.tmp')
+    manifest={'run':state['name'],'complete':not missing,'missing_required':missing,
+              'files':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in files_to_pack}}
+    dest=BASE/(state['name']+'-results.zip'); temp=dest.with_suffix('.zip.tmp')
+    with zipfile.ZipFile(temp,'w',compression=zipfile.ZIP_DEFLATED) as z:
+        for p in files_to_pack: z.write(p,p.name)
+        z.writestr('bundle_manifest.json',json.dumps(manifest,indent=2))
+    with zipfile.ZipFile(temp) as z:
+        if z.testzip() is not None: raise RuntimeError('Export ZIP failed integrity test')
+        if any(hashlib.sha256(z.read(k)).hexdigest()!=v for k,v in manifest['files'].items()):
+            raise RuntimeError('Export ZIP failed SHA-256 verification')
+    temp.replace(dest)
+    state['bundle_path']=str(dest); state['bundle_sha256']=hashlib.sha256(dest.read_bytes()).hexdigest(); persist_state(state)
+    log(f'Local results ZIP validated: {dest} | SHA256={state["bundle_sha256"]}')
+    log('Download and retain the ZIP outside Colab before authorizing deletion of its S3 source. Model weights are not exported by this metrics bundle.')
+    return dest
+
+def verify_child_jobs_terminal(session,state):
+    sm=session.client('sagemaker'); run=state['name']
+    for op,key,statuskey,namekey in [
+        ('list_training_jobs','TrainingJobSummaries','TrainingJobStatus','TrainingJobName'),
+        ('list_processing_jobs','ProcessingJobSummaries','ProcessingJobStatus','ProcessingJobName')]:
+        for page in sm.get_paginator(op).paginate(NameContains=run):
+            for row in page.get(key,[]):
+                if row[namekey].startswith(run) and row[statuskey] not in ('Completed','Failed','Stopped'):
+                    raise RuntimeError(f'Run-dependent child job is still active: {row[namekey]} ({row[statuskey]}); retry later')
+
+def teardown_run(session,state,confirm,downloaded=False,allow_incomplete=False):
+    # The user confirms retaining the result bundle, not merely a local runtime ZIP.
+    if confirm!='DELETE '+state['name'] or downloaded is not True:
+        raise ValueError('Requires exact DELETE <run-name> and downloaded=True after retaining the ZIP outside Colab')
+    assert_run_context(session,state)
+    bundle=pathlib.Path(state.get('bundle_path',''))
+    if not bundle.is_file() or hashlib.sha256(bundle.read_bytes()).hexdigest()!=state.get('bundle_sha256'):
+        raise RuntimeError('Results ZIP missing or checksum changed; export again before deleting S3')
+    with zipfile.ZipFile(bundle) as z:
+        m=json.loads(z.read('bundle_manifest.json'))
+        if m['run']!=state['name'] or (not m['complete'] and not allow_incomplete) or z.testzip() is not None:
+            raise RuntimeError('Incorrect, corrupt, or incomplete ZIP; refuse teardown')
+        if any(hashlib.sha256(z.read(k)).hexdigest()!=v for k,v in m['files'].items()):
+            raise RuntimeError('Archive member checksum mismatch; refuse teardown')
+    log(f'Explicit destructive teardown authorized for {state["name"]}; other jobs/resources will not be touched','WARN')
+    state['phase']='teardown_in_progress'; persist_state(state)
+    try:
+        stop_active(session,state,wait_for_terminal=True)
+        verify_child_jobs_terminal(session,state)
+        if not cleanup_serving(session,state): raise RuntimeError('Serving cleanup incomplete; preserve role and bucket')
+        # Delete storage only after local export and all known run compute confirmed terminal/absent.
+        delete_run_bucket(session,state)
+        state['bucket_deleted']=True; persist_state(state)
+        delete_run_role(session,state)
+        state['role_deleted']=True; state['phase']='teardown_complete'; persist_state(state)
+        log('Teardown complete: dedicated serving resources, S3 bucket and IAM role verified absent')
+        log('AWS retains historical job records and shared CloudWatch logs; unrelated resources remain untouched')
+    except Exception as exc:
+        state['phase']='teardown_incomplete'; state['teardown_error']=type(exc).__name__+'/'+error_code(exc); persist_state(state)
+        log(f'Teardown incomplete: {state["teardown_error"]}; inspect state and retry only this run','ERROR')
+        raise
+
+def load_run_state(run_name):
+    if not re.fullmatch(r'qt-ml-[0-9a-f]{20}',run_name): raise ValueError('Invalid run identifier')
+    return json.loads((BASE/run_name/'state.json').read_text())
+
+
+
