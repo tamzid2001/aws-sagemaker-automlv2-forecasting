@@ -62,7 +62,7 @@ python forecast.py plan --ticker AAPL --start 2020-01-01 --horizon 20
 python forecast.py inspect
 ```
 
-Plan downloads historical data but does not create AWS resources. Inspect is read-only. **The separate legacy `forecast.py` CLI still uses an existing execution role and existing/configured bucket workflow**, not the new notebook's dedicated provisioning and full teardown. Configure the local SDK credential chain, AWS region, and `SAGEMAKER_ROLE_ARN` if discovery is ambiguous; optionally `SAGEMAKER_BUCKET`. See the AWS IAM setup guide below. The additional six task notebooks have their own configuration instructions.
+Plan downloads historical data but does not create AWS resources. Inspect is read-only. **The separate legacy `forecast.py` CLI still uses an existing execution role and existing/configured bucket workflow**, not the new notebook's dedicated provisioning and full teardown. Configure the local SDK credential chain, AWS region, and `SAGEMAKER_ROLE_ARN` if discovery is ambiguous; optionally `SAGEMAKER_BUCKET`. See the AWS IAM setup guide below. The six additional task notebooks now use the same dedicated self-provisioning and full-teardown pattern; see [additional tasks](docs/additional-jobs.md).
 
 ## Forecasts
 
@@ -120,7 +120,7 @@ Independent reference project; not affiliated with AWS. Public source is not a l
 
 ## Complete AutoML V2 suite
 
-Seven task notebooks are available: [time-series forecasting](time_series/AWS-Time-Series-Forecasting-SageMaker-AutoMLV2.ipynb), [tabular regression](tabular/01-regression.ipynb), [binary classification](tabular/02-binary-classification.ipynb), [multiclass classification](tabular/03-multiclass-classification.ipynb), [image classification](image/04-image-classification.ipynb), [text classification](text/05-text-classification.ipynb), and [LLM fine-tuning](llm/06-llm-fine-tuning.ipynb). The additional notebooks embed the shared implementation and are standalone; see [additional tasks](docs/additional-jobs.md) and [agent guidance](docs/additional-agents.md). Install the requirements before running tests. All cloud runs require explicit cost approval; live AWS inference validation remains outstanding.
+Seven task notebooks are available: [time-series forecasting](time_series/AWS-Time-Series-Forecasting-SageMaker-AutoMLV2.ipynb), [tabular regression](tabular/01-regression.ipynb), [binary classification](tabular/02-binary-classification.ipynb), [multiclass classification](tabular/03-multiclass-classification.ipynb), [image classification](image/04-image-classification.ipynb), [text classification](text/05-text-classification.ipynb), and [LLM fine-tuning](llm/06-llm-fine-tuning.ipynb). All six additional notebooks now embed the same self-provisioning shared implementation and are standalone: two required Colab secrets, explicit us-east-1, dedicated tagged IAM role and private encrypted S3 bucket, task-specific AWS metrics/outputs, verified download bundle, and guarded full teardown. No Studio domain or user profile is required for the direct AutoML V2 API. Model weights are not included in the results ZIP; full teardown removes them. Historical job records and shared CloudWatch logs remain; see [additional tasks](docs/additional-jobs.md) and [agent guidance](docs/additional-agents.md). Install the requirements before running tests. All cloud runs require explicit cost approval; live AWS inference validation remains outstanding.
 
 ### Configurable quantiles
 
