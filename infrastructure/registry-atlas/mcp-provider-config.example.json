@@ -1,0 +1,679 @@
+{
+  "mcpServers": {
+    "quantura-aiven": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "aiven"
+      }
+    },
+    "quantura-anthropic": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "anthropic"
+      }
+    },
+    "quantura-backblaze": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "backblaze"
+      }
+    },
+    "quantura-bunny": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "bunny"
+      }
+    },
+    "quantura-cherryservers": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "cherryservers"
+      }
+    },
+    "quantura-civo": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "civo"
+      }
+    },
+    "quantura-cleura": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "cleura"
+      }
+    },
+    "quantura-clickhouse": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "clickhouse"
+      }
+    },
+    "quantura-cloudamqp": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "cloudamqp"
+      }
+    },
+    "quantura-cloudsigma": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "cloudsigma"
+      }
+    },
+    "quantura-cockroach": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "cockroach"
+      }
+    },
+    "quantura-confluent": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "confluent"
+      }
+    },
+    "quantura-crusoe": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "crusoe"
+      }
+    },
+    "quantura-cudocompute": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "cudocompute"
+      }
+    },
+    "quantura-datadog": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "datadog"
+      }
+    },
+    "quantura-dell": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "dell"
+      }
+    },
+    "quantura-elastic": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "elastic"
+      }
+    },
+    "quantura-equinix": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "equinix"
+      }
+    },
+    "quantura-exoscale": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "exoscale"
+      }
+    },
+    "quantura-fastly": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "fastly"
+      }
+    },
+    "quantura-fly": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "fly"
+      }
+    },
+    "quantura-grafana": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "grafana"
+      }
+    },
+    "quantura-heroku": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "heroku"
+      }
+    },
+    "quantura-hivelocity": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "hivelocity"
+      }
+    },
+    "quantura-infomaniak": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "infomaniak"
+      }
+    },
+    "quantura-ionos": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "ionos"
+      }
+    },
+    "quantura-kakaocloud": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "kakaocloud"
+      }
+    },
+    "quantura-kingsoft": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "kingsoft"
+      }
+    },
+    "quantura-koyeb": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "koyeb"
+      }
+    },
+    "quantura-leaseweb": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "leaseweb"
+      }
+    },
+    "quantura-maas": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "maas"
+      }
+    },
+    "quantura-megaport": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "megaport"
+      }
+    },
+    "quantura-minio": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "minio"
+      }
+    },
+    "quantura-mongodb": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "mongodb"
+      }
+    },
+    "quantura-nebius": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "nebius"
+      }
+    },
+    "quantura-neon": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "neon"
+      }
+    },
+    "quantura-netlify": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "netlify"
+      }
+    },
+    "quantura-nhn": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "nhn"
+      }
+    },
+    "quantura-ntt": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "ntt"
+      }
+    },
+    "quantura-nutanix": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "nutanix"
+      }
+    },
+    "quantura-openai": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "openai"
+      }
+    },
+    "quantura-openstack": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "openstack"
+      }
+    },
+    "quantura-opentelekom": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "opentelekom"
+      }
+    },
+    "quantura-orange": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "orange"
+      }
+    },
+    "quantura-packetfabric": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "packetfabric"
+      }
+    },
+    "quantura-phoenixnap": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "phoenixnap"
+      }
+    },
+    "quantura-pinecone": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "pinecone"
+      }
+    },
+    "quantura-planetscale": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "planetscale"
+      }
+    },
+    "quantura-proxmox": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "proxmox"
+      }
+    },
+    "quantura-pulsar": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "pulsar"
+      }
+    },
+    "quantura-rancher": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "rancher"
+      }
+    },
+    "quantura-redhat": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "redhat"
+      }
+    },
+    "quantura-redis": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "redis"
+      }
+    },
+    "quantura-render": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "render"
+      }
+    },
+    "quantura-runpod": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "runpod"
+      }
+    },
+    "quantura-sakura": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "sakura"
+      }
+    },
+    "quantura-selectel": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "selectel"
+      }
+    },
+    "quantura-serverscom": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "serverscom"
+      }
+    },
+    "quantura-starburst": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "starburst"
+      }
+    },
+    "quantura-supabase": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "supabase"
+      }
+    },
+    "quantura-tailscale": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "tailscale"
+      }
+    },
+    "quantura-temporal": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "temporal"
+      }
+    },
+    "quantura-tianyi": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "tianyi"
+      }
+    },
+    "quantura-tidb": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "tidb"
+      }
+    },
+    "quantura-timescale": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "timescale"
+      }
+    },
+    "quantura-twingate": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "twingate"
+      }
+    },
+    "quantura-ucloud": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "ucloud"
+      }
+    },
+    "quantura-upcloud": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "upcloud"
+      }
+    },
+    "quantura-vercel": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "vercel"
+      }
+    },
+    "quantura-vkcloud": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "vkcloud"
+      }
+    },
+    "quantura-vmware": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "vmware"
+      }
+    },
+    "quantura-volcengine": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "volcengine"
+      }
+    },
+    "quantura-yandex": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "yandex"
+      }
+    },
+    "quantura-yugabyte": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "yugabyte"
+      }
+    },
+    "quantura-zerotier": {
+      "command": "python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/REPO/infrastructure/registry-atlas/mcp_server.py"
+      ],
+      "env": {
+        "QUANTURA_PROVIDER": "zerotier"
+      }
+    }
+  }
+}

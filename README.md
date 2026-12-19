@@ -139,3 +139,7 @@ The [15-provider expansion](infrastructure/EXPANSION.md) adds 13,597 independent
 ## Expanded infrastructure catalog — 95 cloud and data-infrastructure platforms
 
 The [75-platform extension](infrastructure/EXPANSION_75.md) adds 8,183 Terraform object entry points, 1,764 naming-family launchers, 2,552 REST operation records, 199 inspected upstream skills, and 75 individually validated starter templates. [Validation details](infrastructure/EXPANSION_75_VALIDATION.md). Together with the existing 20 platforms, this yields 95 catalog entries; providers include IaaS, GPU cloud, managed data, edge, application hosting and private cloud software. These are not 95 independent physical data-center operators or an exact market-share rank. The previous catalogs and forecasting notebooks remain unchanged.
+
+## Registry-wide discovery for Scout by Quantura
+
+Explore the [Infrastructure Registry Atlas](infrastructure/registry-atlas/README.md) for public registry metadata, physical interconnection facility counts, SDK/CLI/API evidence for the latest 75 platforms, and a read-only MCP server with provider-scoped configurations. [Validation details](infrastructure/registry-atlas/VALIDATION.md). No cloud provisioning occurs automatically.

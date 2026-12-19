@@ -1,0 +1,236 @@
+{
+  "backblaze": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://www.backblaze.com/apidocs/openapi.json"
+      }
+    ],
+    "provider": "backblaze",
+    "status": "no validated spec at attempted public URL"
+  },
+  "clickhouse": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://api.clickhouse.cloud/v1/openapi.json"
+      }
+    ],
+    "provider": "clickhouse",
+    "status": "no validated spec at attempted public URL"
+  },
+  "cockroach": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://cockroachlabs.cloud/api/v1/openapi.json"
+      }
+    ],
+    "provider": "cockroach",
+    "status": "no validated spec at attempted public URL"
+  },
+  "crusoe": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://api.crusoecloud.com/openapi.json"
+      }
+    ],
+    "provider": "crusoe",
+    "status": "no validated spec at attempted public URL"
+  },
+  "cudocompute": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://api.cudocompute.com/openapi.json"
+      }
+    ],
+    "provider": "cudocompute",
+    "status": "no validated spec at attempted public URL"
+  },
+  "exoscale": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://openapi-v2.exoscale.com/openapi.json"
+      },
+      {
+        "error": "CalledProcessError",
+        "url": "https://openapi-v2.exoscale.com/openapi-v2.json"
+      }
+    ],
+    "provider": "exoscale",
+    "status": "no validated spec at attempted public URL"
+  },
+  "fastly": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://raw.githubusercontent.com/fastly/fastly-openapi-schema/main/openapi.json"
+      }
+    ],
+    "provider": "fastly",
+    "status": "no validated spec at attempted public URL"
+  },
+  "ionos": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://api.ionos.com/cloudapi/v6/swagger.json"
+      },
+      {
+        "error": "CalledProcessError",
+        "url": "https://api.ionos.com/cloudapi/v6/openapi.json"
+      }
+    ],
+    "provider": "ionos",
+    "status": "no validated spec at attempted public URL"
+  },
+  "koyeb": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://app.koyeb.com/v1/openapi.json"
+      },
+      {
+        "error": "CalledProcessError",
+        "url": "https://api.koyeb.com/v1/openapi.json"
+      }
+    ],
+    "provider": "koyeb",
+    "status": "no validated spec at attempted public URL"
+  },
+  "megaport": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://api.megaport.com/openapi.json"
+      }
+    ],
+    "provider": "megaport",
+    "status": "no validated spec at attempted public URL"
+  },
+  "neon": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://console.neon.tech/api/v2/openapi.json"
+      },
+      {
+        "error": "JSONDecodeError",
+        "url": "https://api-docs.neon.tech/openapi.json"
+      }
+    ],
+    "provider": "neon",
+    "status": "no validated spec at attempted public URL"
+  },
+  "packetfabric": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://api.packetfabric.com/openapi.json"
+      }
+    ],
+    "provider": "packetfabric",
+    "status": "no validated spec at attempted public URL"
+  },
+  "pinecone": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://api.pinecone.io/openapi.json"
+      }
+    ],
+    "provider": "pinecone",
+    "status": "no validated spec at attempted public URL"
+  },
+  "planetscale": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://api.planetscale.com/v1/openapi.json"
+      }
+    ],
+    "provider": "planetscale",
+    "status": "no validated spec at attempted public URL"
+  },
+  "redis": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://api.redislabs.com/v1/swagger.json"
+      }
+    ],
+    "provider": "redis",
+    "status": "no validated spec at attempted public URL"
+  },
+  "runpod": {
+    "provider": "runpod",
+    "sha256": "a8f5aebc4338883270a5d97f8b9a89ba4b7838d1c99f0a8392e117937caba57c",
+    "source": "https://raw.githubusercontent.com/runpod/docs/main/api-reference/openapi.json",
+    "status": "machine spec retrieved",
+    "title": "Runpod API",
+    "version": "0.1.0"
+  },
+  "starburst": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://api.starburst.io/openapi.json"
+      }
+    ],
+    "provider": "starburst",
+    "status": "no validated spec at attempted public URL"
+  },
+  "tailscale": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://api.tailscale.com/api/v2/openapi.json"
+      }
+    ],
+    "provider": "tailscale",
+    "status": "no validated spec at attempted public URL"
+  },
+  "tidb": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://api.tidbcloud.com/openapi.json"
+      }
+    ],
+    "provider": "tidb",
+    "status": "no validated spec at attempted public URL"
+  },
+  "upcloud": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://developers.upcloud.com/openapi.json"
+      }
+    ],
+    "provider": "upcloud",
+    "status": "no validated spec at attempted public URL"
+  },
+  "volcengine": {
+    "attempts": [
+      {
+        "error": "JSONDecodeError",
+        "url": "https://www.volcengine.com/openapi.json"
+      }
+    ],
+    "provider": "volcengine",
+    "status": "no validated spec at attempted public URL"
+  },
+  "zerotier": {
+    "attempts": [
+      {
+        "error": "CalledProcessError",
+        "url": "https://my.zerotier.com/api/openapi.json"
+      }
+    ],
+    "provider": "zerotier",
+    "status": "no validated spec at attempted public URL"
+  }
+}

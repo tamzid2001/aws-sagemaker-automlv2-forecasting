@@ -1,0 +1,280 @@
+{
+  "active_facility_records": 5912,
+  "by_country": {
+    "AE": 15,
+    "AG": 1,
+    "AL": 6,
+    "AM": 9,
+    "AO": 8,
+    "AQ": 2,
+    "AR": 70,
+    "AT": 58,
+    "AU": 158,
+    "AZ": 7,
+    "BA": 1,
+    "BD": 36,
+    "BE": 42,
+    "BF": 3,
+    "BG": 30,
+    "BH": 8,
+    "BI": 2,
+    "BJ": 1,
+    "BL": 1,
+    "BN": 4,
+    "BO": 2,
+    "BQ": 1,
+    "BR": 370,
+    "BS": 1,
+    "BT": 3,
+    "BW": 1,
+    "BY": 2,
+    "CA": 166,
+    "CD": 5,
+    "CG": 3,
+    "CH": 78,
+    "CI": 5,
+    "CL": 49,
+    "CM": 7,
+    "CN": 39,
+    "CO": 24,
+    "CR": 8,
+    "CV": 1,
+    "CW": 2,
+    "CY": 2,
+    "CZ": 33,
+    "DE": 328,
+    "DJ": 3,
+    "DK": 37,
+    "DO": 4,
+    "EC": 16,
+    "EE": 8,
+    "EG": 6,
+    "ES": 71,
+    "ET": 2,
+    "FI": 37,
+    "FM": 1,
+    "FR": 226,
+    "GA": 4,
+    "GB": 246,
+    "GE": 5,
+    "GF": 1,
+    "GH": 7,
+    "GM": 1,
+    "GN": 1,
+    "GP": 1,
+    "GQ": 1,
+    "GR": 12,
+    "GT": 6,
+    "GU": 6,
+    "HK": 57,
+    "HN": 1,
+    "HR": 12,
+    "HU": 7,
+    "ID": 222,
+    "IE": 24,
+    "IL": 21,
+    "IM": 1,
+    "IN": 247,
+    "IQ": 3,
+    "IR": 3,
+    "IS": 20,
+    "IT": 105,
+    "JO": 4,
+    "JP": 114,
+    "KE": 14,
+    "KG": 2,
+    "KH": 9,
+    "KR": 47,
+    "KW": 3,
+    "KZ": 7,
+    "LA": 3,
+    "LB": 2,
+    "LI": 4,
+    "LK": 1,
+    "LR": 1,
+    "LT": 11,
+    "LU": 16,
+    "LV": 12,
+    "MA": 5,
+    "MD": 7,
+    "MF": 1,
+    "MG": 1,
+    "MK": 5,
+    "ML": 2,
+    "MM": 9,
+    "MO": 1,
+    "MP": 2,
+    "MQ": 1,
+    "MU": 7,
+    "MV": 1,
+    "MW": 1,
+    "MX": 55,
+    "MY": 43,
+    "MZ": 7,
+    "NA": 1,
+    "NC": 2,
+    "NG": 19,
+    "NL": 161,
+    "NO": 49,
+    "NP": 8,
+    "NZ": 93,
+    "OM": 5,
+    "PA": 9,
+    "PE": 15,
+    "PG": 2,
+    "PH": 23,
+    "PK": 20,
+    "PL": 81,
+    "PR": 11,
+    "PS": 3,
+    "PT": 14,
+    "PY": 10,
+    "QA": 6,
+    "RO": 45,
+    "RS": 10,
+    "RU": 103,
+    "RW": 5,
+    "SA": 22,
+    "SB": 1,
+    "SD": 3,
+    "SE": 57,
+    "SG": 46,
+    "SI": 11,
+    "SK": 6,
+    "SL": 2,
+    "SN": 2,
+    "SO": 2,
+    "SR": 2,
+    "SS": 1,
+    "SV": 1,
+    "SX": 1,
+    "TD": 1,
+    "TG": 1,
+    "TH": 41,
+    "TJ": 1,
+    "TN": 2,
+    "TR": 51,
+    "TT": 5,
+    "TW": 21,
+    "TZ": 15,
+    "UA": 55,
+    "UG": 2,
+    "US": 1383,
+    "UY": 1,
+    "UZ": 7,
+    "VE": 8,
+    "VN": 15,
+    "VU": 1,
+    "YE": 1,
+    "ZA": 28,
+    "ZM": 5,
+    "ZW": 1
+  },
+  "countries_territories": 168,
+  "organizations": 2615,
+  "response_sha256": "1cb34bd07f4b3eb03d9b34ff1e95306a13570d499e41e81dea031db542472d46",
+  "scope": "Active PeeringDB facility records; a single record can cover multiple buildings, and non-registered facilities are excluded",
+  "source": "https://www.peeringdb.com/api/fac?status=ok&fields=id,org_id,org_name,country,status",
+  "top_organizations_by_records": [
+    {
+      "organization": "Equinix, Inc.",
+      "registered_records": 225
+    },
+    {
+      "organization": "Digital Realty",
+      "registered_records": 144
+    },
+    {
+      "organization": "DataBank, Ltd.",
+      "registered_records": 63
+    },
+    {
+      "organization": "Cogent Communications, Inc.",
+      "registered_records": 55
+    },
+    {
+      "organization": "EXA Infrastructure",
+      "registered_records": 54
+    },
+    {
+      "organization": "Lumen Technologies Inc",
+      "registered_records": 49
+    },
+    {
+      "organization": "Chorus New Zealand Limited",
+      "registered_records": 49
+    },
+    {
+      "organization": "Cologix, Inc.",
+      "registered_records": 44
+    },
+    {
+      "organization": "EdgeConneX Inc.",
+      "registered_records": 42
+    },
+    {
+      "organization": "Flexential Corp.",
+      "registered_records": 40
+    },
+    {
+      "organization": "Centersquare",
+      "registered_records": 39
+    },
+    {
+      "organization": "TierPoint, LLC",
+      "registered_records": 38
+    },
+    {
+      "organization": "STTGDC",
+      "registered_records": 35
+    },
+    {
+      "organization": "nLighten HQ BV",
+      "registered_records": 34
+    },
+    {
+      "organization": "CyrusOne Inc.",
+      "registered_records": 33
+    },
+    {
+      "organization": "H5 Data Centers",
+      "registered_records": 30
+    },
+    {
+      "organization": "Sify Technologies Limited",
+      "registered_records": 30
+    },
+    {
+      "organization": "CoreSite",
+      "registered_records": 29
+    },
+    {
+      "organization": "NTT DATA's Global Data Centers division",
+      "registered_records": 29
+    },
+    {
+      "organization": "Telehouse - Global Data Centers",
+      "registered_records": 28
+    },
+    {
+      "organization": "Cámara Argentina de Internet (CABASE)",
+      "registered_records": 27
+    },
+    {
+      "organization": "Ascenty DataCenters e Telecom",
+      "registered_records": 26
+    },
+    {
+      "organization": "QTS Realty Trust, Inc.",
+      "registered_records": 25
+    },
+    {
+      "organization": "GlobalConnect Group",
+      "registered_records": 24
+    },
+    {
+      "organization": "Vocus Group",
+      "registered_records": 23
+    }
+  ]
+}

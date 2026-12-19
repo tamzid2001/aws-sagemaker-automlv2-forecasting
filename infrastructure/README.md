@@ -162,3 +162,7 @@ This original five-provider SDK catalog is preserved. See [EXPANSION.md](EXPANSI
 ## 75 additional cloud and data-infrastructure platforms
 
 See [EXPANSION_75.md](EXPANSION_75.md) for all 75 provider directories, source links and counts; [EXPANSION_75_VALIDATION.md](EXPANSION_75_VALIDATION.md) for the schema extraction and offline verification. This adds 8,183 object launchers (4,404 managed resources, 3,765 data sources, 12 ephemeral resources, 2 functions), 1,764 naming-family launchers, 2,552 REST operations, 199 inspected upstream agent-skill manifests, and 75 validated Terraform starters. See [agent toolkit references](next-tools/MCP_PROVIDERS.md) and [upstream skills](next-tools/UPSTREAM_SKILLS.md). Coverage is pinned-schema coverage, not every marketed product or live-tested API. No paid cloud operations ran.
+
+## Public registry atlas and expanded SDK/CLI evidence
+
+The [Registry Atlas](registry-atlas/README.md) adds searchable Terraform, OpenTofu, Pulumi and APIs.guru metadata, independently counted PeeringDB facility aggregates, 75 provider-specific SDK and CLI audit pages, 75 MCP profiles and an offline validation harness. Registry entries and physical facilities are separate metrics. See the [validation results](registry-atlas/VALIDATION.md) and [live-test approval gates](registry-atlas/LIVE_TESTING.md).

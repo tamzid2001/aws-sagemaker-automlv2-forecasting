@@ -1,0 +1,8 @@
+# Audit jobs
+These scripts recreate the bounded package/source checks from a scratch workspace with the repository checkout in `repo/`, a fresh `research/` directory, and `research/provider-sources.tsv` copied from this folder. Run with Python 3.10+, curl, bash and (for HCL only) a checksum-verified Terraform 1.14.0 binary at `research/bin/terraform`. They fetch and inspect public data only. They do not import package code, execute upstream examples, install providers, run a cloud request, or copy upstream code into the public catalog.
+
+Run the SDK/CLI/npm and example scanners separately. They enforce bounded archive size and time limits; PyPI wheel and npm archive digest verification precedes scanning. The HCL scanner uses a scratch directory and Terraform fmt with writes disabled. Some scripts repeat archive fetches; caches are deliberately local. Results may differ due to upstream changes. Candidate package identity is not proof of official vendor ownership; inspect package project metadata and official vendor documentation.
+
+The raw research data (especially facility and IP range responses) should remain private in scratch; publish only the aggregates and derived non-sensitive metadata.
+
+The `tfv2.py` audit and `refresh_registries.py` are discovery utilities. The snapshot generator expects the recorded research layout (the scripts use `research/` paths, relative to a scratch root containing the downloaded repo in `repo/`). Source responses and downloaded archives are not committed. The snapshot compiler uses only their metadata/extracted symbols; no package or deployment example is executed. Treat future refresh output as a new unverified snapshot; reconcile duplicates, report missing data and retest before publishing.

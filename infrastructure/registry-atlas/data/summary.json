@@ -1,0 +1,109 @@
+{
+  "api": {
+    "existing_official_operations": 2552,
+    "historical_third_party_operations": 43,
+    "historical_third_party_specs": 2,
+    "method_path_entries": 2632,
+    "new_public_vendor_operations": 37,
+    "new_public_vendor_specs": 1,
+    "source_specs": 10
+  },
+  "cloud_scopes": {
+    "aws": 43,
+    "gcp": 48
+  },
+  "facility": {
+    "countries_territories": 168,
+    "organizations": 2615,
+    "records": 5912
+  },
+  "providers": {
+    "count": 75,
+    "documentation_http_2xx": 132,
+    "documentation_urls_checked": 150,
+    "location_data_source_candidates": 138,
+    "providers_with_location_candidates": 40
+  },
+  "registry": {
+    "apis_guru": {
+      "catalog_entries": 2529,
+      "preferred_specs_only": true,
+      "source": "https://api.apis.guru/v2/list.json"
+    },
+    "opentofu": {
+      "module_metadata_files": 25987,
+      "provider_metadata_files": 4991,
+      "source": "https://api.github.com/repos/opentofu/registry/git/trees/main?recursive=1",
+      "tree_sha": "e764da199086c3f5ed4ecd2865be2606fbe32252",
+      "truncated": false
+    },
+    "pulumi": {
+      "pages": 4,
+      "rows": 371,
+      "source": "https://api.pulumi.com/api/registry/packages",
+      "source_counts": {
+        "opentofu": 108,
+        "pulumi": 263
+      },
+      "terminal_token_absent": true,
+      "unique_packages": 371
+    },
+    "terraform": {
+      "advertised_rows": 8048,
+      "complete_unique_snapshot": false,
+      "distinct_ids": 7997,
+      "duplicate_rows": 51,
+      "pages_observed": 81,
+      "rows": 8048,
+      "source": "https://registry.terraform.io/v2/providers?page[number]=1&page[size]=100",
+      "tiers_distinct": {
+        "community": 7552,
+        "official": 34,
+        "partner": 394,
+        "partner-premier": 17
+      },
+      "v1_limitation": "v1 returned offset=100 when offset=200 and subsequent offsets were requested; v2 used instead"
+    },
+    "terraform_opentofu": {
+      "distinct_casefold_addresses_union": 8778,
+      "opentofu_only": 781,
+      "overlap": 4210,
+      "terraform_only": 3787
+    }
+  },
+  "sdk": {
+    "npm_archives_scanned": 21,
+    "npm_bin_packages": 9,
+    "npm_candidates": 24,
+    "npm_export_candidates": 149032,
+    "npm_static_command_candidates": 392,
+    "providers_with_scanned_package": 44,
+    "python_archives_scanned": 40,
+    "python_candidates": 51,
+    "python_console_scripts": 15,
+    "python_files_compiled_or_attempted": 15064,
+    "python_static_command_candidates": 227,
+    "python_symbols": 60356,
+    "python_syntax_errors": 0
+  },
+  "snapshot": "2026-12-18 US Eastern",
+  "upstream_examples": {
+    "checks": {
+      "file retrieved, format not executed": 7340,
+      "json parsed": 12,
+      "python compiled, not executed": 4,
+      "shell syntax error": 97,
+      "shell syntax valid": 914
+    },
+    "hcl_diagnostic_files": 260,
+    "hcl_failing_provider_batches": 7,
+    "hcl_files_in_passing_batches": 5689,
+    "hcl_files_submitted_to_fmt": 7304,
+    "hcl_passing_provider_batches": 61,
+    "indexed_paths": 9470,
+    "live_deployments": 0,
+    "provider_archives_scanned": 68,
+    "retrieved_files": 8367,
+    "upstream_examples_executed": 0
+  }
+}

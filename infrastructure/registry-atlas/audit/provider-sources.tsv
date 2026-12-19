@@ -1,0 +1,75 @@
+aiven	https://api.aiven.io/doc/	aiven-client	https://aiven.io/docs/
+anthropic	https://docs.anthropic.com/en/api/	anthropic	https://docs.anthropic.com/
+backblaze	https://www.backblaze.com/apidocs	b2sdk,b2	https://www.backblaze.com/docs/cloud-storage
+bunny	https://docs.bunny.net/reference/		https://docs.bunny.net/
+cherryservers	https://api.cherryservers.com/	cherryservers	https://docs.cherryservers.com/
+civo	https://www.civo.com/api	civo	https://www.civo.com/docs
+cleura	https://docs.cleura.cloud/	openstacksdk,python-openstackclient	https://docs.cleura.cloud/
+clickhouse	https://clickhouse.com/docs/cloud/manage/api/	clickhouse-connect	https://clickhouse.com/docs/
+cloudamqp	https://docs.cloudamqp.com/		https://www.cloudamqp.com/docs/
+cloudsigma	https://docs.cloudsigma.com/	cloudsigma	https://www.cloudsigma.com/
+cockroach	https://www.cockroachlabs.com/docs/cockroachcloud/api		https://www.cockroachlabs.com/docs/
+confluent	https://docs.confluent.io/cloud/current/api.html	confluent-kafka	https://docs.confluent.io/cloud/current/
+crusoe	https://docs.crusoecloud.com/		https://docs.crusoecloud.com/
+cudocompute	https://www.cudocompute.com/docs		https://www.cudocompute.com/
+datadog	https://docs.datadoghq.com/api/latest/	datadog-api-client,datadog	https://docs.datadoghq.com/
+dell	https://developer.dell.com/	PyPowerStore	https://www.dell.com/support/
+elastic	https://www.elastic.co/docs/api/	elasticsearch	https://www.elastic.co/docs/
+equinix	https://developer.equinix.com/		https://docs.equinix.com/
+exoscale	https://openapi-v2.exoscale.com/	exoscale	https://community.exoscale.com/
+fastly	https://www.fastly.com/documentation/reference/api/	fastly	https://www.fastly.com/documentation/
+fly	https://fly.io/docs/machines/api/		https://fly.io/docs/
+grafana	https://grafana.com/docs/grafana/latest/developers/http_api/	grafana-client	https://grafana.com/docs/
+heroku	https://devcenter.heroku.com/articles/platform-api-reference	heroku3	https://devcenter.heroku.com/
+hivelocity	https://developers.hivelocity.net/		https://www.hivelocity.net/
+infomaniak	https://developer.infomaniak.com/	openstacksdk,python-openstackclient	https://docs.infomaniak.cloud/
+ionos	https://api.ionos.com/docs/	sdk-ionoscloud,ionoscloud	https://docs.ionos.com/
+kakaocloud	https://docs.kakaocloud.com/		https://docs.kakaocloud.com/
+kingsoft	https://docs.ksyun.com/	ksyun-python-sdk	https://docs.ksyun.com/
+koyeb	https://www.koyeb.com/docs/reference/api		https://www.koyeb.com/docs
+leaseweb	https://developer.leaseweb.com/		https://kb.leaseweb.com/
+maas	https://maas.io/docs/api	python-libmaas	https://maas.io/docs
+megaport	https://docs.megaport.com/api/		https://docs.megaport.com/
+minio	https://min.io/docs/minio/linux/developers/minio-drivers.html	minio	https://min.io/docs/
+mongodb	https://www.mongodb.com/docs/atlas/api/	pymongo	https://www.mongodb.com/docs/
+nebius	https://docs.nebius.com/	nebius	https://docs.nebius.com/
+neon	https://api-docs.neon.tech/		https://neon.tech/docs/
+netlify	https://docs.netlify.com/api/get-started/		https://docs.netlify.com/
+nhn	https://docs.nhncloud.com/		https://docs.nhncloud.com/
+ntt	https://ecl.ntt.com/en/documents/api-reference/		https://ecl.ntt.com/en/
+nutanix	https://developers.nutanix.com/	ntnx-vmm-py-client,ntnx-clustermgmt-py-client,ntnx-networking-py-client	https://www.nutanix.com/
+openai	https://developers.openai.com/api/reference/	openai	https://developers.openai.com/
+openstack	https://docs.openstack.org/api-quick-start/	openstacksdk,python-openstackclient	https://docs.openstack.org/
+opentelekom	https://docs.otc.t-systems.com/	openstacksdk,python-openstackclient	https://docs.otc.t-systems.com/
+orange	https://docs.prod-cloud-ocb.orange-business.com/	openstacksdk,python-openstackclient	https://www.orange-business.com/
+packetfabric	https://docs.packetfabric.com/api/		https://docs.packetfabric.com/
+phoenixnap	https://developers.phoenixnap.com/	pnap-bmc-api,pnap-network-api,pnap-ip-api	https://phoenixnap.com/
+pinecone	https://docs.pinecone.io/reference/api/introduction	pinecone	https://docs.pinecone.io/
+planetscale	https://api-docs.planetscale.com/		https://planetscale.com/docs
+proxmox	https://pve.proxmox.com/pve-docs/api-viewer/	proxmoxer	https://pve.proxmox.com/pve-docs/
+pulsar	https://pulsar.apache.org/docs/	pulsar-client	https://docs.streamnative.io/
+rancher	https://ranchermanager.docs.rancher.com/api/		https://ranchermanager.docs.rancher.com/
+redhat	https://api.openshift.com/	openshift,openshift-client	https://docs.redhat.com/
+redis	https://redis.io/docs/latest/operate/rc/api/	redis	https://redis.io/docs/
+render	https://api-docs.render.com/		https://render.com/docs
+runpod	https://docs.runpod.io/api-reference/	runpod	https://docs.runpod.io/
+sakura	https://manual.sakura.ad.jp/cloud/api/		https://manual.sakura.ad.jp/cloud/
+selectel	https://docs.selectel.ru/	openstacksdk,python-openstackclient	https://docs.selectel.ru/
+serverscom	https://developers.servers.com/		https://www.servers.com/
+starburst	https://docs.starburst.io/starburst-galaxy/	starburst	https://docs.starburst.io/
+supabase	https://supabase.com/docs/reference/api/	supabase	https://supabase.com/docs
+tailscale	https://tailscale.com/api		https://tailscale.com/kb/
+temporal	https://docs.temporal.io/cloud/api-keys	temporalio	https://docs.temporal.io/
+tianyi	https://www.ctyun.cn/document/		https://www.ctyun.cn/document/
+tidb	https://docs.pingcap.com/tidbcloud/api-overview		https://docs.pingcap.com/tidbcloud/
+timescale	https://docs.tigerdata.com/		https://docs.tigerdata.com/
+twingate	https://www.twingate.com/docs/api		https://www.twingate.com/docs/
+ucloud	https://docs.ucloud.cn/api/	ucloud-sdk-python	https://docs.ucloud.cn/
+upcloud	https://developers.upcloud.com/	upcloud-api	https://upcloud.com/docs/
+vercel	https://vercel.com/docs/rest-api	vercel	https://vercel.com/docs
+vkcloud	https://cloud.vk.com/docs/	openstacksdk,python-openstackclient	https://cloud.vk.com/docs/
+vmware	https://developer.broadcom.com/xapis/vmware-cloud-director-api/	pyvcloud,pyvmomi	https://techdocs.broadcom.com/
+volcengine	https://www.volcengine.com/docs/	volcengine,volcengine-python-sdk	https://www.volcengine.com/docs/
+yandex	https://yandex.cloud/en/docs/api-design-guide/	yandexcloud	https://yandex.cloud/en/docs/
+yugabyte	https://docs.yugabyte.com/preview/yugabyte-cloud/managed-automation/		https://docs.yugabyte.com/
+zerotier	https://docs.zerotier.com/api/		https://docs.zerotier.com/
