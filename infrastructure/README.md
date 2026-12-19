@@ -166,3 +166,6 @@ See [EXPANSION_75.md](EXPANSION_75.md) for all 75 provider directories, source l
 ## Public registry atlas and expanded SDK/CLI evidence
 
 The [Registry Atlas](registry-atlas/README.md) adds searchable Terraform, OpenTofu, Pulumi and APIs.guru metadata, independently counted PeeringDB facility aggregates, 75 provider-specific SDK and CLI audit pages, 75 MCP profiles and an offline validation harness. Registry entries and physical facilities are separate metrics. See the [validation results](registry-atlas/VALIDATION.md) and [live-test approval gates](registry-atlas/LIVE_TESTING.md).
+
+### Registry-wide Frontier
+See the [Registry Atlas Frontier](registry-atlas/frontier/README.md) for the complete address-level metadata ledger, classification and repository-identity evidence, source-pinned configurations, multilingual static declarations, and a read-only MCP interface covering the registry discovery scope. It does not substitute for verified provider execution or account-authorized testing.

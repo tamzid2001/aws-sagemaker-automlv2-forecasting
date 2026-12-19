@@ -98,3 +98,6 @@ python -m unittest discover -s infrastructure/registry-atlas/tests -v
 ```
 
 Upstream example retrieval, parsing and syntax checking is not execution or provider-specific correctness validation. No untrusted upstream scripts were executed. No account-authenticated cloud request or billable deployment was performed. Undocumented, proprietary, restricted, and private API methods and marketed SKUs cannot be claimed as fully covered from public metadata; obtain vendor documentation and explicitly authorized test environments before adding execution.
+
+## Registry Frontier — address-by-address inventory
+The [Frontier extension](frontier/README.md) reconciles all 8,778 originally discovered address records, quarantines malformed metadata paths, indexes release evidence and adds a separate read-only local MCP server for address lookup, offline initialization configuration, multilingual static source evidence, product discovery and Pulumi package schema tokens. The status of each record explicitly distinguishes discovery and release metadata from an actual tested integration. No new provider binary was executed.
