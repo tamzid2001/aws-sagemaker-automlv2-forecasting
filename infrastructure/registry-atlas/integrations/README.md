@@ -1,4 +1,7 @@
 # Scout Registry Integration Workspaces
+
+[Provider schemas, API request builders, gRPC codecs and coverage ledger](contracts/README.md) extend the frozen workspace counts below.
+
 **Frozen evidence snapshot: December 19, 2026.** This layer extends (does not replace) the Frontier/Atlas and earlier 95-platform code. It contains actual importable Python adapter code and individual technical documents for all 8,775 syntactically valid discovery addresses. Three malformed paths remain quarantined.
 
 ## Implemented

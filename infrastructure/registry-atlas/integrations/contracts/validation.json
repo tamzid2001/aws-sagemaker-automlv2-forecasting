@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "resource": 146158,
+    "built_resource": 146157,
+    "data": 96163,
+    "ephemeral": 0,
+    "function": 648,
+    "built_data": 96163,
+    "addresses": 4401
+  },
+  "exceptions": [
+    [
+      "operatorequals/universe",
+      "resource",
+      "universe_v0.1.2",
+      "unsupported object"
+    ]
+  ]
+}

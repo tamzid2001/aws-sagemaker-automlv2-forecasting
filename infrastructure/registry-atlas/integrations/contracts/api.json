@@ -1,0 +1,149 @@
+{
+  "runpod": {
+    "source": "https://raw.githubusercontent.com/runpod/docs/main/api-reference/openapi.json",
+    "source_sha256": "a8f5aebc4338883270a5d97f8b9a89ba4b7838d1c99f0a8392e117937caba57c",
+    "prior_sha256": "a8f5aebc4338883270a5d97f8b9a89ba4b7838d1c99f0a8392e117937caba57c",
+    "sha256": "13226ac7d949fb91d15b03b358635dbe9791ad54e839b4cab858c86b0486c930",
+    "operations": 37,
+    "definitions": 22,
+    "body_operations": 13,
+    "bytes": 3726,
+    "errors": {},
+    "version": "3.0.3"
+  },
+  "aiven": {
+    "source": "https://api.aiven.io/doc/openapi.json",
+    "source_sha256": "231d347ba4bd7b426a2bf4642b8cc0d78cba0c7515b600b33f30df40e9b94a3b",
+    "prior_sha256": "231d347ba4bd7b426a2bf4642b8cc0d78cba0c7515b600b33f30df40e9b94a3b",
+    "sha256": "c745b88239a26db6de2a36b86b7e4f9cf0a735eb624e2d5024d5b0b703979976",
+    "operations": 521,
+    "definitions": 651,
+    "body_operations": 165,
+    "bytes": 70567,
+    "errors": {},
+    "version": "3.0.1"
+  },
+  "akamai": {
+    "source": "https://raw.githubusercontent.com/linode/linode-api-openapi/b3f41f52cbaefa59d7b0140373b08d3a1de1a323/openapi.json",
+    "source_sha256": "77ffaa0c472848f103b401623b20298907970b21592182fc9a71b836d6332ca4",
+    "prior_sha256": "77ffaa0c472848f103b401623b20298907970b21592182fc9a71b836d6332ca4",
+    "sha256": "d03e7d63cec2dd06bf78bdd8a33ae514f448bea89ebaf60ead55b1b36eae6f1a",
+    "operations": 556,
+    "definitions": 0,
+    "body_operations": 177,
+    "bytes": 47995,
+    "errors": {},
+    "version": "3.0.1"
+  },
+  "cloudflare": {
+    "source": "https://raw.githubusercontent.com/cloudflare/api-schemas/6a738a000723ebf34ad1da187c84edbf0d71cfd2/openapi.json",
+    "source_sha256": "7a0362b7e7292f5338c13a663fb4882aa662100042b7e01335859ac9951f06d3",
+    "prior_sha256": "7a0362b7e7292f5338c13a663fb4882aa662100042b7e01335859ac9951f06d3",
+    "sha256": "7e4fdf1619e1e96ffbd298490d405d04452e2feddfde02359d46a8550c62d27e",
+    "operations": 4159,
+    "definitions": 7383,
+    "body_operations": 1466,
+    "bytes": 617393,
+    "errors": {},
+    "version": "3.0.3"
+  },
+  "digitalocean": {
+    "source": "https://raw.githubusercontent.com/digitalocean/openapi/7ced03f28e4b50a9787109754926f8d62f6ae9d7/specification/DigitalOcean-public.v2.yaml",
+    "source_sha256": "497450c233a5172320cb63142e23cfc4011eaae46b9c3c9fed08036667a3974e",
+    "prior_sha256": "497450c233a5172320cb63142e23cfc4011eaae46b9c3c9fed08036667a3974e",
+    "sha256": "38c2410e63a977d86cdab383af3fabfc1bdede8b52f43ea6e2c9a788e9df30fb",
+    "operations": 1014,
+    "definitions": 1531,
+    "body_operations": 350,
+    "bytes": 126522,
+    "errors": {},
+    "version": "3.0.0"
+  },
+  "equinix-fabric": {
+    "source": "https://docs.equinix.com/api-catalog/fabricv4/openapi.yaml",
+    "source_sha256": "10b3f718ecc31fd5a2c771bd6b92cd739bdd56f855f296c16fc5a0bf77059826",
+    "prior_sha256": "10b3f718ecc31fd5a2c771bd6b92cd739bdd56f855f296c16fc5a0bf77059826",
+    "sha256": "dea5a42736eadec5f4bd78e19a0cdd6cf4d50a8a1e837faacd47a99f0cc2845d",
+    "operations": 274,
+    "definitions": 1049,
+    "body_operations": 128,
+    "bytes": 53798,
+    "errors": {},
+    "version": "3.0.3"
+  },
+  "mongodb": {
+    "source": "https://raw.githubusercontent.com/mongodb/openapi/master/openapi/v2.yaml",
+    "source_sha256": "fd02a913e2b38238ff7a7fe35ecbd0308d4b373b0d0923a05a9547c9385804a5",
+    "prior_sha256": "fd02a913e2b38238ff7a7fe35ecbd0308d4b373b0d0923a05a9547c9385804a5",
+    "sha256": "2b6a1adcf73436c79736774e13346f09265597d7a19aec32395026b2a0259043",
+    "operations": 580,
+    "definitions": 1194,
+    "body_operations": 189,
+    "bytes": 113803,
+    "errors": {},
+    "version": "3.0.1"
+  },
+  "netlify": {
+    "source": "https://raw.githubusercontent.com/netlify/open-api/master/swagger.yml",
+    "source_sha256": "e55b3a5f2ffd4b2d71e3c560957fd0d1cb17f7f66a2b58d4b375a04bf56babde",
+    "prior_sha256": "e55b3a5f2ffd4b2d71e3c560957fd0d1cb17f7f66a2b58d4b375a04bf56babde",
+    "sha256": "333ab9b41e244de53d4e3e5b65b3e192368a30dd0b22467baffb3e7b1b9a201d",
+    "operations": 190,
+    "definitions": 109,
+    "body_operations": 52,
+    "bytes": 12370,
+    "errors": {},
+    "version": "2.0"
+  },
+  "render": {
+    "source": "https://api-docs.render.com/openapi/render-public-api-1.json",
+    "source_sha256": "a5782bb1d3b0136e375725e7eeb96f3051e9b1e4cf615c261f38fa478a00ca3c",
+    "prior_sha256": "a5782bb1d3b0136e375725e7eeb96f3051e9b1e4cf615c261f38fa478a00ca3c",
+    "sha256": "97b9300e4662e5f8977770f441f5672393460a4029812e6501951cbad0a44077",
+    "operations": 279,
+    "definitions": 275,
+    "body_operations": 75,
+    "bytes": 34342,
+    "errors": {},
+    "version": "3.0.2"
+  },
+  "supabase": {
+    "source": "https://api.supabase.com/api/v1-json",
+    "source_sha256": "e82fa1e28a38f9989015ac4e1d5d9c7be73ebcdd66d1799ec5c5fc4bfe63be88",
+    "prior_sha256": "e82fa1e28a38f9989015ac4e1d5d9c7be73ebcdd66d1799ec5c5fc4bfe63be88",
+    "sha256": "ab68ca6ea3c5b824b0d71ffb666285d32a7ba8753f177c31b3d28d0f78e77697",
+    "operations": 176,
+    "definitions": 153,
+    "body_operations": 64,
+    "bytes": 24952,
+    "errors": {},
+    "version": "3.0.0"
+  },
+  "vercel": {
+    "source": "https://openapi.vercel.sh/",
+    "source_sha256": "152ed3907ba4c07d5f741310a44310804f8d0d851f97e19d5f4cf1bbc904e4dd",
+    "prior_sha256": "66790f4fcca54536d38948a9ce069ee04144051313c942bcda801768da9ec360",
+    "sha256": "4a7fd55205e6c7c3e651ac78c5b00606539b12a745ec9440d5d9f7a33d88a811",
+    "operations": 543,
+    "definitions": 130,
+    "body_operations": 222,
+    "bytes": 227252,
+    "errors": {},
+    "version": "3.0.3"
+  },
+  "vultr": {
+    "source": "https://raw.githubusercontent.com/vultr/vultr-mcp/1eabb875112f0d5f921aade9add2dcd6921dbdbd/openapi.json",
+    "source_sha256": "1962662c105daa6808546e1e097390bac5534d5c3e42f7bf8a071ba8d2cccc2e",
+    "prior_sha256": "1962662c105daa6808546e1e097390bac5534d5c3e42f7bf8a071ba8d2cccc2e",
+    "sha256": "028af2884343f8384ff155aad6bbd8f597d577e98eadb9a405c160e2824ce054",
+    "operations": 613,
+    "definitions": 197,
+    "body_operations": 202,
+    "bytes": 34638,
+    "errors": {
+      "unresolved_parameters": 88,
+      "unresolved_responses": 15
+    },
+    "version": "3.0.0"
+  }
+}

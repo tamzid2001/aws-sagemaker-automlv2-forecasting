@@ -1,0 +1,14 @@
+{
+ "runpod": {"path":"/pods","parameters":{"query:computeType":"GPU"}},
+ "aiven": {"path":"/account"},
+ "akamai": {"path":"/{apiVersion}/account","parameters":{"path:apiVersion":"v4"}},
+ "cloudflare": {"path":"/accounts"},
+ "digitalocean": {"path":"/v2/action-gateway/provider-credentials"},
+ "equinix-fabric": {"path":"/fabric/v4/serviceProfiles"},
+ "mongodb": {"path":"/api/atlas/v2"},
+ "netlify": {"path":"/sites"},
+ "render": {"path":"/blueprints"},
+ "supabase": {"path":"/v1/projects"},
+ "vercel": {"path":"/v1/perimeters"},
+ "vultr": {"path":"/cdns/pull-zones"}
+}

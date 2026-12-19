@@ -1,0 +1,24 @@
+{
+  "temporal": {
+    "revision": "13ddbfdd06c1d987be9e07c2820150f6500b5655",
+    "archive_sha256": "ddfe3a4387b769f19e01bdac93af2c4ee05d6b2b97340b38de7cd3377874f76b",
+    "descriptor_sha256": "b107dbb178040e984c1996fb0996b14c4fb13dc5d2a7790caea325a46ae7f3ea",
+    "methods": 138,
+    "files": 2
+  },
+  "nebius": {
+    "revision": "0eb7a3c41d52b08272ad136a83d7b7b5c380ce13",
+    "archive_sha256": "b9aff242f59a53b7860c811770be573bee33e4407ce05453ff910fdc4711394c",
+    "descriptor_sha256": "32724998230dbaf57015f451b55e70b1e6d602e8e9da2680e4e0ea5b2ff4bc59",
+    "methods": 567,
+    "files": 101,
+    "validate_proto_sha256": "27e32fd4f04c45c6f7d7f5b4fc2d8a480d2023558258a6b569bd3e687808c02a"
+  },
+  "yandex": {
+    "revision": "dcc0c560c13f2208d0644e3953c047e10c8ddaf9",
+    "archive_sha256": "0594651cb3cce2ca895bbc0c2c8112e30bcb47731629d3268952c758b8c29767",
+    "descriptor_sha256": "421a581460481fd2f10c2ea56063ad94b9db9a6fd9d4b82ec22598c8c55e2b98",
+    "methods": 2606,
+    "files": 416
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "scout-contracts": {
+      "command": "/absolute/path/to/venv/bin/python",
+      "args": ["/absolute/path/to/infrastructure/registry-atlas/integrations/contracts/server.py"]
+    }
+  }
+}
