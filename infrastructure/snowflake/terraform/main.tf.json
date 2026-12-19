@@ -1,0 +1,51 @@
+{
+  "terraform": {
+    "required_version": ">= 1.6, < 2.0",
+    "required_providers": {
+      "snowflake": {
+        "source": "snowflakedb/snowflake",
+        "version": ">= 2.0, < 3.0"
+      }
+    }
+  },
+  "variable": {
+    "name": {
+      "type": "string",
+      "description": "Unique uppercase SQL identifier.",
+      "default": "QUANTURA_DEMO"
+    }
+  },
+  "provider": {
+    "snowflake": {}
+  },
+  "resource": {
+    "snowflake_database": {
+      "metadata": {
+        "name": "${var.name}"
+      }
+    },
+    "snowflake_schema": {
+      "metadata": {
+        "database": "${snowflake_database.metadata.name}",
+        "name": "AGENT_METADATA"
+      }
+    },
+    "snowflake_warehouse": {
+      "compute": {
+        "name": "${var.name}_WH",
+        "warehouse_size": "XSMALL",
+        "auto_suspend": 60,
+        "auto_resume": false,
+        "initially_suspended": true
+      }
+    }
+  },
+  "output": {
+    "database": {
+      "value": "${snowflake_database.metadata.name}"
+    },
+    "warehouse": {
+      "value": "${snowflake_warehouse.compute.name}"
+    }
+  }
+}

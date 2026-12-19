@@ -1,0 +1,3457 @@
+{
+  "provider": "gcp",
+  "snapshot_date": "2026-12-18",
+  "services": [
+    {
+      "id": "abusiveexperiencereport",
+      "version": "v1",
+      "title": "Abusive Experience Report API",
+      "inventory": "violatingSites.list",
+      "required": [],
+      "docs": "https://developers.google.com/abusive-experience-report/",
+      "root": "https://abusiveexperiencereport.googleapis.com/"
+    },
+    {
+      "id": "acceleratedmobilepageurl",
+      "version": "v1",
+      "title": "Accelerated Mobile Pages (AMP) URL API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/amp/cache/",
+      "root": "https://acceleratedmobilepageurl.googleapis.com/"
+    },
+    {
+      "id": "accessapproval",
+      "version": "v1",
+      "title": "Access Approval API",
+      "inventory": "folders.approvalRequests.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/assured-workloads/access-approval/docs",
+      "root": "https://accessapproval.googleapis.com/"
+    },
+    {
+      "id": "accesscontextmanager",
+      "version": "v1",
+      "title": "Access Context Manager API",
+      "inventory": "accessPolicies.list",
+      "required": [],
+      "docs": "https://cloud.google.com/access-context-manager/docs/reference/rest/",
+      "root": "https://accesscontextmanager.googleapis.com/"
+    },
+    {
+      "id": "acmedns",
+      "version": "v1",
+      "title": "ACME DNS API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/domains/acme-dns/",
+      "root": "https://acmedns.googleapis.com/"
+    },
+    {
+      "id": "addressvalidation",
+      "version": "v1",
+      "title": "Address Validation API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/maps/documentation/addressvalidation",
+      "root": "https://addressvalidation.googleapis.com/"
+    },
+    {
+      "id": "adexchangebuyer",
+      "version": "v1.2",
+      "title": "Ad Exchange Buyer API",
+      "inventory": "accounts.list",
+      "required": [],
+      "docs": "https://developers.google.com/ad-exchange/buyer-rest",
+      "root": "https://www.googleapis.com/"
+    },
+    {
+      "id": "adexchangebuyer2",
+      "version": "v2beta1",
+      "title": "Ad Exchange Buyer API II",
+      "inventory": "accounts.clients.list",
+      "required": [
+        "accountId"
+      ],
+      "docs": "https://developers.google.com/authorized-buyers/apis/reference/rest/",
+      "root": "https://adexchangebuyer.googleapis.com/"
+    },
+    {
+      "id": "adexperiencereport",
+      "version": "v1",
+      "title": "Ad Experience Report API",
+      "inventory": "violatingSites.list",
+      "required": [],
+      "docs": "https://developers.google.com/ad-experience-report/",
+      "root": "https://adexperiencereport.googleapis.com/"
+    },
+    {
+      "id": "admin",
+      "version": "reports_v1",
+      "title": "Admin SDK API",
+      "inventory": "activities.list",
+      "required": [
+        "applicationName",
+        "userKey"
+      ],
+      "docs": "https://developers.google.com/workspace/admin/",
+      "root": "https://admin.googleapis.com/"
+    },
+    {
+      "id": "admob",
+      "version": "v1",
+      "title": "AdMob API",
+      "inventory": "accounts.list",
+      "required": [],
+      "docs": "https://developers.google.com/admob/api/",
+      "root": "https://admob.googleapis.com/"
+    },
+    {
+      "id": "adsense",
+      "version": "v2",
+      "title": "AdSense Management API",
+      "inventory": "accounts.list",
+      "required": [],
+      "docs": "https://developers.google.com/adsense/management/",
+      "root": "https://adsense.googleapis.com/"
+    },
+    {
+      "id": "adsensehost",
+      "version": "v4.1",
+      "title": "AdSense Host API",
+      "inventory": "adclients.list",
+      "required": [],
+      "docs": "https://developers.google.com/adsense/host/",
+      "root": "https://www.googleapis.com/"
+    },
+    {
+      "id": "adsenseplatform",
+      "version": "v1",
+      "title": "AdSense Platform API",
+      "inventory": "platforms.accounts.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/adsense/platforms/",
+      "root": "https://adsenseplatform.googleapis.com/"
+    },
+    {
+      "id": "advisorynotifications",
+      "version": "v1",
+      "title": "Advisory Notifications API",
+      "inventory": "organizations.locations.notifications.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/advisory-notifications",
+      "root": "https://advisorynotifications.googleapis.com/"
+    },
+    {
+      "id": "agenciesandbrands",
+      "version": "v1",
+      "title": "Agencies and Brands API",
+      "inventory": "agencies.reports.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/authorized-buyers/agencies-and-brands/get-started/start",
+      "root": "https://agenciesandbrands.googleapis.com/"
+    },
+    {
+      "id": "agentidentity",
+      "version": "v1",
+      "title": "Agent Identity API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/iam/docs/",
+      "root": "https://agentidentity.googleapis.com/"
+    },
+    {
+      "id": "agentidentitycredentials",
+      "version": "v1",
+      "title": "Agent Identity Credentials API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://cloud.google.com/iam/docs/",
+      "root": "https://agentidentitycredentials.googleapis.com/"
+    },
+    {
+      "id": "agentregistry",
+      "version": "v1",
+      "title": "Agent Registry API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://docs.cloud.google.com/agent-registry/overview",
+      "root": "https://agentregistry.googleapis.com/"
+    },
+    {
+      "id": "aiplatform",
+      "version": "v1",
+      "title": "Agent Platform API",
+      "inventory": "batchPredictionJobs.list",
+      "required": [],
+      "docs": "https://cloud.google.com/vertex-ai/",
+      "root": "https://aiplatform.googleapis.com/"
+    },
+    {
+      "id": "airquality",
+      "version": "v1",
+      "title": "Air Quality API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/maps/documentation/air-quality",
+      "root": "https://airquality.googleapis.com/"
+    },
+    {
+      "id": "alertcenter",
+      "version": "v1beta1",
+      "title": "Google Workspace Alert Center API",
+      "inventory": "alerts.list",
+      "required": [],
+      "docs": "https://developers.google.com/workspace/admin/alertcenter/",
+      "root": "https://alertcenter.googleapis.com/"
+    },
+    {
+      "id": "alloydb",
+      "version": "v1",
+      "title": "AlloyDB API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/alloydb/",
+      "root": "https://alloydb.googleapis.com/"
+    },
+    {
+      "id": "analytics",
+      "version": "v3",
+      "title": "Google Analytics API",
+      "inventory": "management.accountSummaries.list",
+      "required": [],
+      "docs": "https://developers.google.com/analytics/",
+      "root": "https://analytics.googleapis.com/"
+    },
+    {
+      "id": "analyticsadmin",
+      "version": "v1beta",
+      "title": "Google Analytics Admin API",
+      "inventory": "accountSummaries.list",
+      "required": [],
+      "docs": "http://code.google.com/apis/analytics/docs/mgmt/home.html",
+      "root": "https://analyticsadmin.googleapis.com/"
+    },
+    {
+      "id": "analyticsdata",
+      "version": "v1beta",
+      "title": "Google Analytics Data API",
+      "inventory": "properties.audienceExports.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/analytics/devguides/reporting/data/v1/",
+      "root": "https://analyticsdata.googleapis.com/"
+    },
+    {
+      "id": "analyticshub",
+      "version": "v1",
+      "title": "Analytics Hub API",
+      "inventory": "organizations.locations.dataExchanges.list",
+      "required": [
+        "organization"
+      ],
+      "docs": "https://cloud.google.com/bigquery/docs/analytics-hub-introduction",
+      "root": "https://analyticshub.googleapis.com/"
+    },
+    {
+      "id": "analyticsreporting",
+      "version": "v4",
+      "title": "Analytics Reporting API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/analytics/devguides/reporting/core/v4/",
+      "root": "https://analyticsreporting.googleapis.com/"
+    },
+    {
+      "id": "androiddeveloperidstatus",
+      "version": "v1",
+      "title": "Android Developer ID Status API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developer.android.com/developer-verification/guides/check-registration-status",
+      "root": "https://androiddeveloperidstatus.googleapis.com/"
+    },
+    {
+      "id": "androiddeviceprovisioning",
+      "version": "v1",
+      "title": "Android Device Provisioning Partner API",
+      "inventory": "customers.list",
+      "required": [],
+      "docs": "https://developers.google.com/zero-touch/",
+      "root": "https://androiddeviceprovisioning.googleapis.com/"
+    },
+    {
+      "id": "androidenterprise",
+      "version": "v1",
+      "title": "Google Play EMM API",
+      "inventory": "enterprises.list",
+      "required": [
+        "domain"
+      ],
+      "docs": "https://developers.google.com/android/work/play/emm-api",
+      "root": "https://androidenterprise.googleapis.com/"
+    },
+    {
+      "id": "androidmanagement",
+      "version": "v1",
+      "title": "Android Management API",
+      "inventory": "enterprises.list",
+      "required": [],
+      "docs": "https://developers.google.com/android/management",
+      "root": "https://androidmanagement.googleapis.com/"
+    },
+    {
+      "id": "androidpublisher",
+      "version": "v3",
+      "title": "Google Play Android Developer API",
+      "inventory": "apprecovery.list",
+      "required": [
+        "packageName"
+      ],
+      "docs": "https://developers.google.com/android-publisher",
+      "root": "https://androidpublisher.googleapis.com/"
+    },
+    {
+      "id": "apigateway",
+      "version": "v1",
+      "title": "API Gateway API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/api-gateway/docs",
+      "root": "https://apigateway.googleapis.com/"
+    },
+    {
+      "id": "apigee",
+      "version": "v1",
+      "title": "Apigee API",
+      "inventory": "organizations.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/apigee-api-management/",
+      "root": "https://apigee.googleapis.com/"
+    },
+    {
+      "id": "apigeeregistry",
+      "version": "v1",
+      "title": "Apigee Registry API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/apigee/docs/api-hub/what-is-api-hub",
+      "root": "https://apigeeregistry.googleapis.com/"
+    },
+    {
+      "id": "apihub",
+      "version": "v1",
+      "title": "API hub API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/apigee/docs/api-hub/what-is-api-hub",
+      "root": "https://apihub.googleapis.com/"
+    },
+    {
+      "id": "apikeys",
+      "version": "v2",
+      "title": "API Keys API",
+      "inventory": "projects.locations.keys.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/api-keys/docs",
+      "root": "https://apikeys.googleapis.com/"
+    },
+    {
+      "id": "apim",
+      "version": "v1alpha",
+      "title": "API Management API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/apigee/",
+      "root": "https://apim.googleapis.com/"
+    },
+    {
+      "id": "appengine",
+      "version": "v1",
+      "title": "App Engine Admin API",
+      "inventory": "apps.listRuntimes",
+      "required": [
+        "appsId"
+      ],
+      "docs": "https://cloud.google.com/appengine/docs/admin-api/",
+      "root": "https://appengine.googleapis.com/"
+    },
+    {
+      "id": "apphub",
+      "version": "v1",
+      "title": "App Hub API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/app-hub/docs/",
+      "root": "https://apphub.googleapis.com/"
+    },
+    {
+      "id": "appsmarket",
+      "version": "v2",
+      "title": "Google Workspace Marketplace API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/workspace/marketplace",
+      "root": "https://appsmarket.googleapis.com/"
+    },
+    {
+      "id": "area120tables",
+      "version": "v1alpha1",
+      "title": "Area120 Tables API",
+      "inventory": "tables.list",
+      "required": [],
+      "docs": "https://support.google.com/area120-tables/answer/10011390",
+      "root": "https://area120tables.googleapis.com/"
+    },
+    {
+      "id": "areainsights",
+      "version": "v1",
+      "title": "Places Aggregate API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/maps/documentation/places-aggregate/overview",
+      "root": "https://areainsights.googleapis.com/"
+    },
+    {
+      "id": "artifactregistry",
+      "version": "v1",
+      "title": "Artifact Registry API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/artifacts/docs/",
+      "root": "https://artifactregistry.googleapis.com/"
+    },
+    {
+      "id": "assuredworkloads",
+      "version": "v1",
+      "title": "Assured Workloads API",
+      "inventory": "organizations.locations.operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/learnmoreurl",
+      "root": "https://assuredworkloads.googleapis.com/"
+    },
+    {
+      "id": "auditmanager",
+      "version": "v1",
+      "title": "Audit Manager API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/assured-workloads/docs/audit-manager",
+      "root": "https://auditmanager.googleapis.com/"
+    },
+    {
+      "id": "authorizedbuyersmarketplace",
+      "version": "v1",
+      "title": "Authorized Buyers Marketplace API",
+      "inventory": "bidders.auctionPackages.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/authorized-buyers/apis/marketplace/reference/rest/",
+      "root": "https://authorizedbuyersmarketplace.googleapis.com/"
+    },
+    {
+      "id": "backupdr",
+      "version": "v1",
+      "title": "Backup and DR Service API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/backup-disaster-recovery",
+      "root": "https://backupdr.googleapis.com/"
+    },
+    {
+      "id": "baremetalsolution",
+      "version": "v2",
+      "title": "Bare Metal Solution API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/bare-metal",
+      "root": "https://baremetalsolution.googleapis.com/"
+    },
+    {
+      "id": "batch",
+      "version": "v1",
+      "title": "Batch API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/batch/",
+      "root": "https://batch.googleapis.com/"
+    },
+    {
+      "id": "beyondcorp",
+      "version": "v1",
+      "title": "BeyondCorp API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/",
+      "root": "https://beyondcorp.googleapis.com/"
+    },
+    {
+      "id": "biglake",
+      "version": "v1",
+      "title": "Lakehouse API",
+      "inventory": "projects.locations.catalogs.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/products/lakehouse",
+      "root": "https://biglake.googleapis.com/"
+    },
+    {
+      "id": "bigquery",
+      "version": "v2",
+      "title": "BigQuery API",
+      "inventory": "projects.list",
+      "required": [],
+      "docs": "https://cloud.google.com/bigquery/",
+      "root": "https://bigquery.googleapis.com/"
+    },
+    {
+      "id": "bigqueryconnection",
+      "version": "v1",
+      "title": "BigQuery Connection API",
+      "inventory": "projects.locations.connections.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/bigquery/docs/connections-api-intro",
+      "root": "https://bigqueryconnection.googleapis.com/"
+    },
+    {
+      "id": "bigquerydatapolicy",
+      "version": "v2",
+      "title": "BigQuery Data Policy API",
+      "inventory": "projects.locations.dataPolicies.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/bigquery/docs/column-data-masking",
+      "root": "https://bigquerydatapolicy.googleapis.com/"
+    },
+    {
+      "id": "bigquerydatatransfer",
+      "version": "v1",
+      "title": "BigQuery Data Transfer API",
+      "inventory": "projects.dataSources.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/bigquery-transfer/",
+      "root": "https://bigquerydatatransfer.googleapis.com/"
+    },
+    {
+      "id": "bigqueryreservation",
+      "version": "v1",
+      "title": "BigQuery Reservation API",
+      "inventory": "projects.locations.capacityCommitments.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/bigquery/",
+      "root": "https://bigqueryreservation.googleapis.com/"
+    },
+    {
+      "id": "bigtableadmin",
+      "version": "v2",
+      "title": "Cloud Bigtable Admin API",
+      "inventory": "projects.instances.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/bigtable/",
+      "root": "https://bigtableadmin.googleapis.com/"
+    },
+    {
+      "id": "billingbudgets",
+      "version": "v1",
+      "title": "Cloud Billing Budget API",
+      "inventory": "billingAccounts.budgets.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/billing/docs/how-to/budget-api-overview",
+      "root": "https://billingbudgets.googleapis.com/"
+    },
+    {
+      "id": "binaryauthorization",
+      "version": "v1",
+      "title": "Binary Authorization API",
+      "inventory": "projects.attestors.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/binary-authorization/",
+      "root": "https://binaryauthorization.googleapis.com/"
+    },
+    {
+      "id": "blockchainnodeengine",
+      "version": "v1",
+      "title": "Blockchain Node Engine API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/blockchain-node-engine",
+      "root": "https://blockchainnodeengine.googleapis.com/"
+    },
+    {
+      "id": "blogger",
+      "version": "v3",
+      "title": "Blogger API",
+      "inventory": "blogs.listByUser",
+      "required": [
+        "userId"
+      ],
+      "docs": "https://developers.google.com/blogger/docs/3.0/getting_started",
+      "root": "https://blogger.googleapis.com/"
+    },
+    {
+      "id": "books",
+      "version": "v1",
+      "title": "Books API",
+      "inventory": "onboarding.listCategories",
+      "required": [],
+      "docs": "https://code.google.com/apis/books/docs/v1/getting_started.html",
+      "root": "https://books.googleapis.com/"
+    },
+    {
+      "id": "businessprofileperformance",
+      "version": "v1",
+      "title": "Business Profile Performance API",
+      "inventory": "locations.searchkeywords.impressions.monthly.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/my-business/",
+      "root": "https://businessprofileperformance.googleapis.com/"
+    },
+    {
+      "id": "calendar",
+      "version": "v3",
+      "title": "Calendar API",
+      "inventory": "calendarList.list",
+      "required": [],
+      "docs": "https://developers.google.com/workspace/calendar/firstapp",
+      "root": "https://www.googleapis.com/"
+    },
+    {
+      "id": "certificatemanager",
+      "version": "v1",
+      "title": "Certificate Manager API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://docs.cloud.google.com/certificate-manager/docs/overview",
+      "root": "https://certificatemanager.googleapis.com/"
+    },
+    {
+      "id": "ces",
+      "version": "v1",
+      "title": "Gemini Enterprise for Customer Experience API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://docs.cloud.google.com/customer-engagement-ai/conversational-agents/ps",
+      "root": "https://ces.googleapis.com/"
+    },
+    {
+      "id": "chat",
+      "version": "v1",
+      "title": "Google Chat API",
+      "inventory": "customEmojis.list",
+      "required": [],
+      "docs": "https://developers.google.com/workspace/chat",
+      "root": "https://chat.googleapis.com/"
+    },
+    {
+      "id": "checks",
+      "version": "v1alpha",
+      "title": "Checks API",
+      "inventory": "accounts.apps.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/checks",
+      "root": "https://checks.googleapis.com/"
+    },
+    {
+      "id": "chromemanagement",
+      "version": "v1",
+      "title": "Chrome Management API",
+      "inventory": "operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://developers.google.com/chrome/management/",
+      "root": "https://chromemanagement.googleapis.com/"
+    },
+    {
+      "id": "chromepolicy",
+      "version": "v1",
+      "title": "Chrome Policy API",
+      "inventory": "customers.policySchemas.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "http://developers.google.com/chrome/policy",
+      "root": "https://chromepolicy.googleapis.com/"
+    },
+    {
+      "id": "chromeuxreport",
+      "version": "v1",
+      "title": "Chrome UX Report API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/web/tools/chrome-user-experience-report/api/reference",
+      "root": "https://chromeuxreport.googleapis.com/"
+    },
+    {
+      "id": "chromewebstore",
+      "version": "v2",
+      "title": "Chrome Web Store API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developer.chrome.com/docs/webstore/api",
+      "root": "https://chromewebstore.googleapis.com/"
+    },
+    {
+      "id": "civicinfo",
+      "version": "v2",
+      "title": "Google Civic Information API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/civic-information/",
+      "root": "https://civicinfo.googleapis.com/"
+    },
+    {
+      "id": "classroom",
+      "version": "v1",
+      "title": "Google Classroom API",
+      "inventory": "courses.list",
+      "required": [],
+      "docs": "https://developers.google.com/workspace/classroom/",
+      "root": "https://classroom.googleapis.com/"
+    },
+    {
+      "id": "cloudasset",
+      "version": "v1",
+      "title": "Cloud Asset API",
+      "inventory": "assets.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/asset-inventory/docs/quickstart",
+      "root": "https://cloudasset.googleapis.com/"
+    },
+    {
+      "id": "cloudbilling",
+      "version": "v1",
+      "title": "Cloud Billing API",
+      "inventory": "billingAccounts.list",
+      "required": [],
+      "docs": "https://cloud.google.com/billing/docs/apis",
+      "root": "https://cloudbilling.googleapis.com/"
+    },
+    {
+      "id": "cloudbuild",
+      "version": "v2",
+      "title": "Cloud Build API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/cloud-build/docs/",
+      "root": "https://cloudbuild.googleapis.com/"
+    },
+    {
+      "id": "cloudchannel",
+      "version": "v1",
+      "title": "Cloud Channel API",
+      "inventory": "products.list",
+      "required": [],
+      "docs": "https://cloud.google.com/channel",
+      "root": "https://cloudchannel.googleapis.com/"
+    },
+    {
+      "id": "cloudcommerceprocurement",
+      "version": "v1",
+      "title": "Cloud Commerce Partner Procurement API",
+      "inventory": "providers.accounts.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/marketplace/docs/partners/",
+      "root": "https://cloudcommerceprocurement.googleapis.com/"
+    },
+    {
+      "id": "cloudcontrolspartner",
+      "version": "v1",
+      "title": "Cloud Controls Partner API",
+      "inventory": "organizations.locations.customers.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/sovereign-controls-by-partners/docs/sovereign-partners/reference/rest",
+      "root": "https://cloudcontrolspartner.googleapis.com/"
+    },
+    {
+      "id": "clouddebugger",
+      "version": "v2",
+      "title": "Cloud Debugger API (Deprecated)",
+      "inventory": "debugger.debuggees.list",
+      "required": [],
+      "docs": "https://cloud.google.com/debugger",
+      "root": "https://clouddebugger.googleapis.com/"
+    },
+    {
+      "id": "clouddeploy",
+      "version": "v1",
+      "title": "Cloud Deploy API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/deploy/",
+      "root": "https://clouddeploy.googleapis.com/"
+    },
+    {
+      "id": "clouderrorreporting",
+      "version": "v1beta1",
+      "title": "Error Reporting API",
+      "inventory": "projects.events.list",
+      "required": [
+        "projectName"
+      ],
+      "docs": "https://cloud.google.com/error-reporting/",
+      "root": "https://clouderrorreporting.googleapis.com/"
+    },
+    {
+      "id": "cloudfunctions",
+      "version": "v2",
+      "title": "Cloud Functions API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/functions",
+      "root": "https://cloudfunctions.googleapis.com/"
+    },
+    {
+      "id": "cloudidentity",
+      "version": "v1",
+      "title": "Cloud Identity API",
+      "inventory": "allowlistedDomains.list",
+      "required": [],
+      "docs": "https://cloud.google.com/identity/",
+      "root": "https://cloudidentity.googleapis.com/"
+    },
+    {
+      "id": "cloudiot",
+      "version": "v1",
+      "title": "Cloud IoT API",
+      "inventory": "projects.locations.registries.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/iot",
+      "root": "https://cloudiot.googleapis.com/"
+    },
+    {
+      "id": "cloudkms",
+      "version": "v1",
+      "title": "Cloud Key Management Service (KMS) API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/kms/",
+      "root": "https://cloudkms.googleapis.com/"
+    },
+    {
+      "id": "cloudlocationfinder",
+      "version": "v1",
+      "title": "Cloud Location Finder API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/location-finder/docs",
+      "root": "https://cloudlocationfinder.googleapis.com/"
+    },
+    {
+      "id": "cloudnumberregistry",
+      "version": "v1alpha",
+      "title": "Cloud Number Registry API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://docs.cloud.google.com/number-registry/reference/rest",
+      "root": "https://cloudnumberregistry.googleapis.com/"
+    },
+    {
+      "id": "cloudproductregistry",
+      "version": "v1",
+      "title": "Cloud Product Registry API",
+      "inventory": "logicalProducts.list",
+      "required": [],
+      "docs": "https://docs.cloud.google.com/product-registry",
+      "root": "https://cloudproductregistry.googleapis.com/"
+    },
+    {
+      "id": "cloudprofiler",
+      "version": "v2",
+      "title": "Cloud Profiler API",
+      "inventory": "projects.profiles.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/profiler/",
+      "root": "https://cloudprofiler.googleapis.com/"
+    },
+    {
+      "id": "cloudresourcemanager",
+      "version": "v3",
+      "title": "Cloud Resource Manager API",
+      "inventory": "effectiveTags.list",
+      "required": [],
+      "docs": "https://cloud.google.com/resource-manager",
+      "root": "https://cloudresourcemanager.googleapis.com/"
+    },
+    {
+      "id": "cloudscheduler",
+      "version": "v1",
+      "title": "Cloud Scheduler API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/scheduler/",
+      "root": "https://cloudscheduler.googleapis.com/"
+    },
+    {
+      "id": "cloudsearch",
+      "version": "v1",
+      "title": "Cloud Search API",
+      "inventory": "query.sources.list",
+      "required": [],
+      "docs": "https://developers.google.com/workspace/cloud-search/docs/guides/",
+      "root": "https://cloudsearch.googleapis.com/"
+    },
+    {
+      "id": "cloudshell",
+      "version": "v1",
+      "title": "Cloud Shell API",
+      "inventory": "operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/shell/docs/",
+      "root": "https://cloudshell.googleapis.com/"
+    },
+    {
+      "id": "cloudsupport",
+      "version": "v2",
+      "title": "Google Cloud Support API",
+      "inventory": "cases.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/support/docs/apis",
+      "root": "https://cloudsupport.googleapis.com/"
+    },
+    {
+      "id": "cloudtasks",
+      "version": "v2",
+      "title": "Cloud Tasks API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/tasks/",
+      "root": "https://cloudtasks.googleapis.com/"
+    },
+    {
+      "id": "cloudtrace",
+      "version": "v2",
+      "title": "Cloud Trace API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://cloud.google.com/trace/",
+      "root": "https://cloudtrace.googleapis.com/"
+    },
+    {
+      "id": "colaboratory",
+      "version": "v1",
+      "title": "Colab API",
+      "inventory": "operations.list",
+      "required": [],
+      "docs": "https://developers.google.com/colab/api/reference/rest",
+      "root": "https://colaboratory.googleapis.com/"
+    },
+    {
+      "id": "composer",
+      "version": "v1",
+      "title": "Cloud Composer API",
+      "inventory": "projects.locations.environments.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/composer/",
+      "root": "https://composer.googleapis.com/"
+    },
+    {
+      "id": "compute",
+      "version": "v1",
+      "title": "Compute Engine API",
+      "inventory": "firewallPolicies.list",
+      "required": [],
+      "docs": "https://cloud.google.com/compute/",
+      "root": "https://compute.googleapis.com/"
+    },
+    {
+      "id": "config",
+      "version": "v1",
+      "title": "Infrastructure Manager API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/infrastructure-manager/docs",
+      "root": "https://config.googleapis.com/"
+    },
+    {
+      "id": "connectors",
+      "version": "v2",
+      "title": "Connectors API",
+      "inventory": "projects.locations.connections.listCustomToolNames",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/apigee/docs/api-platform/connectors/about-connectors",
+      "root": "https://connectors.googleapis.com/"
+    },
+    {
+      "id": "contactcenteraiplatform",
+      "version": "v1alpha1",
+      "title": "Contact Center AI Platform API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/solutions/contact-center-ai-platform",
+      "root": "https://contactcenteraiplatform.googleapis.com/"
+    },
+    {
+      "id": "contactcenterinsights",
+      "version": "v1",
+      "title": "Contact Center AI Insights API",
+      "inventory": "projects.locations.listAllFeedbackLabels",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/contact-center/insights/docs",
+      "root": "https://contactcenterinsights.googleapis.com/"
+    },
+    {
+      "id": "container",
+      "version": "v1",
+      "title": "Kubernetes Engine API",
+      "inventory": "projects.aggregated.usableSubnetworks.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/kubernetes-engine/docs/",
+      "root": "https://container.googleapis.com/"
+    },
+    {
+      "id": "containeranalysis",
+      "version": "v1",
+      "title": "Container Analysis API",
+      "inventory": "projects.notes.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/container-analysis/api/reference/rest/",
+      "root": "https://containeranalysis.googleapis.com/"
+    },
+    {
+      "id": "content",
+      "version": "v2",
+      "title": "Content API for Shopping",
+      "inventory": "accounts.list",
+      "required": [
+        "merchantId"
+      ],
+      "docs": "https://developers.google.com/shopping-content/v2/",
+      "root": "https://shoppingcontent.googleapis.com/"
+    },
+    {
+      "id": "contentwarehouse",
+      "version": "v1",
+      "title": "Document AI Warehouse API",
+      "inventory": "projects.locations.documentSchemas.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/document-warehouse",
+      "root": "https://contentwarehouse.googleapis.com/"
+    },
+    {
+      "id": "css",
+      "version": "v1",
+      "title": "CSS API",
+      "inventory": "accounts.listChildAccounts",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/comparison-shopping-services/api/overview",
+      "root": "https://css.googleapis.com/"
+    },
+    {
+      "id": "curationpartners",
+      "version": "v1",
+      "title": "Curation Partners API",
+      "inventory": "mediaPlanners.list",
+      "required": [],
+      "docs": "https://developers.google.com/authorized-buyers/curation/apis/guides/curationpartners/overview",
+      "root": "https://curationpartners.googleapis.com/"
+    },
+    {
+      "id": "customsearch",
+      "version": "v1",
+      "title": "Custom Search API",
+      "inventory": "cse.list",
+      "required": [],
+      "docs": "https://developers.google.com/custom-search/v1/introduction",
+      "root": "https://customsearch.googleapis.com/"
+    },
+    {
+      "id": "databasecenter",
+      "version": "v1beta",
+      "title": "Database Center API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://docs.cloud.google.com/database-center/docs/overview",
+      "root": "https://databasecenter.googleapis.com/"
+    },
+    {
+      "id": "datacatalog",
+      "version": "v1",
+      "title": "Google Cloud Data Catalog API",
+      "inventory": "projects.locations.operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/data-catalog/docs/",
+      "root": "https://datacatalog.googleapis.com/"
+    },
+    {
+      "id": "dataflow",
+      "version": "v1b3",
+      "title": "Dataflow API",
+      "inventory": "projects.jobs.list",
+      "required": [
+        "projectId"
+      ],
+      "docs": "https://cloud.google.com/dataflow",
+      "root": "https://dataflow.googleapis.com/"
+    },
+    {
+      "id": "dataform",
+      "version": "v1",
+      "title": "Dataform API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/dataform/docs",
+      "root": "https://dataform.googleapis.com/"
+    },
+    {
+      "id": "datafusion",
+      "version": "v1",
+      "title": "Cloud Data Fusion API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/data-fusion/docs",
+      "root": "https://datafusion.googleapis.com/"
+    },
+    {
+      "id": "datalabeling",
+      "version": "v1beta1",
+      "title": "Data Labeling API",
+      "inventory": "projects.annotationSpecSets.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/data-labeling/docs/",
+      "root": "https://datalabeling.googleapis.com/"
+    },
+    {
+      "id": "datalineage",
+      "version": "v1",
+      "title": "Data Lineage API",
+      "inventory": "projects.locations.operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/data-catalog",
+      "root": "https://datalineage.googleapis.com/"
+    },
+    {
+      "id": "datamanager",
+      "version": "v1",
+      "title": "Data Manager API",
+      "inventory": "accountTypes.accounts.userListDirectLicenses.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/data-manager",
+      "root": "https://datamanager.googleapis.com/"
+    },
+    {
+      "id": "datamigration",
+      "version": "v1",
+      "title": "Database Migration API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/database-migration/",
+      "root": "https://datamigration.googleapis.com/"
+    },
+    {
+      "id": "datapipelines",
+      "version": "v1",
+      "title": "Data pipelines API",
+      "inventory": "projects.locations.pipelines.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/dataflow/docs/guides/data-pipelines",
+      "root": "https://datapipelines.googleapis.com/"
+    },
+    {
+      "id": "dataplex",
+      "version": "v1",
+      "title": "Cloud Dataplex API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/dataplex/docs",
+      "root": "https://dataplex.googleapis.com/"
+    },
+    {
+      "id": "dataportability",
+      "version": "v1",
+      "title": "Data Portability API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/data-portability",
+      "root": "https://dataportability.googleapis.com/"
+    },
+    {
+      "id": "dataproc",
+      "version": "v1",
+      "title": "Cloud Dataproc API",
+      "inventory": "projects.locations.autoscalingPolicies.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/dataproc/",
+      "root": "https://dataproc.googleapis.com/"
+    },
+    {
+      "id": "datastore",
+      "version": "v1",
+      "title": "Cloud Datastore API",
+      "inventory": "projects.indexes.list",
+      "required": [
+        "projectId"
+      ],
+      "docs": "https://cloud.google.com/datastore/",
+      "root": "https://datastore.googleapis.com/"
+    },
+    {
+      "id": "datastream",
+      "version": "v1",
+      "title": "Datastream API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/datastream/",
+      "root": "https://datastream.googleapis.com/"
+    },
+    {
+      "id": "deepreview",
+      "version": "v1",
+      "title": "Deep Review API",
+      "inventory": "documents.list",
+      "required": [],
+      "docs": "https://research.google/deepreview",
+      "root": "https://deepreview.googleapis.com/"
+    },
+    {
+      "id": "deploymentmanager",
+      "version": "v2",
+      "title": "Cloud Deployment Manager V2 API",
+      "inventory": "deployments.list",
+      "required": [
+        "project"
+      ],
+      "docs": "https://cloud.google.com/deployment-manager",
+      "root": "https://deploymentmanager.googleapis.com/"
+    },
+    {
+      "id": "developerconnect",
+      "version": "v1",
+      "title": "Developer Connect API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "http://cloud.google.com/developer-connect/docs/overview",
+      "root": "https://developerconnect.googleapis.com/"
+    },
+    {
+      "id": "developerknowledge",
+      "version": "v1",
+      "title": "Developer Knowledge API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/knowledge",
+      "root": "https://developerknowledge.googleapis.com/"
+    },
+    {
+      "id": "devicerun",
+      "version": "v1",
+      "title": "Device Run API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://docs.cloud.google.com/developer-device-platform/device-run",
+      "root": "https://devicerun.googleapis.com/"
+    },
+    {
+      "id": "dfareporting",
+      "version": "v5",
+      "title": "Campaign Manager 360 API",
+      "inventory": "userProfiles.list",
+      "required": [],
+      "docs": "https://developers.google.com/doubleclick-advertisers/",
+      "root": "https://dfareporting.googleapis.com/"
+    },
+    {
+      "id": "dialogflow",
+      "version": "v3",
+      "title": "Dialogflow API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/dialogflow/",
+      "root": "https://dialogflow.googleapis.com/"
+    },
+    {
+      "id": "digitalassetlinks",
+      "version": "v1",
+      "title": "Digital Asset Links API",
+      "inventory": "statements.list",
+      "required": [],
+      "docs": "https://developers.google.com/digital-asset-links/",
+      "root": "https://digitalassetlinks.googleapis.com/"
+    },
+    {
+      "id": "discovery",
+      "version": "v1",
+      "title": "API Discovery Service",
+      "inventory": "apis.list",
+      "required": [],
+      "docs": "https://developers.google.com/discovery/",
+      "root": "https://www.googleapis.com/"
+    },
+    {
+      "id": "discoveryengine",
+      "version": "v1",
+      "title": "Discovery Engine API",
+      "inventory": "projects.operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/generative-ai-app-builder/docs/",
+      "root": "https://discoveryengine.googleapis.com/"
+    },
+    {
+      "id": "displayvideo",
+      "version": "v5",
+      "title": "Display & Video 360 API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/display-video/",
+      "root": "https://displayvideo.googleapis.com/"
+    },
+    {
+      "id": "dlp",
+      "version": "v2",
+      "title": "Sensitive Data Protection (DLP)",
+      "inventory": "infoTypes.list",
+      "required": [],
+      "docs": "https://cloud.google.com/sensitive-data-protection/docs/",
+      "root": "https://dlp.googleapis.com/"
+    },
+    {
+      "id": "dns",
+      "version": "v1",
+      "title": "Cloud DNS API",
+      "inventory": "locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/dns/docs",
+      "root": "https://dns.googleapis.com/"
+    },
+    {
+      "id": "docs",
+      "version": "v1",
+      "title": "Google Docs API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/workspace/docs/",
+      "root": "https://docs.googleapis.com/"
+    },
+    {
+      "id": "documentai",
+      "version": "v1",
+      "title": "Cloud Document AI API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/document-ai/docs/",
+      "root": "https://documentai.googleapis.com/"
+    },
+    {
+      "id": "domains",
+      "version": "v1",
+      "title": "Cloud Domains API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/domains/",
+      "root": "https://domains.googleapis.com/"
+    },
+    {
+      "id": "domainsrdap",
+      "version": "v1",
+      "title": "Domains RDAP API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/domains/rdap/",
+      "root": "https://domainsrdap.googleapis.com/"
+    },
+    {
+      "id": "doubleclickbidmanager",
+      "version": "v2",
+      "title": "DoubleClick Bid Manager API",
+      "inventory": "queries.list",
+      "required": [],
+      "docs": "https://developers.google.com/bid-manager/",
+      "root": "https://doubleclickbidmanager.googleapis.com/"
+    },
+    {
+      "id": "doubleclicksearch",
+      "version": "v2",
+      "title": "Search Ads 360 API",
+      "inventory": "savedColumns.list",
+      "required": [
+        "advertiserId",
+        "agencyId"
+      ],
+      "docs": "https://developers.google.com/search-ads",
+      "root": "https://doubleclicksearch.googleapis.com/"
+    },
+    {
+      "id": "drive",
+      "version": "v3",
+      "title": "Google Drive API",
+      "inventory": "apps.list",
+      "required": [],
+      "docs": "https://developers.google.com/workspace/drive/",
+      "root": "https://www.googleapis.com/"
+    },
+    {
+      "id": "driveactivity",
+      "version": "v2",
+      "title": "Drive Activity API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/workspace/drive/activity/",
+      "root": "https://driveactivity.googleapis.com/"
+    },
+    {
+      "id": "drivelabels",
+      "version": "v2",
+      "title": "Drive Labels API",
+      "inventory": "labels.list",
+      "required": [],
+      "docs": "https://developers.google.com/workspace/drive/labels",
+      "root": "https://drivelabels.googleapis.com/"
+    },
+    {
+      "id": "essentialcontacts",
+      "version": "v1",
+      "title": "Essential Contacts API",
+      "inventory": "folders.contacts.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/essentialcontacts/docs/",
+      "root": "https://essentialcontacts.googleapis.com/"
+    },
+    {
+      "id": "eventarc",
+      "version": "v1",
+      "title": "Eventarc API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/eventarc",
+      "root": "https://eventarc.googleapis.com/"
+    },
+    {
+      "id": "factchecktools",
+      "version": "v1alpha1",
+      "title": "Fact Check Tools API",
+      "inventory": "pages.list",
+      "required": [],
+      "docs": "https://developers.google.com/fact-check/tools/api/",
+      "root": "https://factchecktools.googleapis.com/"
+    },
+    {
+      "id": "fcm",
+      "version": "v1",
+      "title": "Firebase Cloud Messaging API",
+      "inventory": "projects.registrations.topicSubscriptions.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://firebase.google.com/docs/cloud-messaging",
+      "root": "https://fcm.googleapis.com/"
+    },
+    {
+      "id": "fcmdata",
+      "version": "v1beta1",
+      "title": "Firebase Cloud Messaging Data API",
+      "inventory": "projects.androidApps.deliveryData.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://firebase.google.com/docs/cloud-messaging",
+      "root": "https://fcmdata.googleapis.com/"
+    },
+    {
+      "id": "file",
+      "version": "v1",
+      "title": "Cloud Filestore API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/filestore/",
+      "root": "https://file.googleapis.com/"
+    },
+    {
+      "id": "firebase",
+      "version": "v1beta1",
+      "title": "Firebase Management API",
+      "inventory": "availableProjects.list",
+      "required": [],
+      "docs": "https://firebase.google.com",
+      "root": "https://firebase.googleapis.com/"
+    },
+    {
+      "id": "firebaseappcheck",
+      "version": "v1",
+      "title": "Firebase App Check API",
+      "inventory": "projects.services.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://firebase.google.com/docs/app-check",
+      "root": "https://firebaseappcheck.googleapis.com/"
+    },
+    {
+      "id": "firebaseappdistribution",
+      "version": "v1",
+      "title": "Firebase App Distribution API",
+      "inventory": "projects.groups.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://firebase.google.com/products/app-distribution",
+      "root": "https://firebaseappdistribution.googleapis.com/"
+    },
+    {
+      "id": "firebaseapphosting",
+      "version": "v1",
+      "title": "Firebase App Hosting API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://firebase.google.com/docs/app-hosting",
+      "root": "https://firebaseapphosting.googleapis.com/"
+    },
+    {
+      "id": "firebasecrashlytics",
+      "version": "v1alpha",
+      "title": "Firebase Crashlytics API",
+      "inventory": "projects.apps.events.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://firebase.google.com/docs/crashlytics",
+      "root": "https://firebasecrashlytics.googleapis.com/"
+    },
+    {
+      "id": "firebasedatabase",
+      "version": "v1beta",
+      "title": "Firebase Realtime Database Management API",
+      "inventory": "projects.locations.instances.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://firebase.google.com/docs/reference/rest/database/database-management/rest/",
+      "root": "https://firebasedatabase.googleapis.com/"
+    },
+    {
+      "id": "firebasedataconnect",
+      "version": "v1",
+      "title": "Firebase SQL Connect API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://firebase.google.com/docs/data-connect",
+      "root": "https://firebasedataconnect.googleapis.com/"
+    },
+    {
+      "id": "firebasedynamiclinks",
+      "version": "v1",
+      "title": "Firebase Dynamic Links API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://firebase.google.com/docs/dynamic-links/",
+      "root": "https://firebasedynamiclinks.googleapis.com/"
+    },
+    {
+      "id": "firebasehosting",
+      "version": "v1",
+      "title": "Firebase Hosting API",
+      "inventory": "operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://firebase.google.com/docs/hosting/",
+      "root": "https://firebasehosting.googleapis.com/"
+    },
+    {
+      "id": "firebaseml",
+      "version": "v1",
+      "title": "Firebase ML API",
+      "inventory": "operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://firebase.google.com",
+      "root": "https://firebaseml.googleapis.com/"
+    },
+    {
+      "id": "firebaserules",
+      "version": "v1",
+      "title": "Firebase Rules API",
+      "inventory": "projects.releases.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://firebase.google.com/docs/storage/security",
+      "root": "https://firebaserules.googleapis.com/"
+    },
+    {
+      "id": "firebasestorage",
+      "version": "v1beta",
+      "title": "Cloud Storage for Firebase API",
+      "inventory": "projects.buckets.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://firebase.google.com/docs/storage",
+      "root": "https://firebasestorage.googleapis.com/"
+    },
+    {
+      "id": "firestore",
+      "version": "v1",
+      "title": "Cloud Firestore API",
+      "inventory": "projects.databases.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/firestore",
+      "root": "https://firestore.googleapis.com/"
+    },
+    {
+      "id": "fitness",
+      "version": "v1",
+      "title": "Fitness API",
+      "inventory": "users.dataSources.list",
+      "required": [
+        "userId"
+      ],
+      "docs": "https://developers.google.com/fit/rest/v1/get-started",
+      "root": "https://fitness.googleapis.com/"
+    },
+    {
+      "id": "forms",
+      "version": "v1",
+      "title": "Google Forms API",
+      "inventory": "forms.responses.list",
+      "required": [
+        "formId"
+      ],
+      "docs": "https://developers.google.com/workspace/forms/api",
+      "root": "https://forms.googleapis.com/"
+    },
+    {
+      "id": "ftp",
+      "version": "v1",
+      "title": "Cloud FTP API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://docs.cloud.google.com/cloud-ftp",
+      "root": "https://ftp.googleapis.com/"
+    },
+    {
+      "id": "games",
+      "version": "v1",
+      "title": "Google Play Games Services API",
+      "inventory": "achievementDefinitions.list",
+      "required": [],
+      "docs": "https://developers.google.com/games/",
+      "root": "https://games.googleapis.com/"
+    },
+    {
+      "id": "gamesConfiguration",
+      "version": "v1configuration",
+      "title": "Google Play Games Services Publishing API",
+      "inventory": "achievementConfigurations.list",
+      "required": [
+        "applicationId"
+      ],
+      "docs": "https://developers.google.com/games/",
+      "root": "https://gamesconfiguration.googleapis.com/"
+    },
+    {
+      "id": "gamesManagement",
+      "version": "v1management",
+      "title": "Google Play Games Services Management API",
+      "inventory": "applications.listHidden",
+      "required": [
+        "applicationId"
+      ],
+      "docs": "https://developers.google.com/games/",
+      "root": "https://gamesmanagement.googleapis.com/"
+    },
+    {
+      "id": "gameservices",
+      "version": "v1",
+      "title": "Game Services API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/solutions/gaming/",
+      "root": "https://gameservices.googleapis.com/"
+    },
+    {
+      "id": "genomics",
+      "version": "v1",
+      "title": "Genomics API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://cloud.google.com/genomics",
+      "root": "https://genomics.googleapis.com/"
+    },
+    {
+      "id": "gkebackup",
+      "version": "v1",
+      "title": "Backup for GKE API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/kubernetes-engine/docs/add-on/backup-for-gke",
+      "root": "https://gkebackup.googleapis.com/"
+    },
+    {
+      "id": "gkehub",
+      "version": "v2",
+      "title": "GKE Hub API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/anthos/multicluster-management/connect/registering-a-cluster",
+      "root": "https://gkehub.googleapis.com/"
+    },
+    {
+      "id": "gkeonprem",
+      "version": "v1",
+      "title": "GKE On-Prem API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/anthos/clusters/docs/on-prem/",
+      "root": "https://gkeonprem.googleapis.com/"
+    },
+    {
+      "id": "gmail",
+      "version": "v1",
+      "title": "Gmail API",
+      "inventory": "users.drafts.list",
+      "required": [
+        "userId"
+      ],
+      "docs": "https://developers.google.com/workspace/gmail/api/",
+      "root": "https://gmail.googleapis.com/"
+    },
+    {
+      "id": "gmailpostmastertools",
+      "version": "v2",
+      "title": "Gmail Postmaster Tools API",
+      "inventory": "domains.list",
+      "required": [],
+      "docs": "https://developers.google.com/workspace/gmail/postmaster",
+      "root": "https://gmailpostmastertools.googleapis.com/"
+    },
+    {
+      "id": "groupsmigration",
+      "version": "v1",
+      "title": "Groups Migration API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/google-apps/groups-migration/",
+      "root": "https://groupsmigration.googleapis.com/"
+    },
+    {
+      "id": "groupssettings",
+      "version": "v1",
+      "title": "Groups Settings API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/google-apps/groups-settings/get_started",
+      "root": "https://www.googleapis.com/"
+    },
+    {
+      "id": "health",
+      "version": "v4",
+      "title": "Google Health API",
+      "inventory": "projects.subscribers.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/health",
+      "root": "https://health.googleapis.com/"
+    },
+    {
+      "id": "healthcare",
+      "version": "v1",
+      "title": "Cloud Healthcare API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/healthcare",
+      "root": "https://healthcare.googleapis.com/"
+    },
+    {
+      "id": "homegraph",
+      "version": "v1",
+      "title": "HomeGraph API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.home.google.com/cloud-to-cloud/get-started",
+      "root": "https://homegraph.googleapis.com/"
+    },
+    {
+      "id": "hypercomputecluster",
+      "version": "v1",
+      "title": "Cluster Director API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://docs.cloud.google.com/cluster-director/docs",
+      "root": "https://hypercomputecluster.googleapis.com/"
+    },
+    {
+      "id": "iam",
+      "version": "v2",
+      "title": "Identity and Access Management (IAM) API",
+      "inventory": "policies.listPolicies",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/iam/",
+      "root": "https://iam.googleapis.com/"
+    },
+    {
+      "id": "iamcredentials",
+      "version": "v1",
+      "title": "IAM Service Account Credentials API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://cloud.google.com/iam/docs/creating-short-lived-service-account-credentials",
+      "root": "https://iamcredentials.googleapis.com/"
+    },
+    {
+      "id": "iap",
+      "version": "v1",
+      "title": "Cloud Identity-Aware Proxy API",
+      "inventory": "projects.brands.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/iap",
+      "root": "https://iap.googleapis.com/"
+    },
+    {
+      "id": "ideahub",
+      "version": "v1alpha",
+      "title": "Idea Hub API",
+      "inventory": "ideas.list",
+      "required": [],
+      "docs": "https://console.cloud.google.com/apis/library/ideahub.googleapis.com",
+      "root": "https://ideahub.googleapis.com/"
+    },
+    {
+      "id": "identitytoolkit",
+      "version": "v3",
+      "title": "Google Identity Toolkit API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/identity-toolkit/v3/",
+      "root": "https://www.googleapis.com/"
+    },
+    {
+      "id": "ids",
+      "version": "v1",
+      "title": "Cloud IDS API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/",
+      "root": "https://ids.googleapis.com/"
+    },
+    {
+      "id": "indexing",
+      "version": "v3",
+      "title": "Web Search Indexing API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/search/apis/indexing-api/",
+      "root": "https://indexing.googleapis.com/"
+    },
+    {
+      "id": "integrations",
+      "version": "v2",
+      "title": "Application Integration API",
+      "inventory": "projects.locations.integrations.executions.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/application-integration",
+      "root": "https://integrations.googleapis.com/"
+    },
+    {
+      "id": "jobs",
+      "version": "v4",
+      "title": "Cloud Talent Solution API",
+      "inventory": "projects.tenants.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/talent-solution/job-search/docs/",
+      "root": "https://jobs.googleapis.com/"
+    },
+    {
+      "id": "keep",
+      "version": "v1",
+      "title": "Google Keep API",
+      "inventory": "notes.list",
+      "required": [],
+      "docs": "https://developers.google.com/workspace/keep/api",
+      "root": "https://keep.googleapis.com/"
+    },
+    {
+      "id": "kgsearch",
+      "version": "v1",
+      "title": "Knowledge Graph Search API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/knowledge-graph/",
+      "root": "https://kgsearch.googleapis.com/"
+    },
+    {
+      "id": "kmsinventory",
+      "version": "v1",
+      "title": "KMS Inventory API",
+      "inventory": "projects.cryptoKeys.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/kms/",
+      "root": "https://kmsinventory.googleapis.com/"
+    },
+    {
+      "id": "language",
+      "version": "v2",
+      "title": "Cloud Natural Language API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://cloud.google.com/natural-language/",
+      "root": "https://language.googleapis.com/"
+    },
+    {
+      "id": "libraryagent",
+      "version": "v1",
+      "title": "Library Agent API",
+      "inventory": "shelves.list",
+      "required": [],
+      "docs": "https://cloud.google.com/docs/quota",
+      "root": "https://libraryagent.googleapis.com/"
+    },
+    {
+      "id": "licensing",
+      "version": "v1",
+      "title": "Enterprise License Manager API",
+      "inventory": "licenseAssignments.listForProduct",
+      "required": [
+        "customerId",
+        "productId"
+      ],
+      "docs": "https://developers.google.com/workspace/admin/licensing/",
+      "root": "https://licensing.googleapis.com/"
+    },
+    {
+      "id": "lifesciences",
+      "version": "v2beta",
+      "title": "Cloud Life Sciences API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/life-sciences",
+      "root": "https://lifesciences.googleapis.com/"
+    },
+    {
+      "id": "localservices",
+      "version": "v1",
+      "title": "Local Services API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://ads.google.com/local-services-ads/",
+      "root": "https://localservices.googleapis.com/"
+    },
+    {
+      "id": "logging",
+      "version": "v2",
+      "title": "Cloud Logging API",
+      "inventory": "monitoredResourceDescriptors.list",
+      "required": [],
+      "docs": "https://cloud.google.com/logging/docs/",
+      "root": "https://logging.googleapis.com/"
+    },
+    {
+      "id": "looker",
+      "version": "v1",
+      "title": "Looker (Google Cloud core) API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/looker/docs/reference/rest/",
+      "root": "https://looker.googleapis.com/"
+    },
+    {
+      "id": "managedidentities",
+      "version": "v1",
+      "title": "Managed Service for Microsoft Active Directory API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/managed-microsoft-ad/",
+      "root": "https://managedidentities.googleapis.com/"
+    },
+    {
+      "id": "managedkafka",
+      "version": "v1",
+      "title": "Managed Service for Apache Kafka API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/managed-service-for-apache-kafka/docs",
+      "root": "https://managedkafka.googleapis.com/"
+    },
+    {
+      "id": "manufacturers",
+      "version": "v1",
+      "title": "Manufacturer Center API",
+      "inventory": "accounts.products.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/manufacturers/",
+      "root": "https://manufacturers.googleapis.com/"
+    },
+    {
+      "id": "marketingplatformadmin",
+      "version": "v1alpha",
+      "title": "Google Marketing Platform Admin API",
+      "inventory": "organizations.list",
+      "required": [],
+      "docs": "https://developers.google.com/analytics/devguides/config/gmp/v1",
+      "root": "https://marketingplatformadmin.googleapis.com/"
+    },
+    {
+      "id": "meet",
+      "version": "v2",
+      "title": "Google Meet API",
+      "inventory": "conferenceRecords.list",
+      "required": [],
+      "docs": "https://developers.google.com/workspace/meet/api",
+      "root": "https://meet.googleapis.com/"
+    },
+    {
+      "id": "memcache",
+      "version": "v1",
+      "title": "Cloud Memorystore for Memcached API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/memorystore/",
+      "root": "https://memcache.googleapis.com/"
+    },
+    {
+      "id": "merchantapi",
+      "version": "reports_v1",
+      "title": "Merchant API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/merchant/api",
+      "root": "https://merchantapi.googleapis.com/"
+    },
+    {
+      "id": "metastore",
+      "version": "v1",
+      "title": "Dataproc Metastore API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/dataproc-metastore/docs",
+      "root": "https://metastore.googleapis.com/"
+    },
+    {
+      "id": "migrationcenter",
+      "version": "v1",
+      "title": "Migration Center API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/migration-center",
+      "root": "https://migrationcenter.googleapis.com/"
+    },
+    {
+      "id": "ml",
+      "version": "v1",
+      "title": "AI Platform Training & Prediction API",
+      "inventory": "projects.jobs.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/ml/",
+      "root": "https://ml.googleapis.com/"
+    },
+    {
+      "id": "monitoring",
+      "version": "v3",
+      "title": "Cloud Monitoring API",
+      "inventory": "uptimeCheckIps.list",
+      "required": [],
+      "docs": "https://cloud.google.com/monitoring/api/",
+      "root": "https://monitoring.googleapis.com/"
+    },
+    {
+      "id": "mybusinessaccountmanagement",
+      "version": "v1",
+      "title": "My Business Account Management API",
+      "inventory": "accounts.list",
+      "required": [],
+      "docs": "https://developers.google.com/my-business/",
+      "root": "https://mybusinessaccountmanagement.googleapis.com/"
+    },
+    {
+      "id": "mybusinessbusinesscalls",
+      "version": "v1",
+      "title": "My Business Business Calls API",
+      "inventory": "locations.businesscallsinsights.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/my-business/",
+      "root": "https://mybusinessbusinesscalls.googleapis.com/"
+    },
+    {
+      "id": "mybusinessbusinessinformation",
+      "version": "v1",
+      "title": "My Business Business Information API",
+      "inventory": "attributes.list",
+      "required": [],
+      "docs": "https://developers.google.com/my-business/",
+      "root": "https://mybusinessbusinessinformation.googleapis.com/"
+    },
+    {
+      "id": "mybusinesslodging",
+      "version": "v1",
+      "title": "My Business Lodging API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/my-business/",
+      "root": "https://mybusinesslodging.googleapis.com/"
+    },
+    {
+      "id": "mybusinessnotifications",
+      "version": "v1",
+      "title": "My Business Notifications API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/my-business/",
+      "root": "https://mybusinessnotifications.googleapis.com/"
+    },
+    {
+      "id": "mybusinessplaceactions",
+      "version": "v1",
+      "title": "My Business Place Actions API",
+      "inventory": "placeActionTypeMetadata.list",
+      "required": [],
+      "docs": "https://developers.google.com/my-business/",
+      "root": "https://mybusinessplaceactions.googleapis.com/"
+    },
+    {
+      "id": "mybusinessqanda",
+      "version": "v1",
+      "title": "My Business Q&A API",
+      "inventory": "locations.questions.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/my-business/",
+      "root": "https://mybusinessqanda.googleapis.com/"
+    },
+    {
+      "id": "mybusinessverifications",
+      "version": "v1",
+      "title": "My Business Verifications API",
+      "inventory": "locations.verifications.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/my-business/",
+      "root": "https://mybusinessverifications.googleapis.com/"
+    },
+    {
+      "id": "netapp",
+      "version": "v1",
+      "title": "NetApp API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/netapp/",
+      "root": "https://netapp.googleapis.com/"
+    },
+    {
+      "id": "networkconnectivity",
+      "version": "v1",
+      "title": "Network Connectivity API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/network-connectivity/docs/reference/networkconnectivity/rest",
+      "root": "https://networkconnectivity.googleapis.com/"
+    },
+    {
+      "id": "networkmanagement",
+      "version": "v1",
+      "title": "Network Management API",
+      "inventory": "organizations.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/",
+      "root": "https://networkmanagement.googleapis.com/"
+    },
+    {
+      "id": "networksecurity",
+      "version": "v1",
+      "title": "Network Security API",
+      "inventory": "organizations.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/networking",
+      "root": "https://networksecurity.googleapis.com/"
+    },
+    {
+      "id": "networkservices",
+      "version": "v1",
+      "title": "Network Services API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/networking",
+      "root": "https://networkservices.googleapis.com/"
+    },
+    {
+      "id": "notebooks",
+      "version": "v2",
+      "title": "Notebooks API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/notebooks/docs/",
+      "root": "https://notebooks.googleapis.com/"
+    },
+    {
+      "id": "oauth2",
+      "version": "v2",
+      "title": "Google OAuth2 API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/identity/protocols/oauth2/",
+      "root": "https://www.googleapis.com/"
+    },
+    {
+      "id": "observability",
+      "version": "v1",
+      "title": "Observability API",
+      "inventory": "folders.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/stackdriver/docs/",
+      "root": "https://observability.googleapis.com/"
+    },
+    {
+      "id": "ondemandscanning",
+      "version": "v1",
+      "title": "On-Demand Scanning API",
+      "inventory": "projects.locations.operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/container-analysis/docs/on-demand-scanning/",
+      "root": "https://ondemandscanning.googleapis.com/"
+    },
+    {
+      "id": "oracledatabase",
+      "version": "v1",
+      "title": "Oracle Database@Google Cloud API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/oracle/database/docs",
+      "root": "https://oracledatabase.googleapis.com/"
+    },
+    {
+      "id": "orgpolicy",
+      "version": "v2",
+      "title": "Organization Policy API",
+      "inventory": "folders.constraints.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/orgpolicy/docs/reference/rest/index.html",
+      "root": "https://orgpolicy.googleapis.com/"
+    },
+    {
+      "id": "osconfig",
+      "version": "v2",
+      "title": "OS Config API",
+      "inventory": "folders.locations.operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/compute/docs/osconfig/rest",
+      "root": "https://osconfig.googleapis.com/"
+    },
+    {
+      "id": "oslogin",
+      "version": "v1",
+      "title": "Cloud OS Login API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://cloud.google.com/compute/docs/oslogin/",
+      "root": "https://oslogin.googleapis.com/"
+    },
+    {
+      "id": "pagespeedonline",
+      "version": "v5",
+      "title": "PageSpeed Insights API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/speed/docs/insights/v5/about",
+      "root": "https://pagespeedonline.googleapis.com/"
+    },
+    {
+      "id": "parallelstore",
+      "version": "v1",
+      "title": "Parallelstore API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/parallelstore",
+      "root": "https://parallelstore.googleapis.com/"
+    },
+    {
+      "id": "parametermanager",
+      "version": "v1",
+      "title": "Parameter Manager API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/secret-manager/parameter-manager/docs/overview",
+      "root": "https://parametermanager.googleapis.com/"
+    },
+    {
+      "id": "paymentsresellersubscription",
+      "version": "v1",
+      "title": "Payments Reseller Subscription API",
+      "inventory": "partners.products.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/payments/reseller/subscription/",
+      "root": "https://paymentsresellersubscription.googleapis.com/"
+    },
+    {
+      "id": "people",
+      "version": "v1",
+      "title": "People API",
+      "inventory": "contactGroups.list",
+      "required": [],
+      "docs": "https://developers.google.com/people/",
+      "root": "https://people.googleapis.com/"
+    },
+    {
+      "id": "places",
+      "version": "v1",
+      "title": "Places API (New)",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/maps/documentation/places/web-service",
+      "root": "https://places.googleapis.com/"
+    },
+    {
+      "id": "playablelocations",
+      "version": "v3",
+      "title": "Playable Locations API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/maps/contact-sales/",
+      "root": "https://playablelocations.googleapis.com/"
+    },
+    {
+      "id": "playcustomapp",
+      "version": "v1",
+      "title": "Google Play Custom App Publishing API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/android/work/play/custom-app-api/",
+      "root": "https://playcustomapp.googleapis.com/"
+    },
+    {
+      "id": "playdeveloperreporting",
+      "version": "v1beta1",
+      "title": "Google Play Developer Reporting API",
+      "inventory": "anomalies.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/play/developer/reporting",
+      "root": "https://playdeveloperreporting.googleapis.com/"
+    },
+    {
+      "id": "playgrouping",
+      "version": "v1alpha1",
+      "title": "Google Play Grouping API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://cloud.google.com/playgrouping/",
+      "root": "https://playgrouping.googleapis.com/"
+    },
+    {
+      "id": "playintegrity",
+      "version": "v1",
+      "title": "Google Play Integrity API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developer.android.com/google/play/integrity",
+      "root": "https://playintegrity.googleapis.com/"
+    },
+    {
+      "id": "policyanalyzer",
+      "version": "v1",
+      "title": "Policy Analyzer API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://cloud.google.com/policy-intelligence/docs/overview",
+      "root": "https://policyanalyzer.googleapis.com/"
+    },
+    {
+      "id": "policysimulator",
+      "version": "v1",
+      "title": "Policy Simulator API",
+      "inventory": "operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/iam/docs/simulating-access",
+      "root": "https://policysimulator.googleapis.com/"
+    },
+    {
+      "id": "policytroubleshooter",
+      "version": "v3",
+      "title": "Policy Troubleshooter API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://cloud.google.com/iam/",
+      "root": "https://policytroubleshooter.googleapis.com/"
+    },
+    {
+      "id": "pollen",
+      "version": "v1",
+      "title": "Pollen API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/maps/documentation/pollen",
+      "root": "https://pollen.googleapis.com/"
+    },
+    {
+      "id": "poly",
+      "version": "v1",
+      "title": "Poly API",
+      "inventory": "assets.list",
+      "required": [],
+      "docs": "https://developers.google.com/poly/",
+      "root": "https://poly.googleapis.com/"
+    },
+    {
+      "id": "privateca",
+      "version": "v1",
+      "title": "Certificate Authority API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/",
+      "root": "https://privateca.googleapis.com/"
+    },
+    {
+      "id": "prod_tt_sasportal",
+      "version": "v1alpha1",
+      "title": "SAS Portal API (Testing)",
+      "inventory": "customers.list",
+      "required": [],
+      "docs": "https://developers.google.com/spectrum-access-system/",
+      "root": "https://prod-tt-sasportal.googleapis.com/"
+    },
+    {
+      "id": "publicca",
+      "version": "v1",
+      "title": "Public Certificate Authority API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://cloud.google.com/public-certificate-authority/docs",
+      "root": "https://publicca.googleapis.com/"
+    },
+    {
+      "id": "pubsub",
+      "version": "v1",
+      "title": "Cloud Pub/Sub API",
+      "inventory": "projects.schemas.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/pubsub/docs",
+      "root": "https://pubsub.googleapis.com/"
+    },
+    {
+      "id": "pubsublite",
+      "version": "v1",
+      "title": "Pub/Sub Lite API",
+      "inventory": "admin.projects.locations.operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/pubsub/lite/docs",
+      "root": "https://pubsublite.googleapis.com/"
+    },
+    {
+      "id": "rapidmigrationassessment",
+      "version": "v1",
+      "title": "Rapid Migration Assessment API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/migration-center",
+      "root": "https://rapidmigrationassessment.googleapis.com/"
+    },
+    {
+      "id": "readerrevenuesubscriptionlinking",
+      "version": "v1",
+      "title": "Reader Revenue Subscription Linking API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/news/subscribe/subscription-linking/overview",
+      "root": "https://readerrevenuesubscriptionlinking.googleapis.com/"
+    },
+    {
+      "id": "realtimebidding",
+      "version": "v1",
+      "title": "Real-time Bidding API",
+      "inventory": "bidders.list",
+      "required": [],
+      "docs": "https://developers.google.com/authorized-buyers/apis/realtimebidding/reference/rest/",
+      "root": "https://realtimebidding.googleapis.com/"
+    },
+    {
+      "id": "recaptchaenterprise",
+      "version": "v1",
+      "title": "reCAPTCHA Enterprise API",
+      "inventory": "projects.firewallpolicies.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/recaptcha-enterprise/",
+      "root": "https://recaptchaenterprise.googleapis.com/"
+    },
+    {
+      "id": "recommendationengine",
+      "version": "v1beta1",
+      "title": "Recommendations AI (Beta)",
+      "inventory": "projects.locations.catalogs.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/recommendations-ai/docs",
+      "root": "https://recommendationengine.googleapis.com/"
+    },
+    {
+      "id": "recommender",
+      "version": "v1",
+      "title": "Recommender API",
+      "inventory": "billingAccounts.locations.insightTypes.insights.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/recommender/docs/",
+      "root": "https://recommender.googleapis.com/"
+    },
+    {
+      "id": "redis",
+      "version": "v1",
+      "title": "Google Cloud Memorystore for Redis API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/memorystore/docs/redis/",
+      "root": "https://redis.googleapis.com/"
+    },
+    {
+      "id": "remotebuildexecution",
+      "version": "v1",
+      "title": "Remote Build Execution API",
+      "inventory": "operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/remote-build-execution/docs/",
+      "root": "https://remotebuildexecution.googleapis.com/"
+    },
+    {
+      "id": "reseller",
+      "version": "v1",
+      "title": "Google Workspace Reseller API",
+      "inventory": "subscriptions.list",
+      "required": [],
+      "docs": "https://developers.google.com/google-apps/reseller/",
+      "root": "https://reseller.googleapis.com/"
+    },
+    {
+      "id": "resourcesettings",
+      "version": "v1",
+      "title": "Resource Settings API",
+      "inventory": "folders.settings.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/resource-manager/docs/resource-settings/overview",
+      "root": "https://resourcesettings.googleapis.com/"
+    },
+    {
+      "id": "retail",
+      "version": "v2",
+      "title": "AI Commerce Search API",
+      "inventory": "projects.operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/recommendations",
+      "root": "https://retail.googleapis.com/"
+    },
+    {
+      "id": "run",
+      "version": "v2",
+      "title": "Cloud Run Admin API",
+      "inventory": "projects.locations.instances.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/run/",
+      "root": "https://run.googleapis.com/"
+    },
+    {
+      "id": "runtimeconfig",
+      "version": "v1",
+      "title": "Cloud Runtime Configuration API",
+      "inventory": "operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/deployment-manager/runtime-configurator/",
+      "root": "https://runtimeconfig.googleapis.com/"
+    },
+    {
+      "id": "saasservicemgmt",
+      "version": "v1",
+      "title": "App Lifecycle Manager API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://docs.cloud.google.com/app-lifecycle-manager",
+      "root": "https://saasservicemgmt.googleapis.com/"
+    },
+    {
+      "id": "safebrowsing",
+      "version": "v5",
+      "title": "Safe Browsing API",
+      "inventory": "hashLists.list",
+      "required": [],
+      "docs": "https://developers.google.com/safe-browsing/",
+      "root": "https://safebrowsing.googleapis.com/"
+    },
+    {
+      "id": "sasportal",
+      "version": "v1alpha1",
+      "title": "SAS Portal API",
+      "inventory": "customers.list",
+      "required": [],
+      "docs": "https://developers.google.com/spectrum-access-system/",
+      "root": "https://sasportal.googleapis.com/"
+    },
+    {
+      "id": "script",
+      "version": "v1",
+      "title": "Apps Script API",
+      "inventory": "processes.list",
+      "required": [],
+      "docs": "https://developers.google.com/apps-script/api/",
+      "root": "https://script.googleapis.com/"
+    },
+    {
+      "id": "searchads360",
+      "version": "v23",
+      "title": "Search Ads 360 Reporting API",
+      "inventory": "customers.listAccessibleCustomers",
+      "required": [],
+      "docs": "https://developers.google.com/search-ads/reporting",
+      "root": "https://searchads360.googleapis.com/"
+    },
+    {
+      "id": "searchconsole",
+      "version": "v1",
+      "title": "Google Search Console API",
+      "inventory": "sites.list",
+      "required": [],
+      "docs": "https://developers.google.com/webmaster-tools/about",
+      "root": "https://searchconsole.googleapis.com/"
+    },
+    {
+      "id": "secretmanager",
+      "version": "v1",
+      "title": "Secret Manager API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/secret-manager/",
+      "root": "https://secretmanager.googleapis.com/"
+    },
+    {
+      "id": "securesourcemanager",
+      "version": "v1",
+      "title": "Secure Source Manager API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/secure-source-manager",
+      "root": "https://securesourcemanager.googleapis.com/"
+    },
+    {
+      "id": "securitycenter",
+      "version": "v1",
+      "title": "Security Command Center API",
+      "inventory": "folders.assets.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/security-command-center",
+      "root": "https://securitycenter.googleapis.com/"
+    },
+    {
+      "id": "securityposture",
+      "version": "v1",
+      "title": "Security Posture API",
+      "inventory": "organizations.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/security-command-center",
+      "root": "https://securityposture.googleapis.com/"
+    },
+    {
+      "id": "serviceconsumermanagement",
+      "version": "v1",
+      "title": "Service Consumer Management API",
+      "inventory": "operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/service-consumer-management/docs/overview",
+      "root": "https://serviceconsumermanagement.googleapis.com/"
+    },
+    {
+      "id": "servicecontrol",
+      "version": "v2",
+      "title": "Service Control API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://cloud.google.com/service-control/",
+      "root": "https://servicecontrol.googleapis.com/"
+    },
+    {
+      "id": "servicedirectory",
+      "version": "v1",
+      "title": "Service Directory API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/service-directory",
+      "root": "https://servicedirectory.googleapis.com/"
+    },
+    {
+      "id": "servicemanagement",
+      "version": "v1",
+      "title": "Service Management API",
+      "inventory": "operations.list",
+      "required": [],
+      "docs": "https://cloud.google.com/service-management/",
+      "root": "https://servicemanagement.googleapis.com/"
+    },
+    {
+      "id": "servicenetworking",
+      "version": "v1",
+      "title": "Service Networking API",
+      "inventory": "operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/service-infrastructure/docs/service-networking/getting-started",
+      "root": "https://servicenetworking.googleapis.com/"
+    },
+    {
+      "id": "serviceusage",
+      "version": "v1",
+      "title": "Service Usage API",
+      "inventory": "operations.list",
+      "required": [],
+      "docs": "https://cloud.google.com/service-usage/",
+      "root": "https://serviceusage.googleapis.com/"
+    },
+    {
+      "id": "sheets",
+      "version": "v4",
+      "title": "Google Sheets API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/workspace/sheets/",
+      "root": "https://sheets.googleapis.com/"
+    },
+    {
+      "id": "siteVerification",
+      "version": "v1",
+      "title": "Google Site Verification API",
+      "inventory": "webResource.list",
+      "required": [],
+      "docs": "https://developers.google.com/site-verification/",
+      "root": "https://www.googleapis.com/"
+    },
+    {
+      "id": "slides",
+      "version": "v1",
+      "title": "Google Slides API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/workspace/slides/",
+      "root": "https://slides.googleapis.com/"
+    },
+    {
+      "id": "smartdevicemanagement",
+      "version": "v1",
+      "title": "Smart Device Management API",
+      "inventory": "enterprises.devices.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/nest/device-access",
+      "root": "https://smartdevicemanagement.googleapis.com/"
+    },
+    {
+      "id": "solar",
+      "version": "v1",
+      "title": "Solar API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/maps/documentation/solar",
+      "root": "https://solar.googleapis.com/"
+    },
+    {
+      "id": "sourcerepo",
+      "version": "v1",
+      "title": "Cloud Source Repositories API",
+      "inventory": "projects.repos.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/source-repositories/docs",
+      "root": "https://sourcerepo.googleapis.com/"
+    },
+    {
+      "id": "spanner",
+      "version": "v1",
+      "title": "Cloud Spanner API",
+      "inventory": "scans.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/spanner/",
+      "root": "https://spanner.googleapis.com/"
+    },
+    {
+      "id": "speech",
+      "version": "v1",
+      "title": "Cloud Speech-to-Text API",
+      "inventory": "operations.list",
+      "required": [],
+      "docs": "https://cloud.google.com/speech-to-text/docs/quickstart-protocol",
+      "root": "https://speech.googleapis.com/"
+    },
+    {
+      "id": "sqladmin",
+      "version": "v1",
+      "title": "Cloud SQL Admin API",
+      "inventory": "flags.list",
+      "required": [],
+      "docs": "https://cloud.google.com/sql/docs",
+      "root": "https://sqladmin.googleapis.com/"
+    },
+    {
+      "id": "storage",
+      "version": "v1",
+      "title": "Cloud Storage JSON API",
+      "inventory": "anywhereCaches.list",
+      "required": [
+        "bucket"
+      ],
+      "docs": "https://developers.google.com/storage/docs/json_api/",
+      "root": "https://storage.googleapis.com/"
+    },
+    {
+      "id": "storagebatchoperations",
+      "version": "v1",
+      "title": "Storage Batch Operations API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/storage/docs/batch-operations/overview",
+      "root": "https://storagebatchoperations.googleapis.com/"
+    },
+    {
+      "id": "storagetransfer",
+      "version": "v1",
+      "title": "Storage Transfer API",
+      "inventory": "transferJobs.list",
+      "required": [
+        "filter"
+      ],
+      "docs": "https://cloud.google.com/storage-transfer/docs",
+      "root": "https://storagetransfer.googleapis.com/"
+    },
+    {
+      "id": "streetviewpublish",
+      "version": "v1",
+      "title": "Street View Publish API",
+      "inventory": "photoSequences.list",
+      "required": [],
+      "docs": "https://developers.google.com/streetview/publish/",
+      "root": "https://streetviewpublish.googleapis.com/"
+    },
+    {
+      "id": "sts",
+      "version": "v1",
+      "title": "Security Token Service API",
+      "inventory": null,
+      "required": [],
+      "docs": "http://cloud.google.com/iam/docs/workload-identity-federation",
+      "root": "https://sts.googleapis.com/"
+    },
+    {
+      "id": "tagmanager",
+      "version": "v2",
+      "title": "Tag Manager API",
+      "inventory": "accounts.list",
+      "required": [],
+      "docs": "https://developers.google.com/tag-manager",
+      "root": "https://tagmanager.googleapis.com/"
+    },
+    {
+      "id": "tasks",
+      "version": "v1",
+      "title": "Google Tasks API",
+      "inventory": "tasklists.list",
+      "required": [],
+      "docs": "https://developers.google.com/workspace/tasks/",
+      "root": "https://tasks.googleapis.com/"
+    },
+    {
+      "id": "testing",
+      "version": "v1",
+      "title": "Cloud Testing API",
+      "inventory": "projects.deviceSessions.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://firebase.google.com/docs/test-lab/",
+      "root": "https://testing.googleapis.com/"
+    },
+    {
+      "id": "texttospeech",
+      "version": "v1",
+      "title": "Cloud Text-to-Speech API",
+      "inventory": "voices.list",
+      "required": [],
+      "docs": "https://cloud.google.com/text-to-speech/",
+      "root": "https://texttospeech.googleapis.com/"
+    },
+    {
+      "id": "threatintelligence",
+      "version": "v1beta",
+      "title": "Threat Intelligence API",
+      "inventory": "projects.alerts.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://docs.cloud.google.com/threatintelligence/",
+      "root": "https://threatintelligence.googleapis.com/"
+    },
+    {
+      "id": "toolresults",
+      "version": "v1beta3",
+      "title": "Cloud Tool Results API",
+      "inventory": "projects.histories.list",
+      "required": [
+        "projectId"
+      ],
+      "docs": "https://firebase.google.com/docs/test-lab/",
+      "root": "https://toolresults.googleapis.com/"
+    },
+    {
+      "id": "tpu",
+      "version": "v2",
+      "title": "Cloud TPU API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/tpu/",
+      "root": "https://tpu.googleapis.com/"
+    },
+    {
+      "id": "trafficdirector",
+      "version": "v3",
+      "title": "Traffic Director API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://cloud.google.com/traffic-director",
+      "root": "https://trafficdirector.googleapis.com/"
+    },
+    {
+      "id": "transcoder",
+      "version": "v1",
+      "title": "Transcoder API",
+      "inventory": "projects.locations.jobTemplates.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/transcoder/docs/",
+      "root": "https://transcoder.googleapis.com/"
+    },
+    {
+      "id": "translate",
+      "version": "v3",
+      "title": "Cloud Translation API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/translate/docs/quickstarts",
+      "root": "https://translation.googleapis.com/"
+    },
+    {
+      "id": "travelimpactmodel",
+      "version": "v1",
+      "title": "Travel Impact Model API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/travel/impact-model",
+      "root": "https://travelimpactmodel.googleapis.com/"
+    },
+    {
+      "id": "vault",
+      "version": "v1",
+      "title": "Google Vault API",
+      "inventory": "matters.list",
+      "required": [],
+      "docs": "https://developers.google.com/workspace/vault",
+      "root": "https://vault.googleapis.com/"
+    },
+    {
+      "id": "vectortile",
+      "version": "v1",
+      "title": "Semantic Tile API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/maps/contact-sales/",
+      "root": "https://vectortile.googleapis.com/"
+    },
+    {
+      "id": "verifiedaccess",
+      "version": "v2",
+      "title": "Chrome Verified Access API",
+      "inventory": null,
+      "required": [],
+      "docs": "https://developers.google.com/chrome/verified-access",
+      "root": "https://verifiedaccess.googleapis.com/"
+    },
+    {
+      "id": "versionhistory",
+      "version": "v1",
+      "title": "versionhistory.googleapis.com API",
+      "inventory": "platforms.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developer.chrome.com/docs/web-platform/versionhistory/guide",
+      "root": "https://versionhistory.googleapis.com/"
+    },
+    {
+      "id": "videointelligence",
+      "version": "v1",
+      "title": "Cloud Video Intelligence API",
+      "inventory": "projects.locations.operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/video-intelligence/docs/",
+      "root": "https://videointelligence.googleapis.com/"
+    },
+    {
+      "id": "vision",
+      "version": "v1",
+      "title": "Cloud Vision API",
+      "inventory": "operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/vision/",
+      "root": "https://vision.googleapis.com/"
+    },
+    {
+      "id": "vmmigration",
+      "version": "v1",
+      "title": "VM Migration API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/migrate/virtual-machines",
+      "root": "https://vmmigration.googleapis.com/"
+    },
+    {
+      "id": "vmwareengine",
+      "version": "v1",
+      "title": "VMware Engine API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/solutions/vmware-as-a-service",
+      "root": "https://vmwareengine.googleapis.com/"
+    },
+    {
+      "id": "vpcaccess",
+      "version": "v1",
+      "title": "Serverless VPC Access API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/vpc/docs/configure-serverless-vpc-access",
+      "root": "https://vpcaccess.googleapis.com/"
+    },
+    {
+      "id": "walletobjects",
+      "version": "v1",
+      "title": "Google Wallet API",
+      "inventory": "eventticketclass.list",
+      "required": [],
+      "docs": "https://developers.google.com/pay/passes",
+      "root": "https://walletobjects.googleapis.com/"
+    },
+    {
+      "id": "webcontentpublisher",
+      "version": "v1",
+      "title": "Web Content Publisher API",
+      "inventory": "organizations.publications.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://developers.google.com/news/subscribe",
+      "root": "https://webcontentpublisher.googleapis.com/"
+    },
+    {
+      "id": "webfonts",
+      "version": "v1",
+      "title": "Web Fonts Developer API",
+      "inventory": "webfonts.list",
+      "required": [],
+      "docs": "https://developers.google.com/fonts/docs/developer_api",
+      "root": "https://webfonts.googleapis.com/"
+    },
+    {
+      "id": "webmasters",
+      "version": "v3",
+      "title": "Search Console API",
+      "inventory": "sites.list",
+      "required": [],
+      "docs": "https://developers.google.com/webmaster-tools/",
+      "root": "https://www.googleapis.com/"
+    },
+    {
+      "id": "webrisk",
+      "version": "v1",
+      "title": "Web Risk API",
+      "inventory": "projects.operations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/web-risk/",
+      "root": "https://webrisk.googleapis.com/"
+    },
+    {
+      "id": "websecurityscanner",
+      "version": "v1",
+      "title": "Web Security Scanner API",
+      "inventory": "projects.scanConfigs.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/security-command-center/docs/concepts-web-security-scanner-overview/",
+      "root": "https://websecurityscanner.googleapis.com/"
+    },
+    {
+      "id": "workflowexecutions",
+      "version": "v1",
+      "title": "Workflow Executions API",
+      "inventory": "projects.locations.workflows.executions.list",
+      "required": [
+        "parent"
+      ],
+      "docs": "https://cloud.google.com/workflows",
+      "root": "https://workflowexecutions.googleapis.com/"
+    },
+    {
+      "id": "workflows",
+      "version": "v1",
+      "title": "Workflows API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/workflows",
+      "root": "https://workflows.googleapis.com/"
+    },
+    {
+      "id": "workloadmanager",
+      "version": "v1",
+      "title": "Workload Manager API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/workload-manager/docs",
+      "root": "https://workloadmanager.googleapis.com/"
+    },
+    {
+      "id": "workspaceevents",
+      "version": "v1",
+      "title": "Google Workspace Events API",
+      "inventory": "subscriptions.list",
+      "required": [],
+      "docs": "https://developers.google.com/workspace/events",
+      "root": "https://workspaceevents.googleapis.com/"
+    },
+    {
+      "id": "workstations",
+      "version": "v1",
+      "title": "Cloud Workstations API",
+      "inventory": "projects.locations.list",
+      "required": [
+        "name"
+      ],
+      "docs": "https://cloud.google.com/workstations",
+      "root": "https://workstations.googleapis.com/"
+    },
+    {
+      "id": "youtube",
+      "version": "v3",
+      "title": "YouTube Data API v3",
+      "inventory": "playlistImages.list",
+      "required": [],
+      "docs": "https://developers.google.com/youtube/",
+      "root": "https://youtube.googleapis.com/"
+    },
+    {
+      "id": "youtubeAnalytics",
+      "version": "v2",
+      "title": "YouTube Analytics API",
+      "inventory": "groupItems.list",
+      "required": [],
+      "docs": "https://developers.google.com/youtube/analytics",
+      "root": "https://youtubeanalytics.googleapis.com/"
+    },
+    {
+      "id": "youtubereporting",
+      "version": "v1",
+      "title": "YouTube Reporting API",
+      "inventory": "jobs.list",
+      "required": [],
+      "docs": "https://developers.google.com/youtube/reporting/v1/reports/",
+      "root": "https://youtubereporting.googleapis.com/"
+    }
+  ]
+}

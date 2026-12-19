@@ -1,0 +1,92 @@
+{
+  "terraform": {
+    "required_version": ">= 1.6, < 2.0",
+    "required_providers": {
+      "google": {
+        "source": "hashicorp/google",
+        "version": ">= 6.0, < 8.0"
+      }
+    }
+  },
+  "variable": {
+    "name": {
+      "type": "string",
+      "description": "Unique lowercase deployment name; choose a fresh sandbox identifier.",
+      "default": "quantura-demo"
+    },
+    "project": {
+      "type": "string",
+      "description": "Existing approved GCP project ID."
+    },
+    "region": {
+      "type": "string",
+      "description": "GCP region.",
+      "default": "us-central1"
+    },
+    "bucket_name": {
+      "type": "string",
+      "description": "Globally unique private bucket name."
+    }
+  },
+  "provider": {
+    "google": {
+      "project": "${var.project}",
+      "region": "${var.region}"
+    }
+  },
+  "resource": {
+    "google_compute_network": {
+      "main": {
+        "name": "${var.name}-network",
+        "auto_create_subnetworks": false
+      }
+    },
+    "google_compute_subnetwork": {
+      "private": {
+        "name": "${var.name}-private",
+        "network": "${google_compute_network.main.id}",
+        "ip_cidr_range": "10.72.1.0/24",
+        "region": "${var.region}",
+        "private_ip_google_access": true
+      }
+    },
+    "google_storage_bucket": {
+      "private": {
+        "name": "${var.bucket_name}",
+        "location": "${var.region}",
+        "uniform_bucket_level_access": true,
+        "public_access_prevention": "enforced",
+        "force_destroy": false,
+        "versioning": {
+          "enabled": true
+        }
+      }
+    },
+    "google_pubsub_topic": {
+      "events": {
+        "name": "${var.name}-events"
+      }
+    },
+    "google_bigquery_dataset": {
+      "metadata": {
+        "dataset_id": "${replace(var.name, \"-\", \"_\")}_metadata",
+        "location": "${var.region}",
+        "delete_contents_on_destroy": false
+      }
+    }
+  },
+  "output": {
+    "network": {
+      "value": "${google_compute_network.main.id}"
+    },
+    "bucket": {
+      "value": "${google_storage_bucket.private.name}"
+    },
+    "topic": {
+      "value": "${google_pubsub_topic.events.id}"
+    },
+    "dataset": {
+      "value": "${google_bigquery_dataset.metadata.dataset_id}"
+    }
+  }
+}

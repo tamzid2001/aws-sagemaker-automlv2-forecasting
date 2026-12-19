@@ -1,0 +1,318 @@
+{
+  "provider": "snowflake",
+  "snapshot_date": "2026-12-18",
+  "services": [
+    {
+      "id": "account",
+      "title": "Account",
+      "collections": [
+        "AccountCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "alert",
+      "title": "Alert",
+      "collections": [
+        "AlertCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "api_integration",
+      "title": "Api Integration",
+      "collections": [
+        "ApiIntegrationCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "artifact_repository",
+      "title": "Artifact Repository",
+      "collections": [
+        "ArtifactRepositoryCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "catalog_integration",
+      "title": "Catalog Integration",
+      "collections": [
+        "CatalogIntegrationCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "code_bundle",
+      "title": "Code Bundle",
+      "collections": [
+        "CodeBundleCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "code_bundle_execution",
+      "title": "Code Bundle Execution",
+      "collections": [
+        "CodeBundleExecutionCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "compute_pool",
+      "title": "Compute Pool",
+      "collections": [
+        "ComputePoolCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "database",
+      "title": "Database",
+      "collections": [
+        "DatabaseCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "database_role",
+      "title": "Database Role",
+      "collections": [
+        "DatabaseRoleCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "dynamic_table",
+      "title": "Dynamic Table",
+      "collections": [
+        "DynamicTableCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "event_table",
+      "title": "Event Table",
+      "collections": [
+        "EventTableCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "external_volume",
+      "title": "External Volume",
+      "collections": [
+        "ExternalVolumeCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "function",
+      "title": "Function",
+      "collections": [
+        "FunctionCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "iceberg_table",
+      "title": "Iceberg Table",
+      "collections": [
+        "IcebergTableCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "image_repository",
+      "title": "Image Repository",
+      "collections": [
+        "ImageRepositoryCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "managed_account",
+      "title": "Managed Account",
+      "collections": [
+        "ManagedAccountCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "network_policy",
+      "title": "Network Policy",
+      "collections": [
+        "NetworkPolicyCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "network_rule",
+      "title": "Network Rule",
+      "collections": [
+        "NetworkRuleCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "notebook",
+      "title": "Notebook",
+      "collections": [
+        "NotebookCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "notification_integration",
+      "title": "Notification Integration",
+      "collections": [
+        "NotificationIntegrationCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "password_policy",
+      "title": "Password Policy",
+      "collections": [
+        "PasswordPolicyCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "pipe",
+      "title": "Pipe",
+      "collections": [
+        "PipeCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "procedure",
+      "title": "Procedure",
+      "collections": [
+        "ProcedureCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "role",
+      "title": "Role",
+      "collections": [
+        "RoleCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "schema",
+      "title": "Schema",
+      "collections": [
+        "SchemaCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "secret",
+      "title": "Secret",
+      "collections": [
+        "SecretCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "sequence",
+      "title": "Sequence",
+      "collections": [
+        "SequenceCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "service",
+      "title": "Service",
+      "collections": [
+        "ServiceCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "stage",
+      "title": "Stage",
+      "collections": [
+        "StageCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "stream",
+      "title": "Stream",
+      "collections": [
+        "StreamCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "streamlit",
+      "title": "Streamlit",
+      "collections": [
+        "StreamlitCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "table",
+      "title": "Table",
+      "collections": [
+        "TableCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "tag",
+      "title": "Tag",
+      "collections": [
+        "TagCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "task",
+      "title": "Task",
+      "collections": [
+        "TaskCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "user",
+      "title": "User",
+      "collections": [
+        "UserCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "user_defined_function",
+      "title": "User Defined Function",
+      "collections": [
+        "UserDefinedFunctionCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "view",
+      "title": "View",
+      "collections": [
+        "ViewCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    },
+    {
+      "id": "warehouse",
+      "title": "Warehouse",
+      "collections": [
+        "WarehouseCollection"
+      ],
+      "docs": "https://docs.snowflake.com/en/developer-guide/snowflake-python-api/reference/latest/index"
+    }
+  ]
+}

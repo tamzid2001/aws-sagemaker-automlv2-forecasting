@@ -1,0 +1,80 @@
+{
+  "terraform": {
+    "required_version": ">= 1.6, < 2.0",
+    "required_providers": {
+      "oci": {
+        "source": "oracle/oci",
+        "version": ">= 7.0, < 9.0"
+      }
+    }
+  },
+  "variable": {
+    "name": {
+      "type": "string",
+      "description": "Unique lowercase deployment name; choose a fresh sandbox identifier.",
+      "default": "quantura-demo"
+    },
+    "compartment_id": {
+      "type": "string",
+      "description": "Existing approved OCI compartment OCID."
+    },
+    "region": {
+      "type": "string",
+      "description": "OCI region.",
+      "default": "us-ashburn-1"
+    }
+  },
+  "provider": {
+    "oci": {
+      "region": "${var.region}"
+    }
+  },
+  "resource": {
+    "oci_core_vcn": {
+      "main": {
+        "compartment_id": "${var.compartment_id}",
+        "display_name": "${var.name}-vcn",
+        "cidr_blocks": [
+          "10.74.0.0/16"
+        ]
+      }
+    },
+    "oci_core_subnet": {
+      "private": {
+        "compartment_id": "${var.compartment_id}",
+        "vcn_id": "${oci_core_vcn.main.id}",
+        "display_name": "${var.name}-private",
+        "cidr_block": "10.74.1.0/24",
+        "prohibit_public_ip_on_vnic": true
+      }
+    },
+    "oci_objectstorage_bucket": {
+      "private": {
+        "compartment_id": "${var.compartment_id}",
+        "namespace": "${data.oci_objectstorage_namespace.current.namespace}",
+        "name": "${var.name}-objects",
+        "access_type": "NoPublicAccess",
+        "storage_tier": "Standard",
+        "versioning": "Enabled"
+      }
+    }
+  },
+  "output": {
+    "vcn": {
+      "value": "${oci_core_vcn.main.id}"
+    },
+    "subnet": {
+      "value": "${oci_core_subnet.private.id}"
+    },
+    "bucket": {
+      "value": "${oci_objectstorage_bucket.private.name}"
+    }
+  },
+  "data": {
+    "oci_objectstorage_namespace": {
+      "current": {
+        "compartment_id": "${var.compartment_id}"
+      }
+    }
+  }
+}

@@ -1,0 +1,3257 @@
+{
+  "provider": "oci",
+  "snapshot_date": "2026-12-18",
+  "services": [
+    {
+      "id": "access_governance_cp",
+      "title": "Access Governance Cp",
+      "clients": [
+        {
+          "class": "AccessGovernanceCPClient",
+          "inventory": "list_governance_instances",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "adm",
+      "title": "Adm",
+      "clients": [
+        {
+          "class": "ApplicationDependencyManagementClient",
+          "inventory": "list_knowledge_bases",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "ai_data_platform",
+      "title": "Ai Data Platform",
+      "clients": [
+        {
+          "class": "AiDataPlatformClient",
+          "inventory": "list_work_requests",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "ai_document",
+      "title": "Ai Document",
+      "clients": [
+        {
+          "class": "AIServiceDocumentClient",
+          "inventory": "list_models",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "ai_language",
+      "title": "Ai Language",
+      "clients": [
+        {
+          "class": "AIServiceLanguageClient",
+          "inventory": "list_endpoints",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "ai_speech",
+      "title": "Ai Speech",
+      "clients": [
+        {
+          "class": "AIServiceSpeechClient",
+          "inventory": "list_customizations",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "ai_vision",
+      "title": "Ai Vision",
+      "clients": [
+        {
+          "class": "AIServiceVisionClient",
+          "inventory": "list_models",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "analytics",
+      "title": "Analytics",
+      "clients": [
+        {
+          "class": "AnalyticsClient",
+          "inventory": "list_analytics_instances",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "announcements_service",
+      "title": "Announcements Service",
+      "clients": [
+        {
+          "class": "AnnouncementClient",
+          "inventory": "list_announcements",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "AnnouncementSubscriptionClient",
+          "inventory": "list_announcement_subscriptions",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "AnnouncementsPreferencesClient",
+          "inventory": "list_announcements_preferences",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "ServiceClient",
+          "inventory": "list_services",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "api_platform",
+      "title": "Api Platform",
+      "clients": [
+        {
+          "class": "ApiPlatformClient",
+          "inventory": "list_api_platform_instances",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "apiaccesscontrol",
+      "title": "Apiaccesscontrol",
+      "clients": [
+        {
+          "class": "ApiMetadataClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "PrivilegedApiControlClient",
+          "inventory": "list_privileged_api_controls",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "PrivilegedApiRequestsClient",
+          "inventory": "list_privileged_api_requests",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "PrivilegedApiWorkRequestClient",
+          "inventory": "list_work_request_errors",
+          "required": [
+            "work_request_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "apigateway",
+      "title": "Apigateway",
+      "clients": [
+        {
+          "class": "ApiGatewayClient",
+          "inventory": "list_sdks",
+          "required": []
+        },
+        {
+          "class": "DeploymentClient",
+          "inventory": "list_deployments",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "GatewayClient",
+          "inventory": "list_gateways",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "SubscribersClient",
+          "inventory": "list_subscribers",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "UsagePlansClient",
+          "inventory": "list_usage_plans",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "WorkRequestsClient",
+          "inventory": "list_work_request_errors",
+          "required": [
+            "work_request_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "apm_config",
+      "title": "Apm Config",
+      "clients": [
+        {
+          "class": "ConfigClient",
+          "inventory": "list_configs",
+          "required": [
+            "apm_domain_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "apm_control_plane",
+      "title": "Apm Control Plane",
+      "clients": [
+        {
+          "class": "ApmDomainClient",
+          "inventory": "list_apm_domain_work_requests",
+          "required": [
+            "apm_domain_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "apm_synthetics",
+      "title": "Apm Synthetics",
+      "clients": [
+        {
+          "class": "ApmSyntheticClient",
+          "inventory": "list_dedicated_vantage_points",
+          "required": [
+            "apm_domain_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "apm_traces",
+      "title": "Apm Traces",
+      "clients": [
+        {
+          "class": "AttributesClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "QueryClient",
+          "inventory": "list_quick_picks",
+          "required": [
+            "apm_domain_id"
+          ]
+        },
+        {
+          "class": "ScheduledQueryClient",
+          "inventory": "list_scheduled_queries",
+          "required": [
+            "apm_domain_id"
+          ]
+        },
+        {
+          "class": "TraceClient",
+          "inventory": null,
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "appmgmt_control",
+      "title": "Appmgmt Control",
+      "clients": [
+        {
+          "class": "AppmgmtControlClient",
+          "inventory": "list_monitored_instances",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "artifacts",
+      "title": "Artifacts",
+      "clients": [
+        {
+          "class": "ArtifactsClient",
+          "inventory": "list_container_image_signatures",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "audit",
+      "title": "Audit",
+      "clients": [
+        {
+          "class": "AuditClient",
+          "inventory": "list_events",
+          "required": [
+            "compartment_id",
+            "start_time",
+            "end_time"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "autoscaling",
+      "title": "Autoscaling",
+      "clients": [
+        {
+          "class": "AutoScalingClient",
+          "inventory": "list_auto_scaling_configurations",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "bastion",
+      "title": "Bastion",
+      "clients": [
+        {
+          "class": "BastionClient",
+          "inventory": "list_bastions",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "batch",
+      "title": "Batch",
+      "clients": [
+        {
+          "class": "BatchComputingClient",
+          "inventory": "list_batch_contexts",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "bds",
+      "title": "Bds",
+      "clients": [
+        {
+          "class": "BdsClient",
+          "inventory": "list_bds_cluster_versions",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "blockchain",
+      "title": "Blockchain",
+      "clients": [
+        {
+          "class": "BlockchainPlatformClient",
+          "inventory": "list_blockchain_platform_patches",
+          "required": [
+            "blockchain_platform_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "budget",
+      "title": "Budget",
+      "clients": [
+        {
+          "class": "BudgetClient",
+          "inventory": "list_alert_rules",
+          "required": [
+            "budget_id"
+          ]
+        },
+        {
+          "class": "CostAdClient",
+          "inventory": "list_cost_alert_subscriptions",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "capacity_management",
+      "title": "Capacity Management",
+      "clients": [
+        {
+          "class": "CapacityManagementClient",
+          "inventory": "list_occ_handover_resource_blocks",
+          "required": []
+        },
+        {
+          "class": "DemandSignalClient",
+          "inventory": "list_occm_capacity_move_requests",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "ccd_offers",
+      "title": "Ccd Offers",
+      "clients": [
+        {
+          "class": "CcdCommitmentsClient",
+          "inventory": "list_ccd_commitments",
+          "required": [
+            "subscription_id",
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "CcdOffersClient",
+          "inventory": "list_ccd_offers",
+          "required": [
+            "subscription_id",
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "certificates",
+      "title": "Certificates",
+      "clients": [
+        {
+          "class": "CertificatesClient",
+          "inventory": "list_certificate_authority_bundle_versions",
+          "required": [
+            "certificate_authority_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "certificates_management",
+      "title": "Certificates Management",
+      "clients": [
+        {
+          "class": "CertificatesManagementClient",
+          "inventory": "list_associations",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "cims",
+      "title": "Cims",
+      "clients": [
+        {
+          "class": "IncidentClient",
+          "inventory": "list_incidents",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "cloud_bridge",
+      "title": "Cloud Bridge",
+      "clients": [
+        {
+          "class": "CommonClient",
+          "inventory": "list_work_request_errors",
+          "required": [
+            "work_request_id"
+          ]
+        },
+        {
+          "class": "DiscoveryClient",
+          "inventory": "list_supported_cloud_regions",
+          "required": []
+        },
+        {
+          "class": "InventoryClient",
+          "inventory": "list_assets",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "OcbAgentSvcClient",
+          "inventory": "list_agent_dependencies",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "cloud_guard",
+      "title": "Cloud Guard",
+      "clients": [
+        {
+          "class": "CloudGuardClient",
+          "inventory": "list_adhoc_queries",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "cloud_migrations",
+      "title": "Cloud Migrations",
+      "clients": [
+        {
+          "class": "MigrationClient",
+          "inventory": "list_migration_assets",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "cluster_health",
+      "title": "Cluster Health",
+      "clients": [
+        {
+          "class": "DiagnosisClient",
+          "inventory": "list_diagnosis_stores",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "cluster_placement_groups",
+      "title": "Cluster Placement Groups",
+      "clients": [
+        {
+          "class": "ClusterPlacementGroupsCPClient",
+          "inventory": "list_cluster_placement_groups",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "compute_cloud_at_customer",
+      "title": "Compute Cloud At Customer",
+      "clients": [
+        {
+          "class": "ComputeCloudAtCustomerClient",
+          "inventory": "list_ccc_infrastructures",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "compute_instance_agent",
+      "title": "Compute Instance Agent",
+      "clients": [
+        {
+          "class": "ComputeInstanceAgentClient",
+          "inventory": "list_instance_agent_commands",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "PluginClient",
+          "inventory": "list_instance_agent_plugins",
+          "required": [
+            "compartment_id",
+            "instanceagent_id"
+          ]
+        },
+        {
+          "class": "PluginconfigClient",
+          "inventory": "list_instanceagent_available_plugins",
+          "required": [
+            "compartment_id",
+            "os_name",
+            "os_version"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "container_engine",
+      "title": "Container Engine",
+      "clients": [
+        {
+          "class": "ContainerEngineClient",
+          "inventory": "list_addon_options",
+          "required": [
+            "kubernetes_version"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "container_instances",
+      "title": "Container Instances",
+      "clients": [
+        {
+          "class": "ContainerInstanceClient",
+          "inventory": "list_container_instance_shapes",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "container_registry",
+      "title": "Container Registry",
+      "clients": [
+        {
+          "class": "ContainerRegistryClient",
+          "inventory": null,
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "core",
+      "title": "Core",
+      "clients": [
+        {
+          "class": "BlockstorageClient",
+          "inventory": "list_block_volume_replicas",
+          "required": []
+        },
+        {
+          "class": "ComputeClient",
+          "inventory": "list_app_catalog_listings",
+          "required": []
+        },
+        {
+          "class": "ComputeManagementClient",
+          "inventory": "list_cluster_networks",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "VirtualNetworkClient",
+          "inventory": "list_allowed_peer_regions_for_remote_peering",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "costad",
+      "title": "Costad",
+      "clients": [
+        {
+          "class": "CostAdClient",
+          "inventory": "list_cost_alert_subscriptions",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "dashboard_service",
+      "title": "Dashboard Service",
+      "clients": [
+        {
+          "class": "DashboardClient",
+          "inventory": "list_dashboards",
+          "required": [
+            "dashboard_group_id"
+          ]
+        },
+        {
+          "class": "DashboardGroupClient",
+          "inventory": "list_dashboard_groups",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "data_catalog",
+      "title": "Data Catalog",
+      "clients": [
+        {
+          "class": "DataCatalogClient",
+          "inventory": "list_catalog_private_endpoints",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "data_flow",
+      "title": "Data Flow",
+      "clients": [
+        {
+          "class": "DataFlowClient",
+          "inventory": "list_sql_endpoints",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "data_integration",
+      "title": "Data Integration",
+      "clients": [
+        {
+          "class": "DataIntegrationClient",
+          "inventory": "list_applications",
+          "required": [
+            "workspace_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "data_labeling_service",
+      "title": "Data Labeling Service",
+      "clients": [
+        {
+          "class": "DataLabelingManagementClient",
+          "inventory": "list_annotation_formats",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "data_labeling_service_dataplane",
+      "title": "Data Labeling Service Dataplane",
+      "clients": [
+        {
+          "class": "DataLabelingClient",
+          "inventory": "list_annotations",
+          "required": [
+            "compartment_id",
+            "dataset_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "data_safe",
+      "title": "Data Safe",
+      "clients": [
+        {
+          "class": "DataSafeClient",
+          "inventory": "list_alert_analytics",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "data_science",
+      "title": "Data Science",
+      "clients": [
+        {
+          "class": "DataScienceClient",
+          "inventory": "list_containers",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "database",
+      "title": "Database",
+      "clients": [
+        {
+          "class": "DatabaseClient",
+          "inventory": "list_backups",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "database_management",
+      "title": "Database Management",
+      "clients": [
+        {
+          "class": "DbManagementClient",
+          "inventory": "list_cloud_asm_instances",
+          "required": []
+        },
+        {
+          "class": "DiagnosabilityClient",
+          "inventory": "list_alert_logs",
+          "required": [
+            "managed_database_id"
+          ]
+        },
+        {
+          "class": "ManagedMySqlDatabasesClient",
+          "inventory": "list_high_availability_members",
+          "required": [
+            "managed_my_sql_database_id"
+          ]
+        },
+        {
+          "class": "PerfhubClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "SqlTuningClient",
+          "inventory": "list_sql_tuning_advisor_tasks",
+          "required": [
+            "managed_database_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "database_migration",
+      "title": "Database Migration",
+      "clients": [
+        {
+          "class": "DatabaseMigrationClient",
+          "inventory": "list_migration_parameters",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "database_tools",
+      "title": "Database Tools",
+      "clients": [
+        {
+          "class": "DatabaseToolsClient",
+          "inventory": "list_work_request_errors",
+          "required": [
+            "work_request_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "database_tools_runtime",
+      "title": "Database Tools Runtime",
+      "clients": [
+        {
+          "class": "DatabaseToolsRuntimeClient",
+          "inventory": "list_work_request_errors",
+          "required": [
+            "work_request_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "datacc",
+      "title": "Datacc",
+      "clients": [
+        {
+          "class": "BaseinfraClient",
+          "inventory": "list_infrastructures",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "dblm",
+      "title": "Dblm",
+      "clients": [
+        {
+          "class": "DbLifeCycleManagementClient",
+          "inventory": "list_vulnerabilities",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "dbmulticloud",
+      "title": "Dbmulticloud",
+      "clients": [
+        {
+          "class": "DbMulticloudAwsProviderClient",
+          "inventory": "list_oracle_db_aws_identity_connectors",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "DbMulticloudGCPProviderClient",
+          "inventory": "list_oracle_db_gcp_identity_connectors",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "MultiCloudResourceDiscoveryClient",
+          "inventory": "list_multi_cloud_resource_discoveries",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "OracleDBAzureBlobContainerClient",
+          "inventory": "list_oracle_db_azure_blob_containers",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "OracleDBAzureBlobMountClient",
+          "inventory": "list_oracle_db_azure_blob_mounts",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "OracleDBAzureConnectorClient",
+          "inventory": "list_oracle_db_azure_connectors",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "OracleDbAzureKeyClient",
+          "inventory": "list_oracle_db_azure_keys",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "OracleDbAzureVaultAssociationClient",
+          "inventory": "list_oracle_db_azure_vault_associations",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "OracleDbAzureVaultClient",
+          "inventory": "list_oracle_db_azure_vaults",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "WorkRequestClient",
+          "inventory": "list_work_request_errors",
+          "required": [
+            "work_request_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "ddfs",
+      "title": "Ddfs",
+      "clients": [
+        {
+          "class": "InstanceClient",
+          "inventory": "list_instances",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "delegate_access_control",
+      "title": "Delegate Access Control",
+      "clients": [
+        {
+          "class": "DelegateAccessControlClient",
+          "inventory": "list_delegated_resource_access_request_histories",
+          "required": [
+            "delegated_resource_access_request_id"
+          ]
+        },
+        {
+          "class": "WorkRequestClient",
+          "inventory": "list_work_request_errors",
+          "required": [
+            "work_request_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "demand_signal",
+      "title": "Demand Signal",
+      "clients": [
+        {
+          "class": "OccDemandSignalClient",
+          "inventory": "list_occ_demand_signals",
+          "required": []
+        },
+        {
+          "class": "OccMetricAlarmClient",
+          "inventory": "list_occ_metric_alarms",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "desktops",
+      "title": "Desktops",
+      "clients": [
+        {
+          "class": "DesktopServiceClient",
+          "inventory": "list_desktop_pools",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "devops",
+      "title": "Devops",
+      "clients": [
+        {
+          "class": "DevopsClient",
+          "inventory": "list_build_pipeline_stages",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "dif",
+      "title": "Dif",
+      "clients": [
+        {
+          "class": "StackClient",
+          "inventory": "list_stacks",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "disaster_recovery",
+      "title": "Disaster Recovery",
+      "clients": [
+        {
+          "class": "DisasterRecoveryClient",
+          "inventory": "list_work_requests",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "distributed_database",
+      "title": "Distributed Database",
+      "clients": [
+        {
+          "class": "DistributedAutonomousDbServiceClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "DistributedDbPrivateEndpointServiceClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "DistributedDbServiceClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "DistributedDbWorkRequestServiceClient",
+          "inventory": "list_work_request_errors",
+          "required": [
+            "work_request_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "dns",
+      "title": "Dns",
+      "clients": [
+        {
+          "class": "DnsClient",
+          "inventory": "list_resolver_endpoints",
+          "required": [
+            "resolver_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "em_warehouse",
+      "title": "Em Warehouse",
+      "clients": [
+        {
+          "class": "EmWarehouseClient",
+          "inventory": "list_em_warehouses",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "email",
+      "title": "Email",
+      "clients": [
+        {
+          "class": "EmailClient",
+          "inventory": "list_email_return_paths",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "email_data_plane",
+      "title": "Email Data Plane",
+      "clients": [
+        {
+          "class": "EmailDPClient",
+          "inventory": null,
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "events",
+      "title": "Events",
+      "clients": [
+        {
+          "class": "EventsClient",
+          "inventory": "list_rules",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "file_storage",
+      "title": "File Storage",
+      "clients": [
+        {
+          "class": "FileStorageClient",
+          "inventory": "list_exports",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "fleet_apps_management",
+      "title": "Fleet Apps Management",
+      "clients": [
+        {
+          "class": "FleetAppsManagementAdminClient",
+          "inventory": "list_compliance_policies",
+          "required": []
+        },
+        {
+          "class": "FleetAppsManagementCatalogClient",
+          "inventory": "list_catalog_items",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "FleetAppsManagementClient",
+          "inventory": "list_fleets",
+          "required": []
+        },
+        {
+          "class": "FleetAppsManagementMaintenanceWindowClient",
+          "inventory": "list_maintenance_windows",
+          "required": []
+        },
+        {
+          "class": "FleetAppsManagementOperationsClient",
+          "inventory": "list_patches",
+          "required": []
+        },
+        {
+          "class": "FleetAppsManagementProvisionClient",
+          "inventory": "list_provisions",
+          "required": []
+        },
+        {
+          "class": "FleetAppsManagementRunbooksClient",
+          "inventory": "list_runbook_versions",
+          "required": []
+        },
+        {
+          "class": "FleetAppsManagementWorkRequestClient",
+          "inventory": "list_work_requests",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "fleet_software_update",
+      "title": "Fleet Software Update",
+      "clients": [
+        {
+          "class": "FleetSoftwareUpdateClient",
+          "inventory": "list_fsu_actions",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "functions",
+      "title": "Functions",
+      "clients": [
+        {
+          "class": "FunctionsInvokeClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "FunctionsManagementClient",
+          "inventory": "list_functions_runtime_versions",
+          "required": []
+        },
+        {
+          "class": "WorkRequestManagementClient",
+          "inventory": "list_work_request_errors",
+          "required": [
+            "work_request_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "fusion_apps",
+      "title": "Fusion Apps",
+      "clients": [
+        {
+          "class": "FusionApplicationsClient",
+          "inventory": "list_admin_users",
+          "required": [
+            "fusion_environment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "gdp",
+      "title": "Gdp",
+      "clients": [
+        {
+          "class": "GuardedDataPipelineClient",
+          "inventory": "list_gdp_pipelines",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "generative_ai",
+      "title": "Generative Ai",
+      "clients": [
+        {
+          "class": "GenerativeAiClient",
+          "inventory": "list_semantic_stores",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "generative_ai_agent",
+      "title": "Generative Ai Agent",
+      "clients": [
+        {
+          "class": "GenerativeAiAgentClient",
+          "inventory": "list_agent_endpoints",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "generative_ai_agent_runtime",
+      "title": "Generative Ai Agent Runtime",
+      "clients": [
+        {
+          "class": "GenerativeAiAgentRuntimeClient",
+          "inventory": null,
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "generative_ai_data",
+      "title": "Generative Ai Data",
+      "clients": [
+        {
+          "class": "EnrichmentJobClient",
+          "inventory": "list_enrichment_jobs",
+          "required": [
+            "semantic_store_id",
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "GenerateSqlClient",
+          "inventory": null,
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "generative_ai_inference",
+      "title": "Generative Ai Inference",
+      "clients": [
+        {
+          "class": "AsyncGenerativeAiInferenceClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "GenerativeAiInferenceClient",
+          "inventory": "list_guardrail_versions",
+          "required": [
+            "opc_compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "generative_ai_sandbox",
+      "title": "Generative Ai Sandbox",
+      "clients": [
+        {
+          "class": "GenerativeAiSandboxClient",
+          "inventory": "list_sandbox_snapshots",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "generic_artifacts_content",
+      "title": "Generic Artifacts Content",
+      "clients": [
+        {
+          "class": "GenericArtifactsContentClient",
+          "inventory": null,
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "golden_gate",
+      "title": "Golden Gate",
+      "clients": [
+        {
+          "class": "GoldenGateClient",
+          "inventory": "list_ai_providers",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "governance_rules_control_plane",
+      "title": "Governance Rules Control Plane",
+      "clients": [
+        {
+          "class": "GovernanceRuleClient",
+          "inventory": "list_enforced_governance_rules",
+          "required": []
+        },
+        {
+          "class": "WorkRequestClient",
+          "inventory": "list_work_requests",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "healthchecks",
+      "title": "Healthchecks",
+      "clients": [
+        {
+          "class": "HealthChecksClient",
+          "inventory": "list_health_checks_vantage_points",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "identity",
+      "title": "Identity",
+      "clients": [
+        {
+          "class": "IdentityClient",
+          "inventory": "list_allowed_domain_license_types",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "identity_data_plane",
+      "title": "Identity Data Plane",
+      "clients": [
+        {
+          "class": "DataplaneClient",
+          "inventory": null,
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "identity_domains",
+      "title": "Identity Domains",
+      "clients": [
+        {
+          "class": "IdentityDomainsClient",
+          "inventory": "list_account_mgmt_infos",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "integration",
+      "title": "Integration",
+      "clients": [
+        {
+          "class": "IntegrationInstanceClient",
+          "inventory": "list_integration_instances",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "iot",
+      "title": "Iot",
+      "clients": [
+        {
+          "class": "IotClient",
+          "inventory": "list_digital_twin_adapters",
+          "required": [
+            "iot_domain_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "jms",
+      "title": "Jms",
+      "clients": [
+        {
+          "class": "JavaManagementServiceClient",
+          "inventory": "list_agent_installers",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "jms_java_downloads",
+      "title": "Jms Java Downloads",
+      "clients": [
+        {
+          "class": "JavaDownloadClient",
+          "inventory": "list_java_licenses",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "jms_utils",
+      "title": "Jms Utils",
+      "clients": [
+        {
+          "class": "JmsUtilsClient",
+          "inventory": "list_java_migration_analysis",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "key_management",
+      "title": "Key Management",
+      "clients": [
+        {
+          "class": "EkmClient",
+          "inventory": "list_ekms_private_endpoints",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "KmsCryptoClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "KmsHsmClusterClient",
+          "inventory": "list_hsm_clusters",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "KmsManagementClient",
+          "inventory": "list_key_versions",
+          "required": [
+            "key_id"
+          ]
+        },
+        {
+          "class": "KmsVaultClient",
+          "inventory": "list_vault_replicas",
+          "required": [
+            "vault_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "license_manager",
+      "title": "License Manager",
+      "clients": [
+        {
+          "class": "LicenseManagerClient",
+          "inventory": "list_product_licenses",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "limits",
+      "title": "Limits",
+      "clients": [
+        {
+          "class": "LimitsClient",
+          "inventory": "list_limit_definitions",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "QuotasClient",
+          "inventory": "list_quotas",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "limits_increase",
+      "title": "Limits Increase",
+      "clients": [
+        {
+          "class": "LimitsIncreaseClient",
+          "inventory": "list_limits_increase_item_requests",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "load_balancer",
+      "title": "Load Balancer",
+      "clients": [
+        {
+          "class": "LoadBalancerClient",
+          "inventory": "list_backend_sets",
+          "required": [
+            "load_balancer_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "lockbox",
+      "title": "Lockbox",
+      "clients": [
+        {
+          "class": "LockboxClient",
+          "inventory": "list_access_requests",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "log_analytics",
+      "title": "Log Analytics",
+      "clients": [
+        {
+          "class": "LogAnalyticsClient",
+          "inventory": "list_categories",
+          "required": [
+            "namespace_name"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "logging",
+      "title": "Logging",
+      "clients": [
+        {
+          "class": "LoggingManagementClient",
+          "inventory": "list_services",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "loggingingestion",
+      "title": "Loggingingestion",
+      "clients": [
+        {
+          "class": "LoggingClient",
+          "inventory": null,
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "loggingsearch",
+      "title": "Loggingsearch",
+      "clients": [
+        {
+          "class": "LogSearchClient",
+          "inventory": null,
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "lustre_file_storage",
+      "title": "Lustre File Storage",
+      "clients": [
+        {
+          "class": "LustreFileStorageClient",
+          "inventory": "list_available_maintenance_schedule_start_times",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "managed_kafka",
+      "title": "Managed Kafka",
+      "clients": [
+        {
+          "class": "KafkaClusterClient",
+          "inventory": "list_addon_options",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "management_agent",
+      "title": "Management Agent",
+      "clients": [
+        {
+          "class": "ManagementAgentClient",
+          "inventory": "list_availability_histories",
+          "required": [
+            "management_agent_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "management_dashboard",
+      "title": "Management Dashboard",
+      "clients": [
+        {
+          "class": "DashxApisClient",
+          "inventory": "list_management_dashboards",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "marketplace",
+      "title": "Marketplace",
+      "clients": [
+        {
+          "class": "AccountClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "MarketplaceClient",
+          "inventory": "list_categories",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "marketplace_private_offer",
+      "title": "Marketplace Private Offer",
+      "clients": [
+        {
+          "class": "AttachmentClient",
+          "inventory": "list_attachments",
+          "required": [
+            "offer_id"
+          ]
+        },
+        {
+          "class": "OfferClient",
+          "inventory": "list_offers",
+          "required": []
+        },
+        {
+          "class": "OfferQuoteClient",
+          "inventory": "list_offer_quotes",
+          "required": []
+        },
+        {
+          "class": "QuoteAttachmentClient",
+          "inventory": "list_quote_attachments",
+          "required": [
+            "offer_quote_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "marketplace_publisher",
+      "title": "Marketplace Publisher",
+      "clients": [
+        {
+          "class": "AdministratorArtifactClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "AdministratorPublisherClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "MarketplaceAdministratorClient",
+          "inventory": "list_admin_artifacts",
+          "required": []
+        },
+        {
+          "class": "MarketplacePublisherClient",
+          "inventory": "list_artifacts",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "media_services",
+      "title": "Media Services",
+      "clients": [
+        {
+          "class": "MediaServicesClient",
+          "inventory": "list_media_assets",
+          "required": []
+        },
+        {
+          "class": "MediaStreamClient",
+          "inventory": null,
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "mngdmac",
+      "title": "Mngdmac",
+      "clients": [
+        {
+          "class": "MacDeviceClient",
+          "inventory": "list_mac_devices",
+          "required": [
+            "mac_order_id"
+          ]
+        },
+        {
+          "class": "MacOrderClient",
+          "inventory": "list_mac_orders",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "model_deployment",
+      "title": "Model Deployment",
+      "clients": [
+        {
+          "class": "ModelDeploymentClient",
+          "inventory": null,
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "clients": [
+        {
+          "class": "MonitoringClient",
+          "inventory": "list_alarm_suppressions",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "multicloud",
+      "title": "Multicloud",
+      "clients": [
+        {
+          "class": "MetadataClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "MultiCloudsMetadataClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "MulticloudAlertsClient",
+          "inventory": "list_multicloud_alerts",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "MulticloudPoliciesClient",
+          "inventory": "list_multicloud_policies",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "MulticloudResourcesClient",
+          "inventory": "list_multicloud_resources",
+          "required": []
+        },
+        {
+          "class": "MulticloudsubscriptionsClient",
+          "inventory": "list_multicloud_subscriptions",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "OmhubNetworkAnchorClient",
+          "inventory": "list_network_anchors",
+          "required": []
+        },
+        {
+          "class": "OmhubResourceAnchorClient",
+          "inventory": "list_resource_anchors",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "mysql",
+      "title": "Mysql",
+      "clients": [
+        {
+          "class": "BlueGreenDeploymentsClient",
+          "inventory": "list_blue_green_deployments",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "ChannelsClient",
+          "inventory": "list_channels",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "DbBackupsClient",
+          "inventory": "list_backups",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "DbSystemClient",
+          "inventory": "list_db_systems",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "MysqlaasClient",
+          "inventory": "list_configurations",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "ReplicasClient",
+          "inventory": "list_replicas",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "WorkRequestsClient",
+          "inventory": "list_work_request_errors",
+          "required": [
+            "work_request_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "network_firewall",
+      "title": "Network Firewall",
+      "clients": [
+        {
+          "class": "NetworkFirewallClient",
+          "inventory": "list_address_lists",
+          "required": [
+            "network_firewall_policy_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "network_load_balancer",
+      "title": "Network Load Balancer",
+      "clients": [
+        {
+          "class": "NetworkLoadBalancerClient",
+          "inventory": "list_network_load_balancers_policies",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "nosql",
+      "title": "Nosql",
+      "clients": [
+        {
+          "class": "NosqlClient",
+          "inventory": "list_indexes",
+          "required": [
+            "table_name_or_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "object_storage",
+      "title": "Object Storage",
+      "clients": [
+        {
+          "class": "ObjectStorageClient",
+          "inventory": "list_work_request_errors",
+          "required": [
+            "work_request_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "oce",
+      "title": "Oce",
+      "clients": [
+        {
+          "class": "OceInstanceClient",
+          "inventory": "list_oce_instances",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "oci_control_center",
+      "title": "Oci Control Center",
+      "clients": [
+        {
+          "class": "OccMetricsClient",
+          "inventory": "list_namespaces",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "oci_product_catalog",
+      "title": "Oci Product Catalog",
+      "clients": [
+        {
+          "class": "ProductAdminClient",
+          "inventory": "list_admin_products",
+          "required": []
+        },
+        {
+          "class": "ProductClient",
+          "inventory": "list_products",
+          "required": []
+        },
+        {
+          "class": "ProductInternalClient",
+          "inventory": "list_internal_products",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "ocvp",
+      "title": "Ocvp",
+      "clients": [
+        {
+          "class": "ByolAllocationClient",
+          "inventory": "list_byol_allocations",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "ByolClient",
+          "inventory": "list_byols",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "ClusterClient",
+          "inventory": "list_clusters",
+          "required": []
+        },
+        {
+          "class": "DatastoreClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "DatastoreClusterClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "EsxiHostClient",
+          "inventory": "list_esxi_hosts",
+          "required": []
+        },
+        {
+          "class": "ManagementApplianceClient",
+          "inventory": "list_management_appliances",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "SddcClient",
+          "inventory": "list_sddcs",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "WorkRequestClient",
+          "inventory": "list_work_request_errors",
+          "required": [
+            "work_request_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "oda",
+      "title": "Oda",
+      "clients": [
+        {
+          "class": "ManagementClient",
+          "inventory": "list_authentication_providers",
+          "required": [
+            "oda_instance_id"
+          ]
+        },
+        {
+          "class": "OdaClient",
+          "inventory": "list_oda_instance_attachments",
+          "required": [
+            "oda_instance_id"
+          ]
+        },
+        {
+          "class": "OdapackageClient",
+          "inventory": "list_packages",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "onesubscription",
+      "title": "Onesubscription",
+      "clients": [
+        {
+          "class": "BillingScheduleClient",
+          "inventory": "list_billing_schedules",
+          "required": [
+            "compartment_id",
+            "subscription_id"
+          ]
+        },
+        {
+          "class": "CommitmentClient",
+          "inventory": "list_commitments",
+          "required": [
+            "subscribed_service_id",
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "ComputedUsageClient",
+          "inventory": "list_aggregated_computed_usages",
+          "required": [
+            "compartment_id",
+            "subscription_id",
+            "time_from",
+            "time_to"
+          ]
+        },
+        {
+          "class": "InvoiceSummaryClient",
+          "inventory": "list_invoiceline_computed_usages",
+          "required": [
+            "compartment_id",
+            "invoice_line_id"
+          ]
+        },
+        {
+          "class": "OrganizationSubscriptionClient",
+          "inventory": "list_organization_subscriptions",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "RatecardClient",
+          "inventory": "list_rate_cards",
+          "required": [
+            "subscription_id",
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "SubscribedServiceClient",
+          "inventory": "list_subscribed_services",
+          "required": [
+            "compartment_id",
+            "subscription_id"
+          ]
+        },
+        {
+          "class": "SubscriptionClient",
+          "inventory": "list_subscriptions",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "ons",
+      "title": "Ons",
+      "clients": [
+        {
+          "class": "NotificationControlPlaneClient",
+          "inventory": "list_topics",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "NotificationDataPlaneClient",
+          "inventory": "list_subscriptions",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "opa",
+      "title": "Opa",
+      "clients": [
+        {
+          "class": "OpaInstanceClient",
+          "inventory": "list_opa_instances",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "opensearch",
+      "title": "Opensearch",
+      "clients": [
+        {
+          "class": "OpensearchClusterBackupClient",
+          "inventory": "list_opensearch_cluster_backups",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "OpensearchClusterClient",
+          "inventory": "list_opensearch_cluster_shapes",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "OpensearchClusterPipelineClient",
+          "inventory": "list_opensearch_cluster_pipelines",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "operator_access_control",
+      "title": "Operator Access Control",
+      "clients": [
+        {
+          "class": "AccessRequestsClient",
+          "inventory": "list_access_request_histories",
+          "required": [
+            "access_request_id"
+          ]
+        },
+        {
+          "class": "OperatorActionsClient",
+          "inventory": "list_operator_actions",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "OperatorControlAssignmentClient",
+          "inventory": "list_operator_control_assignments",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "OperatorControlClient",
+          "inventory": "list_operator_controls",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "opsi",
+      "title": "Opsi",
+      "clients": [
+        {
+          "class": "OperationsInsightsClient",
+          "inventory": "list_chargeback_plans",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "optimizer",
+      "title": "Optimizer",
+      "clients": [
+        {
+          "class": "OptimizerClient",
+          "inventory": "list_enrollment_statuses",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "os_management_hub",
+      "title": "Os Management Hub",
+      "clients": [
+        {
+          "class": "DynamicSetClient",
+          "inventory": "list_dynamic_sets",
+          "required": []
+        },
+        {
+          "class": "EventClient",
+          "inventory": "list_events",
+          "required": []
+        },
+        {
+          "class": "LifecycleEnvironmentClient",
+          "inventory": "list_lifecycle_environments",
+          "required": []
+        },
+        {
+          "class": "ManagedInstanceClient",
+          "inventory": "list_managed_instances",
+          "required": []
+        },
+        {
+          "class": "ManagedInstanceGroupClient",
+          "inventory": "list_managed_instance_groups",
+          "required": []
+        },
+        {
+          "class": "ManagementStationClient",
+          "inventory": "list_management_stations",
+          "required": []
+        },
+        {
+          "class": "OnboardingClient",
+          "inventory": "list_profiles",
+          "required": []
+        },
+        {
+          "class": "ReportingManagedInstanceClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "ScheduledJobClient",
+          "inventory": "list_scheduled_jobs",
+          "required": []
+        },
+        {
+          "class": "SoftwareSourceClient",
+          "inventory": "list_all_software_packages",
+          "required": []
+        },
+        {
+          "class": "WorkRequestClient",
+          "inventory": "list_work_requests",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "osp_gateway",
+      "title": "Osp Gateway",
+      "clients": [
+        {
+          "class": "AddressRuleServiceClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "AddressServiceClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "InvoiceServiceClient",
+          "inventory": "list_invoices",
+          "required": [
+            "osp_home_region",
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "SubscriptionServiceClient",
+          "inventory": "list_subscriptions",
+          "required": [
+            "osp_home_region",
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "osub_billing_schedule",
+      "title": "Osub Billing Schedule",
+      "clients": [
+        {
+          "class": "BillingScheduleClient",
+          "inventory": "list_billing_schedules",
+          "required": [
+            "compartment_id",
+            "subscription_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "osub_organization_subscription",
+      "title": "Osub Organization Subscription",
+      "clients": [
+        {
+          "class": "OrganizationSubscriptionClient",
+          "inventory": "list_organization_subscriptions",
+          "required": [
+            "compartment_id",
+            "subscription_ids"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "osub_subscription",
+      "title": "Osub Subscription",
+      "clients": [
+        {
+          "class": "CommitmentClient",
+          "inventory": "list_commitments",
+          "required": [
+            "subscribed_service_id",
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "RatecardClient",
+          "inventory": "list_rate_cards",
+          "required": [
+            "subscription_id",
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "SubscriptionClient",
+          "inventory": "list_subscriptions",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "osub_usage",
+      "title": "Osub Usage",
+      "clients": [
+        {
+          "class": "ComputedUsageClient",
+          "inventory": "list_computed_usage_aggregateds",
+          "required": [
+            "compartment_id",
+            "subscription_id",
+            "time_from",
+            "time_to"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "psa",
+      "title": "Psa",
+      "clients": [
+        {
+          "class": "PrivateServiceAccessClient",
+          "inventory": "list_private_service_accesses",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "psql",
+      "title": "Psql",
+      "clients": [
+        {
+          "class": "PostgresqlClient",
+          "inventory": "list_backups",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "pss",
+      "title": "Pss",
+      "clients": [
+        {
+          "class": "InstanceClient",
+          "inventory": "list_instances",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "queue",
+      "title": "Queue",
+      "clients": [
+        {
+          "class": "QueueAdminClient",
+          "inventory": "list_consumer_groups",
+          "required": []
+        },
+        {
+          "class": "QueueClient",
+          "inventory": "list_channels",
+          "required": [
+            "queue_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "recovery",
+      "title": "Recovery",
+      "clients": [
+        {
+          "class": "DatabaseRecoveryClient",
+          "inventory": "list_long_term_backups",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "redis",
+      "title": "Redis",
+      "clients": [
+        {
+          "class": "OciCacheBackupClient",
+          "inventory": "list_oci_cache_backups",
+          "required": []
+        },
+        {
+          "class": "OciCacheConfigSetClient",
+          "inventory": "list_oci_cache_config_sets",
+          "required": []
+        },
+        {
+          "class": "OciCacheDefaultConfigSetClient",
+          "inventory": "list_oci_cache_default_config_sets",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "OciCacheEngineOptionsClient",
+          "inventory": "list_oci_cache_engine_options",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "OciCacheUserClient",
+          "inventory": "list_oci_cache_users",
+          "required": []
+        },
+        {
+          "class": "RedisClusterClient",
+          "inventory": "list_redis_clusters",
+          "required": []
+        },
+        {
+          "class": "RedisIdentityClient",
+          "inventory": null,
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "resource_analytics",
+      "title": "Resource Analytics",
+      "clients": [
+        {
+          "class": "MonitoredRegionClient",
+          "inventory": "list_monitored_regions",
+          "required": []
+        },
+        {
+          "class": "ResourceAnalyticsInstanceClient",
+          "inventory": "list_resource_analytics_instances",
+          "required": []
+        },
+        {
+          "class": "TenancyAttachmentClient",
+          "inventory": "list_tenancy_attachments",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "resource_manager",
+      "title": "Resource Manager",
+      "clients": [
+        {
+          "class": "ResourceManagerClient",
+          "inventory": "list_configuration_source_providers",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "resource_scheduler",
+      "title": "Resource Scheduler",
+      "clients": [
+        {
+          "class": "ScheduleClient",
+          "inventory": "list_resource_types",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "resource_search",
+      "title": "Resource Search",
+      "clients": [
+        {
+          "class": "ResourceSearchClient",
+          "inventory": "list_resource_types",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "rover",
+      "title": "Rover",
+      "clients": [
+        {
+          "class": "RoverBundleClient",
+          "inventory": "list_rover_cluster_rover_bundle_requests",
+          "required": [
+            "rover_cluster_id"
+          ]
+        },
+        {
+          "class": "RoverClusterClient",
+          "inventory": "list_rover_clusters",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "RoverEntitlementClient",
+          "inventory": "list_rover_entitlements",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "RoverNodeClient",
+          "inventory": "list_rover_nodes",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "ShapeClient",
+          "inventory": "list_shapes",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "WorkRequestsClient",
+          "inventory": "list_work_request_errors",
+          "required": [
+            "work_request_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "sch",
+      "title": "Sch",
+      "clients": [
+        {
+          "class": "ConnectorPluginsClient",
+          "inventory": "list_connector_plugins",
+          "required": []
+        },
+        {
+          "class": "ServiceConnectorClient",
+          "inventory": "list_service_connectors",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "secrets",
+      "title": "Secrets",
+      "clients": [
+        {
+          "class": "SecretsClient",
+          "inventory": null,
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "security_attribute",
+      "title": "Security Attribute",
+      "clients": [
+        {
+          "class": "SecurityAttributeClient",
+          "inventory": "list_security_attribute_namespaces",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "self",
+      "title": "Self",
+      "clients": [
+        {
+          "class": "PartnerIntegerationClient",
+          "inventory": "list_partners",
+          "required": []
+        },
+        {
+          "class": "SubscriptionClient",
+          "inventory": "list_subscriptions",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "service_catalog",
+      "title": "Service Catalog",
+      "clients": [
+        {
+          "class": "ServiceCatalogClient",
+          "inventory": "list_all_applications",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "service_manager_proxy",
+      "title": "Service Manager Proxy",
+      "clients": [
+        {
+          "class": "ServiceManagerProxyClient",
+          "inventory": "list_service_environments",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "stack_monitoring",
+      "title": "Stack Monitoring",
+      "clients": [
+        {
+          "class": "StackMonitoringClient",
+          "inventory": "list_baselineable_metrics",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "streaming",
+      "title": "Streaming",
+      "clients": [
+        {
+          "class": "StreamAdminClient",
+          "inventory": "list_streams",
+          "required": []
+        },
+        {
+          "class": "StreamClient",
+          "inventory": null,
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "tenant_manager_control_plane",
+      "title": "Tenant Manager Control Plane",
+      "clients": [
+        {
+          "class": "DomainClient",
+          "inventory": "list_domains",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "DomainGovernanceClient",
+          "inventory": "list_domain_governances",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "GovernanceClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "LinkClient",
+          "inventory": "list_links",
+          "required": []
+        },
+        {
+          "class": "LinkFeaturesClient",
+          "inventory": "list_link_features",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "OrdersClient",
+          "inventory": null,
+          "required": []
+        },
+        {
+          "class": "OrganizationClient",
+          "inventory": "list_organization_tenancies",
+          "required": [
+            "organization_id"
+          ]
+        },
+        {
+          "class": "RecipientInvitationClient",
+          "inventory": "list_recipient_invitations",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "SenderInvitationClient",
+          "inventory": "list_sender_invitations",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "SubscriptionClient",
+          "inventory": "list_subscriptions",
+          "required": []
+        },
+        {
+          "class": "WorkRequestClient",
+          "inventory": "list_work_request_errors",
+          "required": [
+            "work_request_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "threat_intelligence",
+      "title": "Threat Intelligence",
+      "clients": [
+        {
+          "class": "ThreatintelClient",
+          "inventory": "list_indicator_counts",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "usage",
+      "title": "Usage",
+      "clients": [
+        {
+          "class": "ResourcesClient",
+          "inventory": "list_resource_quota",
+          "required": [
+            "service_name",
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "RewardsClient",
+          "inventory": "list_redeemable_users",
+          "required": [
+            "tenancy_id",
+            "subscription_id"
+          ]
+        },
+        {
+          "class": "UsagelimitsClient",
+          "inventory": "list_usage_limits",
+          "required": [
+            "compartment_id",
+            "subscription_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "usage_api",
+      "title": "Usage Api",
+      "clients": [
+        {
+          "class": "UsageapiClient",
+          "inventory": "list_queries",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "vault",
+      "title": "Vault",
+      "clients": [
+        {
+          "class": "VaultsClient",
+          "inventory": null,
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "vbs_inst",
+      "title": "Vbs Inst",
+      "clients": [
+        {
+          "class": "VbsInstanceClient",
+          "inventory": "list_vbs_instances",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "visual_builder",
+      "title": "Visual Builder",
+      "clients": [
+        {
+          "class": "VbInstanceClient",
+          "inventory": "list_vb_instances",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "vn_monitoring",
+      "title": "Vn Monitoring",
+      "clients": [
+        {
+          "class": "VnMonitoringClient",
+          "inventory": "list_path_analyzer_tests",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "vulnerability_scanning",
+      "title": "Vulnerability Scanning",
+      "clients": [
+        {
+          "class": "VulnerabilityScanningClient",
+          "inventory": "list_container_scan_recipes",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "waa",
+      "title": "Waa",
+      "clients": [
+        {
+          "class": "WaaClient",
+          "inventory": "list_web_app_acceleration_policies",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "WorkRequestClient",
+          "inventory": "list_work_request_errors",
+          "required": [
+            "work_request_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "waas",
+      "title": "Waas",
+      "clients": [
+        {
+          "class": "RedirectClient",
+          "inventory": "list_http_redirects",
+          "required": [
+            "compartment_id"
+          ]
+        },
+        {
+          "class": "WaasClient",
+          "inventory": "list_edge_subnets",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "waf",
+      "title": "Waf",
+      "clients": [
+        {
+          "class": "WafClient",
+          "inventory": "list_network_address_lists",
+          "required": [
+            "compartment_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "wlms",
+      "title": "Wlms",
+      "clients": [
+        {
+          "class": "WeblogicManagementServiceClient",
+          "inventory": "list_managed_instances",
+          "required": []
+        },
+        {
+          "class": "WeblogicManagementServiceConfigurationClient",
+          "inventory": null,
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "work_requests",
+      "title": "Work Requests",
+      "clients": [
+        {
+          "class": "WorkRequestClient",
+          "inventory": "list_work_request_errors",
+          "required": [
+            "work_request_id"
+          ]
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    },
+    {
+      "id": "zpr",
+      "title": "Zpr",
+      "clients": [
+        {
+          "class": "ZprClient",
+          "inventory": "list_zpr_configuration_work_requests",
+          "required": []
+        }
+      ],
+      "docs": "https://docs.oracle.com/en-us/iaas/tools/python/latest/"
+    }
+  ],
+  "excluded_internal_helpers": [
+    "auth (internal X509FederationClient, not exported management client)"
+  ]
+}

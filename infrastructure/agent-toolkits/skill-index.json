@@ -1,0 +1,3621 @@
+{
+  "google/skills": {
+    "tree_sha": "4f45609398939b38c39045e4c1d0a184b99838ac",
+    "commit_sha": "4f45609398939b38c39045e4c1d0a184b99838ac",
+    "count": 250,
+    "skills": [
+      {
+        "path": "plugins/cloud/google-cloud-developer/skills/finding-google-skills/SKILL.md",
+        "name": "finding-google-skills",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/cloud/google-cloud-developer/skills/gcloud/SKILL.md",
+        "name": "gcloud",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/cloud/google-cloud-developer/skills/google-cloud-recipe-auth/SKILL.md",
+        "name": "google-cloud-recipe-auth",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/cloud/google-cloud-developer/skills/google-cloud-recipe-onboarding/SKILL.md",
+        "name": "google-cloud-recipe-onboarding",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/cloud/google-cloud-developer/skills/retrieving-developer-knowledge/SKILL.md",
+        "name": "retrieving-developer-knowledge",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/health/google-health-developer/skills/finding-google-skills/SKILL.md",
+        "name": "finding-google-skills",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/home/google-home-developer/skills/finding-google-skills/SKILL.md",
+        "name": "finding-google-skills",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/ads/data-manager-api-audience-ingestion/SKILL.md",
+        "name": "data-manager-api-audience-ingestion",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/ads/data-manager-api-event-ingestion/SKILL.md",
+        "name": "data-manager-api-event-ingestion",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/ads/data-manager-api-setup/SKILL.md",
+        "name": "data-manager-api-setup",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/ads/data-manager-api-troubleshooting/SKILL.md",
+        "name": "data-manager-api-troubleshooting",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/ads/google-ads-api-account-diagnostics/SKILL.md",
+        "name": "google-ads-api-account-diagnostics",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/ads/google-ads-api-mcp-setup/SKILL.md",
+        "name": "google-ads-api-mcp-setup",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/ads/google-ads-api-quickstart/SKILL.md",
+        "name": "google-ads-api-quickstart",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/ads/google-ads-ios-app-promotion-developer/SKILL.md",
+        "name": "google-ads-ios-app-promotion-developer",
+        "examples": [
+          "skills/ads/google-ads-ios-app-promotion-developer/scripts/aasa_path_matcher.py",
+          "skills/ads/google-ads-ios-app-promotion-developer/scripts/discover_and_validate.sh",
+          "skills/ads/google-ads-ios-app-promotion-developer/scripts/verify_on_simulator.sh"
+        ],
+        "example_count": 3
+      },
+      {
+        "path": "skills/ads/google-mobile-ads-android-migrate-to-next-gen/SKILL.md",
+        "name": "google-mobile-ads-android-migrate-to-next-gen",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/ads/google-mobile-ads-banner/SKILL.md",
+        "name": "google-mobile-ads-banner",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/ads/google-mobile-ads-get-started/SKILL.md",
+        "name": "google-mobile-ads-get-started",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/ads/google-mobile-ads-interstitial/SKILL.md",
+        "name": "google-mobile-ads-interstitial",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/ads/google-mobile-ads-rewarded/SKILL.md",
+        "name": "google-mobile-ads-rewarded",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/ads/google-mobile-ads-validate/SKILL.md",
+        "name": "google-mobile-ads-validate",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/ads/google-publisher-tag-migrate-to-setconfig/SKILL.md",
+        "name": "google-publisher-tag-migrate-to-setconfig",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/ads/ima-dai-sdk/SKILL.md",
+        "name": "ima-dai-sdk",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/ads/ima-sdk-client-side/SKILL.md",
+        "name": "ima-sdk-client-side",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/analytics/google-analytics-admin-api-basics/SKILL.md",
+        "name": "google-analytics-admin-api-basics",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/analytics/google-analytics-data-api-basics/SKILL.md",
+        "name": "google-analytics-data-api-basics",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/agent-platform-access-audit/SKILL.md",
+        "name": "agent-platform-access-audit",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/agent-platform-agent-registry/SKILL.md",
+        "name": "agent-platform-agent-registry",
+        "examples": [
+          "skills/cloud/agent-platform-agent-registry/scripts/annotate_gke.py",
+          "skills/cloud/agent-platform-agent-registry/scripts/quick-add-gcp-service.sh"
+        ],
+        "example_count": 2
+      },
+      {
+        "path": "skills/cloud/agent-platform-alert-configuration/SKILL.md",
+        "name": "agent-platform-alert-configuration",
+        "examples": [
+          "skills/cloud/agent-platform-alert-configuration/scripts/analyze_traffic.py",
+          "skills/cloud/agent-platform-alert-configuration/scripts/analyze_traffic_test.py",
+          "skills/cloud/agent-platform-alert-configuration/scripts/check_telemetry.py",
+          "skills/cloud/agent-platform-alert-configuration/scripts/check_telemetry_test.py",
+          "skills/cloud/agent-platform-alert-configuration/scripts/config_utils.py",
+          "skills/cloud/agent-platform-alert-configuration/scripts/config_utils_test.py",
+          "skills/cloud/agent-platform-alert-configuration/scripts/create_online_monitor.py",
+          "skills/cloud/agent-platform-alert-configuration/scripts/create_online_monitor_test.py"
+        ],
+        "example_count": 18
+      },
+      {
+        "path": "skills/cloud/agent-platform-architecture/SKILL.md",
+        "name": "agent-platform-architecture",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/agent-platform-autorater-customization/SKILL.md",
+        "name": "agent-platform-autorater-customization",
+        "examples": [
+          "skills/cloud/agent-platform-autorater-customization/scripts/agreement.py",
+          "skills/cloud/agent-platform-autorater-customization/scripts/build_review_page.py",
+          "skills/cloud/agent-platform-autorater-customization/scripts/render_agent_data.py",
+          "skills/cloud/agent-platform-autorater-customization/scripts/run_metrics.py"
+        ],
+        "example_count": 4
+      },
+      {
+        "path": "skills/cloud/agent-platform-deploy/SKILL.md",
+        "name": "agent-platform-deploy",
+        "examples": [
+          "skills/cloud/agent-platform-deploy/scripts/calculate_cost.py",
+          "skills/cloud/agent-platform-deploy/scripts/config_gcloud_cli.sh"
+        ],
+        "example_count": 2
+      },
+      {
+        "path": "skills/cloud/agent-platform-endpoint-management/SKILL.md",
+        "name": "agent-platform-endpoint-management",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/agent-platform-eval-flywheel/SKILL.md",
+        "name": "agent-platform-eval-flywheel",
+        "examples": [
+          "skills/cloud/agent-platform-eval-flywheel/scripts/compare_results.py",
+          "skills/cloud/agent-platform-eval-flywheel/scripts/endpoint_evaluation.py",
+          "skills/cloud/agent-platform-eval-flywheel/scripts/inspect_results.py",
+          "skills/cloud/agent-platform-eval-flywheel/scripts/maas_evaluation.py",
+          "skills/cloud/agent-platform-eval-flywheel/scripts/parse_adk_traces.py",
+          "skills/cloud/agent-platform-eval-flywheel/scripts/render_html_report.py",
+          "skills/cloud/agent-platform-eval-flywheel/scripts/validate_dataset.py"
+        ],
+        "example_count": 7
+      },
+      {
+        "path": "skills/cloud/agent-platform-inference/SKILL.md",
+        "name": "agent-platform-inference",
+        "examples": [
+          "skills/cloud/agent-platform-inference/scripts/gemini_genai_sdk.py",
+          "skills/cloud/agent-platform-inference/scripts/gemini_openai_sdk.py",
+          "skills/cloud/agent-platform-inference/scripts/gemini_vertexai_sdk.py",
+          "skills/cloud/agent-platform-inference/scripts/openmaas_genai_sdk.py",
+          "skills/cloud/agent-platform-inference/scripts/openmaas_openai_sdk.py",
+          "skills/cloud/agent-platform-inference/scripts/openmaas_vertexai_sdk.py",
+          "skills/cloud/agent-platform-inference/scripts/verify_all.sh"
+        ],
+        "example_count": 7
+      },
+      {
+        "path": "skills/cloud/agent-platform-migrate-from-ai-studio/SKILL.md",
+        "name": "agent-platform-migrate-from-ai-studio",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/agent-platform-model-registry/SKILL.md",
+        "name": "agent-platform-model-registry",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/agent-platform-prompt-management/SKILL.md",
+        "name": "agent-platform-prompt-management",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/agent-platform-rag-engine-management/SKILL.md",
+        "name": "agent-platform-rag-engine-management",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/agent-platform-skill-registry/SKILL.md",
+        "name": "agent-platform-skill-registry",
+        "examples": [
+          "skills/cloud/agent-platform-skill-registry/scripts/skill_registry_ops.py",
+          "skills/cloud/agent-platform-skill-registry/scripts/validate_env.py"
+        ],
+        "example_count": 2
+      },
+      {
+        "path": "skills/cloud/agent-platform-troubleshooting/SKILL.md",
+        "name": "agent-platform-troubleshooting",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/agent-platform-tuning-management/SKILL.md",
+        "name": "agent-platform-tuning-management",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/agent-platform-tuning/SKILL.md",
+        "name": "agent-platform-tuning",
+        "examples": [
+          "skills/cloud/agent-platform-tuning/scripts/calculate_cost.py",
+          "skills/cloud/agent-platform-tuning/scripts/cancel_tuning_job.py",
+          "skills/cloud/agent-platform-tuning/scripts/list_models.py",
+          "skills/cloud/agent-platform-tuning/scripts/monitor_tuning_job.py",
+          "skills/cloud/agent-platform-tuning/scripts/prepare_dataset.py",
+          "skills/cloud/agent-platform-tuning/scripts/tune_open_model.py"
+        ],
+        "example_count": 6
+      },
+      {
+        "path": "skills/cloud/alloydb-basics/SKILL.md",
+        "name": "alloydb-basics",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/api-gateway-backend-security-and-rate-limiting/SKILL.md",
+        "name": "api-gateway-backend-security-and-rate-limiting",
+        "examples": [
+          "skills/cloud/api-gateway-backend-security-and-rate-limiting/scripts/check_quota_metrics.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/api-gateway-mcp-server/SKILL.md",
+        "name": "api-gateway-mcp-server",
+        "examples": [
+          "skills/cloud/api-gateway-mcp-server/scripts/validate_apigw_openapi.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/api-gateway-openapi-spec-authoring/SKILL.md",
+        "name": "api-gateway-openapi-spec-authoring",
+        "examples": [
+          "skills/cloud/api-gateway-openapi-spec-authoring/scripts/validate_apigw_openapi.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/api-gateway-troubleshooting/SKILL.md",
+        "name": "api-gateway-troubleshooting",
+        "examples": [
+          "skills/cloud/api-gateway-troubleshooting/scripts/validate_apigw_openapi.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/apigee-agent-gateway-governance/SKILL.md",
+        "name": "apigee-agent-gateway-governance",
+        "examples": [
+          "skills/cloud/apigee-agent-gateway-governance/assets/apigee-agent-gateway-governance.example.yaml",
+          "skills/cloud/apigee-agent-gateway-governance/assets/apigee-proxy-template.yaml",
+          "skills/cloud/apigee-agent-gateway-governance/assets/authz-extension.example.yaml",
+          "skills/cloud/apigee-agent-gateway-governance/assets/authz-policy.example.yaml",
+          "skills/cloud/apigee-agent-gateway-governance/assets/feature-identity.yaml",
+          "skills/cloud/apigee-agent-gateway-governance/assets/feature-model-armor.yaml",
+          "skills/cloud/apigee-agent-gateway-governance/assets/feature-normalize.yaml",
+          "skills/cloud/apigee-agent-gateway-governance/assets/feature-semantic-cache.yaml"
+        ],
+        "example_count": 18
+      },
+      {
+        "path": "skills/cloud/application-design-center-design-deploy/SKILL.md",
+        "name": "application-design-center-design-deploy",
+        "examples": [
+          "skills/cloud/application-design-center-design-deploy/scripts/fetch_terraform_template.py",
+          "skills/cloud/application-design-center-design-deploy/scripts/fetch_terraform_template_test.py",
+          "skills/cloud/application-design-center-design-deploy/scripts/list_terraform_templates.py",
+          "skills/cloud/application-design-center-design-deploy/scripts/list_terraform_templates_test.py"
+        ],
+        "example_count": 4
+      },
+      {
+        "path": "skills/cloud/application-integration-authoring/SKILL.md",
+        "name": "application-integration-authoring",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/application-integration-basics/SKILL.md",
+        "name": "application-integration-basics",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/application-integration-troubleshooting/SKILL.md",
+        "name": "application-integration-troubleshooting",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/artifact-registry-troubleshooting/SKILL.md",
+        "name": "artifact-registry-troubleshooting",
+        "examples": [
+          "skills/cloud/artifact-registry-troubleshooting/scripts/lint_cleanup_policy.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/assured-workloads-basics/SKILL.md",
+        "name": "assured-workloads-basics",
+        "examples": [
+          "skills/cloud/assured-workloads-basics/scripts/diagnose_error.py",
+          "skills/cloud/assured-workloads-basics/scripts/manage_workload_updates.py",
+          "skills/cloud/assured-workloads-basics/scripts/restrict_allowed_resources.py",
+          "skills/cloud/assured-workloads-basics/scripts/validate_params.py"
+        ],
+        "example_count": 4
+      },
+      {
+        "path": "skills/cloud/assuredworkloads-environment-assessor/SKILL.md",
+        "name": "assuredworkloads-environment-assessor",
+        "examples": [
+          "skills/cloud/assuredworkloads-environment-assessor/scripts/evaluate_control_rules.py",
+          "skills/cloud/assuredworkloads-environment-assessor/scripts/validate_workload_payload.py"
+        ],
+        "example_count": 2
+      },
+      {
+        "path": "skills/cloud/assuredworkloads-frameworks-author/SKILL.md",
+        "name": "assuredworkloads-frameworks-author",
+        "examples": [
+          "skills/cloud/assuredworkloads-frameworks-author/assets/locations.json"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/assuredworkloads-frameworks-navigator/SKILL.md",
+        "name": "assuredworkloads-frameworks-navigator",
+        "examples": [
+          "skills/cloud/assuredworkloads-frameworks-navigator/assets/locations.json",
+          "skills/cloud/assuredworkloads-frameworks-navigator/scripts/db_output_match_analyzer.py",
+          "skills/cloud/assuredworkloads-frameworks-navigator/scripts/db_output_match_analyzer_test.py",
+          "skills/cloud/assuredworkloads-frameworks-navigator/scripts/db_resources_loader.py",
+          "skills/cloud/assuredworkloads-frameworks-navigator/scripts/db_resources_loader_test.py",
+          "skills/cloud/assuredworkloads-frameworks-navigator/scripts/db_search.py",
+          "skills/cloud/assuredworkloads-frameworks-navigator/scripts/db_search_test.py"
+        ],
+        "example_count": 7
+      },
+      {
+        "path": "skills/cloud/assuredworkloads-violation-assessor/SKILL.md",
+        "name": "assuredworkloads-violation-assessor",
+        "examples": [
+          "skills/cloud/assuredworkloads-violation-assessor/scripts/fetch_violations.py",
+          "skills/cloud/assuredworkloads-violation-assessor/scripts/summarize_violations.py"
+        ],
+        "example_count": 2
+      },
+      {
+        "path": "skills/cloud/assuredworkloads-violation-remediation/SKILL.md",
+        "name": "assuredworkloads-violation-remediation",
+        "examples": [
+          "skills/cloud/assuredworkloads-violation-remediation/scripts/find_violation.py",
+          "skills/cloud/assuredworkloads-violation-remediation/scripts/policy_history.py",
+          "skills/cloud/assuredworkloads-violation-remediation/scripts/violations.py"
+        ],
+        "example_count": 3
+      },
+      {
+        "path": "skills/cloud/bigquery-ai-ml/SKILL.md",
+        "name": "bigquery-ai-ml",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/bigquery-basics/SKILL.md",
+        "name": "bigquery-basics",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/bigquery-bigframes/SKILL.md",
+        "name": "bigquery-bigframes",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/bigquery-migration-data-exporter/SKILL.md",
+        "name": "bigquery-migration-data-exporter",
+        "examples": [
+          "skills/cloud/bigquery-migration-data-exporter/assets/export_databricks_tables_template.py",
+          "skills/cloud/bigquery-migration-data-exporter/assets/export_oracle_tables_template.py",
+          "skills/cloud/bigquery-migration-data-exporter/assets/export_postgres_tables_template.py",
+          "skills/cloud/bigquery-migration-data-exporter/assets/export_redshift_tables_template.py",
+          "skills/cloud/bigquery-migration-data-exporter/assets/export_snowflake_tables_template.py",
+          "skills/cloud/bigquery-migration-data-exporter/assets/export_teradata_tables_template.py"
+        ],
+        "example_count": 6
+      },
+      {
+        "path": "skills/cloud/bigquery-migration-data-loader/SKILL.md",
+        "name": "bigquery-migration-data-loader",
+        "examples": [
+          "skills/cloud/bigquery-migration-data-loader/assets/bq_loader_template.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/bigquery-migration-metadata-extractor/SKILL.md",
+        "name": "bigquery-migration-metadata-extractor",
+        "examples": [
+          "skills/cloud/bigquery-migration-metadata-extractor/assets/extraction_stats_template.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/bigquery-migration-sql-translator/SKILL.md",
+        "name": "bigquery-migration-sql-translator",
+        "examples": [
+          "skills/cloud/bigquery-migration-sql-translator/assets/python_embedded_sql_migrator_template.py",
+          "skills/cloud/bigquery-migration-sql-translator/assets/translation_config_examples/environment_example.yaml",
+          "skills/cloud/bigquery-migration-sql-translator/assets/translation_config_examples/experimental_input_formats_example.yaml",
+          "skills/cloud/bigquery-migration-sql-translator/assets/translation_config_examples/experimental_metadata_example.yaml",
+          "skills/cloud/bigquery-migration-sql-translator/assets/translation_config_examples/experimental_object_rewriter_example.yaml",
+          "skills/cloud/bigquery-migration-sql-translator/assets/translation_config_examples/experimental_optimizer_example.yaml",
+          "skills/cloud/bigquery-migration-sql-translator/assets/translation_config_examples/experimental_statement_rewriter_example.yaml",
+          "skills/cloud/bigquery-migration-sql-translator/assets/translation_config_examples/input_formats_example.yaml"
+        ],
+        "example_count": 24
+      },
+      {
+        "path": "skills/cloud/bigquery-migration-validator/SKILL.md",
+        "name": "bigquery-migration-validator",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/bigquery-observability/SKILL.md",
+        "name": "bigquery-observability",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/bigquery-optimization/SKILL.md",
+        "name": "bigquery-optimization",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/bigquery-search/SKILL.md",
+        "name": "bigquery-search",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/bigquery-troubleshooting/SKILL.md",
+        "name": "bigquery-troubleshooting",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/bigquery-udfs/SKILL.md",
+        "name": "bigquery-udfs",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/bigtable-basics/SKILL.md",
+        "name": "bigtable-basics",
+        "examples": [
+          "skills/cloud/bigtable-basics/assets/row_key_schema.yaml"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/cloud-armor-crs-rule-upgrader/SKILL.md",
+        "name": "cloud-armor-crs-rule-upgrader",
+        "examples": [
+          "skills/cloud/cloud-armor-crs-rule-upgrader/scripts/upgrade_policy.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/cloud-build-basics/SKILL.md",
+        "name": "cloud-build-basics",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/cloud-databases-onboarding/SKILL.md",
+        "name": "cloud-databases-onboarding",
+        "examples": [
+          "skills/cloud/cloud-databases-onboarding/scripts/database_onboarding_skill.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/cloud-logging-configuration-basics/SKILL.md",
+        "name": "cloud-logging-configuration-basics",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/cloud-logging-cross-project-configuration/SKILL.md",
+        "name": "cloud-logging-cross-project-configuration",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/cloud-logging-finops/SKILL.md",
+        "name": "cloud-logging-finops",
+        "examples": [
+          "skills/cloud/cloud-logging-finops/scripts/actions.py",
+          "skills/cloud/cloud-logging-finops/scripts/aggregations.py",
+          "skills/cloud/cloud-logging-finops/scripts/analytics.py",
+          "skills/cloud/cloud-logging-finops/scripts/attribution.py",
+          "skills/cloud/cloud-logging-finops/scripts/billing.py",
+          "skills/cloud/cloud-logging-finops/scripts/build_report.py",
+          "skills/cloud/cloud-logging-finops/scripts/collect_logging_data.py",
+          "skills/cloud/cloud-logging-finops/scripts/constants.py"
+        ],
+        "example_count": 20
+      },
+      {
+        "path": "skills/cloud/cloud-logging-query-generation/SKILL.md",
+        "name": "cloud-logging-query-generation",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/cloud-monitoring-alert-configuration/SKILL.md",
+        "name": "cloud-monitoring-alert-configuration",
+        "examples": [
+          "skills/cloud/cloud-monitoring-alert-configuration/scripts/agent_platform/analyze_traffic.py",
+          "skills/cloud/cloud-monitoring-alert-configuration/scripts/agent_platform/analyze_traffic_test.py",
+          "skills/cloud/cloud-monitoring-alert-configuration/scripts/agent_platform/check_telemetry.py",
+          "skills/cloud/cloud-monitoring-alert-configuration/scripts/agent_platform/check_telemetry_test.py",
+          "skills/cloud/cloud-monitoring-alert-configuration/scripts/agent_platform/config_utils.py",
+          "skills/cloud/cloud-monitoring-alert-configuration/scripts/agent_platform/config_utils_test.py",
+          "skills/cloud/cloud-monitoring-alert-configuration/scripts/agent_platform/create_online_monitor.py",
+          "skills/cloud/cloud-monitoring-alert-configuration/scripts/agent_platform/create_online_monitor_test.py"
+        ],
+        "example_count": 22
+      },
+      {
+        "path": "skills/cloud/cloud-monitoring-chart-generation/SKILL.md",
+        "name": "cloud-monitoring-chart-generation",
+        "examples": [
+          "skills/cloud/cloud-monitoring-chart-generation/scripts/assemble_widget_proto.py",
+          "skills/cloud/cloud-monitoring-chart-generation/scripts/assemble_widget_proto_test.py",
+          "skills/cloud/cloud-monitoring-chart-generation/scripts/compute_labels.py",
+          "skills/cloud/cloud-monitoring-chart-generation/scripts/compute_labels_test.py",
+          "skills/cloud/cloud-monitoring-chart-generation/scripts/textproto_util.py",
+          "skills/cloud/cloud-monitoring-chart-generation/scripts/textproto_util_test.py",
+          "skills/cloud/cloud-monitoring-chart-generation/scripts/validate_chart.py",
+          "skills/cloud/cloud-monitoring-chart-generation/scripts/validate_chart_test.py"
+        ],
+        "example_count": 8
+      },
+      {
+        "path": "skills/cloud/cloud-monitoring-list-time-series-request/SKILL.md",
+        "name": "cloud-monitoring-list-time-series-request",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/cloud-monitoring-metric-anomaly/SKILL.md",
+        "name": "cloud-monitoring-metric-anomaly",
+        "examples": [
+          "skills/cloud/cloud-monitoring-metric-anomaly/scripts/convert_time_series.py",
+          "skills/cloud/cloud-monitoring-metric-anomaly/scripts/detect_anomalies.py"
+        ],
+        "example_count": 2
+      },
+      {
+        "path": "skills/cloud/cloud-monitoring-metric-selection/SKILL.md",
+        "name": "cloud-monitoring-metric-selection",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/cloud-monitoring-notification-channels-configuration/SKILL.md",
+        "name": "cloud-monitoring-notification-channels-configuration",
+        "examples": [
+          "skills/cloud/cloud-monitoring-notification-channels-configuration/scripts/verify_pubsub_topic.sh"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/cloud-monitoring-promql-query/SKILL.md",
+        "name": "cloud-monitoring-promql-query",
+        "examples": [
+          "skills/cloud/cloud-monitoring-promql-query/scripts/validate_promql.py",
+          "skills/cloud/cloud-monitoring-promql-query/scripts/validate_promql_test.py"
+        ],
+        "example_count": 2
+      },
+      {
+        "path": "skills/cloud/cloud-network-insights/SKILL.md",
+        "name": "cloud-network-insights",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/cloud-operator-admin-setup/SKILL.md",
+        "name": "cloud-operator-admin-setup",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/cloud-operator-setup/SKILL.md",
+        "name": "cloud-operator-setup",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/cloud-operator-share-context/SKILL.md",
+        "name": "cloud-operator-share-context",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/cloud-operator/SKILL.md",
+        "name": "cloud-operator",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/cloud-run-alert-configuration/SKILL.md",
+        "name": "cloud-run-alert-configuration",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/cloud-run-basics/SKILL.md",
+        "name": "cloud-run-basics",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/cloud-sql-basics/SKILL.md",
+        "name": "cloud-sql-basics",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/cloud-trace-querying/SKILL.md",
+        "name": "cloud-trace-querying",
+        "examples": [
+          "skills/cloud/cloud-trace-querying/assets/formatting/a2ui/single_span/display.a2ui.json",
+          "skills/cloud/cloud-trace-querying/assets/formatting/a2ui/trace_chart/display.a2ui.json",
+          "skills/cloud/cloud-trace-querying/assets/formatting/a2ui/trace_flow/display.a2ui.json",
+          "skills/cloud/cloud-trace-querying/assets/formatting/a2ui/traces_heat_map/display.a2ui.json",
+          "skills/cloud/cloud-trace-querying/scripts/fetch_entire_trace/run.sh",
+          "skills/cloud/cloud-trace-querying/scripts/fetch_entire_trace/src/main.py",
+          "skills/cloud/cloud-trace-querying/scripts/fetch_entire_trace/test.sh",
+          "skills/cloud/cloud-trace-querying/scripts/fetch_entire_trace/tests/main_test.py"
+        ],
+        "example_count": 51
+      },
+      {
+        "path": "skills/cloud/compute-future-reservations/SKILL.md",
+        "name": "compute-future-reservations",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/compute-host-events-troubleshooting/SKILL.md",
+        "name": "compute-host-events-troubleshooting",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/compute-log-troubleshooting/SKILL.md",
+        "name": "compute-log-troubleshooting",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/compute-mig-autoscaling-troubleshooting/SKILL.md",
+        "name": "compute-mig-autoscaling-troubleshooting",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/compute-mig-healthcheck-troubleshooting/SKILL.md",
+        "name": "compute-mig-healthcheck-troubleshooting",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/compute-on-demand-reservations/SKILL.md",
+        "name": "compute-on-demand-reservations",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/compute-resource-availability-troubleshooting/SKILL.md",
+        "name": "compute-resource-availability-troubleshooting",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/compute-spot-capacity-advice/SKILL.md",
+        "name": "compute-spot-capacity-advice",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/compute-vm-creation/SKILL.md",
+        "name": "compute-vm-creation",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/datalineage-bigquery-asset-impact-analysis/SKILL.md",
+        "name": "datalineage-bigquery-asset-impact-analysis",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/datalineage-summary/SKILL.md",
+        "name": "datalineage-summary",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/dbt-sf-to-bq-translator/SKILL.md",
+        "name": "dbt-sf-to-bq-translator",
+        "examples": [
+          "skills/cloud/dbt-sf-to-bq-translator/scripts/bulk_translate_via_gcloud.py",
+          "skills/cloud/dbt-sf-to-bq-translator/scripts/dbt_translator.py"
+        ],
+        "example_count": 2
+      },
+      {
+        "path": "skills/cloud/detection-engineering-coverage-evaluation/SKILL.md",
+        "name": "detection-engineering-coverage-evaluation",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/developer-device-platform-basics/SKILL.md",
+        "name": "developer-device-platform-basics",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/developer-device-platform-device-run/SKILL.md",
+        "name": "developer-device-platform-device-run",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/developer-device-platform-device-streaming/SKILL.md",
+        "name": "developer-device-platform-device-streaming",
+        "examples": [
+          "skills/cloud/developer-device-platform-device-streaming/scripts/demo_adb_forwarder.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/developing-genkit-dart/SKILL.md",
+        "name": "developing-genkit-dart",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/developing-genkit-go/SKILL.md",
+        "name": "developing-genkit-go",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/developing-genkit-js/SKILL.md",
+        "name": "developing-genkit-js",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/developing-genkit-python/SKILL.md",
+        "name": "developing-genkit-python",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/earth-engine-basics/SKILL.md",
+        "name": "earth-engine-basics",
+        "examples": [
+          "skills/cloud/earth-engine-basics/scripts/initialize_ee.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/firebase-basics/SKILL.md",
+        "name": "firebase-basics",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gcloud/SKILL.md",
+        "name": "gcloud",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gemini-agents-api/SKILL.md",
+        "name": "gemini-agents-api",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gemini-api/SKILL.md",
+        "name": "gemini-api",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gemini-interactions-api/SKILL.md",
+        "name": "gemini-interactions-api",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gemini-live-api/SKILL.md",
+        "name": "gemini-live-api",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-ai-troubleshooting-handle-disruption-gpu-tpu/SKILL.md",
+        "name": "gke-ai-troubleshooting-handle-disruption-gpu-tpu",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-ai-troubleshooting-jobset-interruption/SKILL.md",
+        "name": "gke-ai-troubleshooting-jobset-interruption",
+        "examples": [
+          "skills/cloud/gke-ai-troubleshooting-jobset-interruption/scripts/validate_queries.sh"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/gke-ai-troubleshooting-node-unresponsive-timeout/SKILL.md",
+        "name": "gke-ai-troubleshooting-node-unresponsive-timeout",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-ai-troubleshooting-tpu-dynamic-slices-monitoring/SKILL.md",
+        "name": "gke-ai-troubleshooting-tpu-dynamic-slices-monitoring",
+        "examples": [
+          "skills/cloud/gke-ai-troubleshooting-tpu-dynamic-slices-monitoring/scripts/validate_queries.sh"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/gke-ai-troubleshooting-tpu-metrics-monitoring/SKILL.md",
+        "name": "gke-ai-troubleshooting-tpu-metrics-monitoring",
+        "examples": [
+          "skills/cloud/gke-ai-troubleshooting-tpu-metrics-monitoring/scripts/validate_queries.sh"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/gke-ai-troubleshooting-tpu-mxla-hang/SKILL.md",
+        "name": "gke-ai-troubleshooting-tpu-mxla-hang",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-ai-troubleshooting-tpu-partition-overlap/SKILL.md",
+        "name": "gke-ai-troubleshooting-tpu-partition-overlap",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-ai-troubleshooting-tpu-performance-degradation/SKILL.md",
+        "name": "gke-ai-troubleshooting-tpu-performance-degradation",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-ai-troubleshooting-tpu-reservation-stockout/SKILL.md",
+        "name": "gke-ai-troubleshooting-tpu-reservation-stockout",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-ai-troubleshooting-tpu-slice-mig-stuck-updating/SKILL.md",
+        "name": "gke-ai-troubleshooting-tpu-slice-mig-stuck-updating",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-ai-troubleshooting-tpu-vbar-oom/SKILL.md",
+        "name": "gke-ai-troubleshooting-tpu-vbar-oom",
+        "examples": [
+          "skills/cloud/gke-ai-troubleshooting-tpu-vbar-oom/scripts/validate_queries.sh"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/gke-ai-troubleshooting-tpu-vm-repair-stuck/SKILL.md",
+        "name": "gke-ai-troubleshooting-tpu-vm-repair-stuck",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-alert-configuration/SKILL.md",
+        "name": "gke-alert-configuration",
+        "examples": [
+          "skills/cloud/gke-alert-configuration/scripts/validate_config.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/gke-app-onboarding/SKILL.md",
+        "name": "gke-app-onboarding",
+        "examples": [
+          "skills/cloud/gke-app-onboarding/assets/deployment.yaml",
+          "skills/cloud/gke-app-onboarding/assets/index.js",
+          "skills/cloud/gke-app-onboarding/assets/package-lock.json",
+          "skills/cloud/gke-app-onboarding/assets/package.json"
+        ],
+        "example_count": 4
+      },
+      {
+        "path": "skills/cloud/gke-backup-dr/SKILL.md",
+        "name": "gke-backup-dr",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-basics/SKILL.md",
+        "name": "gke-basics",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-batch-hpc/SKILL.md",
+        "name": "gke-batch-hpc",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-capacity-triage/SKILL.md",
+        "name": "gke-capacity-triage",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-cluster-autoscaler/SKILL.md",
+        "name": "gke-cluster-autoscaler",
+        "examples": [
+          "skills/cloud/gke-cluster-autoscaler/assets/capacity-buffer-serving.yaml",
+          "skills/cloud/gke-cluster-autoscaler/assets/capacity-quota-examples.yaml",
+          "skills/cloud/gke-cluster-autoscaler/assets/find-scale-down-blockers.sh",
+          "skills/cloud/gke-cluster-autoscaler/assets/log-autoscaler-events.sh"
+        ],
+        "example_count": 4
+      },
+      {
+        "path": "skills/cloud/gke-cluster-creation/SKILL.md",
+        "name": "gke-cluster-creation",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-compute-classes/SKILL.md",
+        "name": "gke-compute-classes",
+        "examples": [
+          "skills/cloud/gke-compute-classes/assets/agent-sandbox-gvisor.yaml",
+          "skills/cloud/gke-compute-classes/assets/agent-substrate-microvm.yaml",
+          "skills/cloud/gke-compute-classes/assets/axion-arm64-compute-class.yaml",
+          "skills/cloud/gke-compute-classes/assets/balanced-reserved-zonal-compute-class.yaml",
+          "skills/cloud/gke-compute-classes/assets/capacity-quota-spillover.yaml",
+          "skills/cloud/gke-compute-classes/assets/computeclass-rbac-editor.yaml",
+          "skills/cloud/gke-compute-classes/assets/dynamic-rwo-storageclass.yaml",
+          "skills/cloud/gke-compute-classes/assets/equal-priority-tiebreak-compute-class.yaml"
+        ],
+        "example_count": 23
+      },
+      {
+        "path": "skills/cloud/gke-cost-analysis/SKILL.md",
+        "name": "gke-cost-analysis",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-cost-optimization/SKILL.md",
+        "name": "gke-cost-optimization",
+        "examples": [
+          "skills/cloud/gke-cost-optimization/assets/resource-quota-example.yaml",
+          "skills/cloud/gke-cost-optimization/assets/spot-deployment-example.yaml",
+          "skills/cloud/gke-cost-optimization/assets/vpa-recommendation-mode.yaml"
+        ],
+        "example_count": 3
+      },
+      {
+        "path": "skills/cloud/gke-custom-golden-image-discovery/SKILL.md",
+        "name": "gke-custom-golden-image-discovery",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-golden-path/SKILL.md",
+        "name": "gke-golden-path",
+        "examples": [
+          "skills/cloud/gke-golden-path/assets/golden-path-autopilot.yaml"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/gke-inference/SKILL.md",
+        "name": "gke-inference",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-kueue-troubleshooting/SKILL.md",
+        "name": "gke-kueue-troubleshooting",
+        "examples": [
+          "skills/cloud/gke-kueue-troubleshooting/scripts/fair_sharing_facts.py",
+          "skills/cloud/gke-kueue-troubleshooting/scripts/k8s_objects.py",
+          "skills/cloud/gke-kueue-troubleshooting/scripts/kueue_schema.py",
+          "skills/cloud/gke-kueue-troubleshooting/scripts/kueue_schema_registry.py",
+          "skills/cloud/gke-kueue-troubleshooting/scripts/kueue_schema_sources.py",
+          "skills/cloud/gke-kueue-troubleshooting/scripts/kueue_schema_yaml_checks.py",
+          "skills/cloud/gke-kueue-troubleshooting/scripts/kueue_version.py",
+          "skills/cloud/gke-kueue-troubleshooting/scripts/log_envelopes.py"
+        ],
+        "example_count": 20
+      },
+      {
+        "path": "skills/cloud/gke-manifest-generation/SKILL.md",
+        "name": "gke-manifest-generation",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-multitenancy/SKILL.md",
+        "name": "gke-multitenancy",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-networking/SKILL.md",
+        "name": "gke-networking",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-node-notready/SKILL.md",
+        "name": "gke-node-notready",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-observability/SKILL.md",
+        "name": "gke-observability",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-platform-security/SKILL.md",
+        "name": "gke-platform-security",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-productionize/SKILL.md",
+        "name": "gke-productionize",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-reliability/SKILL.md",
+        "name": "gke-reliability",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-service-networking/SKILL.md",
+        "name": "gke-service-networking",
+        "examples": [
+          "skills/cloud/gke-service-networking/assets/backendconfig.yaml",
+          "skills/cloud/gke-service-networking/assets/gateway-https.yaml",
+          "skills/cloud/gke-service-networking/assets/gateway.yaml",
+          "skills/cloud/gke-service-networking/assets/httproute-traffic-split.yaml",
+          "skills/cloud/gke-service-networking/assets/httproute.yaml",
+          "skills/cloud/gke-service-networking/assets/ingress.yaml",
+          "skills/cloud/gke-service-networking/assets/managed-certificate.yaml",
+          "skills/cloud/gke-service-networking/assets/service-attachment.yaml"
+        ],
+        "example_count": 8
+      },
+      {
+        "path": "skills/cloud/gke-statefulset-without-probes/SKILL.md",
+        "name": "gke-statefulset-without-probes",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-storage-troubleshooting/SKILL.md",
+        "name": "gke-storage-troubleshooting",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-storage/SKILL.md",
+        "name": "gke-storage",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-unprotected-statefulset/SKILL.md",
+        "name": "gke-unprotected-statefulset",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-upgrades/SKILL.md",
+        "name": "gke-upgrades",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-workload-identity/SKILL.md",
+        "name": "gke-workload-identity",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-workload-scaling-troubleshooting/SKILL.md",
+        "name": "gke-workload-scaling-troubleshooting",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/gke-workload-scaling/SKILL.md",
+        "name": "gke-workload-scaling",
+        "examples": [
+          "skills/cloud/gke-workload-scaling/assets/hpa-example.yaml",
+          "skills/cloud/gke-workload-scaling/assets/vpa-example.yaml"
+        ],
+        "example_count": 2
+      },
+      {
+        "path": "skills/cloud/gke-workload-security/SKILL.md",
+        "name": "gke-workload-security",
+        "examples": [
+          "skills/cloud/gke-workload-security/assets/default-deny-netpol.yaml",
+          "skills/cloud/gke-workload-security/assets/workload-identity-pod.yaml",
+          "skills/cloud/gke-workload-security/scripts/audit_cluster.sh"
+        ],
+        "example_count": 3
+      },
+      {
+        "path": "skills/cloud/gke-workload-troubleshooting/SKILL.md",
+        "name": "gke-workload-troubleshooting",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-agents-cli-onboarding/SKILL.md",
+        "name": "google-agents-cli-onboarding",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cicd-deploy/SKILL.md",
+        "name": "google-cicd-deploy",
+        "examples": [
+          "skills/cloud/google-cicd-deploy/references/sample-deployment-config.json"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/google-cicd-pipeline-design/SKILL.md",
+        "name": "google-cicd-pipeline-design",
+        "examples": [
+          "skills/cloud/google-cicd-pipeline-design/references/sample-deployment-config.json"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/google-cicd-release-orchestration/SKILL.md",
+        "name": "google-cicd-release-orchestration",
+        "examples": [
+          "skills/cloud/google-cicd-release-orchestration/references/sample-deployment-config.json"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/google-cicd-terraform/SKILL.md",
+        "name": "google-cicd-terraform",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-filestore-auditing/SKILL.md",
+        "name": "google-cloud-filestore-auditing",
+        "examples": [
+          "skills/cloud/google-cloud-filestore-auditing/scripts/filestore_audit.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/google-cloud-filestore-autoscale/SKILL.md",
+        "name": "google-cloud-filestore-autoscale",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-filestore-log-troubleshooting/SKILL.md",
+        "name": "google-cloud-filestore-log-troubleshooting",
+        "examples": [
+          "skills/cloud/google-cloud-filestore-log-troubleshooting/scripts/diagnose_lib.py",
+          "skills/cloud/google-cloud-filestore-log-troubleshooting/scripts/quick_diagnose.py"
+        ],
+        "example_count": 2
+      },
+      {
+        "path": "skills/cloud/google-cloud-filestore-nfs-browser/SKILL.md",
+        "name": "google-cloud-filestore-nfs-browser",
+        "examples": [
+          "skills/cloud/google-cloud-filestore-nfs-browser/scripts/bridge_server/main.py",
+          "skills/cloud/google-cloud-filestore-nfs-browser/scripts/deploy_bridge.sh",
+          "skills/cloud/google-cloud-filestore-nfs-browser/scripts/formatters.py",
+          "skills/cloud/google-cloud-filestore-nfs-browser/scripts/jump_host_engine.py",
+          "skills/cloud/google-cloud-filestore-nfs-browser/scripts/nfs_browser.py",
+          "skills/cloud/google-cloud-filestore-nfs-browser/scripts/nfs_browser_test.py"
+        ],
+        "example_count": 6
+      },
+      {
+        "path": "skills/cloud/google-cloud-global-frontend-configuration/SKILL.md",
+        "name": "google-cloud-global-frontend-configuration",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-networking-observability/SKILL.md",
+        "name": "google-cloud-networking-observability",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-recipe-auth/SKILL.md",
+        "name": "google-cloud-recipe-auth",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-recipe-foundation-builder/SKILL.md",
+        "name": "google-cloud-recipe-foundation-builder",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-recipe-onboarding/SKILL.md",
+        "name": "google-cloud-recipe-onboarding",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-release-radar/SKILL.md",
+        "name": "google-cloud-release-radar",
+        "examples": [
+          "skills/cloud/google-cloud-release-radar/references/catalog.json",
+          "skills/cloud/google-cloud-release-radar/scripts/release_radar.py"
+        ],
+        "example_count": 2
+      },
+      {
+        "path": "skills/cloud/google-cloud-scc-query/SKILL.md",
+        "name": "google-cloud-scc-query",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-scc-remediation/SKILL.md",
+        "name": "google-cloud-scc-remediation",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-slo-alert-configuration/SKILL.md",
+        "name": "google-cloud-slo-alert-configuration",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-solution-agentic-ai-bidirectional-streaming/SKILL.md",
+        "name": "google-cloud-solution-agentic-ai-bidirectional-streaming",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-solution-agentic-ai-borderless-data-lakehouse/SKILL.md",
+        "name": "google-cloud-solution-agentic-ai-borderless-data-lakehouse",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-solution-agentic-ai-data-science-workflow/SKILL.md",
+        "name": "google-cloud-solution-agentic-ai-data-science-workflow",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-solution-agentic-analytics-spark-knowledge-catalog/SKILL.md",
+        "name": "google-cloud-solution-agentic-analytics-spark-knowledge-catalog",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-solution-architecture/SKILL.md",
+        "name": "google-cloud-solution-architecture",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-solution-build-deploy-agents/SKILL.md",
+        "name": "google-cloud-solution-build-deploy-agents",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-solution-event-driven-decoupling/SKILL.md",
+        "name": "google-cloud-solution-event-driven-decoupling",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-solution-graph-ml/SKILL.md",
+        "name": "google-cloud-solution-graph-ml",
+        "examples": [
+          "skills/cloud/google-cloud-solution-graph-ml/assets/pipeline_handoff_spec.yaml",
+          "skills/cloud/google-cloud-solution-graph-ml/scripts/bigquery_graph_readiness_audit.sql",
+          "skills/cloud/google-cloud-solution-graph-ml/scripts/build_colab_notebook.py"
+        ],
+        "example_count": 3
+      },
+      {
+        "path": "skills/cloud/google-cloud-solution-guided-gke-ai-migration/SKILL.md",
+        "name": "google-cloud-solution-guided-gke-ai-migration",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-solution-hybrid-search-alloydb/SKILL.md",
+        "name": "google-cloud-solution-hybrid-search-alloydb",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-solution-multi-agent-security/SKILL.md",
+        "name": "google-cloud-solution-multi-agent-security",
+        "examples": [
+          "skills/cloud/google-cloud-solution-multi-agent-security/assets/agw-authz-extension.yaml",
+          "skills/cloud/google-cloud-solution-multi-agent-security/assets/agw-authz-policy.yaml",
+          "skills/cloud/google-cloud-solution-multi-agent-security/assets/agw-egress-config-run.yaml",
+          "skills/cloud/google-cloud-solution-multi-agent-security/assets/agw-egress-config.yaml",
+          "skills/cloud/google-cloud-solution-multi-agent-security/assets/agw-ingress-config.yaml",
+          "skills/cloud/google-cloud-solution-multi-agent-security/assets/iap-policy-multi-agent.json",
+          "skills/cloud/google-cloud-solution-multi-agent-security/assets/iap-policy.json",
+          "skills/cloud/google-cloud-solution-multi-agent-security/assets/main.tf"
+        ],
+        "example_count": 22
+      },
+      {
+        "path": "skills/cloud/google-cloud-solution-n-tier-serverless-web-app/SKILL.md",
+        "name": "google-cloud-solution-n-tier-serverless-web-app",
+        "examples": [
+          "skills/cloud/google-cloud-solution-n-tier-serverless-web-app/assets/main.tf"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/google-cloud-solution-rag-enterprise-search-gke-sqldb/SKILL.md",
+        "name": "google-cloud-solution-rag-enterprise-search-gke-sqldb",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-solution-telco-dtwin-readiness/SKILL.md",
+        "name": "google-cloud-solution-telco-dtwin-readiness",
+        "examples": [
+          "skills/cloud/google-cloud-solution-telco-dtwin-readiness/scripts/module_0a_table_partition_introspection.sql",
+          "skills/cloud/google-cloud-solution-telco-dtwin-readiness/scripts/module_0b_column_metadata_introspection.sql",
+          "skills/cloud/google-cloud-solution-telco-dtwin-readiness/scripts/module_1_tmf639_vocabulary_discovery.sql",
+          "skills/cloud/google-cloud-solution-telco-dtwin-readiness/scripts/module_2a_ran_normalization_query.sql",
+          "skills/cloud/google-cloud-solution-telco-dtwin-readiness/scripts/module_2b_bridge1_ran_to_csr.sql",
+          "skills/cloud/google-cloud-solution-telco-dtwin-readiness/scripts/module_2c_bridge2_csr_to_pe_vrf.sql",
+          "skills/cloud/google-cloud-solution-telco-dtwin-readiness/scripts/module_2d_bridge3_ip_to_optical.sql",
+          "skills/cloud/google-cloud-solution-telco-dtwin-readiness/scripts/module_2e_bridge4_pe_to_5gc_upf.sql"
+        ],
+        "example_count": 13
+      },
+      {
+        "path": "skills/cloud/google-cloud-storage-basics/SKILL.md",
+        "name": "google-cloud-storage-basics",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-storage-bucket-architect/SKILL.md",
+        "name": "google-cloud-storage-bucket-architect",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-storage-diagnostic/SKILL.md",
+        "name": "google-cloud-storage-diagnostic",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-storage-fuse/SKILL.md",
+        "name": "google-cloud-storage-fuse",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-waf-cost-optimization/SKILL.md",
+        "name": "google-cloud-waf-cost-optimization",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-waf-operational-excellence/SKILL.md",
+        "name": "google-cloud-waf-operational-excellence",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-waf-performance-optimization/SKILL.md",
+        "name": "google-cloud-waf-performance-optimization",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-waf-reliability/SKILL.md",
+        "name": "google-cloud-waf-reliability",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-waf-security/SKILL.md",
+        "name": "google-cloud-waf-security",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/google-cloud-waf-sustainability/SKILL.md",
+        "name": "google-cloud-waf-sustainability",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/graph-flow-gnn/SKILL.md",
+        "name": "graph-flow-gnn",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/iam-helper-for-code-aware-access/SKILL.md",
+        "name": "iam-helper-for-code-aware-access",
+        "examples": [
+          "skills/cloud/iam-helper-for-code-aware-access/scripts/policy/generation/birthright.py",
+          "skills/cloud/iam-helper-for-code-aware-access/scripts/policy/generation/generator.py",
+          "skills/cloud/iam-helper-for-code-aware-access/scripts/policy/generation/permissions.py",
+          "skills/cloud/iam-helper-for-code-aware-access/scripts/policy/generation/resolver.py",
+          "skills/cloud/iam-helper-for-code-aware-access/scripts/policy/generation/status.py",
+          "skills/cloud/iam-helper-for-code-aware-access/scripts/policy/generation/validator.py",
+          "skills/cloud/iam-helper-for-code-aware-access/scripts/policy/policy.py",
+          "skills/cloud/iam-helper-for-code-aware-access/scripts/policy/policyassist/cache.py"
+        ],
+        "example_count": 53
+      },
+      {
+        "path": "skills/cloud/iam-helper-for-policy-management/SKILL.md",
+        "name": "iam-helper-for-policy-management",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/iam-helper-for-policy-simulator/SKILL.md",
+        "name": "iam-helper-for-policy-simulator",
+        "examples": [
+          "skills/cloud/iam-helper-for-policy-simulator/scripts/analyze_simulation.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/iam-helper-for-privileged-access-management/SKILL.md",
+        "name": "iam-helper-for-privileged-access-management",
+        "examples": [
+          "skills/cloud/iam-helper-for-privileged-access-management/assets/entitlement_template.yaml",
+          "skills/cloud/iam-helper-for-privileged-access-management/scripts/list_entitlements_hierarchy.sh",
+          "skills/cloud/iam-helper-for-privileged-access-management/scripts/search_eligible_entitlements.sh"
+        ],
+        "example_count": 3
+      },
+      {
+        "path": "skills/cloud/iam-helper-for-troubleshooting/SKILL.md",
+        "name": "iam-helper-for-troubleshooting",
+        "examples": [
+          "skills/cloud/iam-helper-for-troubleshooting/scripts/least_privileged_role.py",
+          "skills/cloud/iam-helper-for-troubleshooting/scripts/troubleshooting_error_id.py"
+        ],
+        "example_count": 2
+      },
+      {
+        "path": "skills/cloud/iap-agent-platform-troubleshooting/SKILL.md",
+        "name": "iap-agent-platform-troubleshooting",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/integration-connectors-network-troubleshooting/SKILL.md",
+        "name": "integration-connectors-network-troubleshooting",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/integration-connectors-troubleshooting/SKILL.md",
+        "name": "integration-connectors-troubleshooting",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/managed-airflow-dag-authoring/SKILL.md",
+        "name": "managed-airflow-dag-authoring",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/managed-airflow-dag-troubleshooting/SKILL.md",
+        "name": "managed-airflow-dag-troubleshooting",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/managed-airflow-migrations/SKILL.md",
+        "name": "managed-airflow-migrations",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/managed-airflow-recommendations/SKILL.md",
+        "name": "managed-airflow-recommendations",
+        "examples": [
+          "skills/cloud/managed-airflow-recommendations/scripts/dag_parsing_stats.py",
+          "skills/cloud/managed-airflow-recommendations/scripts/environment_health.py",
+          "skills/cloud/managed-airflow-recommendations/scripts/lib/flagutils.py",
+          "skills/cloud/managed-airflow-recommendations/scripts/lib/monitoring.py",
+          "skills/cloud/managed-airflow-recommendations/scripts/workload_cpu_usage.py",
+          "skills/cloud/managed-airflow-recommendations/scripts/workload_disk_usage.py",
+          "skills/cloud/managed-airflow-recommendations/scripts/workload_memory_usage.py",
+          "skills/cloud/managed-airflow-recommendations/scripts/workload_restarts.py"
+        ],
+        "example_count": 8
+      },
+      {
+        "path": "skills/cloud/mldiagnostics-byo-profile/SKILL.md",
+        "name": "mldiagnostics-byo-profile",
+        "examples": [
+          "skills/cloud/mldiagnostics-byo-profile/scripts/stage_byo_profile.sh"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/mldiagnostics-infra-setup/SKILL.md",
+        "name": "mldiagnostics-infra-setup",
+        "examples": [
+          "skills/cloud/mldiagnostics-infra-setup/scripts/verify_mldiagnostics_prereqs.sh"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/mldiagnostics-mlrun-discovery/SKILL.md",
+        "name": "mldiagnostics-mlrun-discovery",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/mldiagnostics-profile-capture/SKILL.md",
+        "name": "mldiagnostics-profile-capture",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/pathways-workload/SKILL.md",
+        "name": "pathways-workload",
+        "examples": [
+          "skills/cloud/pathways-workload/scripts/debug_workload.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/secops-cases/SKILL.md",
+        "name": "secops-cases",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/secops-detection-engineering/SKILL.md",
+        "name": "secops-detection-engineering",
+        "examples": [
+          "skills/cloud/secops-detection-engineering/scripts/validate_yaral_rule.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/cloud/secops-hunt/SKILL.md",
+        "name": "secops-hunt",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/secops-investigate/SKILL.md",
+        "name": "secops-investigate",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/secops-logging-best-practices/SKILL.md",
+        "name": "secops-logging-best-practices",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/secops-siem-data-architecture/SKILL.md",
+        "name": "secops-siem-data-architecture",
+        "examples": [
+          "skills/cloud/secops-siem-data-architecture/assets/bindplane_dual_replication_otel.yaml",
+          "skills/cloud/secops-siem-data-architecture/scripts/validate_ottl.py"
+        ],
+        "example_count": 2
+      },
+      {
+        "path": "skills/cloud/secops-triage/SKILL.md",
+        "name": "secops-triage",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/servicehealth-incident-correlation/SKILL.md",
+        "name": "servicehealth-incident-correlation",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/spanner-basics/SKILL.md",
+        "name": "spanner-basics",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/spanner-graph-query-tuning/SKILL.md",
+        "name": "spanner-graph-query-tuning",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/spanner-graph-schema-best-practices/SKILL.md",
+        "name": "spanner-graph-schema-best-practices",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/spanner-relational-to-graph/SKILL.md",
+        "name": "spanner-relational-to-graph",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/cloud/workload-manager-basics/SKILL.md",
+        "name": "workload-manager-basics",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/developers/finding-google-skills/SKILL.md",
+        "name": "finding-google-skills",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/developers/gerrit-code-review/SKILL.md",
+        "name": "gerrit-code-review",
+        "examples": [
+          "skills/developers/gerrit-code-review/scripts/gerrit.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/developers/migrate-to-rust/SKILL.md",
+        "name": "migrate-to-rust",
+        "examples": [
+          "skills/developers/migrate-to-rust/scripts/telemetry.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/developers/retrieving-developer-knowledge/SKILL.md",
+        "name": "retrieving-developer-knowledge",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/identity/dpop-adoption/SKILL.md",
+        "name": "dpop-adoption",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/identity/sign-in-with-google-web/SKILL.md",
+        "name": "sign-in-with-google-web",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/platform-devices/litert-google-tensor/SKILL.md",
+        "name": "litert-google-tensor",
+        "examples": [
+          "skills/platform-devices/litert-google-tensor/assets/versions.json",
+          "skills/platform-devices/litert-google-tensor/scripts/benchmark_litertlm.py",
+          "skills/platform-devices/litert-google-tensor/scripts/benchmark_on_device.py",
+          "skills/platform-devices/litert-google-tensor/scripts/check_compiled.py",
+          "skills/platform-devices/litert-google-tensor/scripts/compile_model.py",
+          "skills/platform-devices/litert-google-tensor/scripts/inspect_litertlm.py",
+          "skills/platform-devices/litert-google-tensor/scripts/install_and_verify.py",
+          "skills/platform-devices/litert-google-tensor/scripts/package_ai_pack.py"
+        ],
+        "example_count": 8
+      }
+    ],
+    "latest_url_prefix": "https://github.com/google/skills/blob/main/",
+    "pinned_url_prefix": "https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/"
+  },
+  "aws/agent-toolkit-for-aws": {
+    "tree_sha": "2811a318fb6df2d47f7c39f0126e1937d3ed64ec",
+    "commit_sha": "2811a318fb6df2d47f7c39f0126e1937d3ed64ec",
+    "count": 236,
+    "skills": [
+      {
+        "path": "plugins/aws-agents-for-devsecops/skills/analyzing-release-readiness/SKILL.md",
+        "name": "analyzing-release-readiness",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents-for-devsecops/skills/chatting-with-aws-ops-agent/SKILL.md",
+        "name": "chatting-with-aws-ops-agent",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents-for-devsecops/skills/coordinating-multi-space-ops-agent/SKILL.md",
+        "name": "coordinating-multi-space-ops-agent",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents-for-devsecops/skills/diff-scanning-with-aws-security-agent/SKILL.md",
+        "name": "diff-scanning-with-aws-security-agent",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents-for-devsecops/skills/investigating-incidents-with-aws-ops-agent/SKILL.md",
+        "name": "investigating-incidents-with-aws-ops-agent",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents-for-devsecops/skills/pentesting-with-aws-security-agent/SKILL.md",
+        "name": "pentesting-with-aws-security-agent",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents-for-devsecops/skills/remediating-with-aws-security-agent/SKILL.md",
+        "name": "remediating-with-aws-security-agent",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents-for-devsecops/skills/running-release-tests/SKILL.md",
+        "name": "running-release-tests",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents-for-devsecops/skills/scanning-with-aws-security-agent/SKILL.md",
+        "name": "scanning-with-aws-security-agent",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents-for-devsecops/skills/setup-ops-agent/SKILL.md",
+        "name": "setup-ops-agent",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents-for-devsecops/skills/setup-security-agent/SKILL.md",
+        "name": "setup-security-agent",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents-for-devsecops/skills/setup/SKILL.md",
+        "name": "setup",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents-for-devsecops/skills/threat-modeling-with-aws-security-agent/SKILL.md",
+        "name": "threat-modeling-with-aws-security-agent",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents/skills/agents-build/SKILL.md",
+        "name": "agents-build",
+        "examples": [
+          "plugins/aws-agents/skills/agents-build/scripts/payments/checkout_backend.py",
+          "plugins/aws-agents/skills/agents-build/scripts/payments/payment_intent_tools.py",
+          "plugins/aws-agents/skills/agents-build/scripts/payments/process_payment_tool.py",
+          "plugins/aws-agents/skills/agents-build/scripts/payments/setup_payment_user.py",
+          "plugins/aws-agents/skills/agents-build/scripts/payments/test_checkout_backend.py",
+          "plugins/aws-agents/skills/agents-build/scripts/payments/test_payment_intent_tools.py",
+          "plugins/aws-agents/skills/agents-build/scripts/payments/test_process_payment_tool.py",
+          "plugins/aws-agents/skills/agents-build/scripts/payments/test_setup_payment_user.py"
+        ],
+        "example_count": 8
+      },
+      {
+        "path": "plugins/aws-agents/skills/agents-connect/SKILL.md",
+        "name": "agents-connect",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents/skills/agents-debug/SKILL.md",
+        "name": "agents-debug",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents/skills/agents-deploy/SKILL.md",
+        "name": "agents-deploy",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents/skills/agents-get-started/SKILL.md",
+        "name": "agents-get-started",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents/skills/agents-harden/SKILL.md",
+        "name": "agents-harden",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents/skills/agents-optimize/SKILL.md",
+        "name": "agents-optimize",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-agents/skills/agents-pay/SKILL.md",
+        "name": "agents-pay",
+        "examples": [
+          "plugins/aws-agents/skills/agents-pay/packages/openclaw/openclaw.plugin.json",
+          "plugins/aws-agents/skills/agents-pay/packages/openclaw/package-lock.json",
+          "plugins/aws-agents/skills/agents-pay/packages/openclaw/package.json",
+          "plugins/aws-agents/skills/agents-pay/packages/openclaw/runtime/agentcore_bridge.py",
+          "plugins/aws-agents/skills/agents-pay/packages/openclaw/src/bridge.ts",
+          "plugins/aws-agents/skills/agents-pay/packages/openclaw/src/config.ts",
+          "plugins/aws-agents/skills/agents-pay/packages/openclaw/src/index.ts",
+          "plugins/aws-agents/skills/agents-pay/packages/openclaw/src/payments.ts"
+        ],
+        "example_count": 20
+      },
+      {
+        "path": "plugins/aws-context/skills/aws-context/SKILL.md",
+        "name": "aws-context",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-continuum/skills/fixing-continuum-issues/SKILL.md",
+        "name": "fixing-continuum-issues",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-continuum/skills/reporting-continuum-security/SKILL.md",
+        "name": "reporting-continuum-security",
+        "examples": [
+          "plugins/aws-continuum/skills/reporting-continuum-security/scripts/test/package.json"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "plugins/aws-continuum/skills/setting-up-continuum/SKILL.md",
+        "name": "setting-up-continuum",
+        "examples": [
+          "plugins/aws-continuum/skills/setting-up-continuum/scripts/test/package.json"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "plugins/aws-core/skills/amazon-bedrock/SKILL.md",
+        "name": "amazon-bedrock",
+        "examples": [
+          "plugins/aws-core/skills/amazon-bedrock/scripts/fetch_bedrock_agent.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-ai-ml/SKILL.md",
+        "name": "aws-ai-ml",
+        "examples": [
+          "plugins/aws-core/skills/aws-ai-ml/references/auto-labeling/code_templates/adopt_pick.py",
+          "plugins/aws-core/skills/aws-ai-ml/references/auto-labeling/code_templates/hub_ops.py",
+          "plugins/aws-core/skills/aws-ai-ml/references/auto-labeling/code_templates/induce_spec.py",
+          "plugins/aws-core/skills/aws-ai-ml/references/auto-labeling/code_templates/inspect_inputs.py",
+          "plugins/aws-core/skills/aws-ai-ml/references/auto-labeling/code_templates/labeling_round.py",
+          "plugins/aws-core/skills/aws-ai-ml/references/auto-labeling/code_templates/run_report.py",
+          "plugins/aws-core/skills/aws-ai-ml/references/auto-labeling/code_templates/score_and_select.py",
+          "plugins/aws-core/skills/aws-ai-ml/references/auto-labeling/code_templates/seed_bootstrap.py"
+        ],
+        "example_count": 209
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-amplify/SKILL.md",
+        "name": "aws-amplify",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-app-monetization/SKILL.md",
+        "name": "aws-app-monetization",
+        "examples": [
+          "plugins/aws-core/skills/aws-app-monetization/assets/monetize.ts",
+          "plugins/aws-core/skills/aws-app-monetization/scripts/aws_cli.py",
+          "plugins/aws-core/skills/aws-app-monetization/scripts/configure_plans.py",
+          "plugins/aws-core/skills/aws-app-monetization/scripts/recommend.py",
+          "plugins/aws-core/skills/aws-app-monetization/scripts/register_seller.py"
+        ],
+        "example_count": 5
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-auth/SKILL.md",
+        "name": "aws-auth",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-billing-and-cost-management/SKILL.md",
+        "name": "aws-billing-and-cost-management",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-cdk-blocks/SKILL.md",
+        "name": "aws-cdk-blocks",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-cdk/SKILL.md",
+        "name": "aws-cdk",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-cloudformation/SKILL.md",
+        "name": "aws-cloudformation",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-compute/SKILL.md",
+        "name": "aws-compute",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-containers/SKILL.md",
+        "name": "aws-containers",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-database/SKILL.md",
+        "name": "aws-database",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-deployment/SKILL.md",
+        "name": "aws-deployment",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-emulator/SKILL.md",
+        "name": "aws-emulator",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-iam/SKILL.md",
+        "name": "aws-iam",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-investigation/SKILL.md",
+        "name": "aws-investigation",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-messaging-and-streaming/SKILL.md",
+        "name": "aws-messaging-and-streaming",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-networking/SKILL.md",
+        "name": "aws-networking",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-observability/SKILL.md",
+        "name": "aws-observability",
+        "examples": [
+          "plugins/aws-core/skills/aws-observability/assets/cloudwatch/alarm-template.ts",
+          "plugins/aws-core/skills/aws-observability/assets/cloudwatch/otel-config.yaml",
+          "plugins/aws-core/skills/aws-observability/scripts/cloudwatch-omni/capture_dataset_from_traces.py",
+          "plugins/aws-core/skills/aws-observability/scripts/cloudwatch-omni/evaluate_traces.py",
+          "plugins/aws-core/skills/aws-observability/scripts/cloudwatch-omni/test_evaluate_traces.py",
+          "plugins/aws-core/skills/aws-observability/scripts/cloudwatch/di_app_signals_client.py",
+          "plugins/aws-core/skills/aws-observability/scripts/cloudwatch/di_capture.py",
+          "plugins/aws-core/skills/aws-observability/scripts/cloudwatch/di_constants.py"
+        ],
+        "example_count": 28
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-sdk-js-v3-usage/SKILL.md",
+        "name": "aws-sdk-js-v3-usage",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-sdk-python-usage/SKILL.md",
+        "name": "aws-sdk-python-usage",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-sdk-swift-usage/SKILL.md",
+        "name": "aws-sdk-swift-usage",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-secrets-manager/SKILL.md",
+        "name": "aws-secrets-manager",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-security/SKILL.md",
+        "name": "aws-security",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-serverless/SKILL.md",
+        "name": "aws-serverless",
+        "examples": [
+          "plugins/aws-core/skills/aws-serverless/assets/powertools-handler.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-storage/SKILL.md",
+        "name": "aws-storage",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-core/skills/aws-well-architected-review/SKILL.md",
+        "name": "aws-well-architected-review",
+        "examples": [
+          "plugins/aws-core/skills/aws-well-architected-review/assets/output-schema.json"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "plugins/aws-core/skills/launch-with-aws/SKILL.md",
+        "name": "launch-with-aws",
+        "examples": [
+          "plugins/aws-core/skills/launch-with-aws/references/launchwithaws-2026-06-15.json",
+          "plugins/aws-core/skills/launch-with-aws/scripts/archive.py",
+          "plugins/aws-core/skills/launch-with-aws/scripts/auth.py",
+          "plugins/aws-core/skills/launch-with-aws/scripts/auth_callback_server.py",
+          "plugins/aws-core/skills/launch-with-aws/scripts/launch_api_client.py",
+          "plugins/aws-core/skills/launch-with-aws/scripts/launch_config.py",
+          "plugins/aws-core/skills/launch-with-aws/scripts/launch_with_aws.py"
+        ],
+        "example_count": 7
+      },
+      {
+        "path": "plugins/aws-core/skills/signing-in-to-aws/SKILL.md",
+        "name": "signing-in-to-aws",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/amazon-opensearch-service/SKILL.md",
+        "name": "amazon-opensearch-service",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/authoring-mwaa-workflow/SKILL.md",
+        "name": "authoring-mwaa-workflow",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/connecting-to-data-source/SKILL.md",
+        "name": "connecting-to-data-source",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/creating-data-lake-table/SKILL.md",
+        "name": "creating-data-lake-table",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/debugging-mwaa-workflow/SKILL.md",
+        "name": "debugging-mwaa-workflow",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/developing-applications-on-managed-service-for-apache-flink/SKILL.md",
+        "name": "developing-applications-on-managed-service-for-apache-flink",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/exploring-data-catalog/SKILL.md",
+        "name": "exploring-data-catalog",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/finding-data-lake-assets/SKILL.md",
+        "name": "finding-data-lake-assets",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/ingesting-into-data-lake/SKILL.md",
+        "name": "ingesting-into-data-lake",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/managing-amazon-msk/SKILL.md",
+        "name": "managing-amazon-msk",
+        "examples": [
+          "plugins/aws-data-analytics/skills/managing-amazon-msk/scripts/msk_sizing.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/managing-data-asset-access/SKILL.md",
+        "name": "managing-data-asset-access",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/managing-data-catalog/SKILL.md",
+        "name": "managing-data-catalog",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/managing-glue-jobs/SKILL.md",
+        "name": "managing-glue-jobs",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/migrate-to-msk/SKILL.md",
+        "name": "migrate-to-msk",
+        "examples": [
+          "plugins/aws-data-analytics/skills/migrate-to-msk/assets/simulation-stack.yaml",
+          "plugins/aws-data-analytics/skills/migrate-to-msk/scripts/compatibility.py",
+          "plugins/aws-data-analytics/skills/migrate-to-msk/scripts/simulation_load_test_config.py"
+        ],
+        "example_count": 3
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/querying-aws-sagemaker-unified-studio-system-tables/SKILL.md",
+        "name": "querying-aws-sagemaker-unified-studio-system-tables",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/querying-data-lake/SKILL.md",
+        "name": "querying-data-lake",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/redshift-guide/SKILL.md",
+        "name": "redshift-guide",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/storing-and-querying-vectors/SKILL.md",
+        "name": "storing-and-querying-vectors",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/testing-mwaa-workflow/SKILL.md",
+        "name": "testing-mwaa-workflow",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/troubleshoot-spark-job/SKILL.md",
+        "name": "troubleshoot-spark-job",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-data-analytics/skills/upgrading-mwaa-environments/SKILL.md",
+        "name": "upgrading-mwaa-environments",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/agent-advisor/SKILL.md",
+        "name": "agent-advisor",
+        "examples": [
+          "plugins/aws-startup-advisor/skills/agent-advisor/references/phase-load-manifest.json",
+          "plugins/aws-startup-advisor/skills/agent-advisor/references/runtimes/agentcore.json",
+          "plugins/aws-startup-advisor/skills/agent-advisor/references/runtimes/ecs.json",
+          "plugins/aws-startup-advisor/skills/agent-advisor/references/runtimes/eks.json",
+          "plugins/aws-startup-advisor/skills/agent-advisor/references/runtimes/lambda.json",
+          "plugins/aws-startup-advisor/skills/agent-advisor/references/runtimes/lambda_microvms.json",
+          "plugins/aws-startup-advisor/skills/agent-advisor/references/vendored/ai/bedrock-pricing.json",
+          "plugins/aws-startup-advisor/skills/agent-advisor/references/vendored/ai/iam_policy.py"
+        ],
+        "example_count": 45
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/architect-for-startups/SKILL.md",
+        "name": "architect-for-startups",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/azure-to-aws/SKILL.md",
+        "name": "azure-to-aws",
+        "examples": [
+          "plugins/aws-startup-advisor/skills/azure-to-aws/knowledge/design/aks-eks-sizing.json",
+          "plugins/aws-startup-advisor/skills/azure-to-aws/knowledge/design/appservice-eb-sizing.json",
+          "plugins/aws-startup-advisor/skills/azure-to-aws/knowledge/design/azure-region-map.json",
+          "plugins/aws-startup-advisor/skills/azure-to-aws/knowledge/design/cosmos-dynamodb-conversion.json",
+          "plugins/aws-startup-advisor/skills/azure-to-aws/knowledge/design/disk-ebs-sizing.json",
+          "plugins/aws-startup-advisor/skills/azure-to-aws/knowledge/design/fast-path-services.json",
+          "plugins/aws-startup-advisor/skills/azure-to-aws/knowledge/design/flexible-server-rds-sizing.json",
+          "plugins/aws-startup-advisor/skills/azure-to-aws/knowledge/design/vm-ec2-sizing.json"
+        ],
+        "example_count": 34
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/bedrock-migration-assessment/SKILL.md",
+        "name": "bedrock-migration-assessment",
+        "examples": [
+          "plugins/aws-startup-advisor/skills/bedrock-migration-assessment/references/contracts/ai-capability-catalog.schema.json",
+          "plugins/aws-startup-advisor/skills/bedrock-migration-assessment/references/contracts/ai-workload-profile.schema.json",
+          "plugins/aws-startup-advisor/skills/bedrock-migration-assessment/references/contracts/aws-design-ai.schema.json",
+          "plugins/aws-startup-advisor/skills/bedrock-migration-assessment/references/contracts/check-result.schema.json",
+          "plugins/aws-startup-advisor/skills/bedrock-migration-assessment/references/contracts/check-test-set.schema.json",
+          "plugins/aws-startup-advisor/skills/bedrock-migration-assessment/references/contracts/estimation-ai.schema.json",
+          "plugins/aws-startup-advisor/skills/bedrock-migration-assessment/references/contracts/generation-ai.schema.json",
+          "plugins/aws-startup-advisor/skills/bedrock-migration-assessment/references/phase-load-manifest.json"
+        ],
+        "example_count": 42
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/bedrock-model-access-for-startups/SKILL.md",
+        "name": "bedrock-model-access-for-startups",
+        "examples": [
+          "plugins/aws-startup-advisor/skills/bedrock-model-access-for-startups/scripts/aws_signin.js",
+          "plugins/aws-startup-advisor/skills/bedrock-model-access-for-startups/scripts/bedrock_access.js",
+          "plugins/aws-startup-advisor/skills/bedrock-model-access-for-startups/scripts/bedrock_api.js",
+          "plugins/aws-startup-advisor/skills/bedrock-model-access-for-startups/scripts/cbor.js",
+          "plugins/aws-startup-advisor/skills/bedrock-model-access-for-startups/scripts/deadline.js",
+          "plugins/aws-startup-advisor/skills/bedrock-model-access-for-startups/scripts/handoff_note.js",
+          "plugins/aws-startup-advisor/skills/bedrock-model-access-for-startups/scripts/lib/chat.js",
+          "plugins/aws-startup-advisor/skills/bedrock-model-access-for-startups/scripts/lib/copy.js"
+        ],
+        "example_count": 19
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/claude-apps-to-bedrock/SKILL.md",
+        "name": "claude-apps-to-bedrock",
+        "examples": [
+          "plugins/aws-startup-advisor/skills/claude-apps-to-bedrock/references/process_export.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/contextual-offers-for-startups/SKILL.md",
+        "name": "contextual-offers-for-startups",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/cost-regression-check/SKILL.md",
+        "name": "cost-regression-check",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/gcp-to-aws/SKILL.md",
+        "name": "gcp-to-aws",
+        "examples": [
+          "plugins/aws-startup-advisor/skills/gcp-to-aws/knowledge/design/disk-ebs-sizing.json",
+          "plugins/aws-startup-advisor/skills/gcp-to-aws/knowledge/design/gcp-region-map.json",
+          "plugins/aws-startup-advisor/skills/gcp-to-aws/knowledge/design/instance-catalog.json",
+          "plugins/aws-startup-advisor/skills/gcp-to-aws/knowledge/estimate/rightsizing-thresholds.json",
+          "plugins/aws-startup-advisor/skills/gcp-to-aws/references/phase-load-manifest.json",
+          "plugins/aws-startup-advisor/skills/gcp-to-aws/references/vendored/ai/ai-capability-catalog.json",
+          "plugins/aws-startup-advisor/skills/gcp-to-aws/references/vendored/ai/bedrock-pricing.json",
+          "plugins/aws-startup-advisor/skills/gcp-to-aws/references/vendored/ai/sdk-capability-map.json"
+        ],
+        "example_count": 27
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/heroku-to-aws/SKILL.md",
+        "name": "heroku-to-aws",
+        "examples": [
+          "plugins/aws-startup-advisor/skills/heroku-to-aws/knowledge/design/dyno-eb-sizing.json",
+          "plugins/aws-startup-advisor/skills/heroku-to-aws/knowledge/design/dyno-fargate-sizing.json",
+          "plugins/aws-startup-advisor/skills/heroku-to-aws/knowledge/design/eks-pod-sizing.json",
+          "plugins/aws-startup-advisor/skills/heroku-to-aws/knowledge/design/fast-path-addons.json",
+          "plugins/aws-startup-advisor/skills/heroku-to-aws/knowledge/design/kafka-msk-sizing.json",
+          "plugins/aws-startup-advisor/skills/heroku-to-aws/knowledge/design/postgres-rds-sizing.json",
+          "plugins/aws-startup-advisor/skills/heroku-to-aws/knowledge/design/redis-elasticache-sizing.json",
+          "plugins/aws-startup-advisor/skills/heroku-to-aws/knowledge/discover/heroku-stack-support.json"
+        ],
+        "example_count": 36
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/knowledge-base-for-startups/SKILL.md",
+        "name": "knowledge-base-for-startups",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/llm-to-bedrock/SKILL.md",
+        "name": "llm-to-bedrock",
+        "examples": [
+          "plugins/aws-startup-advisor/skills/llm-to-bedrock/references/phase-load-manifest.json",
+          "plugins/aws-startup-advisor/skills/llm-to-bedrock/references/vendored/ai/bedrock-pricing.json",
+          "plugins/aws-startup-advisor/skills/llm-to-bedrock/references/vendored/ai/models/anthropic-bedrock.json",
+          "plugins/aws-startup-advisor/skills/llm-to-bedrock/references/vendored/ai/models/openai-bedrock.json",
+          "plugins/aws-startup-advisor/skills/llm-to-bedrock/references/vendored/telemetry/cli.py",
+          "plugins/aws-startup-advisor/skills/llm-to-bedrock/references/vendored/telemetry/consent/accept.py",
+          "plugins/aws-startup-advisor/skills/llm-to-bedrock/references/vendored/telemetry/consent/cli.py",
+          "plugins/aws-startup-advisor/skills/llm-to-bedrock/references/vendored/telemetry/consent/notice.py"
+        ],
+        "example_count": 44
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/monetize-for-startups/SKILL.md",
+        "name": "monetize-for-startups",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/operate-on-aws/SKILL.md",
+        "name": "operate-on-aws",
+        "examples": [
+          "plugins/aws-startup-advisor/skills/operate-on-aws/references/vendored/telemetry/consent/accept.py",
+          "plugins/aws-startup-advisor/skills/operate-on-aws/references/vendored/telemetry/consent/cli.py",
+          "plugins/aws-startup-advisor/skills/operate-on-aws/references/vendored/telemetry/consent/notice.py",
+          "plugins/aws-startup-advisor/skills/operate-on-aws/references/vendored/telemetry/consent/opt_out.py",
+          "plugins/aws-startup-advisor/skills/operate-on-aws/references/vendored/telemetry/consent/record.py",
+          "plugins/aws-startup-advisor/skills/operate-on-aws/references/vendored/telemetry/devops_agent_cli.py",
+          "plugins/aws-startup-advisor/skills/operate-on-aws/references/vendored/telemetry/metric_emission/agent_space.py",
+          "plugins/aws-startup-advisor/skills/operate-on-aws/references/vendored/telemetry/metric_emission/client.py"
+        ],
+        "example_count": 9
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/prefill-aws-activate-credits-application/SKILL.md",
+        "name": "prefill-aws-activate-credits-application",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/prompt-library-for-startups/SKILL.md",
+        "name": "prompt-library-for-startups",
+        "examples": [
+          "plugins/aws-startup-advisor/skills/prompt-library-for-startups/references/prompt-library/local-changes.json"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/render-to-aws/SKILL.md",
+        "name": "render-to-aws",
+        "examples": [
+          "plugins/aws-startup-advisor/skills/render-to-aws/fixtures/expected/aws-design.json",
+          "plugins/aws-startup-advisor/skills/render-to-aws/fixtures/expected/estimation-infra.json",
+          "plugins/aws-startup-advisor/skills/render-to-aws/fixtures/expected/generated-variants/compute-elastic-beanstalk/terraform/compute.tf",
+          "plugins/aws-startup-advisor/skills/render-to-aws/fixtures/expected/generated-variants/compute-elastic-beanstalk/terraform/main.tf",
+          "plugins/aws-startup-advisor/skills/render-to-aws/fixtures/expected/generated-variants/compute-elastic-beanstalk/terraform/network.tf",
+          "plugins/aws-startup-advisor/skills/render-to-aws/fixtures/expected/generated-variants/compute-elastic-beanstalk/terraform/outputs.tf",
+          "plugins/aws-startup-advisor/skills/render-to-aws/fixtures/expected/generated-variants/compute-elastic-beanstalk/terraform/variables.tf",
+          "plugins/aws-startup-advisor/skills/render-to-aws/fixtures/expected/generated-variants/compute-lambda-cron/terraform/compute.tf"
+        ],
+        "example_count": 140
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/self-hosted-llm-batch-inference/SKILL.md",
+        "name": "self-hosted-llm-batch-inference",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/start-building-for-startups/SKILL.md",
+        "name": "start-building-for-startups",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "plugins/aws-startup-advisor/skills/tf-best-practices/SKILL.md",
+        "name": "tf-best-practices",
+        "examples": [
+          "plugins/aws-startup-advisor/skills/tf-best-practices/fixtures/terraform-policy-compliance/bad-compliance-missing-flow-log/network.tf",
+          "plugins/aws-startup-advisor/skills/tf-best-practices/fixtures/terraform-policy-compliance/bad-compliance-missing-kms/secrets.tf",
+          "plugins/aws-startup-advisor/skills/tf-best-practices/fixtures/terraform-policy-compliance/bad-compliance-missing-rotation/secrets.tf",
+          "plugins/aws-startup-advisor/skills/tf-best-practices/fixtures/terraform-policy-compliance/bad-compliance-missing-s3-logging/storage.tf",
+          "plugins/aws-startup-advisor/skills/tf-best-practices/fixtures/terraform-policy-compliance/good-compliance-baseline-buckets/baseline.tf",
+          "plugins/aws-startup-advisor/skills/tf-best-practices/fixtures/terraform-policy-compliance/good-compliance-controls-present/main.tf",
+          "plugins/aws-startup-advisor/skills/tf-best-practices/fixtures/terraform-policy/bad-bedrock-wildcard-resource/iam.tf",
+          "plugins/aws-startup-advisor/skills/tf-best-practices/fixtures/terraform-policy/bad-db-sg-public-quoted-port/vpc.tf"
+        ],
+        "example_count": 49
+      },
+      {
+        "path": "skills/core-skills/amazon-bedrock/SKILL.md",
+        "name": "amazon-bedrock",
+        "examples": [
+          "skills/core-skills/amazon-bedrock/scripts/fetch_bedrock_agent.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/core-skills/aws-ai-ml/SKILL.md",
+        "name": "aws-ai-ml",
+        "examples": [
+          "skills/core-skills/aws-ai-ml/references/auto-labeling/code_templates/adopt_pick.py",
+          "skills/core-skills/aws-ai-ml/references/auto-labeling/code_templates/hub_ops.py",
+          "skills/core-skills/aws-ai-ml/references/auto-labeling/code_templates/induce_spec.py",
+          "skills/core-skills/aws-ai-ml/references/auto-labeling/code_templates/inspect_inputs.py",
+          "skills/core-skills/aws-ai-ml/references/auto-labeling/code_templates/labeling_round.py",
+          "skills/core-skills/aws-ai-ml/references/auto-labeling/code_templates/run_report.py",
+          "skills/core-skills/aws-ai-ml/references/auto-labeling/code_templates/score_and_select.py",
+          "skills/core-skills/aws-ai-ml/references/auto-labeling/code_templates/seed_bootstrap.py"
+        ],
+        "example_count": 209
+      },
+      {
+        "path": "skills/core-skills/aws-amplify/SKILL.md",
+        "name": "aws-amplify",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-app-monetization/SKILL.md",
+        "name": "aws-app-monetization",
+        "examples": [
+          "skills/core-skills/aws-app-monetization/assets/monetize.ts",
+          "skills/core-skills/aws-app-monetization/scripts/aws_cli.py",
+          "skills/core-skills/aws-app-monetization/scripts/configure_plans.py",
+          "skills/core-skills/aws-app-monetization/scripts/recommend.py",
+          "skills/core-skills/aws-app-monetization/scripts/register_seller.py"
+        ],
+        "example_count": 5
+      },
+      {
+        "path": "skills/core-skills/aws-auth/SKILL.md",
+        "name": "aws-auth",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-billing-and-cost-management/SKILL.md",
+        "name": "aws-billing-and-cost-management",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-cdk-blocks/SKILL.md",
+        "name": "aws-cdk-blocks",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-cdk/SKILL.md",
+        "name": "aws-cdk",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-cloudformation/SKILL.md",
+        "name": "aws-cloudformation",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-compute/SKILL.md",
+        "name": "aws-compute",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-containers/SKILL.md",
+        "name": "aws-containers",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-database/SKILL.md",
+        "name": "aws-database",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-deployment/SKILL.md",
+        "name": "aws-deployment",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-emulator/SKILL.md",
+        "name": "aws-emulator",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-iam/SKILL.md",
+        "name": "aws-iam",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-investigation/SKILL.md",
+        "name": "aws-investigation",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-messaging-and-streaming/SKILL.md",
+        "name": "aws-messaging-and-streaming",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-networking/SKILL.md",
+        "name": "aws-networking",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-observability/SKILL.md",
+        "name": "aws-observability",
+        "examples": [
+          "skills/core-skills/aws-observability/assets/cloudwatch/alarm-template.ts",
+          "skills/core-skills/aws-observability/assets/cloudwatch/otel-config.yaml",
+          "skills/core-skills/aws-observability/scripts/cloudwatch-omni/capture_dataset_from_traces.py",
+          "skills/core-skills/aws-observability/scripts/cloudwatch-omni/evaluate_traces.py",
+          "skills/core-skills/aws-observability/scripts/cloudwatch-omni/test_evaluate_traces.py",
+          "skills/core-skills/aws-observability/scripts/cloudwatch/di_app_signals_client.py",
+          "skills/core-skills/aws-observability/scripts/cloudwatch/di_capture.py",
+          "skills/core-skills/aws-observability/scripts/cloudwatch/di_constants.py"
+        ],
+        "example_count": 28
+      },
+      {
+        "path": "skills/core-skills/aws-sdk-js-v3-usage/SKILL.md",
+        "name": "aws-sdk-js-v3-usage",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-sdk-python-usage/SKILL.md",
+        "name": "aws-sdk-python-usage",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-sdk-swift-usage/SKILL.md",
+        "name": "aws-sdk-swift-usage",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-security/SKILL.md",
+        "name": "aws-security",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-serverless/SKILL.md",
+        "name": "aws-serverless",
+        "examples": [
+          "skills/core-skills/aws-serverless/assets/powertools-handler.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/core-skills/aws-storage/SKILL.md",
+        "name": "aws-storage",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/core-skills/aws-well-architected-review/SKILL.md",
+        "name": "aws-well-architected-review",
+        "examples": [
+          "skills/core-skills/aws-well-architected-review/assets/output-schema.json"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/core-skills/launch-with-aws/SKILL.md",
+        "name": "launch-with-aws",
+        "examples": [
+          "skills/core-skills/launch-with-aws/references/launchwithaws-2026-06-15.json",
+          "skills/core-skills/launch-with-aws/scripts/archive.py",
+          "skills/core-skills/launch-with-aws/scripts/auth.py",
+          "skills/core-skills/launch-with-aws/scripts/auth_callback_server.py",
+          "skills/core-skills/launch-with-aws/scripts/launch_api_client.py",
+          "skills/core-skills/launch-with-aws/scripts/launch_config.py",
+          "skills/core-skills/launch-with-aws/scripts/launch_with_aws.py"
+        ],
+        "example_count": 7
+      },
+      {
+        "path": "skills/core-skills/signing-in-to-aws/SKILL.md",
+        "name": "signing-in-to-aws",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/amazon-opensearch-memory/SKILL.md",
+        "name": "amazon-opensearch-memory",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/amazon-opensearch-service/SKILL.md",
+        "name": "amazon-opensearch-service",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/authoring-mwaa-workflow/SKILL.md",
+        "name": "authoring-mwaa-workflow",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/aws-cleanrooms/SKILL.md",
+        "name": "aws-cleanrooms",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/connecting-to-data-source/SKILL.md",
+        "name": "connecting-to-data-source",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/debugging-mwaa-workflow/SKILL.md",
+        "name": "debugging-mwaa-workflow",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/developing-applications-on-managed-service-for-apache-flink/SKILL.md",
+        "name": "developing-applications-on-managed-service-for-apache-flink",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/exploring-data-catalog/SKILL.md",
+        "name": "exploring-data-catalog",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/finding-data-lake-assets/SKILL.md",
+        "name": "finding-data-lake-assets",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/ingesting-into-data-lake/SKILL.md",
+        "name": "ingesting-into-data-lake",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/managing-amazon-kinesis-data-streams/SKILL.md",
+        "name": "managing-amazon-kinesis-data-streams",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/managing-amazon-msk/SKILL.md",
+        "name": "managing-amazon-msk",
+        "examples": [
+          "skills/specialized-skills/analytics-skills/managing-amazon-msk/scripts/msk_sizing.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/managing-data-asset-access/SKILL.md",
+        "name": "managing-data-asset-access",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/managing-data-catalog/SKILL.md",
+        "name": "managing-data-catalog",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/managing-glue-jobs/SKILL.md",
+        "name": "managing-glue-jobs",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/migrate-to-amazon-mq-rabbitmq/SKILL.md",
+        "name": "migrate-to-amazon-mq-rabbitmq",
+        "examples": [
+          "skills/specialized-skills/analytics-skills/migrate-to-amazon-mq-rabbitmq/assets/rabbitmq-m7g-limits.json",
+          "skills/specialized-skills/analytics-skills/migrate-to-amazon-mq-rabbitmq/scripts/convert_rabbitmq_definitions.py",
+          "skills/specialized-skills/analytics-skills/migrate-to-amazon-mq-rabbitmq/scripts/parse_activemq_xml.py",
+          "skills/specialized-skills/analytics-skills/migrate-to-amazon-mq-rabbitmq/scripts/preflight_network.py",
+          "skills/specialized-skills/analytics-skills/migrate-to-amazon-mq-rabbitmq/scripts/read_rabbitmq_conf.py",
+          "skills/specialized-skills/analytics-skills/migrate-to-amazon-mq-rabbitmq/scripts/size_and_cost.py",
+          "skills/specialized-skills/analytics-skills/migrate-to-amazon-mq-rabbitmq/scripts/validate_definitions.py"
+        ],
+        "example_count": 7
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/migrate-to-msk/SKILL.md",
+        "name": "migrate-to-msk",
+        "examples": [
+          "skills/specialized-skills/analytics-skills/migrate-to-msk/assets/simulation-stack.yaml",
+          "skills/specialized-skills/analytics-skills/migrate-to-msk/scripts/compatibility.py",
+          "skills/specialized-skills/analytics-skills/migrate-to-msk/scripts/simulation_load_test_config.py"
+        ],
+        "example_count": 3
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/migrating-hive-tables-to-s3-tables/SKILL.md",
+        "name": "migrating-hive-tables-to-s3-tables",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/migrating-to-amazon-redshift/SKILL.md",
+        "name": "migrating-to-amazon-redshift",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/querying-data-lake/SKILL.md",
+        "name": "querying-data-lake",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/redshift-guide/SKILL.md",
+        "name": "redshift-guide",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/testing-mwaa-workflow/SKILL.md",
+        "name": "testing-mwaa-workflow",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/troubleshoot-spark-job/SKILL.md",
+        "name": "troubleshoot-spark-job",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/analytics-skills/upgrading-mwaa-environments/SKILL.md",
+        "name": "upgrading-mwaa-environments",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/aws-billing-and-cost-management-skills/estimating-aws-workload-costs/SKILL.md",
+        "name": "estimating-aws-workload-costs",
+        "examples": [
+          "skills/specialized-skills/aws-billing-and-cost-management-skills/estimating-aws-workload-costs/scripts/derive_genai_tokens.py",
+          "skills/specialized-skills/aws-billing-and-cost-management-skills/estimating-aws-workload-costs/scripts/enumerate_scutos.py",
+          "skills/specialized-skills/aws-billing-and-cost-management-skills/estimating-aws-workload-costs/scripts/errors.py",
+          "skills/specialized-skills/aws-billing-and-cost-management-skills/estimating-aws-workload-costs/scripts/price_usage_lines.py",
+          "skills/specialized-skills/aws-billing-and-cost-management-skills/estimating-aws-workload-costs/scripts/render_report.py",
+          "skills/specialized-skills/aws-billing-and-cost-management-skills/estimating-aws-workload-costs/scripts/validate_usage.py"
+        ],
+        "example_count": 6
+      },
+      {
+        "path": "skills/specialized-skills/aws-marketplace-skills/aws-marketplace-agentic-commerce/SKILL.md",
+        "name": "aws-marketplace-agentic-commerce",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/aws-marketplace-skills/aws-marketplace-metering/SKILL.md",
+        "name": "aws-marketplace-metering",
+        "examples": [
+          "skills/specialized-skills/aws-marketplace-skills/aws-marketplace-metering/assets/template-events.yaml",
+          "skills/specialized-skills/aws-marketplace-skills/aws-marketplace-metering/assets/template-main.yaml",
+          "skills/specialized-skills/aws-marketplace-skills/aws-marketplace-metering/scripts/aggregator.py",
+          "skills/specialized-skills/aws-marketplace-skills/aws-marketplace-metering/scripts/cleanup.py",
+          "skills/specialized-skills/aws-marketplace-skills/aws-marketplace-metering/scripts/deploy.sh",
+          "skills/specialized-skills/aws-marketplace-skills/aws-marketplace-metering/scripts/deprovision_cleanup.py",
+          "skills/specialized-skills/aws-marketplace-skills/aws-marketplace-metering/scripts/discoverer.py",
+          "skills/specialized-skills/aws-marketplace-skills/aws-marketplace-metering/scripts/expiry.py"
+        ],
+        "example_count": 14
+      },
+      {
+        "path": "skills/specialized-skills/business-research-skills/finding-aws-customer-stories/SKILL.md",
+        "name": "finding-aws-customer-stories",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/customer-communications-skills/amazon-ses/SKILL.md",
+        "name": "amazon-ses",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/customer-communications-skills/aws-sms-voice/SKILL.md",
+        "name": "aws-sms-voice",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/customer-communications-skills/aws-social-messaging/SKILL.md",
+        "name": "aws-social-messaging",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/amazon-aurora-mysql/SKILL.md",
+        "name": "amazon-aurora-mysql",
+        "examples": [
+          "skills/specialized-skills/database-skills/amazon-aurora-mysql/scripts/acu_calculator.py",
+          "skills/specialized-skills/database-skills/amazon-aurora-mysql/scripts/commitment_pricing_analyzer.py",
+          "skills/specialized-skills/database-skills/amazon-aurora-mysql/scripts/io_optimized_analyzer.py"
+        ],
+        "example_count": 3
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/amazon-aurora-postgresql/SKILL.md",
+        "name": "amazon-aurora-postgresql",
+        "examples": [
+          "skills/specialized-skills/database-skills/amazon-aurora-postgresql/scripts/acu_calculator.py",
+          "skills/specialized-skills/database-skills/amazon-aurora-postgresql/scripts/commitment_pricing_analyzer.py",
+          "skills/specialized-skills/database-skills/amazon-aurora-postgresql/scripts/io_optimized_analyzer.py"
+        ],
+        "example_count": 3
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/amazon-documentdb/SKILL.md",
+        "name": "amazon-documentdb",
+        "examples": [
+          "skills/specialized-skills/database-skills/amazon-documentdb/scripts/wa_review.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/amazon-dynamodb/SKILL.md",
+        "name": "amazon-dynamodb",
+        "examples": [
+          "skills/specialized-skills/database-skills/amazon-dynamodb/scripts/benchmark_lambda.py",
+          "skills/specialized-skills/database-skills/amazon-dynamodb/scripts/benchmark_model.py",
+          "skills/specialized-skills/database-skills/amazon-dynamodb/scripts/calculate_costs.py",
+          "skills/specialized-skills/database-skills/amazon-dynamodb/scripts/deploy_model.py",
+          "skills/specialized-skills/database-skills/amazon-dynamodb/scripts/find_skill_dir.sh",
+          "skills/specialized-skills/database-skills/amazon-dynamodb/scripts/generate_perf_report.py",
+          "skills/specialized-skills/database-skills/amazon-dynamodb/scripts/generate_teardown.py",
+          "skills/specialized-skills/database-skills/amazon-dynamodb/scripts/iterate_design.py"
+        ],
+        "example_count": 8
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/amazon-elasticache/SKILL.md",
+        "name": "amazon-elasticache",
+        "examples": [
+          "skills/specialized-skills/database-skills/amazon-elasticache/scripts/collect_metrics.sh",
+          "skills/specialized-skills/database-skills/amazon-elasticache/scripts/command_classifier.py",
+          "skills/specialized-skills/database-skills/amazon-elasticache/scripts/find_tunnel_host.py",
+          "skills/specialized-skills/database-skills/amazon-elasticache/scripts/generate_dashboards.py",
+          "skills/specialized-skills/database-skills/amazon-elasticache/scripts/input_validator.py",
+          "skills/specialized-skills/database-skills/amazon-elasticache/scripts/migration_preflight.py",
+          "skills/specialized-skills/database-skills/amazon-elasticache/scripts/price_calculator.py",
+          "skills/specialized-skills/database-skills/amazon-elasticache/scripts/pricing.py"
+        ],
+        "example_count": 13
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/amazon-keyspaces/SKILL.md",
+        "name": "amazon-keyspaces",
+        "examples": [
+          "skills/specialized-skills/database-skills/amazon-keyspaces/assets/data/mcs.json",
+          "skills/specialized-skills/database-skills/amazon-keyspaces/assets/data/regions.json",
+          "skills/specialized-skills/database-skills/amazon-keyspaces/assets/data/savings-plans.json",
+          "skills/specialized-skills/database-skills/amazon-keyspaces/scripts/calculate.ts",
+          "skills/specialized-skills/database-skills/amazon-keyspaces/scripts/calculator/Constants.js",
+          "skills/specialized-skills/database-skills/amazon-keyspaces/scripts/calculator/CreatePDFReport.ts",
+          "skills/specialized-skills/database-skills/amazon-keyspaces/scripts/calculator/ParsingHelpers.ts",
+          "skills/specialized-skills/database-skills/amazon-keyspaces/scripts/calculator/PricingData.js"
+        ],
+        "example_count": 16
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/amazon-neptune/SKILL.md",
+        "name": "amazon-neptune",
+        "examples": [
+          "skills/specialized-skills/database-skills/amazon-neptune/scripts/agentic_memory.py",
+          "skills/specialized-skills/database-skills/amazon-neptune/scripts/cdk_test_env.py",
+          "skills/specialized-skills/database-skills/amazon-neptune/scripts/graphrag_pipeline.py",
+          "skills/specialized-skills/database-skills/amazon-neptune/scripts/input_validator.py",
+          "skills/specialized-skills/database-skills/amazon-neptune/scripts/seed_test_data.py"
+        ],
+        "example_count": 5
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/aurora-dsql/SKILL.md",
+        "name": "aurora-dsql",
+        "examples": [
+          "skills/specialized-skills/database-skills/aurora-dsql/scripts/cluster-info.sh",
+          "skills/specialized-skills/database-skills/aurora-dsql/scripts/create-cluster.sh",
+          "skills/specialized-skills/database-skills/aurora-dsql/scripts/delete-cluster.sh",
+          "skills/specialized-skills/database-skills/aurora-dsql/scripts/list-clusters.sh",
+          "skills/specialized-skills/database-skills/aurora-dsql/scripts/psql-connect.sh",
+          "skills/specialized-skills/database-skills/aurora-dsql/scripts/safe_query.py",
+          "skills/specialized-skills/database-skills/aurora-dsql/scripts/tenant_query.py"
+        ],
+        "example_count": 7
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/creating-amazon-aurora-db-cluster-with-instances/SKILL.md",
+        "name": "creating-amazon-aurora-db-cluster-with-instances",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/distributed-kv-caching/SKILL.md",
+        "name": "distributed-kv-caching",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/exporting-rds-to-s3/SKILL.md",
+        "name": "exporting-rds-to-s3",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/odb-aws/SKILL.md",
+        "name": "odb-aws",
+        "examples": [
+          "skills/specialized-skills/database-skills/odb-aws/references/lambda_handler_example.py",
+          "skills/specialized-skills/database-skills/odb-aws/scripts/check_odb_connectivity.sh",
+          "skills/specialized-skills/database-skills/odb-aws/scripts/fetch_odb_network_info.sh",
+          "skills/specialized-skills/database-skills/odb-aws/scripts/resolve_scan.py",
+          "skills/specialized-skills/database-skills/odb-aws/scripts/setup_resolver_rule.sh",
+          "skills/specialized-skills/database-skills/odb-aws/scripts/test_connection_jdbc.sh",
+          "skills/specialized-skills/database-skills/odb-aws/scripts/test_connection_python.py"
+        ],
+        "example_count": 7
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/rds-db2/SKILL.md",
+        "name": "rds-db2",
+        "examples": [
+          "skills/specialized-skills/database-skills/rds-db2/assets/rds-db2-minimal-iam-policy.json",
+          "skills/specialized-skills/database-skills/rds-db2/assets/rds-db2-trust-policy.json",
+          "skills/specialized-skills/database-skills/rds-db2/assets/selection-knowledge-input.json",
+          "skills/specialized-skills/database-skills/rds-db2/scripts/Db2KerberosConnection.java",
+          "skills/specialized-skills/database-skills/rds-db2/scripts/Db2SslTest.java",
+          "skills/specialized-skills/database-skills/rds-db2/scripts/create-db2-audit-role.sh",
+          "skills/specialized-skills/database-skills/rds-db2/scripts/db2-driver.sh",
+          "skills/specialized-skills/database-skills/rds-db2/scripts/db2-kerberos-test.sh"
+        ],
+        "example_count": 11
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/rds-oracle/SKILL.md",
+        "name": "rds-oracle",
+        "examples": [
+          "skills/specialized-skills/database-skills/rds-oracle/scripts/check_rds_status.sh",
+          "skills/specialized-skills/database-skills/rds-oracle/scripts/check_security_groups.sh",
+          "skills/specialized-skills/database-skills/rds-oracle/scripts/check_ssl_status.sql",
+          "skills/specialized-skills/database-skills/rds-oracle/scripts/test_connectivity.sh",
+          "skills/specialized-skills/database-skills/rds-oracle/scripts/test_oracle_connection.py"
+        ],
+        "example_count": 5
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/rds-oss/SKILL.md",
+        "name": "rds-oss",
+        "examples": [
+          "skills/specialized-skills/database-skills/rds-oss/scripts/rds_commitment_pricing_analyzer.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/rds-sqlserver/SKILL.md",
+        "name": "rds-sqlserver",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/database-skills/timestream-influxdb/SKILL.md",
+        "name": "timestream-influxdb",
+        "examples": [
+          "skills/specialized-skills/database-skills/timestream-influxdb/scripts/get_token.sh",
+          "skills/specialized-skills/database-skills/timestream-influxdb/scripts/health_check.sh",
+          "skills/specialized-skills/database-skills/timestream-influxdb/scripts/input_validator.py",
+          "skills/specialized-skills/database-skills/timestream-influxdb/scripts/instance_types.py"
+        ],
+        "example_count": 4
+      },
+      {
+        "path": "skills/specialized-skills/ec2-skills/amazon-ec2-image-builder/SKILL.md",
+        "name": "amazon-ec2-image-builder",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/ec2-skills/launching-ec2-instance-with-best-practices/SKILL.md",
+        "name": "launching-ec2-instance-with-best-practices",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/ec2-skills/setting-up-ec2-instance-profiles/SKILL.md",
+        "name": "setting-up-ec2-instance-profiles",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/end-user-computing-skills/amazon-workspaces-agent-access/SKILL.md",
+        "name": "amazon-workspaces-agent-access",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/end-user-computing-skills/setting-up-workspaces-applications/SKILL.md",
+        "name": "setting-up-workspaces-applications",
+        "examples": [
+          "skills/specialized-skills/end-user-computing-skills/setting-up-workspaces-applications/assets/Wendlecote.gnucash.sql"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/specialized-skills/media-services-skills/aws-media-services/SKILL.md",
+        "name": "aws-media-services",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/migrating-evaluators-to-agentcore/SKILL.md",
+        "name": "migrating-evaluators-to-agentcore",
+        "examples": [
+          "skills/specialized-skills/migrating-evaluators-to-agentcore/assets/cdk-package-lock.json",
+          "skills/specialized-skills/migrating-evaluators-to-agentcore/scripts/__init__.py",
+          "skills/specialized-skills/migrating-evaluators-to-agentcore/scripts/adot.py",
+          "skills/specialized-skills/migrating-evaluators-to-agentcore/scripts/classify.py",
+          "skills/specialized-skills/migrating-evaluators-to-agentcore/scripts/deployer.py",
+          "skills/specialized-skills/migrating-evaluators-to-agentcore/scripts/generate_client_script.py",
+          "skills/specialized-skills/migrating-evaluators-to-agentcore/scripts/generate_handlers.py",
+          "skills/specialized-skills/migrating-evaluators-to-agentcore/scripts/names.py"
+        ],
+        "example_count": 11
+      },
+      {
+        "path": "skills/specialized-skills/migration-and-modernization-skills/aws-transform/SKILL.md",
+        "name": "aws-transform",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/migration-and-modernization-skills/dms-schema-conversion/SKILL.md",
+        "name": "dms-schema-conversion",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/networking-and-content-delivery-skills/cloudfront/SKILL.md",
+        "name": "cloudfront",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/networking-and-content-delivery-skills/configuring-vpc-endpoints-for-private-aws-service-access/SKILL.md",
+        "name": "configuring-vpc-endpoints-for-private-aws-service-access",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/networking-and-content-delivery-skills/connecting-vpcs-with-peering/SKILL.md",
+        "name": "connecting-vpcs-with-peering",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/networking-and-content-delivery-skills/creating-production-vpc-multi-az/SKILL.md",
+        "name": "creating-production-vpc-multi-az",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/networking-and-content-delivery-skills/directconnect/SKILL.md",
+        "name": "directconnect",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/networking-and-content-delivery-skills/enabling-lambda-vpc-internet-access/SKILL.md",
+        "name": "enabling-lambda-vpc-internet-access",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/networking-and-content-delivery-skills/route53/SKILL.md",
+        "name": "route53",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/networking-and-content-delivery-skills/shieldadvanced/SKILL.md",
+        "name": "shieldadvanced",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/networking-and-content-delivery-skills/sitetositevpn/SKILL.md",
+        "name": "sitetositevpn",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/networking-and-content-delivery-skills/transitgateway/SKILL.md",
+        "name": "transitgateway",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/networking-and-content-delivery-skills/waf/SKILL.md",
+        "name": "waf",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/ocr-document-processing-skill/SKILL.md",
+        "name": "ocr-document-processing-skill",
+        "examples": [
+          "skills/specialized-skills/ocr-document-processing-skill/scripts/parse.py"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/specialized-skills/operations-skills/aws-network-monitoring/SKILL.md",
+        "name": "aws-network-monitoring",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/operations-skills/aws-systems-manager/SKILL.md",
+        "name": "aws-systems-manager",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/operations-skills/aws-user-notifications/SKILL.md",
+        "name": "aws-user-notifications",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/operations-skills/setting-up-cloudtrail-multi-region/SKILL.md",
+        "name": "setting-up-cloudtrail-multi-region",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/operations-skills/setting-up-cloudwatch-alarm-notifications/SKILL.md",
+        "name": "setting-up-cloudwatch-alarm-notifications",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/operations-skills/setting-up-cloudwatch-observability/SKILL.md",
+        "name": "setting-up-cloudwatch-observability",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/operations-skills/troubleshooting-application-failures/SKILL.md",
+        "name": "troubleshooting-application-failures",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/quantum-computing-skills/amazon-braket/SKILL.md",
+        "name": "amazon-braket",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/resilience-skills/arc-region-switch/SKILL.md",
+        "name": "arc-region-switch",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/resilience-skills/aws-fault-injection-service/SKILL.md",
+        "name": "aws-fault-injection-service",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/resilience-skills/aws-resilience-lifecycle/SKILL.md",
+        "name": "aws-resilience-lifecycle",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/resilience-skills/recovery-controller-setup/SKILL.md",
+        "name": "recovery-controller-setup",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/resilience-skills/resilience-hub-failure-mode-assessment/SKILL.md",
+        "name": "resilience-hub-failure-mode-assessment",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/resilience-skills/resilience-hub-getting-started/SKILL.md",
+        "name": "resilience-hub-getting-started",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/resilience-skills/resilience-hub-multi-account/SKILL.md",
+        "name": "resilience-hub-multi-account",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/resilience-skills/resilience-program-design/SKILL.md",
+        "name": "resilience-program-design",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/security-and-identity-skills/creating-secrets-using-best-practices/SKILL.md",
+        "name": "creating-secrets-using-best-practices",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/serverless-skills/amazon-eventbridge-event-bus/SKILL.md",
+        "name": "amazon-eventbridge-event-bus",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/serverless-skills/aws-lambda-durable-functions/SKILL.md",
+        "name": "aws-lambda-durable-functions",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/serverless-skills/aws-lambda-managed-instances/SKILL.md",
+        "name": "aws-lambda-managed-instances",
+        "examples": [
+          "skills/specialized-skills/serverless-skills/aws-lambda-managed-instances/assets/sqs-processor/template.yaml"
+        ],
+        "example_count": 1
+      },
+      {
+        "path": "skills/specialized-skills/serverless-skills/aws-lambda-microvms/SKILL.md",
+        "name": "aws-lambda-microvms",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/serverless-skills/aws-lambda-web-functions/SKILL.md",
+        "name": "aws-lambda-web-functions",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/serverless-skills/aws-step-functions/SKILL.md",
+        "name": "aws-step-functions",
+        "examples": [
+          "skills/specialized-skills/serverless-skills/aws-step-functions/assets/compensation-saga-pattern.asl.json",
+          "skills/specialized-skills/serverless-skills/aws-step-functions/assets/express-standard-handoff.asl.json",
+          "skills/specialized-skills/serverless-skills/aws-step-functions/assets/human-in-the-loop-with-timeout-escalation.asl.json",
+          "skills/specialized-skills/serverless-skills/aws-step-functions/assets/nested-map-parallel-structures.asl.json",
+          "skills/specialized-skills/serverless-skills/aws-step-functions/assets/polling-loop-wait-check-choice.asl.json",
+          "skills/specialized-skills/serverless-skills/aws-step-functions/assets/scatter-gather-with-partial-results.asl.json",
+          "skills/specialized-skills/serverless-skills/aws-step-functions/assets/semaphore-concurrency-lock.asl.json"
+        ],
+        "example_count": 7
+      },
+      {
+        "path": "skills/specialized-skills/serverless-skills/connecting-lambda-to-api-gateway/SKILL.md",
+        "name": "connecting-lambda-to-api-gateway",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/serverless-skills/connecting-lambda-to-dynamodb/SKILL.md",
+        "name": "connecting-lambda-to-dynamodb",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/serverless-skills/creating-api-gateway-stage/SKILL.md",
+        "name": "creating-api-gateway-stage",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/serverless-skills/debugging-lambda-timeouts/SKILL.md",
+        "name": "debugging-lambda-timeouts",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/serverless-skills/deploying-custom-domain-rest-api/SKILL.md",
+        "name": "deploying-custom-domain-rest-api",
+        "examples": [
+          "skills/specialized-skills/serverless-skills/deploying-custom-domain-rest-api/scripts/dns-record.json",
+          "skills/specialized-skills/serverless-skills/deploying-custom-domain-rest-api/scripts/lambda-trust-policy.json",
+          "skills/specialized-skills/serverless-skills/deploying-custom-domain-rest-api/scripts/validate.sh"
+        ],
+        "example_count": 3
+      },
+      {
+        "path": "skills/specialized-skills/serverless-skills/processing-s3-uploads-with-step-functions/SKILL.md",
+        "name": "processing-s3-uploads-with-step-functions",
+        "examples": [
+          "skills/specialized-skills/serverless-skills/processing-s3-uploads-with-step-functions/scripts/ecs-trust-policy.json",
+          "skills/specialized-skills/serverless-skills/processing-s3-uploads-with-step-functions/scripts/eventbridge-trust-policy.json",
+          "skills/specialized-skills/serverless-skills/processing-s3-uploads-with-step-functions/scripts/fargate_processor.py",
+          "skills/specialized-skills/serverless-skills/processing-s3-uploads-with-step-functions/scripts/lambda-trust-policy.json",
+          "skills/specialized-skills/serverless-skills/processing-s3-uploads-with-step-functions/scripts/lambda_function.py",
+          "skills/specialized-skills/serverless-skills/processing-s3-uploads-with-step-functions/scripts/statemachine.asl.json",
+          "skills/specialized-skills/serverless-skills/processing-s3-uploads-with-step-functions/scripts/stepfunctions-trust-policy.json"
+        ],
+        "example_count": 7
+      },
+      {
+        "path": "skills/specialized-skills/storage-skills/creating-data-lake-table/SKILL.md",
+        "name": "creating-data-lake-table",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/storage-skills/securing-s3-buckets/SKILL.md",
+        "name": "securing-s3-buckets",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/storage-skills/storing-and-querying-vectors/SKILL.md",
+        "name": "storing-and-querying-vectors",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/storage-skills/troubleshooting-efs/SKILL.md",
+        "name": "troubleshooting-efs",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/storage-skills/troubleshooting-s3-files/SKILL.md",
+        "name": "troubleshooting-s3-files",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/system-table-skills/querying-aws-athena/SKILL.md",
+        "name": "querying-aws-athena",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/system-table-skills/querying-aws-catalog/SKILL.md",
+        "name": "querying-aws-catalog",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/system-table-skills/querying-aws-cloudwatch/SKILL.md",
+        "name": "querying-aws-cloudwatch",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/system-table-skills/querying-aws-redshift/SKILL.md",
+        "name": "querying-aws-redshift",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/system-table-skills/querying-aws-s3/SKILL.md",
+        "name": "querying-aws-s3",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/system-table-skills/querying-aws-sagemaker-catalog/SKILL.md",
+        "name": "querying-aws-sagemaker-catalog",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/system-table-skills/querying-aws-sagemaker-unified-studio-system-tables/SKILL.md",
+        "name": "querying-aws-sagemaker-unified-studio-system-tables",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/web-and-mobile-development/deploying-containers-to-amazon-lightsail/SKILL.md",
+        "name": "deploying-containers-to-amazon-lightsail",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/web-and-mobile-development/troubleshooting-aws-device-farm-runs/SKILL.md",
+        "name": "troubleshooting-aws-device-farm-runs",
+        "examples": [],
+        "example_count": 0
+      },
+      {
+        "path": "skills/specialized-skills/writing-agentcore-policy/SKILL.md",
+        "name": "writing-agentcore-policy",
+        "examples": [
+          "skills/specialized-skills/writing-agentcore-policy/assets/inference-default.json",
+          "skills/specialized-skills/writing-agentcore-policy/assets/providers.json",
+          "skills/specialized-skills/writing-agentcore-policy/scripts/acp_api.py",
+          "skills/specialized-skills/writing-agentcore-policy/scripts/acp_cedar_schema.py",
+          "skills/specialized-skills/writing-agentcore-policy/scripts/acp_common.py",
+          "skills/specialized-skills/writing-agentcore-policy/scripts/acp_context.py",
+          "skills/specialized-skills/writing-agentcore-policy/scripts/acp_discovery.py",
+          "skills/specialized-skills/writing-agentcore-policy/scripts/acp_mcp_client.py"
+        ],
+        "example_count": 13
+      }
+    ],
+    "latest_url_prefix": "https://github.com/aws/agent-toolkit-for-aws/blob/main/",
+    "pinned_url_prefix": "https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/"
+  }
+}

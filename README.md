@@ -125,3 +125,8 @@ Seven task notebooks are available: [time-series forecasting](time_series/AWS-Ti
 ### Configurable quantiles
 
 Forecast defaults: 0.01, 0.10, 0.50, 0.90, 0.99. Edit QUANTILE_LEVELS in the notebook or pass decimal probabilities to forecast.py plan/run --quantiles 0.05 0.5 0.95. AWS accepts up to five unique ascending values from 0.01 through 0.99 in hundredth increments. Output CSV is Date followed by selected p-labels, no Item_Id; state and metrics archive the selected levels. A different selection requires a new training job. Do not mix independent forecasts into a single uncertainty distribution.
+
+
+## Multi-provider cloud infrastructure and agent toolkits
+
+Explore the [infrastructure catalog](infrastructure/README.md): 1,166 runnable per-service discovery/plan entry points across AWS (459), Google (338 Discovery APIs), Azure (156 ARM provider namespaces), OCI (174 exported client-service modules), and Snowflake (39 collection modules). Includes isolated five-provider Terraform sandbox recipes, official [toolkit and skill references](infrastructure/agent-toolkits/README.md), latest SageMaker schema-planning examples, and bounded Gemini agent evaluation. All defaults are offline; live reads require explicit confirmation. Never run paid or destructive cloud operations without account-owner approval. See [official sources](infrastructure/SOURCES.md) and the [coverage limitations](infrastructure/README.md).

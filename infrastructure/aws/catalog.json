@@ -1,0 +1,4228 @@
+{
+  "provider": "aws",
+  "snapshot_date": "2026-12-18",
+  "services": [
+    {
+      "id": "abuse-signal",
+      "title": "AWS Abuse Signal API",
+      "api_version": "2026-01-12",
+      "operations": 3,
+      "inventory": "ListAbuseReportStatuses",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/abuse-signal.html"
+    },
+    {
+      "id": "accessanalyzer",
+      "title": "Access Analyzer",
+      "api_version": "2019-11-01",
+      "operations": 39,
+      "inventory": "ListAnalyzers",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/accessanalyzer.html"
+    },
+    {
+      "id": "account",
+      "title": "AWS Account",
+      "api_version": "2021-02-01",
+      "operations": 18,
+      "inventory": "ListRegions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/account.html"
+    },
+    {
+      "id": "account-access",
+      "title": "Account Access",
+      "api_version": "2018-05-10",
+      "operations": 11,
+      "inventory": "ListApplications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/account-access.html"
+    },
+    {
+      "id": "account-access-runtime",
+      "title": "Account Access Runtime",
+      "api_version": "2018-05-10",
+      "operations": 2,
+      "inventory": "ListRoles",
+      "required": [
+        "tenantId"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/account-access-runtime.html"
+    },
+    {
+      "id": "acm",
+      "title": "AWS Certificate Manager",
+      "api_version": "2015-12-08",
+      "operations": 55,
+      "inventory": "ListAcmeEndpoints",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/acm.html"
+    },
+    {
+      "id": "acm-pca",
+      "title": "AWS Certificate Manager Private Certificate Authority",
+      "api_version": "2017-08-22",
+      "operations": 29,
+      "inventory": "ListCertificateAuthorities",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/acm-pca.html"
+    },
+    {
+      "id": "agent-discovery",
+      "title": "Agent Discovery",
+      "api_version": "2022-07-26",
+      "operations": 1,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/agent-discovery.html"
+    },
+    {
+      "id": "agent-registry",
+      "title": "Agent Registry",
+      "api_version": "2025-12-01",
+      "operations": 3,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/agent-registry.html"
+    },
+    {
+      "id": "agent-registry-control",
+      "title": "Agent Registry Control",
+      "api_version": "2025-12-01",
+      "operations": 26,
+      "inventory": "ListPublisherAssociations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/agent-registry-control.html"
+    },
+    {
+      "id": "aiops",
+      "title": "AWS AI Ops",
+      "api_version": "2018-05-10",
+      "operations": 11,
+      "inventory": "ListInvestigationGroups",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/aiops.html"
+    },
+    {
+      "id": "amp",
+      "title": "Amazon Prometheus Service",
+      "api_version": "2020-08-01",
+      "operations": 44,
+      "inventory": "ListScrapers",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/amp.html"
+    },
+    {
+      "id": "amplify",
+      "title": "AWS Amplify",
+      "api_version": "2017-07-25",
+      "operations": 37,
+      "inventory": "ListApps",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/amplify.html"
+    },
+    {
+      "id": "amplifybackend",
+      "title": "AmplifyBackend",
+      "api_version": "2020-08-11",
+      "operations": 31,
+      "inventory": "ListS3Buckets",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/amplifybackend.html"
+    },
+    {
+      "id": "amplifygen3",
+      "title": "AWS Amplify Gen 3",
+      "api_version": "2025-09-18",
+      "operations": 83,
+      "inventory": "ListApps",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/amplifygen3.html"
+    },
+    {
+      "id": "amplifyuibuilder",
+      "title": "AWS Amplify UI Builder",
+      "api_version": "2021-08-11",
+      "operations": 28,
+      "inventory": "ListTagsForResource",
+      "required": [
+        "resourceArn"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/amplifyuibuilder.html"
+    },
+    {
+      "id": "apigateway",
+      "title": "Amazon API Gateway",
+      "api_version": "2015-07-09",
+      "operations": 124,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/apigateway.html"
+    },
+    {
+      "id": "apigatewaymanagementapi",
+      "title": "AmazonApiGatewayManagementApi",
+      "api_version": "2018-11-29",
+      "operations": 3,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/apigatewaymanagementapi.html"
+    },
+    {
+      "id": "apigatewayv2",
+      "title": "AmazonApiGatewayV2",
+      "api_version": "2018-11-29",
+      "operations": 103,
+      "inventory": "ListPortalProducts",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/apigatewayv2.html"
+    },
+    {
+      "id": "apiportal",
+      "title": "APIPortal",
+      "api_version": "2026-04-30",
+      "operations": 46,
+      "inventory": "ListApiInventoryItems",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/apiportal.html"
+    },
+    {
+      "id": "appconfig",
+      "title": "Amazon AppConfig",
+      "api_version": "2019-10-09",
+      "operations": 56,
+      "inventory": "ListApplications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/appconfig.html"
+    },
+    {
+      "id": "appconfigcloudextension",
+      "title": "AWS AppConfig Cloud Extension",
+      "api_version": "2024-10-09",
+      "operations": 2,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/appconfigcloudextension.html"
+    },
+    {
+      "id": "appconfigdata",
+      "title": "AWS AppConfig Data",
+      "api_version": "2021-11-11",
+      "operations": 2,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/appconfigdata.html"
+    },
+    {
+      "id": "appfabric",
+      "title": "AppFabric",
+      "api_version": "2023-05-19",
+      "operations": 26,
+      "inventory": "ListAppBundles",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/appfabric.html"
+    },
+    {
+      "id": "appflow",
+      "title": "Amazon Appflow",
+      "api_version": "2020-08-23",
+      "operations": 25,
+      "inventory": "ListConnectorEntities",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/appflow.html"
+    },
+    {
+      "id": "appintegrations",
+      "title": "Amazon AppIntegrations Service",
+      "api_version": "2020-07-29",
+      "operations": 23,
+      "inventory": "ListApplications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/appintegrations.html"
+    },
+    {
+      "id": "application-autoscaling",
+      "title": "Application Auto Scaling",
+      "api_version": "2016-02-06",
+      "operations": 14,
+      "inventory": "ListTagsForResource",
+      "required": [
+        "ResourceARN"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/application-autoscaling.html"
+    },
+    {
+      "id": "application-insights",
+      "title": "Amazon CloudWatch Application Insights",
+      "api_version": "2018-11-25",
+      "operations": 33,
+      "inventory": "ListApplications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/application-insights.html"
+    },
+    {
+      "id": "application-signals",
+      "title": "Amazon CloudWatch Application Signals",
+      "api_version": "2024-04-15",
+      "operations": 30,
+      "inventory": "ListGroupingAttributeDefinitions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/application-signals.html"
+    },
+    {
+      "id": "applicationcostprofiler",
+      "title": "AWS Application Cost Profiler",
+      "api_version": "2020-09-10",
+      "operations": 6,
+      "inventory": "ListReportDefinitions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/applicationcostprofiler.html"
+    },
+    {
+      "id": "appmesh",
+      "title": "AWS App Mesh",
+      "api_version": "2019-01-25",
+      "operations": 38,
+      "inventory": "ListMeshes",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/appmesh.html"
+    },
+    {
+      "id": "appmonetization",
+      "title": "AWS App Monetization",
+      "api_version": "2022-07-26",
+      "operations": 48,
+      "inventory": "ListApps",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/appmonetization.html"
+    },
+    {
+      "id": "apprunner",
+      "title": "AWS App Runner",
+      "api_version": "2020-05-15",
+      "operations": 37,
+      "inventory": "ListAutoScalingConfigurations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/apprunner.html"
+    },
+    {
+      "id": "appstream",
+      "title": "Amazon AppStream",
+      "api_version": "2016-12-01",
+      "operations": 90,
+      "inventory": "ListExportImageTasks",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/appstream.html"
+    },
+    {
+      "id": "appsync",
+      "title": "AWS AppSync",
+      "api_version": "2017-07-25",
+      "operations": 74,
+      "inventory": "ListApis",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/appsync.html"
+    },
+    {
+      "id": "arc-region-switch",
+      "title": "ARC - Region switch",
+      "api_version": "2022-07-26",
+      "operations": 22,
+      "inventory": "ListPlans",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/arc-region-switch.html"
+    },
+    {
+      "id": "arc-zonal-shift",
+      "title": "AWS ARC - Zonal Shift",
+      "api_version": "2022-10-30",
+      "operations": 15,
+      "inventory": "ListAutoshifts",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/arc-zonal-shift.html"
+    },
+    {
+      "id": "artifact",
+      "title": "AWS Artifact",
+      "api_version": "2018-05-10",
+      "operations": 17,
+      "inventory": "ListComplianceInquiries",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/artifact.html"
+    },
+    {
+      "id": "assurance",
+      "title": "AWS Assurance",
+      "api_version": "2022-07-26",
+      "operations": 91,
+      "inventory": "ListEnvironments",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/assurance.html"
+    },
+    {
+      "id": "athena",
+      "title": "Amazon Athena",
+      "api_version": "2017-05-18",
+      "operations": 76,
+      "inventory": "ListApplicationDPUSizes",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/athena.html"
+    },
+    {
+      "id": "auditmanager",
+      "title": "AWS Audit Manager",
+      "api_version": "2017-07-25",
+      "operations": 62,
+      "inventory": "ListAssessmentReports",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/auditmanager.html"
+    },
+    {
+      "id": "autoscaling",
+      "title": "Auto Scaling",
+      "api_version": "2011-01-01",
+      "operations": 68,
+      "inventory": "DescribeAccountLimits",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/autoscaling.html"
+    },
+    {
+      "id": "autoscaling-plans",
+      "title": "AWS Auto Scaling Plans",
+      "api_version": "2018-01-06",
+      "operations": 6,
+      "inventory": "DescribeScalingPlans",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/autoscaling-plans.html"
+    },
+    {
+      "id": "b2bi",
+      "title": "AWS B2B Data Interchange",
+      "api_version": "2022-06-23",
+      "operations": 30,
+      "inventory": "ListCapabilities",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/b2bi.html"
+    },
+    {
+      "id": "backup",
+      "title": "AWS Backup",
+      "api_version": "2018-11-15",
+      "operations": 116,
+      "inventory": "ListBackupAccessPoints",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/backup.html"
+    },
+    {
+      "id": "backup-external",
+      "title": "AWS Backup External",
+      "api_version": "2026-01-01",
+      "operations": 31,
+      "inventory": "ListAppliances",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/backup-external.html"
+    },
+    {
+      "id": "backup-gateway",
+      "title": "AWS Backup Gateway",
+      "api_version": "2021-01-01",
+      "operations": 25,
+      "inventory": "ListGateways",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/backup-gateway.html"
+    },
+    {
+      "id": "backupsearch",
+      "title": "AWS Backup Search",
+      "api_version": "2018-05-10",
+      "operations": 12,
+      "inventory": "ListSearchJobs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/backupsearch.html"
+    },
+    {
+      "id": "batch",
+      "title": "AWS Batch",
+      "api_version": "2016-08-10",
+      "operations": 48,
+      "inventory": "ListConsumableResources",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/batch.html"
+    },
+    {
+      "id": "bcm-dashboards",
+      "title": "AWS Billing and Cost Management Dashboards",
+      "api_version": "2025-08-18",
+      "operations": 15,
+      "inventory": "ListDashboards",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/bcm-dashboards.html"
+    },
+    {
+      "id": "bcm-data-exports",
+      "title": "AWS Billing and Cost Management Data Exports",
+      "api_version": "2023-11-26",
+      "operations": 12,
+      "inventory": "ListExports",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/bcm-data-exports.html"
+    },
+    {
+      "id": "bcm-pricing-calculator",
+      "title": "AWS Billing and Cost Management Pricing Calculator",
+      "api_version": "2024-06-19",
+      "operations": 37,
+      "inventory": "ListBillEstimates",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/bcm-pricing-calculator.html"
+    },
+    {
+      "id": "bcm-recommended-actions",
+      "title": "AWS Billing and Cost Management Recommended Actions",
+      "api_version": "2024-11-14",
+      "operations": 1,
+      "inventory": "ListRecommendedActions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/bcm-recommended-actions.html"
+    },
+    {
+      "id": "bedrock",
+      "title": "Amazon Bedrock",
+      "api_version": "2023-04-20",
+      "operations": 133,
+      "inventory": "ListAdvancedPromptOptimizationJobs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/bedrock.html"
+    },
+    {
+      "id": "bedrock-agent",
+      "title": "Agents for Amazon Bedrock",
+      "api_version": "2023-06-05",
+      "operations": 86,
+      "inventory": "ListAgents",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/bedrock-agent.html"
+    },
+    {
+      "id": "bedrock-agent-runtime",
+      "title": "Agents for Amazon Bedrock Runtime",
+      "api_version": "2023-07-26",
+      "operations": 35,
+      "inventory": "ListSessions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/bedrock-agent-runtime.html"
+    },
+    {
+      "id": "bedrock-agentcore",
+      "title": "Amazon Bedrock AgentCore",
+      "api_version": "2024-02-28",
+      "operations": 82,
+      "inventory": "ListABTests",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/bedrock-agentcore.html"
+    },
+    {
+      "id": "bedrock-agentcore-control",
+      "title": "Amazon Bedrock AgentCore Control",
+      "api_version": "2023-06-05",
+      "operations": 175,
+      "inventory": "ListAgentInsightStores",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/bedrock-agentcore-control.html"
+    },
+    {
+      "id": "bedrock-data-automation",
+      "title": "Data Automation for Amazon Bedrock",
+      "api_version": "2023-07-26",
+      "operations": 27,
+      "inventory": "ListBlueprints",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/bedrock-data-automation.html"
+    },
+    {
+      "id": "bedrock-data-automation-runtime",
+      "title": "Runtime for Amazon Bedrock Data Automation",
+      "api_version": "2024-06-13",
+      "operations": 6,
+      "inventory": "ListTagsForResource",
+      "required": [
+        "resourceARN"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/bedrock-data-automation-runtime.html"
+    },
+    {
+      "id": "bedrock-runtime",
+      "title": "Amazon Bedrock Runtime",
+      "api_version": "2023-09-30",
+      "operations": 11,
+      "inventory": "ListAsyncInvokes",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/bedrock-runtime.html"
+    },
+    {
+      "id": "billing",
+      "title": "AWS Billing",
+      "api_version": "2023-09-07",
+      "operations": 34,
+      "inventory": "ListBillingViewSegments",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/billing.html"
+    },
+    {
+      "id": "billingconductor",
+      "title": "AWSBillingConductor",
+      "api_version": "2021-07-30",
+      "operations": 34,
+      "inventory": "ListAccountAssociations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/billingconductor.html"
+    },
+    {
+      "id": "braket",
+      "title": "Braket",
+      "api_version": "2019-09-01",
+      "operations": 17,
+      "inventory": "ListTagsForResource",
+      "required": [
+        "resourceArn"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/braket.html"
+    },
+    {
+      "id": "budgets",
+      "title": "AWS Budgets",
+      "api_version": "2016-10-20",
+      "operations": 28,
+      "inventory": "ListTagsForResource",
+      "required": [
+        "ResourceARN"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/budgets.html"
+    },
+    {
+      "id": "ce",
+      "title": "AWS Cost Explorer Service",
+      "api_version": "2017-10-25",
+      "operations": 47,
+      "inventory": "ListCommitmentPurchaseAnalyses",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ce.html"
+    },
+    {
+      "id": "chatbot",
+      "title": "AWS Chatbot",
+      "api_version": "2017-10-11",
+      "operations": 34,
+      "inventory": "ListCustomActions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/chatbot.html"
+    },
+    {
+      "id": "chime",
+      "title": "Amazon Chime",
+      "api_version": "2018-05-01",
+      "operations": 62,
+      "inventory": "ListAccounts",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/chime.html"
+    },
+    {
+      "id": "chime-sdk-identity",
+      "title": "Amazon Chime SDK Identity",
+      "api_version": "2021-04-20",
+      "operations": 30,
+      "inventory": "ListAppInstances",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/chime-sdk-identity.html"
+    },
+    {
+      "id": "chime-sdk-media-pipelines",
+      "title": "Amazon Chime SDK Media Pipelines",
+      "api_version": "2021-07-15",
+      "operations": 31,
+      "inventory": "ListMediaCapturePipelines",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/chime-sdk-media-pipelines.html"
+    },
+    {
+      "id": "chime-sdk-meetings",
+      "title": "Amazon Chime SDK Meetings",
+      "api_version": "2021-07-15",
+      "operations": 16,
+      "inventory": "ListAttendees",
+      "required": [
+        "MeetingId"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/chime-sdk-meetings.html"
+    },
+    {
+      "id": "chime-sdk-messaging",
+      "title": "Amazon Chime SDK Messaging",
+      "api_version": "2021-05-15",
+      "operations": 51,
+      "inventory": "ListChannelFlows",
+      "required": [
+        "AppInstanceArn"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/chime-sdk-messaging.html"
+    },
+    {
+      "id": "chime-sdk-voice",
+      "title": "Amazon Chime SDK Voice",
+      "api_version": "2022-08-03",
+      "operations": 96,
+      "inventory": "ListAvailableVoiceConnectorRegions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/chime-sdk-voice.html"
+    },
+    {
+      "id": "cleanrooms",
+      "title": "AWS Clean Rooms Service",
+      "api_version": "2022-02-17",
+      "operations": 103,
+      "inventory": "ListCollaborations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cleanrooms.html"
+    },
+    {
+      "id": "cleanroomsml",
+      "title": "AWS Clean Rooms ML",
+      "api_version": "2023-09-06",
+      "operations": 59,
+      "inventory": "ListAudienceExportJobs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cleanroomsml.html"
+    },
+    {
+      "id": "cloud9",
+      "title": "AWS Cloud9",
+      "api_version": "2017-09-23",
+      "operations": 13,
+      "inventory": "ListEnvironments",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloud9.html"
+    },
+    {
+      "id": "cloudcontrol",
+      "title": "AWS Cloud Control API",
+      "api_version": "2021-09-30",
+      "operations": 8,
+      "inventory": "ListResourceRequests",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudcontrol.html"
+    },
+    {
+      "id": "clouddirectory",
+      "title": "Amazon CloudDirectory",
+      "api_version": "2017-01-11",
+      "operations": 66,
+      "inventory": "ListDevelopmentSchemaArns",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/clouddirectory.html"
+    },
+    {
+      "id": "cloudextensions",
+      "title": "AWS Cloud Extensions",
+      "api_version": "2026-11-29",
+      "operations": 16,
+      "inventory": "ListExtensions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudextensions.html"
+    },
+    {
+      "id": "cloudformation",
+      "title": "AWS CloudFormation",
+      "api_version": "2010-05-15",
+      "operations": 95,
+      "inventory": "ListExports",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation.html"
+    },
+    {
+      "id": "cloudfront",
+      "title": "Amazon CloudFront",
+      "api_version": "2020-05-31",
+      "operations": 167,
+      "inventory": "ListAnycastIpLists",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudfront.html"
+    },
+    {
+      "id": "cloudfront-keyvaluestore",
+      "title": "Amazon CloudFront KeyValueStore",
+      "api_version": "2022-07-26",
+      "operations": 6,
+      "inventory": "ListKeys",
+      "required": [
+        "KvsARN"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudfront-keyvaluestore.html"
+    },
+    {
+      "id": "cloudhsm",
+      "title": "Amazon CloudHSM",
+      "api_version": "2014-05-30",
+      "operations": 20,
+      "inventory": "ListAvailableZones",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudhsm.html"
+    },
+    {
+      "id": "cloudhsmv2",
+      "title": "AWS CloudHSM V2",
+      "api_version": "2017-04-28",
+      "operations": 18,
+      "inventory": "DescribeBackups",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudhsmv2.html"
+    },
+    {
+      "id": "cloudsearch",
+      "title": "Amazon CloudSearch",
+      "api_version": "2013-01-01",
+      "operations": 26,
+      "inventory": "ListDomainNames",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudsearch.html"
+    },
+    {
+      "id": "cloudsearchdomain",
+      "title": "Amazon CloudSearch Domain",
+      "api_version": "2013-01-01",
+      "operations": 3,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudsearchdomain.html"
+    },
+    {
+      "id": "cloudtrail",
+      "title": "AWS CloudTrail",
+      "api_version": "2013-11-01",
+      "operations": 60,
+      "inventory": "ListChannels",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudtrail.html"
+    },
+    {
+      "id": "cloudtrail-data",
+      "title": "AWS CloudTrail Data Service",
+      "api_version": "2021-08-11",
+      "operations": 1,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudtrail-data.html"
+    },
+    {
+      "id": "cloudwatch",
+      "title": "Amazon CloudWatch",
+      "api_version": "2010-08-01",
+      "operations": 59,
+      "inventory": "ListAlarmMuteRules",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudwatch.html"
+    },
+    {
+      "id": "cloudwatchomni",
+      "title": "CloudWatch Omni",
+      "api_version": "2025-01-01",
+      "operations": 90,
+      "inventory": "ListAccessGrants",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudwatchomni.html"
+    },
+    {
+      "id": "coda",
+      "title": "AWS IAM CODA",
+      "api_version": "2026-10-07",
+      "operations": 37,
+      "inventory": "ListAccessGroups",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/coda.html"
+    },
+    {
+      "id": "coda-access",
+      "title": "AWS IAM CODA Access",
+      "api_version": "2026-10-07",
+      "operations": 1,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/coda-access.html"
+    },
+    {
+      "id": "codeartifact",
+      "title": "CodeArtifact",
+      "api_version": "2018-09-22",
+      "operations": 48,
+      "inventory": "ListDomains",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/codeartifact.html"
+    },
+    {
+      "id": "codebuild",
+      "title": "AWS CodeBuild",
+      "api_version": "2016-10-06",
+      "operations": 59,
+      "inventory": "ListBuildBatches",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/codebuild.html"
+    },
+    {
+      "id": "codecatalyst",
+      "title": "Amazon CodeCatalyst",
+      "api_version": "2022-09-28",
+      "operations": 38,
+      "inventory": "ListSpaces",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/codecatalyst.html"
+    },
+    {
+      "id": "codecommit",
+      "title": "AWS CodeCommit",
+      "api_version": "2015-04-13",
+      "operations": 80,
+      "inventory": "ListApprovalRuleTemplates",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/codecommit.html"
+    },
+    {
+      "id": "codeconnections",
+      "title": "AWS CodeConnections",
+      "api_version": "2023-12-01",
+      "operations": 27,
+      "inventory": "ListConnections",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/codeconnections.html"
+    },
+    {
+      "id": "codedeploy",
+      "title": "AWS CodeDeploy",
+      "api_version": "2014-10-06",
+      "operations": 47,
+      "inventory": "ListApplications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/codedeploy.html"
+    },
+    {
+      "id": "codeguru-reviewer",
+      "title": "Amazon CodeGuru Reviewer",
+      "api_version": "2019-09-19",
+      "operations": 14,
+      "inventory": "ListRepositoryAssociations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/codeguru-reviewer.html"
+    },
+    {
+      "id": "codeguru-security",
+      "title": "Amazon CodeGuru Security",
+      "api_version": "2018-05-10",
+      "operations": 13,
+      "inventory": "ListScans",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/codeguru-security.html"
+    },
+    {
+      "id": "codeguruprofiler",
+      "title": "Amazon CodeGuru Profiler",
+      "api_version": "2019-07-18",
+      "operations": 23,
+      "inventory": "ListProfilingGroups",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/codeguruprofiler.html"
+    },
+    {
+      "id": "codepipeline",
+      "title": "AWS CodePipeline",
+      "api_version": "2015-07-09",
+      "operations": 44,
+      "inventory": "ListActionTypes",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/codepipeline.html"
+    },
+    {
+      "id": "codestar-connections",
+      "title": "AWS CodeStar connections",
+      "api_version": "2019-12-01",
+      "operations": 27,
+      "inventory": "ListConnections",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/codestar-connections.html"
+    },
+    {
+      "id": "codestar-notifications",
+      "title": "AWS CodeStar Notifications",
+      "api_version": "2019-10-15",
+      "operations": 13,
+      "inventory": "ListEventTypes",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/codestar-notifications.html"
+    },
+    {
+      "id": "cognito-identity",
+      "title": "Amazon Cognito Identity",
+      "api_version": "2014-06-30",
+      "operations": 23,
+      "inventory": "ListIdentityPools",
+      "required": [
+        "MaxResults"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cognito-identity.html"
+    },
+    {
+      "id": "cognito-idp",
+      "title": "Amazon Cognito Identity Provider",
+      "api_version": "2016-04-18",
+      "operations": 153,
+      "inventory": "ListCIMDPolicies",
+      "required": [
+        "UserPoolId"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cognito-idp.html"
+    },
+    {
+      "id": "cognito-sync",
+      "title": "Amazon Cognito Sync",
+      "api_version": "2014-06-30",
+      "operations": 17,
+      "inventory": "ListIdentityPoolUsage",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cognito-sync.html"
+    },
+    {
+      "id": "comprehend",
+      "title": "Amazon Comprehend",
+      "api_version": "2017-11-27",
+      "operations": 85,
+      "inventory": "ListDominantLanguageDetectionJobs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/comprehend.html"
+    },
+    {
+      "id": "comprehendmedical",
+      "title": "AWS Comprehend Medical",
+      "api_version": "2018-10-30",
+      "operations": 26,
+      "inventory": "ListEntitiesDetectionV2Jobs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/comprehendmedical.html"
+    },
+    {
+      "id": "compute-optimizer",
+      "title": "AWS Compute Optimizer",
+      "api_version": "2019-11-01",
+      "operations": 28,
+      "inventory": "DescribeRecommendationExportJobs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/compute-optimizer.html"
+    },
+    {
+      "id": "compute-optimizer-automation",
+      "title": "Compute Optimizer Automation",
+      "api_version": "2025-09-22",
+      "operations": 27,
+      "inventory": "ListAccounts",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/compute-optimizer-automation.html"
+    },
+    {
+      "id": "config",
+      "title": "AWS Config",
+      "api_version": "2014-11-12",
+      "operations": 102,
+      "inventory": "ListConformancePackComplianceScores",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/config.html"
+    },
+    {
+      "id": "connect",
+      "title": "Amazon Connect Service",
+      "api_version": "2017-08-08",
+      "operations": 405,
+      "inventory": "ListInstances",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/connect.html"
+    },
+    {
+      "id": "connect-contact-lens",
+      "title": "Amazon Connect Contact Lens",
+      "api_version": "2020-08-21",
+      "operations": 1,
+      "inventory": "ListRealtimeContactAnalysisSegments",
+      "required": [
+        "ContactId",
+        "InstanceId"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/connect-contact-lens.html"
+    },
+    {
+      "id": "connectcampaigns",
+      "title": "AmazonConnectCampaignService",
+      "api_version": "2021-01-30",
+      "operations": 22,
+      "inventory": "ListCampaigns",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/connectcampaigns.html"
+    },
+    {
+      "id": "connectcampaignsv2",
+      "title": "AmazonConnectCampaignServiceV2",
+      "api_version": "2024-04-23",
+      "operations": 37,
+      "inventory": "ListCampaigns",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/connectcampaignsv2.html"
+    },
+    {
+      "id": "connectcases",
+      "title": "Amazon Connect Cases",
+      "api_version": "2022-10-03",
+      "operations": 47,
+      "inventory": "ListDomains",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/connectcases.html"
+    },
+    {
+      "id": "connecthealth",
+      "title": "Connect Health",
+      "api_version": "2025-01-29",
+      "operations": 23,
+      "inventory": "ListDomains",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/connecthealth.html"
+    },
+    {
+      "id": "connectparticipant",
+      "title": "Amazon Connect Participant Service",
+      "api_version": "2018-09-07",
+      "operations": 11,
+      "inventory": "DescribeView",
+      "required": [
+        "ConnectionToken",
+        "ViewToken"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/connectparticipant.html"
+    },
+    {
+      "id": "connectscheduling",
+      "title": "Amazon Connect Scheduling",
+      "api_version": "2026-07-16",
+      "operations": 6,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/connectscheduling.html"
+    },
+    {
+      "id": "context",
+      "title": "AWS Context",
+      "api_version": "2022-07-26",
+      "operations": 52,
+      "inventory": "ListAgentContexts",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/context.html"
+    },
+    {
+      "id": "continuum",
+      "title": "AWS Continuum",
+      "api_version": "2022-07-26",
+      "operations": 83,
+      "inventory": "ListCollectors",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/continuum.html"
+    },
+    {
+      "id": "controlcatalog",
+      "title": "AWS Control Catalog",
+      "api_version": "2018-05-10",
+      "operations": 6,
+      "inventory": "ListCommonControls",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/controlcatalog.html"
+    },
+    {
+      "id": "controltower",
+      "title": "AWS Control Tower",
+      "api_version": "2018-05-10",
+      "operations": 28,
+      "inventory": "ListBaselines",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/controltower.html"
+    },
+    {
+      "id": "cost-optimization-hub",
+      "title": "Cost Optimization Hub",
+      "api_version": "2022-07-26",
+      "operations": 8,
+      "inventory": "ListEnrollmentStatuses",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cost-optimization-hub.html"
+    },
+    {
+      "id": "credentialbroker",
+      "title": "AWS IAM CredentialBroker",
+      "api_version": "2026-07-01",
+      "operations": 4,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/credentialbroker.html"
+    },
+    {
+      "id": "credentialbroker-control",
+      "title": "AWS IAM CredentialBroker Control",
+      "api_version": "2026-09-30",
+      "operations": 13,
+      "inventory": "ListTagsForResource",
+      "required": [
+        "resourceArn"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/credentialbroker-control.html"
+    },
+    {
+      "id": "cur",
+      "title": "AWS Cost and Usage Report Service",
+      "api_version": "2017-01-06",
+      "operations": 7,
+      "inventory": "DescribeReportDefinitions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cur.html"
+    },
+    {
+      "id": "customer-profiles",
+      "title": "Amazon Connect Customer Profiles",
+      "api_version": "2020-08-15",
+      "operations": 124,
+      "inventory": "ListDomains",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/customer-profiles.html"
+    },
+    {
+      "id": "databrew",
+      "title": "AWS Glue DataBrew",
+      "api_version": "2017-07-25",
+      "operations": 44,
+      "inventory": "ListJobs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/databrew.html"
+    },
+    {
+      "id": "dataexchange",
+      "title": "AWS Data Exchange",
+      "api_version": "2017-07-25",
+      "operations": 37,
+      "inventory": "ListEventActions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/dataexchange.html"
+    },
+    {
+      "id": "datapipeline",
+      "title": "AWS Data Pipeline",
+      "api_version": "2012-10-29",
+      "operations": 19,
+      "inventory": "ListPipelines",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/datapipeline.html"
+    },
+    {
+      "id": "datasync",
+      "title": "AWS DataSync",
+      "api_version": "2018-11-09",
+      "operations": 53,
+      "inventory": "ListAgents",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/datasync.html"
+    },
+    {
+      "id": "datazone",
+      "title": "Amazon DataZone",
+      "api_version": "2018-05-10",
+      "operations": 196,
+      "inventory": "ListDomains",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/datazone.html"
+    },
+    {
+      "id": "dax",
+      "title": "Amazon DynamoDB Accelerator (DAX)",
+      "api_version": "2017-04-19",
+      "operations": 21,
+      "inventory": "DescribeClusters",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/dax.html"
+    },
+    {
+      "id": "deadline",
+      "title": "AWSDeadlineCloud",
+      "api_version": "2023-10-12",
+      "operations": 127,
+      "inventory": "ListAvailableMeteredProducts",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/deadline.html"
+    },
+    {
+      "id": "detective",
+      "title": "Amazon Detective",
+      "api_version": "2018-10-26",
+      "operations": 29,
+      "inventory": "ListGraphs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/detective.html"
+    },
+    {
+      "id": "devicefarm",
+      "title": "AWS Device Farm",
+      "api_version": "2015-06-23",
+      "operations": 77,
+      "inventory": "ListDeviceInstances",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/devicefarm.html"
+    },
+    {
+      "id": "devops-agent",
+      "title": "AWS DevOps Agent Service",
+      "api_version": "2026-01-01",
+      "operations": 65,
+      "inventory": "ListAgentSpaces",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/devops-agent.html"
+    },
+    {
+      "id": "devops-guru",
+      "title": "Amazon DevOps Guru",
+      "api_version": "2020-12-01",
+      "operations": 31,
+      "inventory": "ListMonitoredResources",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/devops-guru.html"
+    },
+    {
+      "id": "directconnect",
+      "title": "AWS Direct Connect",
+      "api_version": "2012-10-25",
+      "operations": 73,
+      "inventory": "ListResiliencyGroups",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/directconnect.html"
+    },
+    {
+      "id": "discovery",
+      "title": "AWS Application Discovery Service",
+      "api_version": "2015-11-01",
+      "operations": 28,
+      "inventory": "DescribeAgents",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/discovery.html"
+    },
+    {
+      "id": "dlm",
+      "title": "Amazon Data Lifecycle Manager",
+      "api_version": "2018-01-12",
+      "operations": 8,
+      "inventory": "ListTagsForResource",
+      "required": [
+        "ResourceArn"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/dlm.html"
+    },
+    {
+      "id": "dms",
+      "title": "AWS Database Migration Service",
+      "api_version": "2016-01-01",
+      "operations": 119,
+      "inventory": "ListTagsForResource",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/dms.html"
+    },
+    {
+      "id": "docdb",
+      "title": "Amazon DocumentDB with MongoDB compatibility",
+      "api_version": "2014-10-31",
+      "operations": 56,
+      "inventory": "DescribeCertificates",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/docdb.html"
+    },
+    {
+      "id": "docdb-elastic",
+      "title": "Amazon DocumentDB Elastic Clusters",
+      "api_version": "2022-11-28",
+      "operations": 19,
+      "inventory": "ListClusterSnapshots",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/docdb-elastic.html"
+    },
+    {
+      "id": "drs",
+      "title": "Elastic Disaster Recovery Service",
+      "api_version": "2020-02-26",
+      "operations": 70,
+      "inventory": "ListRecoveryPlanExecutions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/drs.html"
+    },
+    {
+      "id": "ds",
+      "title": "AWS Directory Service",
+      "api_version": "2015-04-16",
+      "operations": 80,
+      "inventory": "ListADAssessments",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ds.html"
+    },
+    {
+      "id": "ds-data",
+      "title": "AWS Directory Service Data",
+      "api_version": "2023-05-31",
+      "operations": 17,
+      "inventory": "ListGroups",
+      "required": [
+        "DirectoryId"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ds-data.html"
+    },
+    {
+      "id": "dsql",
+      "title": "Amazon Aurora DSQL",
+      "api_version": "2018-05-10",
+      "operations": 16,
+      "inventory": "ListClusters",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/dsql.html"
+    },
+    {
+      "id": "dynamodb",
+      "title": "Amazon DynamoDB",
+      "api_version": "2012-08-10",
+      "operations": 62,
+      "inventory": "ListBackups",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/dynamodb.html"
+    },
+    {
+      "id": "dynamodbstreams",
+      "title": "Amazon DynamoDB Streams",
+      "api_version": "2012-08-10",
+      "operations": 4,
+      "inventory": "ListStreams",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/dynamodbstreams.html"
+    },
+    {
+      "id": "ebs",
+      "title": "Amazon Elastic Block Store",
+      "api_version": "2019-11-02",
+      "operations": 6,
+      "inventory": "ListChangedBlocks",
+      "required": [
+        "SecondSnapshotId"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ebs.html"
+    },
+    {
+      "id": "ec2",
+      "title": "Amazon Elastic Compute Cloud",
+      "api_version": "2016-11-15",
+      "operations": 869,
+      "inventory": "ListImagesInRecycleBin",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ec2.html"
+    },
+    {
+      "id": "ec2-instance-connect",
+      "title": "AWS EC2 Instance Connect",
+      "api_version": "2018-04-02",
+      "operations": 2,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ec2-instance-connect.html"
+    },
+    {
+      "id": "ecr",
+      "title": "Amazon Elastic Container Registry",
+      "api_version": "2015-09-21",
+      "operations": 62,
+      "inventory": "ListPullTimeUpdateExclusions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ecr.html"
+    },
+    {
+      "id": "ecr-public",
+      "title": "Amazon Elastic Container Registry Public",
+      "api_version": "2020-10-30",
+      "operations": 42,
+      "inventory": "ListPublisherReports",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ecr-public.html"
+    },
+    {
+      "id": "ecs",
+      "title": "Amazon EC2 Container Service",
+      "api_version": "2014-11-13",
+      "operations": 88,
+      "inventory": "ListAccountSettings",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ecs.html"
+    },
+    {
+      "id": "efs",
+      "title": "Amazon Elastic File System",
+      "api_version": "2015-02-01",
+      "operations": 32,
+      "inventory": "DescribeAccessPoints",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/efs.html"
+    },
+    {
+      "id": "eks",
+      "title": "Amazon Elastic Kubernetes Service",
+      "api_version": "2017-11-01",
+      "operations": 70,
+      "inventory": "ListAccessPolicies",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/eks.html"
+    },
+    {
+      "id": "eks-auth",
+      "title": "Amazon EKS Auth",
+      "api_version": "2023-11-26",
+      "operations": 1,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/eks-auth.html"
+    },
+    {
+      "id": "elasticache",
+      "title": "Amazon ElastiCache",
+      "api_version": "2015-02-02",
+      "operations": 77,
+      "inventory": "ListAllowedNodeTypeModifications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/elasticache.html"
+    },
+    {
+      "id": "elasticbeanstalk",
+      "title": "AWS Elastic Beanstalk",
+      "api_version": "2010-12-01",
+      "operations": 47,
+      "inventory": "ListAvailableSolutionStacks",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/elasticbeanstalk.html"
+    },
+    {
+      "id": "elb",
+      "title": "Elastic Load Balancing",
+      "api_version": "2012-06-01",
+      "operations": 29,
+      "inventory": "DescribeAccountLimits",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/elb.html"
+    },
+    {
+      "id": "elb-proxy",
+      "title": "Elastic Load Balancing for Envoy",
+      "api_version": "2026-11-20",
+      "operations": 18,
+      "inventory": "ListProxies",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/elb-proxy.html"
+    },
+    {
+      "id": "elbv2",
+      "title": "Elastic Load Balancing",
+      "api_version": "2015-12-01",
+      "operations": 51,
+      "inventory": "DescribeAccountLimits",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/elbv2.html"
+    },
+    {
+      "id": "elementalinference",
+      "title": "AWS Elemental Inference",
+      "api_version": "2018-11-14",
+      "operations": 37,
+      "inventory": "ListDictionaries",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/elementalinference.html"
+    },
+    {
+      "id": "emr",
+      "title": "Amazon EMR",
+      "api_version": "2009-03-31",
+      "operations": 67,
+      "inventory": "ListClusters",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/emr.html"
+    },
+    {
+      "id": "emr-containers",
+      "title": "Amazon EMR Containers",
+      "api_version": "2020-10-01",
+      "operations": 25,
+      "inventory": "ListJobTemplates",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/emr-containers.html"
+    },
+    {
+      "id": "emr-serverless",
+      "title": "EMR Serverless",
+      "api_version": "2021-07-13",
+      "operations": 22,
+      "inventory": "ListApplications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/emr-serverless.html"
+    },
+    {
+      "id": "endusermessaging",
+      "title": "AWS End User Messaging",
+      "api_version": "2026-09-21",
+      "operations": 34,
+      "inventory": "ListAgreementAcceptances",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/endusermessaging.html"
+    },
+    {
+      "id": "entityresolution",
+      "title": "AWS EntityResolution",
+      "api_version": "2018-05-10",
+      "operations": 38,
+      "inventory": "ListIdMappingWorkflows",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/entityresolution.html"
+    },
+    {
+      "id": "es",
+      "title": "Amazon Elasticsearch Service",
+      "api_version": "2015-01-01",
+      "operations": 52,
+      "inventory": "ListDomainNames",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/es.html"
+    },
+    {
+      "id": "eventbridgev2",
+      "title": "Amazon EventBridgeV2",
+      "api_version": "2025-05-15",
+      "operations": 26,
+      "inventory": "ListEventBuses",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/eventbridgev2.html"
+    },
+    {
+      "id": "events",
+      "title": "Amazon EventBridge",
+      "api_version": "2015-10-07",
+      "operations": 57,
+      "inventory": "ListApiDestinations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/events.html"
+    },
+    {
+      "id": "evs",
+      "title": "Amazon Elastic VMware Service",
+      "api_version": "2023-07-27",
+      "operations": 24,
+      "inventory": "ListEnvironments",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/evs.html"
+    },
+    {
+      "id": "firehose",
+      "title": "Amazon Kinesis Firehose",
+      "api_version": "2015-08-04",
+      "operations": 12,
+      "inventory": "ListDeliveryStreams",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/firehose.html"
+    },
+    {
+      "id": "fis",
+      "title": "AWS Fault Injection Simulator",
+      "api_version": "2020-12-01",
+      "operations": 26,
+      "inventory": "ListActions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/fis.html"
+    },
+    {
+      "id": "fms",
+      "title": "Firewall Management Service",
+      "api_version": "2018-01-01",
+      "operations": 42,
+      "inventory": "ListAdminAccountsForOrganization",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/fms.html"
+    },
+    {
+      "id": "forecast",
+      "title": "Amazon Forecast Service",
+      "api_version": "2018-06-26",
+      "operations": 63,
+      "inventory": "ListExplainabilities",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/forecast.html"
+    },
+    {
+      "id": "forecastquery",
+      "title": "Amazon Forecast Query Service",
+      "api_version": "2018-06-26",
+      "operations": 2,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/forecastquery.html"
+    },
+    {
+      "id": "frauddetector",
+      "title": "Amazon Fraud Detector",
+      "api_version": "2019-11-15",
+      "operations": 73,
+      "inventory": "ListEventPredictions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/frauddetector.html"
+    },
+    {
+      "id": "freetier",
+      "title": "AWS Free Tier",
+      "api_version": "2023-09-07",
+      "operations": 5,
+      "inventory": "ListAccountActivities",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/freetier.html"
+    },
+    {
+      "id": "fsx",
+      "title": "Amazon FSx",
+      "api_version": "2018-03-01",
+      "operations": 68,
+      "inventory": "DescribeBackups",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/fsx.html"
+    },
+    {
+      "id": "gamelift",
+      "title": "Amazon GameLift",
+      "api_version": "2015-10-01",
+      "operations": 120,
+      "inventory": "ListAliases",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/gamelift.html"
+    },
+    {
+      "id": "gameliftstreams",
+      "title": "Amazon GameLift Streams",
+      "api_version": "2018-05-10",
+      "operations": 30,
+      "inventory": "ListApplications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/gameliftstreams.html"
+    },
+    {
+      "id": "geo-maps",
+      "title": "Amazon Location Service Maps V2",
+      "api_version": "2020-11-19",
+      "operations": 5,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/geo-maps.html"
+    },
+    {
+      "id": "geo-places",
+      "title": "Amazon Location Service Places V2",
+      "api_version": "2020-11-19",
+      "operations": 7,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/geo-places.html"
+    },
+    {
+      "id": "geo-routes",
+      "title": "Amazon Location Service Routes V2",
+      "api_version": "2020-11-19",
+      "operations": 5,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/geo-routes.html"
+    },
+    {
+      "id": "glacier",
+      "title": "Amazon Glacier",
+      "api_version": "2012-06-01",
+      "operations": 33,
+      "inventory": "ListProvisionedCapacity",
+      "required": [
+        "accountId"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/glacier.html"
+    },
+    {
+      "id": "globalaccelerator",
+      "title": "AWS Global Accelerator",
+      "api_version": "2018-08-08",
+      "operations": 56,
+      "inventory": "ListAccelerators",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/globalaccelerator.html"
+    },
+    {
+      "id": "glue",
+      "title": "AWS Glue",
+      "api_version": "2017-03-31",
+      "operations": 318,
+      "inventory": "ListAssetTypes",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/glue.html"
+    },
+    {
+      "id": "grafana",
+      "title": "Amazon Managed Grafana",
+      "api_version": "2020-08-18",
+      "operations": 25,
+      "inventory": "ListVersions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/grafana.html"
+    },
+    {
+      "id": "greengrass",
+      "title": "AWS Greengrass",
+      "api_version": "2017-06-07",
+      "operations": 92,
+      "inventory": "ListBulkDeployments",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/greengrass.html"
+    },
+    {
+      "id": "greengrassv2",
+      "title": "AWS IoT Greengrass V2",
+      "api_version": "2020-11-30",
+      "operations": 29,
+      "inventory": "ListComponents",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/greengrassv2.html"
+    },
+    {
+      "id": "groundstation",
+      "title": "AWS Ground Station",
+      "api_version": "2019-05-23",
+      "operations": 40,
+      "inventory": "ListConfigs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/groundstation.html"
+    },
+    {
+      "id": "guardduty",
+      "title": "Amazon GuardDuty",
+      "api_version": "2017-11-28",
+      "operations": 103,
+      "inventory": "ListCustomDetectionRuleAssociations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/guardduty.html"
+    },
+    {
+      "id": "health",
+      "title": "AWS Health APIs and Notifications",
+      "api_version": "2016-08-04",
+      "operations": 27,
+      "inventory": "DescribeAffectedEntitiesForOrganization",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/health.html"
+    },
+    {
+      "id": "healthlake",
+      "title": "Amazon HealthLake",
+      "api_version": "2017-07-01",
+      "operations": 26,
+      "inventory": "ListFHIRExportJobs",
+      "required": [
+        "DatastoreId"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/healthlake.html"
+    },
+    {
+      "id": "iam",
+      "title": "AWS Identity and Access Management",
+      "api_version": "2010-05-08",
+      "operations": 210,
+      "inventory": "ListAccessKeys",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/iam.html"
+    },
+    {
+      "id": "iam-toolbox",
+      "title": "IAM Toolbox",
+      "api_version": "2018-05-10",
+      "operations": 3,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/iam-toolbox.html"
+    },
+    {
+      "id": "identitystore",
+      "title": "AWS SSO Identity Store",
+      "api_version": "2020-06-15",
+      "operations": 22,
+      "inventory": "ListIdentityStores",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/identitystore.html"
+    },
+    {
+      "id": "imagebuilder",
+      "title": "EC2 Image Builder",
+      "api_version": "2019-12-02",
+      "operations": 77,
+      "inventory": "ListComponentBuildVersions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/imagebuilder.html"
+    },
+    {
+      "id": "importexport",
+      "title": "AWS Import/Export",
+      "api_version": "2010-06-01",
+      "operations": 6,
+      "inventory": "ListJobs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/importexport.html"
+    },
+    {
+      "id": "inspector",
+      "title": "Amazon Inspector",
+      "api_version": "2016-02-16",
+      "operations": 37,
+      "inventory": "ListAssessmentRuns",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/inspector.html"
+    },
+    {
+      "id": "inspector-scan",
+      "title": "Inspector Scan",
+      "api_version": "2023-08-08",
+      "operations": 1,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/inspector-scan.html"
+    },
+    {
+      "id": "inspector2",
+      "title": "Inspector2",
+      "api_version": "2020-06-08",
+      "operations": 84,
+      "inventory": "ListAccountPermissions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/inspector2.html"
+    },
+    {
+      "id": "interconnect",
+      "title": "Interconnect",
+      "api_version": "2022-07-26",
+      "operations": 16,
+      "inventory": "ListConnections",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/interconnect.html"
+    },
+    {
+      "id": "internetmonitor",
+      "title": "Amazon CloudWatch Internet Monitor",
+      "api_version": "2021-06-03",
+      "operations": 16,
+      "inventory": "ListInternetEvents",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/internetmonitor.html"
+    },
+    {
+      "id": "invoicing",
+      "title": "AWS Invoicing",
+      "api_version": "2024-12-01",
+      "operations": 22,
+      "inventory": "ListInvoiceUnits",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/invoicing.html"
+    },
+    {
+      "id": "iot",
+      "title": "AWS IoT",
+      "api_version": "2015-05-28",
+      "operations": 272,
+      "inventory": "ListActiveViolations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/iot.html"
+    },
+    {
+      "id": "iot-data",
+      "title": "AWS IoT Data Plane",
+      "api_version": "2015-05-28",
+      "operations": 11,
+      "inventory": "ListNamedShadowsForThing",
+      "required": [
+        "thingName"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/iot-data.html"
+    },
+    {
+      "id": "iot-jobs-data",
+      "title": "AWS IoT Jobs Data Plane",
+      "api_version": "2017-09-29",
+      "operations": 5,
+      "inventory": "DescribeJobExecution",
+      "required": [
+        "jobId",
+        "thingName"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/iot-jobs-data.html"
+    },
+    {
+      "id": "iot-managed-integrations",
+      "title": "Managed integrations for AWS IoT Device Management",
+      "api_version": "2025-03-03",
+      "operations": 83,
+      "inventory": "ListAccountAssociations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/iot-managed-integrations.html"
+    },
+    {
+      "id": "iotdeviceadvisor",
+      "title": "AWS IoT Core Device Advisor",
+      "api_version": "2020-09-18",
+      "operations": 14,
+      "inventory": "ListSuiteDefinitions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/iotdeviceadvisor.html"
+    },
+    {
+      "id": "iotfleetwise",
+      "title": "AWS IoT FleetWise",
+      "api_version": "2021-06-17",
+      "operations": 57,
+      "inventory": "ListCampaigns",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/iotfleetwise.html"
+    },
+    {
+      "id": "iotsecuretunneling",
+      "title": "AWS IoT Secure Tunneling",
+      "api_version": "2018-10-05",
+      "operations": 8,
+      "inventory": "ListTunnels",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/iotsecuretunneling.html"
+    },
+    {
+      "id": "iotsitewise",
+      "title": "AWS IoT SiteWise",
+      "api_version": "2019-12-02",
+      "operations": 151,
+      "inventory": "ListAccessPolicies",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/iotsitewise.html"
+    },
+    {
+      "id": "iotthingsgraph",
+      "title": "AWS IoT Things Graph",
+      "api_version": "2018-09-06",
+      "operations": 35,
+      "inventory": "DescribeNamespace",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/iotthingsgraph.html"
+    },
+    {
+      "id": "iottwinmaker",
+      "title": "AWS IoT TwinMaker",
+      "api_version": "2021-11-29",
+      "operations": 40,
+      "inventory": "ListWorkspaces",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/iottwinmaker.html"
+    },
+    {
+      "id": "iotwireless",
+      "title": "AWS IoT Wireless",
+      "api_version": "2020-11-22",
+      "operations": 112,
+      "inventory": "ListDestinations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/iotwireless.html"
+    },
+    {
+      "id": "ivs",
+      "title": "Amazon Interactive Video Service",
+      "api_version": "2020-07-14",
+      "operations": 46,
+      "inventory": "ListAdConfigurations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ivs.html"
+    },
+    {
+      "id": "ivs-realtime",
+      "title": "Amazon Interactive Video Service RealTime",
+      "api_version": "2020-07-14",
+      "operations": 40,
+      "inventory": "ListCompositions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ivs-realtime.html"
+    },
+    {
+      "id": "ivschat",
+      "title": "Amazon Interactive Video Service Chat",
+      "api_version": "2020-07-14",
+      "operations": 17,
+      "inventory": "ListLoggingConfigurations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ivschat.html"
+    },
+    {
+      "id": "kafka",
+      "title": "Managed Streaming for Kafka",
+      "api_version": "2018-11-14",
+      "operations": 73,
+      "inventory": "ListClusters",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/kafka.html"
+    },
+    {
+      "id": "kafkaconnect",
+      "title": "Managed Streaming for Kafka Connect",
+      "api_version": "2021-09-14",
+      "operations": 21,
+      "inventory": "ListConnectors",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/kafkaconnect.html"
+    },
+    {
+      "id": "kendra",
+      "title": "AWSKendraFrontendService",
+      "api_version": "2019-02-03",
+      "operations": 66,
+      "inventory": "ListIndices",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/kendra.html"
+    },
+    {
+      "id": "kendra-ranking",
+      "title": "Amazon Kendra Intelligent Ranking",
+      "api_version": "2022-10-19",
+      "operations": 9,
+      "inventory": "ListRescoreExecutionPlans",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/kendra-ranking.html"
+    },
+    {
+      "id": "keyspaces",
+      "title": "Amazon Keyspaces",
+      "api_version": "2022-02-10",
+      "operations": 19,
+      "inventory": "ListKeyspaces",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/keyspaces.html"
+    },
+    {
+      "id": "keyspacesstreams",
+      "title": "Amazon Keyspaces Streams",
+      "api_version": "2024-09-09",
+      "operations": 4,
+      "inventory": "ListStreams",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/keyspacesstreams.html"
+    },
+    {
+      "id": "kinesis",
+      "title": "Amazon Kinesis",
+      "api_version": "2013-12-02",
+      "operations": 57,
+      "inventory": "ListChannels",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/kinesis.html"
+    },
+    {
+      "id": "kinesis-video-archived-media",
+      "title": "Amazon Kinesis Video Streams Archived Media",
+      "api_version": "2017-09-30",
+      "operations": 6,
+      "inventory": "ListFragments",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/kinesis-video-archived-media.html"
+    },
+    {
+      "id": "kinesis-video-media",
+      "title": "Amazon Kinesis Video Streams Media",
+      "api_version": "2017-09-30",
+      "operations": 1,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/kinesis-video-media.html"
+    },
+    {
+      "id": "kinesis-video-signaling",
+      "title": "Amazon Kinesis Video Signaling Channels",
+      "api_version": "2019-12-04",
+      "operations": 2,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/kinesis-video-signaling.html"
+    },
+    {
+      "id": "kinesis-video-webrtc-storage",
+      "title": "Amazon Kinesis Video WebRTC Storage",
+      "api_version": "2018-05-10",
+      "operations": 2,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/kinesis-video-webrtc-storage.html"
+    },
+    {
+      "id": "kinesisanalytics",
+      "title": "Amazon Kinesis Analytics",
+      "api_version": "2015-08-14",
+      "operations": 20,
+      "inventory": "ListApplications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/kinesisanalytics.html"
+    },
+    {
+      "id": "kinesisanalyticsv2",
+      "title": "Amazon Kinesis Analytics",
+      "api_version": "2018-05-23",
+      "operations": 41,
+      "inventory": "ListApplications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/kinesisanalyticsv2.html"
+    },
+    {
+      "id": "kinesisvideo",
+      "title": "Amazon Kinesis Video Streams",
+      "api_version": "2017-09-30",
+      "operations": 32,
+      "inventory": "ListSignalingChannels",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/kinesisvideo.html"
+    },
+    {
+      "id": "kms",
+      "title": "AWS Key Management Service",
+      "api_version": "2014-11-01",
+      "operations": 56,
+      "inventory": "ListAliases",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/kms.html"
+    },
+    {
+      "id": "lakeformation",
+      "title": "AWS Lake Formation",
+      "api_version": "2017-03-31",
+      "operations": 72,
+      "inventory": "ListLFTagExpressions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/lakeformation.html"
+    },
+    {
+      "id": "lambda",
+      "title": "AWS Lambda",
+      "api_version": "2015-03-31",
+      "operations": 99,
+      "inventory": "ListCapacityProviders",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/lambda.html"
+    },
+    {
+      "id": "lambda-core",
+      "title": "AWS Lambda Core",
+      "api_version": "2026-04-30",
+      "operations": 22,
+      "inventory": "ListNetworkConnectors",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/lambda-core.html"
+    },
+    {
+      "id": "lambda-microvms",
+      "title": "Lambda MicroVMs",
+      "api_version": "2025-09-09",
+      "operations": 24,
+      "inventory": "ListManagedMicrovmImages",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/lambda-microvms.html"
+    },
+    {
+      "id": "lambda-web",
+      "title": "Lambda Web",
+      "api_version": "2025-03-07",
+      "operations": 20,
+      "inventory": "ListWebFunctions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/lambda-web.html"
+    },
+    {
+      "id": "launch-wizard",
+      "title": "AWS Launch Wizard",
+      "api_version": "2018-05-10",
+      "operations": 15,
+      "inventory": "ListDeployments",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/launch-wizard.html"
+    },
+    {
+      "id": "lex-models",
+      "title": "Amazon Lex Model Building Service",
+      "api_version": "2017-04-19",
+      "operations": 42,
+      "inventory": "ListTagsForResource",
+      "required": [
+        "resourceArn"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/lex-models.html"
+    },
+    {
+      "id": "lex-runtime",
+      "title": "Amazon Lex Runtime Service",
+      "api_version": "2016-11-28",
+      "operations": 5,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/lex-runtime.html"
+    },
+    {
+      "id": "lexv2-models",
+      "title": "Amazon Lex Model Building V2",
+      "api_version": "2020-08-07",
+      "operations": 107,
+      "inventory": "ListBots",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/lexv2-models.html"
+    },
+    {
+      "id": "lexv2-runtime",
+      "title": "Amazon Lex Runtime V2",
+      "api_version": "2020-08-07",
+      "operations": 6,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/lexv2-runtime.html"
+    },
+    {
+      "id": "license-manager",
+      "title": "AWS License Manager",
+      "api_version": "2018-08-01",
+      "operations": 62,
+      "inventory": "ListDistributedGrants",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/license-manager.html"
+    },
+    {
+      "id": "license-manager-linux-subscriptions",
+      "title": "AWS License Manager Linux Subscriptions",
+      "api_version": "2018-05-10",
+      "operations": 11,
+      "inventory": "ListLinuxSubscriptionInstances",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/license-manager-linux-subscriptions.html"
+    },
+    {
+      "id": "license-manager-user-subscriptions",
+      "title": "AWS License Manager User Subscriptions",
+      "api_version": "2018-05-10",
+      "operations": 17,
+      "inventory": "ListIdentityProviders",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/license-manager-user-subscriptions.html"
+    },
+    {
+      "id": "lightsail",
+      "title": "Amazon Lightsail",
+      "api_version": "2016-11-28",
+      "operations": 167,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/lightsail.html"
+    },
+    {
+      "id": "location",
+      "title": "Amazon Location Service",
+      "api_version": "2020-11-19",
+      "operations": 64,
+      "inventory": "ListGeofenceCollections",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/location.html"
+    },
+    {
+      "id": "logs",
+      "title": "Amazon CloudWatch Logs",
+      "api_version": "2014-03-28",
+      "operations": 118,
+      "inventory": "ListAnomalies",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/logs.html"
+    },
+    {
+      "id": "lookoutequipment",
+      "title": "Amazon Lookout for Equipment",
+      "api_version": "2020-12-15",
+      "operations": 49,
+      "inventory": "ListInferenceSchedulers",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/lookoutequipment.html"
+    },
+    {
+      "id": "m2",
+      "title": "AWSMainframeModernization",
+      "api_version": "2021-04-28",
+      "operations": 37,
+      "inventory": "ListApplications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/m2.html"
+    },
+    {
+      "id": "machinelearning",
+      "title": "Amazon Machine Learning",
+      "api_version": "2014-12-12",
+      "operations": 28,
+      "inventory": "DescribeBatchPredictions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/machinelearning.html"
+    },
+    {
+      "id": "macie2",
+      "title": "Amazon Macie 2",
+      "api_version": "2020-01-01",
+      "operations": 81,
+      "inventory": "ListAllowLists",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/macie2.html"
+    },
+    {
+      "id": "mailmanager",
+      "title": "MailManager",
+      "api_version": "2023-10-17",
+      "operations": 60,
+      "inventory": "ListAddonInstances",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/mailmanager.html"
+    },
+    {
+      "id": "managedblockchain",
+      "title": "Amazon Managed Blockchain",
+      "api_version": "2018-09-24",
+      "operations": 27,
+      "inventory": "ListAccessors",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/managedblockchain.html"
+    },
+    {
+      "id": "managedblockchain-query",
+      "title": "Amazon Managed Blockchain Query",
+      "api_version": "2023-05-04",
+      "operations": 9,
+      "inventory": "ListAssetContracts",
+      "required": [
+        "contractFilter"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/managedblockchain-query.html"
+    },
+    {
+      "id": "marketplace-agreement",
+      "title": "AWS Marketplace Agreement Service",
+      "api_version": "2020-03-01",
+      "operations": 36,
+      "inventory": "ListAgreementCharges",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/marketplace-agreement.html"
+    },
+    {
+      "id": "marketplace-catalog",
+      "title": "AWS Marketplace Catalog Service",
+      "api_version": "2018-09-17",
+      "operations": 16,
+      "inventory": "ListAssessments",
+      "required": [
+        "Catalog"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/marketplace-catalog.html"
+    },
+    {
+      "id": "marketplace-deployment",
+      "title": "AWS Marketplace Deployment Service",
+      "api_version": "2023-01-25",
+      "operations": 8,
+      "inventory": "ListTagsForResource",
+      "required": [
+        "resourceArn"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/marketplace-deployment.html"
+    },
+    {
+      "id": "marketplace-discovery",
+      "title": "AWS Marketplace Discovery",
+      "api_version": "2026-02-05",
+      "operations": 14,
+      "inventory": "ListPurchaseOptions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/marketplace-discovery.html"
+    },
+    {
+      "id": "marketplace-entitlement",
+      "title": "AWS Marketplace Entitlement Service",
+      "api_version": "2017-01-11",
+      "operations": 1,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/marketplace-entitlement.html"
+    },
+    {
+      "id": "marketplace-reporting",
+      "title": "AWS Marketplace Reporting Service",
+      "api_version": "2018-05-10",
+      "operations": 8,
+      "inventory": "ListTagsForResource",
+      "required": [
+        "resourceArn"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/marketplace-reporting.html"
+    },
+    {
+      "id": "marketplacecommerceanalytics",
+      "title": "AWS Marketplace Commerce Analytics",
+      "api_version": "2015-07-01",
+      "operations": 2,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/marketplacecommerceanalytics.html"
+    },
+    {
+      "id": "mediaconnect",
+      "title": "AWS MediaConnect",
+      "api_version": "2018-11-14",
+      "operations": 96,
+      "inventory": "ListBridges",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/mediaconnect.html"
+    },
+    {
+      "id": "mediaconvert",
+      "title": "AWS Elemental MediaConvert",
+      "api_version": "2017-08-29",
+      "operations": 34,
+      "inventory": "ListJobTemplates",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/mediaconvert.html"
+    },
+    {
+      "id": "medialive",
+      "title": "AWS Elemental MediaLive",
+      "api_version": "2017-10-14",
+      "operations": 123,
+      "inventory": "ListChannels",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/medialive.html"
+    },
+    {
+      "id": "mediapackage",
+      "title": "AWS Elemental MediaPackage",
+      "api_version": "2017-10-12",
+      "operations": 19,
+      "inventory": "ListChannels",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/mediapackage.html"
+    },
+    {
+      "id": "mediapackage-vod",
+      "title": "AWS Elemental MediaPackage VOD",
+      "api_version": "2018-11-07",
+      "operations": 17,
+      "inventory": "ListAssets",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/mediapackage-vod.html"
+    },
+    {
+      "id": "mediapackagev2",
+      "title": "AWS Elemental MediaPackage v2",
+      "api_version": "2022-12-25",
+      "operations": 30,
+      "inventory": "ListChannelGroups",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/mediapackagev2.html"
+    },
+    {
+      "id": "mediastore",
+      "title": "AWS Elemental MediaStore",
+      "api_version": "2017-09-01",
+      "operations": 21,
+      "inventory": "ListContainers",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/mediastore.html"
+    },
+    {
+      "id": "mediastore-data",
+      "title": "AWS Elemental MediaStore Data Plane",
+      "api_version": "2017-09-01",
+      "operations": 5,
+      "inventory": "ListItems",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/mediastore-data.html"
+    },
+    {
+      "id": "mediatailor",
+      "title": "AWS MediaTailor",
+      "api_version": "2018-04-23",
+      "operations": 48,
+      "inventory": "ListChannels",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/mediatailor.html"
+    },
+    {
+      "id": "medical-imaging",
+      "title": "AWS Health Imaging",
+      "api_version": "2023-07-19",
+      "operations": 18,
+      "inventory": "ListDICOMImportJobs",
+      "required": [
+        "datastoreId"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/medical-imaging.html"
+    },
+    {
+      "id": "memorydb",
+      "title": "Amazon MemoryDB",
+      "api_version": "2021-01-01",
+      "operations": 45,
+      "inventory": "DescribeACLs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/memorydb.html"
+    },
+    {
+      "id": "meteringmarketplace",
+      "title": "AWSMarketplace Metering",
+      "api_version": "2016-01-14",
+      "operations": 4,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/meteringmarketplace.html"
+    },
+    {
+      "id": "mgh",
+      "title": "AWS Migration Hub",
+      "api_version": "2017-05-31",
+      "operations": 21,
+      "inventory": "ListApplicationStates",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/mgh.html"
+    },
+    {
+      "id": "mgn",
+      "title": "Application Migration Service",
+      "api_version": "2020-02-26",
+      "operations": 106,
+      "inventory": "ListApplications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/mgn.html"
+    },
+    {
+      "id": "migration-hub-refactor-spaces",
+      "title": "AWS Migration Hub Refactor Spaces",
+      "api_version": "2021-10-26",
+      "operations": 24,
+      "inventory": "ListEnvironments",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/migration-hub-refactor-spaces.html"
+    },
+    {
+      "id": "migrationhub-config",
+      "title": "AWS Migration Hub Config",
+      "api_version": "2019-06-30",
+      "operations": 4,
+      "inventory": "DescribeHomeRegionControls",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/migrationhub-config.html"
+    },
+    {
+      "id": "migrationhuborchestrator",
+      "title": "AWS Migration Hub Orchestrator",
+      "api_version": "2021-08-28",
+      "operations": 31,
+      "inventory": "ListPlugins",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/migrationhuborchestrator.html"
+    },
+    {
+      "id": "migrationhubstrategy",
+      "title": "Migration Hub Strategy Recommendations",
+      "api_version": "2020-02-19",
+      "operations": 22,
+      "inventory": "ListAnalyzableServers",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/migrationhubstrategy.html"
+    },
+    {
+      "id": "mpa",
+      "title": "AWS Multi-party Approval",
+      "api_version": "2022-07-26",
+      "operations": 22,
+      "inventory": "ListApprovalTeams",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/mpa.html"
+    },
+    {
+      "id": "mq",
+      "title": "AmazonMQ",
+      "api_version": "2017-11-27",
+      "operations": 25,
+      "inventory": "ListBrokers",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/mq.html"
+    },
+    {
+      "id": "mturk",
+      "title": "Amazon Mechanical Turk",
+      "api_version": "2017-01-17",
+      "operations": 39,
+      "inventory": "ListBonusPayments",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/mturk.html"
+    },
+    {
+      "id": "mwaa",
+      "title": "AmazonMWAA",
+      "api_version": "2020-07-01",
+      "operations": 12,
+      "inventory": "ListEnvironments",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/mwaa.html"
+    },
+    {
+      "id": "mwaa-serverless",
+      "title": "AmazonMWAAServerless",
+      "api_version": "2024-07-26",
+      "operations": 16,
+      "inventory": "ListWorkflows",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/mwaa-serverless.html"
+    },
+    {
+      "id": "neptune",
+      "title": "Amazon Neptune",
+      "api_version": "2014-10-31",
+      "operations": 71,
+      "inventory": "DescribeDBClusterEndpoints",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/neptune.html"
+    },
+    {
+      "id": "neptune-graph",
+      "title": "Amazon Neptune Graph",
+      "api_version": "2023-11-29",
+      "operations": 34,
+      "inventory": "ListExportTasks",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/neptune-graph.html"
+    },
+    {
+      "id": "neptunedata",
+      "title": "Amazon NeptuneData",
+      "api_version": "2023-08-01",
+      "operations": 48,
+      "inventory": "ListGremlinQueries",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/neptunedata.html"
+    },
+    {
+      "id": "network-firewall",
+      "title": "AWS Network Firewall",
+      "api_version": "2020-11-12",
+      "operations": 72,
+      "inventory": "ListAnalysisReports",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/network-firewall.html"
+    },
+    {
+      "id": "network-security-manager",
+      "title": "AWS Network Security Manager Customer API",
+      "api_version": "2025-10-30",
+      "operations": 48,
+      "inventory": "ListAdminAccounts",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/network-security-manager.html"
+    },
+    {
+      "id": "networkflowmonitor",
+      "title": "Network Flow Monitor",
+      "api_version": "2023-04-19",
+      "operations": 35,
+      "inventory": "ListMonitors",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/networkflowmonitor.html"
+    },
+    {
+      "id": "networkmanager",
+      "title": "AWS Network Manager",
+      "api_version": "2019-07-05",
+      "operations": 132,
+      "inventory": "ListAttachmentNatConfigurations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/networkmanager.html"
+    },
+    {
+      "id": "networkmonitor",
+      "title": "Amazon CloudWatch Network Monitor",
+      "api_version": "2023-08-01",
+      "operations": 12,
+      "inventory": "ListMonitors",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/networkmonitor.html"
+    },
+    {
+      "id": "notifications",
+      "title": "AWS User Notifications",
+      "api_version": "2018-05-10",
+      "operations": 40,
+      "inventory": "ListManagedNotificationConfigurations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/notifications.html"
+    },
+    {
+      "id": "notificationscontacts",
+      "title": "AWS User Notifications Contacts",
+      "api_version": "2018-05-10",
+      "operations": 9,
+      "inventory": "ListEmailContacts",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/notificationscontacts.html"
+    },
+    {
+      "id": "nova-act",
+      "title": "Nova Act Service",
+      "api_version": "2025-08-22",
+      "operations": 16,
+      "inventory": "ListWorkflowDefinitions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/nova-act.html"
+    },
+    {
+      "id": "oam",
+      "title": "CloudWatch Observability Access Manager",
+      "api_version": "2022-06-10",
+      "operations": 15,
+      "inventory": "ListLinks",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/oam.html"
+    },
+    {
+      "id": "observabilityadmin",
+      "title": "CloudWatch Observability Admin Service",
+      "api_version": "2018-05-10",
+      "operations": 58,
+      "inventory": "ListCentralizationRulesForOrganization",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/observabilityadmin.html"
+    },
+    {
+      "id": "odb",
+      "title": "odb",
+      "api_version": "2024-08-20",
+      "operations": 88,
+      "inventory": "ListCloudAutonomousVmClusters",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/odb.html"
+    },
+    {
+      "id": "omics",
+      "title": "Amazon Omics",
+      "api_version": "2022-11-28",
+      "operations": 107,
+      "inventory": "ListAnnotationImportJobs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/omics.html"
+    },
+    {
+      "id": "opensearch",
+      "title": "Amazon OpenSearch Service",
+      "api_version": "2021-01-01",
+      "operations": 111,
+      "inventory": "ListApplications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/opensearch.html"
+    },
+    {
+      "id": "opensearchmemory",
+      "title": "Amazon OpenSearch Memory",
+      "api_version": "2026-08-24",
+      "operations": 20,
+      "inventory": "ListSpaces",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/opensearchmemory.html"
+    },
+    {
+      "id": "opensearchserverless",
+      "title": "OpenSearch Service Serverless",
+      "api_version": "2021-11-01",
+      "operations": 54,
+      "inventory": "ListCollectionGroups",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/opensearchserverless.html"
+    },
+    {
+      "id": "organizations",
+      "title": "AWS Organizations",
+      "api_version": "2016-11-28",
+      "operations": 64,
+      "inventory": "ListAWSServiceAccessForOrganization",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/organizations.html"
+    },
+    {
+      "id": "osis",
+      "title": "Amazon OpenSearch Ingestion",
+      "api_version": "2022-01-01",
+      "operations": 22,
+      "inventory": "ListPipelineBlueprints",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/osis.html"
+    },
+    {
+      "id": "outposts",
+      "title": "AWS Outposts",
+      "api_version": "2019-12-03",
+      "operations": 45,
+      "inventory": "ListCapacityTasks",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/outposts.html"
+    },
+    {
+      "id": "partnercentral-account",
+      "title": "Partner Central Account API",
+      "api_version": "2025-04-04",
+      "operations": 61,
+      "inventory": "ListBusinessPlanAssociations",
+      "required": [
+        "Catalog"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/partnercentral-account.html"
+    },
+    {
+      "id": "partnercentral-analytics",
+      "title": "Partner Central Analytics API",
+      "api_version": "2018-05-10",
+      "operations": 7,
+      "inventory": "ListTagsForResource",
+      "required": [
+        "catalog",
+        "resourceArn"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/partnercentral-analytics.html"
+    },
+    {
+      "id": "partnercentral-benefits",
+      "title": "Partner Central Benefits API",
+      "api_version": "2018-05-10",
+      "operations": 17,
+      "inventory": "ListBenefitAllocations",
+      "required": [
+        "Catalog"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/partnercentral-benefits.html"
+    },
+    {
+      "id": "partnercentral-channel",
+      "title": "Partner Central Channel API",
+      "api_version": "2024-03-18",
+      "operations": 21,
+      "inventory": "ListProgramManagementAccounts",
+      "required": [
+        "catalog"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/partnercentral-channel.html"
+    },
+    {
+      "id": "partnercentral-marketing",
+      "title": "Partner Central Marketing API",
+      "api_version": "2026-05-31",
+      "operations": 23,
+      "inventory": "ListCampaigns",
+      "required": [
+        "Catalog"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/partnercentral-marketing.html"
+    },
+    {
+      "id": "partnercentral-revenue-measurement",
+      "title": "Partner Central Revenue Measurement API",
+      "api_version": "2022-07-26",
+      "operations": 19,
+      "inventory": "ListMarketplaceRevenueShares",
+      "required": [
+        "Catalog"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/partnercentral-revenue-measurement.html"
+    },
+    {
+      "id": "partnercentral-selling",
+      "title": "Partner Central Selling API",
+      "api_version": "2022-07-26",
+      "operations": 63,
+      "inventory": "ListCustomerAccountBulkJobs",
+      "required": [
+        "Catalog"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/partnercentral-selling.html"
+    },
+    {
+      "id": "payment-cryptography",
+      "title": "Payment Cryptography Control Plane",
+      "api_version": "2021-09-14",
+      "operations": 32,
+      "inventory": "ListAliases",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/payment-cryptography.html"
+    },
+    {
+      "id": "payment-cryptography-data",
+      "title": "Payment Cryptography Data Plane",
+      "api_version": "2022-02-03",
+      "operations": 15,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/payment-cryptography-data.html"
+    },
+    {
+      "id": "payments",
+      "title": "AWS Payments",
+      "api_version": "2026-09-23",
+      "operations": 6,
+      "inventory": "ListPaymentInstruments",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/payments.html"
+    },
+    {
+      "id": "pca-connector-ad",
+      "title": "PcaConnectorAd",
+      "api_version": "2018-05-10",
+      "operations": 25,
+      "inventory": "ListConnectors",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/pca-connector-ad.html"
+    },
+    {
+      "id": "pca-connector-scep",
+      "title": "Private CA Connector for SCEP",
+      "api_version": "2018-05-10",
+      "operations": 12,
+      "inventory": "ListConnectors",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/pca-connector-scep.html"
+    },
+    {
+      "id": "pcs",
+      "title": "AWS Parallel Computing Service",
+      "api_version": "2023-02-10",
+      "operations": 19,
+      "inventory": "ListClusters",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/pcs.html"
+    },
+    {
+      "id": "personalize",
+      "title": "Amazon Personalize",
+      "api_version": "2018-05-22",
+      "operations": 71,
+      "inventory": "ListBatchInferenceJobs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/personalize.html"
+    },
+    {
+      "id": "personalize-events",
+      "title": "Amazon Personalize Events",
+      "api_version": "2018-03-22",
+      "operations": 5,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/personalize-events.html"
+    },
+    {
+      "id": "personalize-runtime",
+      "title": "Amazon Personalize Runtime",
+      "api_version": "2018-05-22",
+      "operations": 3,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/personalize-runtime.html"
+    },
+    {
+      "id": "pi",
+      "title": "AWS Performance Insights",
+      "api_version": "2018-02-27",
+      "operations": 14,
+      "inventory": "ListPerformanceAnalysisReports",
+      "required": [
+        "Identifier",
+        "ServiceType"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/pi.html"
+    },
+    {
+      "id": "pinpoint",
+      "title": "Amazon Pinpoint",
+      "api_version": "2016-12-01",
+      "operations": 122,
+      "inventory": "ListTemplates",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/pinpoint.html"
+    },
+    {
+      "id": "pinpoint-email",
+      "title": "Amazon Pinpoint Email Service",
+      "api_version": "2018-07-26",
+      "operations": 42,
+      "inventory": "ListConfigurationSets",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/pinpoint-email.html"
+    },
+    {
+      "id": "pinpoint-sms-voice",
+      "title": "Amazon Pinpoint SMS and Voice Service",
+      "api_version": "2018-09-05",
+      "operations": 8,
+      "inventory": "ListConfigurationSets",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/pinpoint-sms-voice.html"
+    },
+    {
+      "id": "pinpoint-sms-voice-v2",
+      "title": "Amazon Pinpoint SMS Voice V2",
+      "api_version": "2022-03-31",
+      "operations": 110,
+      "inventory": "ListNotifyCountries",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/pinpoint-sms-voice-v2.html"
+    },
+    {
+      "id": "pipes",
+      "title": "Amazon EventBridge Pipes",
+      "api_version": "2015-10-07",
+      "operations": 10,
+      "inventory": "ListPipes",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/pipes.html"
+    },
+    {
+      "id": "polly",
+      "title": "Amazon Polly",
+      "api_version": "2016-06-10",
+      "operations": 16,
+      "inventory": "ListLexicons",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/polly.html"
+    },
+    {
+      "id": "pricing",
+      "title": "AWS Price List Service",
+      "api_version": "2017-10-15",
+      "operations": 5,
+      "inventory": "DescribeServices",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/pricing.html"
+    },
+    {
+      "id": "pricing-plan-manager",
+      "title": "PricingPlanManager",
+      "api_version": "2025-08-05",
+      "operations": 9,
+      "inventory": "ListSubscriptions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/pricing-plan-manager.html"
+    },
+    {
+      "id": "proton",
+      "title": "AWS Proton",
+      "api_version": "2020-07-20",
+      "operations": 87,
+      "inventory": "ListComponents",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/proton.html"
+    },
+    {
+      "id": "qapps",
+      "title": "QApps",
+      "api_version": "2023-11-27",
+      "operations": 35,
+      "inventory": "ListCategories",
+      "required": [
+        "instanceId"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/qapps.html"
+    },
+    {
+      "id": "qbusiness",
+      "title": "QBusiness",
+      "api_version": "2023-11-27",
+      "operations": 83,
+      "inventory": "ListApplications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/qbusiness.html"
+    },
+    {
+      "id": "qconnect",
+      "title": "Amazon Q Connect",
+      "api_version": "2020-10-19",
+      "operations": 96,
+      "inventory": "ListAssistants",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/qconnect.html"
+    },
+    {
+      "id": "quicksight",
+      "title": "Amazon QuickSight",
+      "api_version": "2018-04-01",
+      "operations": 327,
+      "inventory": "ListApprovalPolicies",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/quicksight.html"
+    },
+    {
+      "id": "ram",
+      "title": "AWS Resource Access Manager",
+      "api_version": "2018-01-04",
+      "operations": 36,
+      "inventory": "ListPermissionAssociations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ram.html"
+    },
+    {
+      "id": "rbin",
+      "title": "Amazon Recycle Bin",
+      "api_version": "2021-06-15",
+      "operations": 10,
+      "inventory": "ListRules",
+      "required": [
+        "ResourceType"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/rbin.html"
+    },
+    {
+      "id": "rds",
+      "title": "Amazon Relational Database Service",
+      "api_version": "2014-10-31",
+      "operations": 193,
+      "inventory": "DescribeAccountAttributes",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/rds.html"
+    },
+    {
+      "id": "rds-data",
+      "title": "AWS RDS DataService",
+      "api_version": "2018-08-01",
+      "operations": 6,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/rds-data.html"
+    },
+    {
+      "id": "redshift",
+      "title": "Amazon Redshift",
+      "api_version": "2012-12-01",
+      "operations": 146,
+      "inventory": "ListRecommendations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/redshift.html"
+    },
+    {
+      "id": "redshift-data",
+      "title": "Redshift Data API Service",
+      "api_version": "2019-12-20",
+      "operations": 12,
+      "inventory": "ListSessions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/redshift-data.html"
+    },
+    {
+      "id": "redshift-serverless",
+      "title": "Redshift Serverless",
+      "api_version": "2021-04-21",
+      "operations": 70,
+      "inventory": "ListCustomDomainAssociations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/redshift-serverless.html"
+    },
+    {
+      "id": "rekognition",
+      "title": "Amazon Rekognition",
+      "api_version": "2016-06-27",
+      "operations": 75,
+      "inventory": "ListCollections",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/rekognition.html"
+    },
+    {
+      "id": "repostspace",
+      "title": "AWS re:Post Private",
+      "api_version": "2022-05-13",
+      "operations": 19,
+      "inventory": "ListSpaces",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/repostspace.html"
+    },
+    {
+      "id": "resiliencehub",
+      "title": "AWS Resilience Hub",
+      "api_version": "2020-04-30",
+      "operations": 63,
+      "inventory": "ListAppAssessments",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/resiliencehub.html"
+    },
+    {
+      "id": "resiliencehubv2",
+      "title": "AWS Resilience Hub V2",
+      "api_version": "2026-02-17",
+      "operations": 82,
+      "inventory": "ListDependencies",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/resiliencehubv2.html"
+    },
+    {
+      "id": "resource-explorer-2",
+      "title": "AWS Resource Explorer",
+      "api_version": "2022-07-28",
+      "operations": 32,
+      "inventory": "ListIndexes",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/resource-explorer-2.html"
+    },
+    {
+      "id": "resource-groups",
+      "title": "AWS Resource Groups",
+      "api_version": "2017-11-27",
+      "operations": 23,
+      "inventory": "ListGroupResources",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/resource-groups.html"
+    },
+    {
+      "id": "resourcegroupstaggingapi",
+      "title": "AWS Resource Groups Tagging API",
+      "api_version": "2017-01-26",
+      "operations": 9,
+      "inventory": "ListRequiredTags",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/resourcegroupstaggingapi.html"
+    },
+    {
+      "id": "rolesanywhere",
+      "title": "IAM Roles Anywhere",
+      "api_version": "2018-05-10",
+      "operations": 30,
+      "inventory": "ListCrls",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/rolesanywhere.html"
+    },
+    {
+      "id": "route53",
+      "title": "Amazon Route 53",
+      "api_version": "2013-04-01",
+      "operations": 83,
+      "inventory": "ListCidrCollections",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/route53.html"
+    },
+    {
+      "id": "route53-recovery-cluster",
+      "title": "Route53 Recovery Cluster",
+      "api_version": "2019-12-02",
+      "operations": 4,
+      "inventory": "ListRoutingControls",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/route53-recovery-cluster.html"
+    },
+    {
+      "id": "route53-recovery-control-config",
+      "title": "AWS Route53 Recovery Control Config",
+      "api_version": "2020-11-02",
+      "operations": 25,
+      "inventory": "ListClusters",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/route53-recovery-control-config.html"
+    },
+    {
+      "id": "route53-recovery-readiness",
+      "title": "AWS Route53 Recovery Readiness",
+      "api_version": "2019-12-02",
+      "operations": 32,
+      "inventory": "ListCells",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/route53-recovery-readiness.html"
+    },
+    {
+      "id": "route53domains",
+      "title": "Amazon Route 53 Domains",
+      "api_version": "2014-05-15",
+      "operations": 36,
+      "inventory": "ListDomains",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/route53domains.html"
+    },
+    {
+      "id": "route53globalresolver",
+      "title": "Amazon Route 53 Global Resolver",
+      "api_version": "2022-09-27",
+      "operations": 53,
+      "inventory": "ListAccessSources",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/route53globalresolver.html"
+    },
+    {
+      "id": "route53profiles",
+      "title": "Route 53 Profiles",
+      "api_version": "2018-05-10",
+      "operations": 17,
+      "inventory": "ListProfileAssociations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/route53profiles.html"
+    },
+    {
+      "id": "route53resolver",
+      "title": "Amazon Route 53 Resolver",
+      "api_version": "2018-04-01",
+      "operations": 73,
+      "inventory": "ListFirewallConfigs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/route53resolver.html"
+    },
+    {
+      "id": "rtbfabric",
+      "title": "RTBFabric",
+      "api_version": "2023-05-15",
+      "operations": 43,
+      "inventory": "ListAvailableModules",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/rtbfabric.html"
+    },
+    {
+      "id": "rum",
+      "title": "CloudWatch RUM",
+      "api_version": "2018-05-10",
+      "operations": 20,
+      "inventory": "ListAppMonitors",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/rum.html"
+    },
+    {
+      "id": "s3",
+      "title": "Amazon Simple Storage Service",
+      "api_version": "2006-03-01",
+      "operations": 119,
+      "inventory": "ListBuckets",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/s3.html"
+    },
+    {
+      "id": "s3control",
+      "title": "AWS S3 Control",
+      "api_version": "2018-08-20",
+      "operations": 97,
+      "inventory": "ListAccessGrants",
+      "required": [
+        "AccountId"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/s3control.html"
+    },
+    {
+      "id": "s3files",
+      "title": "Amazon S3 Files",
+      "api_version": "2025-05-05",
+      "operations": 22,
+      "inventory": "ListFileSystems",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/s3files.html"
+    },
+    {
+      "id": "s3outposts",
+      "title": "Amazon S3 on Outposts",
+      "api_version": "2017-07-25",
+      "operations": 5,
+      "inventory": "ListEndpoints",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/s3outposts.html"
+    },
+    {
+      "id": "s3tables",
+      "title": "Amazon S3 Tables",
+      "api_version": "2018-05-10",
+      "operations": 64,
+      "inventory": "ListStorageLensConfigurations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/s3tables.html"
+    },
+    {
+      "id": "s3vectors",
+      "title": "Amazon S3 Vectors",
+      "api_version": "2025-07-15",
+      "operations": 24,
+      "inventory": "ListIndexes",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/s3vectors.html"
+    },
+    {
+      "id": "sagemaker",
+      "title": "Amazon SageMaker Service",
+      "api_version": "2017-07-24",
+      "operations": 454,
+      "inventory": "ListAIBenchmarkJobs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sagemaker.html"
+    },
+    {
+      "id": "sagemaker-a2i-runtime",
+      "title": "Amazon Augmented AI Runtime",
+      "api_version": "2019-11-07",
+      "operations": 5,
+      "inventory": "ListHumanLoops",
+      "required": [
+        "FlowDefinitionArn"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sagemaker-a2i-runtime.html"
+    },
+    {
+      "id": "sagemaker-edge",
+      "title": "Amazon Sagemaker Edge Manager",
+      "api_version": "2020-09-23",
+      "operations": 3,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sagemaker-edge.html"
+    },
+    {
+      "id": "sagemaker-featurestore-runtime",
+      "title": "Amazon SageMaker Feature Store Runtime",
+      "api_version": "2020-07-01",
+      "operations": 7,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sagemaker-featurestore-runtime.html"
+    },
+    {
+      "id": "sagemaker-gateway-runtime",
+      "title": "Amazon SageMaker Gateway Runtime",
+      "api_version": "2026-10-01",
+      "operations": 2,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sagemaker-gateway-runtime.html"
+    },
+    {
+      "id": "sagemaker-geospatial",
+      "title": "Amazon SageMaker geospatial capabilities",
+      "api_version": "2020-05-27",
+      "operations": 19,
+      "inventory": "ListEarthObservationJobs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sagemaker-geospatial.html"
+    },
+    {
+      "id": "sagemaker-inference-router-runtime",
+      "title": "Amazon SageMaker Inference Router Runtime",
+      "api_version": "2026-01-01",
+      "operations": 2,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sagemaker-inference-router-runtime.html"
+    },
+    {
+      "id": "sagemaker-metrics",
+      "title": "Amazon SageMaker Metrics Service",
+      "api_version": "2022-09-30",
+      "operations": 2,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sagemaker-metrics.html"
+    },
+    {
+      "id": "sagemaker-runtime",
+      "title": "Amazon SageMaker Runtime",
+      "api_version": "2017-05-13",
+      "operations": 3,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sagemaker-runtime.html"
+    },
+    {
+      "id": "sagemakerjobruntime",
+      "title": "Sagemaker Job Runtime Service",
+      "api_version": "2026-02-01",
+      "operations": 4,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sagemakerjobruntime.html"
+    },
+    {
+      "id": "sagemakertrainingsessionruntime",
+      "title": "SageMaker Training Session Runtime",
+      "api_version": "2025-02-10",
+      "operations": 6,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sagemakertrainingsessionruntime.html"
+    },
+    {
+      "id": "savingsplans",
+      "title": "AWS Savings Plans",
+      "api_version": "2019-06-28",
+      "operations": 10,
+      "inventory": "DescribeSavingsPlans",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/savingsplans.html"
+    },
+    {
+      "id": "scheduler",
+      "title": "Amazon EventBridge Scheduler",
+      "api_version": "2021-06-30",
+      "operations": 12,
+      "inventory": "ListScheduleGroups",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/scheduler.html"
+    },
+    {
+      "id": "schemas",
+      "title": "Schemas",
+      "api_version": "2019-12-02",
+      "operations": 31,
+      "inventory": "ListDiscoverers",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/schemas.html"
+    },
+    {
+      "id": "sdb",
+      "title": "Amazon SimpleDB",
+      "api_version": "2009-04-15",
+      "operations": 10,
+      "inventory": "ListDomains",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sdb.html"
+    },
+    {
+      "id": "secretsmanager",
+      "title": "AWS Secrets Manager",
+      "api_version": "2017-10-17",
+      "operations": 26,
+      "inventory": "ListResourcePolicies",
+      "required": [
+        "SecretId"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/secretsmanager.html"
+    },
+    {
+      "id": "security-ir",
+      "title": "Security Incident Response",
+      "api_version": "2018-05-10",
+      "operations": 25,
+      "inventory": "ListCases",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/security-ir.html"
+    },
+    {
+      "id": "securityagent",
+      "title": "AWS Security Agent",
+      "api_version": "2025-09-06",
+      "operations": 97,
+      "inventory": "ListAgentSpaces",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/securityagent.html"
+    },
+    {
+      "id": "securityhub",
+      "title": "AWS SecurityHub",
+      "api_version": "2018-10-26",
+      "operations": 127,
+      "inventory": "ListAggregatorsV2",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/securityhub.html"
+    },
+    {
+      "id": "securitylake",
+      "title": "Amazon Security Lake",
+      "api_version": "2018-05-10",
+      "operations": 31,
+      "inventory": "ListLogSources",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/securitylake.html"
+    },
+    {
+      "id": "serverlessrepo",
+      "title": "AWSServerlessApplicationRepository",
+      "api_version": "2017-09-08",
+      "operations": 14,
+      "inventory": "ListApplications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/serverlessrepo.html"
+    },
+    {
+      "id": "service-quotas",
+      "title": "Service Quotas",
+      "api_version": "2019-06-24",
+      "operations": 26,
+      "inventory": "ListRequestedServiceQuotaChangeHistory",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/service-quotas.html"
+    },
+    {
+      "id": "servicecatalog",
+      "title": "AWS Service Catalog",
+      "api_version": "2015-12-10",
+      "operations": 90,
+      "inventory": "ListAcceptedPortfolioShares",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/servicecatalog.html"
+    },
+    {
+      "id": "servicecatalog-appregistry",
+      "title": "AWS Service Catalog App Registry",
+      "api_version": "2020-06-24",
+      "operations": 24,
+      "inventory": "ListApplications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/servicecatalog-appregistry.html"
+    },
+    {
+      "id": "servicediscovery",
+      "title": "AWS Cloud Map",
+      "api_version": "2017-03-14",
+      "operations": 30,
+      "inventory": "ListNamespaces",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/servicediscovery.html"
+    },
+    {
+      "id": "ses",
+      "title": "Amazon Simple Email Service",
+      "api_version": "2010-12-01",
+      "operations": 71,
+      "inventory": "ListConfigurationSets",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ses.html"
+    },
+    {
+      "id": "sesv2",
+      "title": "Amazon Simple Email Service",
+      "api_version": "2019-09-27",
+      "operations": 122,
+      "inventory": "ListConfigurationSets",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sesv2.html"
+    },
+    {
+      "id": "shield",
+      "title": "AWS Shield",
+      "api_version": "2016-06-02",
+      "operations": 36,
+      "inventory": "ListAttacks",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/shield.html"
+    },
+    {
+      "id": "signer",
+      "title": "AWS Signer",
+      "api_version": "2017-08-25",
+      "operations": 19,
+      "inventory": "ListSigningJobs",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/signer.html"
+    },
+    {
+      "id": "signer-data",
+      "title": "AWS Signer Data Plane",
+      "api_version": "2017-08-25",
+      "operations": 1,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/signer-data.html"
+    },
+    {
+      "id": "signin",
+      "title": "AWS Sign-In Service",
+      "api_version": "2023-01-01",
+      "operations": 16,
+      "inventory": "ListResourcePermissionStatements",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/signin.html"
+    },
+    {
+      "id": "simpledbv2",
+      "title": "Amazon SimpleDB v2",
+      "api_version": "2025-09-26",
+      "operations": 3,
+      "inventory": "ListExports",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/simpledbv2.html"
+    },
+    {
+      "id": "sms-voice",
+      "title": "Amazon Pinpoint SMS and Voice Service",
+      "api_version": "2018-09-05",
+      "operations": 8,
+      "inventory": "ListConfigurationSets",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sms-voice.html"
+    },
+    {
+      "id": "snow-device-management",
+      "title": "AWS Snow Device Management",
+      "api_version": "2021-08-04",
+      "operations": 13,
+      "inventory": "ListDevices",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/snow-device-management.html"
+    },
+    {
+      "id": "snowball",
+      "title": "Amazon Import/Export Snowball",
+      "api_version": "2016-06-30",
+      "operations": 27,
+      "inventory": "ListClusters",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/snowball.html"
+    },
+    {
+      "id": "sns",
+      "title": "Amazon Simple Notification Service",
+      "api_version": "2010-03-31",
+      "operations": 42,
+      "inventory": "ListOriginationNumbers",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sns.html"
+    },
+    {
+      "id": "socialmessaging",
+      "title": "AWS End User Messaging Social",
+      "api_version": "2024-01-01",
+      "operations": 41,
+      "inventory": "ListLinkedWhatsAppBusinessAccounts",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/socialmessaging.html"
+    },
+    {
+      "id": "sqs",
+      "title": "Amazon Simple Queue Service",
+      "api_version": "2012-11-05",
+      "operations": 23,
+      "inventory": "ListQueues",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sqs.html"
+    },
+    {
+      "id": "ssm",
+      "title": "Amazon Simple Systems Manager (SSM)",
+      "api_version": "2014-11-06",
+      "operations": 154,
+      "inventory": "ListAssociations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ssm.html"
+    },
+    {
+      "id": "ssm-contacts",
+      "title": "AWS Systems Manager Incident Manager Contacts",
+      "api_version": "2021-05-03",
+      "operations": 39,
+      "inventory": "ListContacts",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ssm-contacts.html"
+    },
+    {
+      "id": "ssm-guiconnect",
+      "title": "AWS SSM-GUIConnect",
+      "api_version": "2021-05-01",
+      "operations": 3,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ssm-guiconnect.html"
+    },
+    {
+      "id": "ssm-incidents",
+      "title": "AWS Systems Manager Incident Manager",
+      "api_version": "2018-05-10",
+      "operations": 31,
+      "inventory": "ListReplicationSets",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ssm-incidents.html"
+    },
+    {
+      "id": "ssm-quicksetup",
+      "title": "AWS Systems Manager QuickSetup",
+      "api_version": "2018-05-10",
+      "operations": 14,
+      "inventory": "ListConfigurationManagers",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ssm-quicksetup.html"
+    },
+    {
+      "id": "ssm-sap",
+      "title": "AWS Systems Manager for SAP",
+      "api_version": "2018-05-10",
+      "operations": 27,
+      "inventory": "ListApplications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/ssm-sap.html"
+    },
+    {
+      "id": "sso",
+      "title": "AWS Single Sign-On",
+      "api_version": "2019-06-10",
+      "operations": 4,
+      "inventory": "ListAccounts",
+      "required": [
+        "accessToken"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sso.html"
+    },
+    {
+      "id": "sso-admin",
+      "title": "AWS Single Sign-On Admin",
+      "api_version": "2020-07-20",
+      "operations": 79,
+      "inventory": "ListApplicationProviders",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sso-admin.html"
+    },
+    {
+      "id": "sso-oidc",
+      "title": "AWS SSO OIDC",
+      "api_version": "2019-06-10",
+      "operations": 4,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sso-oidc.html"
+    },
+    {
+      "id": "startups",
+      "title": "Startups",
+      "api_version": "2026-05-15",
+      "operations": 1,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/startups.html"
+    },
+    {
+      "id": "stepfunctions",
+      "title": "AWS Step Functions",
+      "api_version": "2016-11-23",
+      "operations": 37,
+      "inventory": "ListActivities",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/stepfunctions.html"
+    },
+    {
+      "id": "storagegateway",
+      "title": "AWS Storage Gateway",
+      "api_version": "2013-06-30",
+      "operations": 97,
+      "inventory": "ListAutomaticTapeCreationPolicies",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/storagegateway.html"
+    },
+    {
+      "id": "sts",
+      "title": "AWS Security Token Service",
+      "api_version": "2011-06-15",
+      "operations": 15,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sts.html"
+    },
+    {
+      "id": "supplychain",
+      "title": "AWS Supply Chain",
+      "api_version": "2024-01-01",
+      "operations": 30,
+      "inventory": "ListInstances",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/supplychain.html"
+    },
+    {
+      "id": "support",
+      "title": "AWS Support",
+      "api_version": "2013-04-15",
+      "operations": 20,
+      "inventory": "DescribeCases",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/support.html"
+    },
+    {
+      "id": "support-app",
+      "title": "AWS Support App",
+      "api_version": "2021-08-20",
+      "operations": 10,
+      "inventory": "ListSlackChannelConfigurations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/support-app.html"
+    },
+    {
+      "id": "supportauthz",
+      "title": "SupportAuthZ",
+      "api_version": "2026-06-30",
+      "operations": 11,
+      "inventory": "ListSupportPermitRequests",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/supportauthz.html"
+    },
+    {
+      "id": "sustainability",
+      "title": "AWS Sustainability",
+      "api_version": "2018-05-10",
+      "operations": 4,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sustainability.html"
+    },
+    {
+      "id": "swf",
+      "title": "Amazon Simple Workflow Service",
+      "api_version": "2012-01-25",
+      "operations": 39,
+      "inventory": "ListClosedWorkflowExecutions",
+      "required": [
+        "domain"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/swf.html"
+    },
+    {
+      "id": "synthetics",
+      "title": "Synthetics",
+      "api_version": "2017-10-11",
+      "operations": 22,
+      "inventory": "ListGroups",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/synthetics.html"
+    },
+    {
+      "id": "taxsettings",
+      "title": "Tax Settings",
+      "api_version": "2018-05-10",
+      "operations": 16,
+      "inventory": "ListSupplementalTaxRegistrations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/taxsettings.html"
+    },
+    {
+      "id": "textract",
+      "title": "Amazon Textract",
+      "api_version": "2018-06-27",
+      "operations": 38,
+      "inventory": "ListAdapterVersions",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/textract.html"
+    },
+    {
+      "id": "timestream-influxdb",
+      "title": "Timestream InfluxDB",
+      "api_version": "2023-01-27",
+      "operations": 24,
+      "inventory": "ListDbBackups",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/timestream-influxdb.html"
+    },
+    {
+      "id": "timestream-query",
+      "title": "Amazon Timestream Query",
+      "api_version": "2018-11-01",
+      "operations": 15,
+      "inventory": "ListScheduledQueries",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/timestream-query.html"
+    },
+    {
+      "id": "timestream-write",
+      "title": "Amazon Timestream Write",
+      "api_version": "2018-11-01",
+      "operations": 19,
+      "inventory": "ListBatchLoadTasks",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/timestream-write.html"
+    },
+    {
+      "id": "transcribe",
+      "title": "Amazon Transcribe Service",
+      "api_version": "2017-10-26",
+      "operations": 45,
+      "inventory": "ListCallAnalyticsCategories",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/transcribe.html"
+    },
+    {
+      "id": "transfer",
+      "title": "AWS Transfer Family",
+      "api_version": "2018-11-05",
+      "operations": 71,
+      "inventory": "ListCertificates",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/transfer.html"
+    },
+    {
+      "id": "translate",
+      "title": "Amazon Translate",
+      "api_version": "2017-07-01",
+      "operations": 19,
+      "inventory": "ListLanguages",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/translate.html"
+    },
+    {
+      "id": "trustedadvisor",
+      "title": "TrustedAdvisor Public API",
+      "api_version": "2022-09-15",
+      "operations": 12,
+      "inventory": "ListChecks",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/trustedadvisor.html"
+    },
+    {
+      "id": "uxc",
+      "title": "AWS User Experience Customization",
+      "api_version": "2024-07-01",
+      "operations": 3,
+      "inventory": "ListServices",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/uxc.html"
+    },
+    {
+      "id": "verifiedpermissions",
+      "title": "Amazon Verified Permissions",
+      "api_version": "2021-12-01",
+      "operations": 34,
+      "inventory": "ListPolicyStoreAliases",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/verifiedpermissions.html"
+    },
+    {
+      "id": "voice-id",
+      "title": "Amazon Voice ID",
+      "api_version": "2021-09-27",
+      "operations": 29,
+      "inventory": "ListDomains",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/voice-id.html"
+    },
+    {
+      "id": "vpc-lattice",
+      "title": "Amazon VPC Lattice",
+      "api_version": "2022-11-30",
+      "operations": 73,
+      "inventory": "ListDomainVerifications",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/vpc-lattice.html"
+    },
+    {
+      "id": "waf",
+      "title": "AWS WAF",
+      "api_version": "2015-08-24",
+      "operations": 77,
+      "inventory": "ListActivatedRulesInRuleGroup",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/waf.html"
+    },
+    {
+      "id": "waf-regional",
+      "title": "AWS WAF Regional",
+      "api_version": "2016-11-28",
+      "operations": 81,
+      "inventory": "ListActivatedRulesInRuleGroup",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/waf-regional.html"
+    },
+    {
+      "id": "wafv2",
+      "title": "AWS WAFV2",
+      "api_version": "2019-07-29",
+      "operations": 64,
+      "inventory": "ListAPIKeys",
+      "required": [
+        "Scope"
+      ],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/wafv2.html"
+    },
+    {
+      "id": "wellarchitected",
+      "title": "AWS Well-Architected Tool",
+      "api_version": "2020-03-31",
+      "operations": 112,
+      "inventory": "ListAgentOrganizationalReports",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/wellarchitected.html"
+    },
+    {
+      "id": "wickr",
+      "title": "AWS Wickr Admin API",
+      "api_version": "2024-02-01",
+      "operations": 52,
+      "inventory": "ListNetworks",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/wickr.html"
+    },
+    {
+      "id": "wisdom",
+      "title": "Amazon Connect Wisdom Service",
+      "api_version": "2020-10-19",
+      "operations": 41,
+      "inventory": "ListAssistants",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/wisdom.html"
+    },
+    {
+      "id": "workdocs",
+      "title": "Amazon WorkDocs",
+      "api_version": "2016-05-01",
+      "operations": 44,
+      "inventory": "DescribeActivities",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/workdocs.html"
+    },
+    {
+      "id": "workmail",
+      "title": "Amazon WorkMail",
+      "api_version": "2017-10-01",
+      "operations": 92,
+      "inventory": "ListOrganizations",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/workmail.html"
+    },
+    {
+      "id": "workmailmessageflow",
+      "title": "Amazon WorkMail Message Flow",
+      "api_version": "2019-05-01",
+      "operations": 2,
+      "inventory": null,
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/workmailmessageflow.html"
+    },
+    {
+      "id": "workspaces",
+      "title": "Amazon WorkSpaces",
+      "api_version": "2015-04-08",
+      "operations": 128,
+      "inventory": "ListAccountLinks",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/workspaces.html"
+    },
+    {
+      "id": "workspaces-instances",
+      "title": "Amazon Workspaces Instances",
+      "api_version": "2022-07-26",
+      "operations": 14,
+      "inventory": "ListInstanceTypes",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/workspaces-instances.html"
+    },
+    {
+      "id": "workspaces-thin-client",
+      "title": "Amazon WorkSpaces Thin Client",
+      "api_version": "2023-08-22",
+      "operations": 16,
+      "inventory": "ListDevices",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/workspaces-thin-client.html"
+    },
+    {
+      "id": "workspaces-web",
+      "title": "Amazon WorkSpaces Web",
+      "api_version": "2020-07-08",
+      "operations": 75,
+      "inventory": "ListBrowserSettings",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/workspaces-web.html"
+    },
+    {
+      "id": "xray",
+      "title": "AWS X-Ray",
+      "api_version": "2016-04-12",
+      "operations": 38,
+      "inventory": "ListResourcePolicies",
+      "required": [],
+      "docs": "https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/xray.html"
+    }
+  ]
+}

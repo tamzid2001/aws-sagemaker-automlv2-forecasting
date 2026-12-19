@@ -1,0 +1,786 @@
+{
+  "provider": "azure",
+  "snapshot_date": "2026-12-18",
+  "services": [
+    {
+      "id": "Microsoft.AAD",
+      "title": "Microsoft Entra Domain Services",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.AVS",
+      "title": "Azure VMware Solution",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Addons",
+      "title": "core",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Advisor",
+      "title": "Azure Advisor",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.AlertsManagement",
+      "title": "Azure Monitor",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.AnalysisServices",
+      "title": "Azure Analysis Services",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ApiManagement",
+      "title": "API Management",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.App",
+      "title": "Azure Container Apps",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.AppConfiguration",
+      "title": "Azure App Configuration",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.AppPlatform",
+      "title": "Azure Spring Apps",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Attestation",
+      "title": "Azure Attestation Service",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Automation",
+      "title": "Automation",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.AutonomousSystems",
+      "title": "Autonomous Systems",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.AzureActiveDirectory",
+      "title": "Microsoft Entra ID B2C",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.AzureArcData",
+      "title": "Azure Arc-enabled data services",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.AzureData",
+      "title": "SQL Server enabled by Azure Arc",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.AzureStack",
+      "title": "core",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.AzureStackHCI",
+      "title": "Azure Local",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Batch",
+      "title": "Batch",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.BingMaps",
+      "title": "Bing Maps",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Blockchain",
+      "title": "Azure Blockchain Service",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.BlockchainTokens",
+      "title": "Azure Blockchain Tokens",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Blueprint",
+      "title": "Azure Blueprints",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.BotService",
+      "title": "Azure Bot Service",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Cache",
+      "title": "Azure Managed Redis and Azure Cache for Redis Note: Azure Cache for Redis is being retired. For more information, see Azure Cache for Redis retirement FAQ .",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Capacity",
+      "title": "core",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Cdn",
+      "title": "Content Delivery Network",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.CertificateRegistration",
+      "title": "App Service Certificates",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ChangeAnalysis",
+      "title": "Azure Monitor",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ClassicCompute",
+      "title": "Classic deployment model virtual machine",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ClassicInfrastructureMigrate",
+      "title": "Classic deployment model migration",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ClassicNetwork",
+      "title": "Classic deployment model virtual network",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ClassicStorage",
+      "title": "Classic deployment model storage",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.CognitiveServices",
+      "title": "Cognitive Services",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Communication",
+      "title": "Azure Communication Services",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Compute",
+      "title": "Virtual Machines Virtual Machine Scale Sets",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ContainerInstance",
+      "title": "Container Instances",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ContainerRegistry",
+      "title": "Container Registry",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ContainerService",
+      "title": "Azure Kubernetes Service (AKS)",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.CostManagementExports",
+      "title": "Cost Management",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.CustomProviders",
+      "title": "Azure Custom Providers",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.CustomerLockbox",
+      "title": "Customer Lockbox for Microsoft Azure",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DBforMariaDB",
+      "title": "Azure Database for MariaDB",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DBforMySQL",
+      "title": "AzureÂ Database for MySQL",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DBforPostgreSQL",
+      "title": "Azure Database for PostgreSQL",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DataBox",
+      "title": "Azure Data Box",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DataBoxEdge",
+      "title": "Azure Stack Edge",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DataCatalog",
+      "title": "Data Catalog",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DataFactory",
+      "title": "Data Factory",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DataLakeAnalytics",
+      "title": "Data Lake Analytics",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DataLakeStore",
+      "title": "Azure Data Lake Storage Gen2",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DataMigration",
+      "title": "Azure Database Migration Service",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DataProtection",
+      "title": "Data Protection",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DataShare",
+      "title": "Azure Data Share",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Databricks",
+      "title": "Azure Databricks",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DesktopVirtualization",
+      "title": "Azure Virtual Desktop",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DevCenter",
+      "title": "Microsoft Dev Box",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DevOpsInfrastructure",
+      "title": "Managed DevOps Pools",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DevSpaces",
+      "title": "Azure Dev Spaces",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DevTestLab",
+      "title": "Azure Lab Services",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DeviceRegistry",
+      "title": "Azure Device Registry",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DeviceUpdate",
+      "title": "Device Update for IoT Hub",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Devices",
+      "title": "Azure IoT Hub Azure IoT Hub Device Provisioning Service",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DigitalTwins",
+      "title": "Azure Digital Twins",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DocumentDB",
+      "title": "Azure Cosmos DB Azure DocumentDB",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DomainRegistration",
+      "title": "App Service",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.DynamicsLcs",
+      "title": "Lifecycle Services",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Edge",
+      "title": "Azure Arc site manager",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ElasticSan",
+      "title": "Elastic SAN",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.EnterpriseKnowledgeGraph",
+      "title": "Enterprise Knowledge Graph",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.EventGrid",
+      "title": "Event Grid",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.EventHub",
+      "title": "Event Hubs",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.GuestConfiguration",
+      "title": "Azure Policy",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.HDInsight",
+      "title": "HDInsight",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.HanaOnAzure",
+      "title": "SAP HANA on Azure Large Instances",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.HardwareSecurityModules",
+      "title": "Azure Dedicated HSM",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.HybridCompute",
+      "title": "Azure Arc-enabled servers",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.HybridData",
+      "title": "StorSimple",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.HybridNetwork",
+      "title": "Network Function Manager",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ImportExport",
+      "title": "Azure Import/Export",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Insights",
+      "title": "Azure Monitor",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Intune",
+      "title": "Azure Monitor",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.IoTCentral",
+      "title": "Azure IoT Central",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.IoTOperations",
+      "title": "Azure IoT Operations",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.IoTSpaces",
+      "title": "Azure Digital Twins",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.KeyVault",
+      "title": "Key Vault",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Kubernetes",
+      "title": "Azure Arc-enabled Kubernetes",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.KubernetesConfiguration",
+      "title": "Azure Arc-enabled Kubernetes",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Kusto",
+      "title": "Azure Data Explorer",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.LabServices",
+      "title": "Azure Lab Services",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.LoadTestService",
+      "title": "Azure Load Testing",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Logic",
+      "title": "Logic Apps",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.MachineLearningServices",
+      "title": "Azure Machine Learning",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Maintenance",
+      "title": "Azure Maintenance",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ManagedIdentity",
+      "title": "Managed identities for Azure resources",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ManagedNetwork",
+      "title": "Virtual networks managed by PaaS services",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ManagedServices",
+      "title": "Azure Lighthouse",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Management",
+      "title": "Management Groups",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Maps",
+      "title": "Azure Maps",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Marketplace",
+      "title": "core",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.MarketplaceApps",
+      "title": "core",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Microservices4Spring",
+      "title": "Azure Spring Apps",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Migrate",
+      "title": "Azure Catalyst",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.MobileNetwork",
+      "title": "Azure Private 5G Core",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Monitor",
+      "title": "Azure Monitor",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.NetApp",
+      "title": "Azure NetApp Files",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Network",
+      "title": "Application Gateway Azure Bastion Azure DDoS Protection Azure DNS Azure ExpressRoute Azure Firewall Azure Front Door Service Azure Private Link Azure Route Server Load Balancer Network Watcher Traffic Manager Virtual Network Virtual Network NAT Virtual Network Manager Virtual WAN VPN Gateway",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Notebooks",
+      "title": "Azure Notebooks",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.NotificationHubs",
+      "title": "Notification Hubs",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ObjectStore",
+      "title": "Object Store",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.OffAzure",
+      "title": "Azure Catalyst",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.OperationalInsights",
+      "title": "Azure Monitor",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.OperationsManagement",
+      "title": "Azure Monitor",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Peering",
+      "title": "Azure Peering Service",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.PolicyInsights",
+      "title": "Azure Policy",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.PowerBI",
+      "title": "Power BI",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.PowerBIDedicated",
+      "title": "Power BI Embedded",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.PowerPlatform",
+      "title": "Power Platform",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ProjectBabylon",
+      "title": "Azure Data Catalog",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Purview",
+      "title": "Microsoft Purview",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Quantum",
+      "title": "Azure Quantum",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.RecoveryServices",
+      "title": "Azure Site Recovery",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.RedHatOpenShift",
+      "title": "Azure Red Hat OpenShift",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Relay",
+      "title": "Azure Relay",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ResourceHealth",
+      "title": "Azure Service Health",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.SaaS",
+      "title": "core",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Scheduler",
+      "title": "Scheduler",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Search",
+      "title": "Azure AI Search",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Security",
+      "title": "Security Center",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.SecurityInsights",
+      "title": "Microsoft Sentinel",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ServiceBus",
+      "title": "Service Bus",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.ServiceFabric",
+      "title": "Service Fabric",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Services",
+      "title": "core",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.SignalRService",
+      "title": "Azure SignalR Service",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.SoftwarePlan",
+      "title": "License",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Solutions",
+      "title": "Azure Managed Applications",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Sql",
+      "title": "Azure SQL Database Azure SQL Managed Instance Azure Synapse Analytics",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.SqlVirtualMachine",
+      "title": "SQL Server on Azure Virtual Machines",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.StorSimple",
+      "title": "StorSimple",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Storage",
+      "title": "Storage",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.StorageCache",
+      "title": "Azure HPC Cache",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.StorageSync",
+      "title": "Storage",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.StreamAnalytics",
+      "title": "Azure Stream Analytics",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Subscription",
+      "title": "core",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Synapse",
+      "title": "Azure Synapse Analytics",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Token",
+      "title": "Token",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.VMware",
+      "title": "Azure VMware Solution",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.VMwareCloudSimple",
+      "title": "Azure VMware Solution by CloudSimple",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.VSOnline",
+      "title": "Azure DevOps",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.VirtualMachineImages",
+      "title": "Azure Image Builder",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.Web",
+      "title": "App Service Azure Functions",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.WindowsDefenderATP",
+      "title": "Microsoft Defender Advanced Threat Protection",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.WindowsESU",
+      "title": "Extended Security Updates",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.WindowsIoT",
+      "title": "Windows 10 IoT Core Services",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "Microsoft.WorkloadMonitor",
+      "title": "Azure Monitor",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    },
+    {
+      "id": "microsoft.visualstudio",
+      "title": "Azure DevOps",
+      "docs": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers"
+    }
+  ]
+}
