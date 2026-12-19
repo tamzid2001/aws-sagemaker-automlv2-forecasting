@@ -1,0 +1,47 @@
+{
+  "archive_sha256": "c07db00fc961cd507b19df74ea53b43f8a1ac82f2ca349919deca844507f2537",
+  "category": "Bare metal and IaaS",
+  "data_sources": 7,
+  "display_name": "Hivelocity",
+  "download_url": "https://github.com/hivelocity/terraform-provider-hivelocity/releases/download/v0.7.9/terraform-provider-hivelocity_0.7.9_linux_amd64.zip",
+  "downloads": 39114,
+  "ephemeral_resources": 0,
+  "families": 8,
+  "functions": 0,
+  "key": "hivelocity",
+  "name": "Hivelocity",
+  "provider_required": [
+    "api_key"
+  ],
+  "published_at": "2023-08-21T18:21:30Z",
+  "registry": "https://registry.terraform.io/providers/hivelocity/hivelocity/0.7.9/docs",
+  "repo": "https://github.com/hivelocity/terraform-provider-hivelocity",
+  "resources": 5,
+  "schema_sha256": "77e68f2a2487f01c85f6685c148550eeed8358d5c07dcb4ed90d0de875e36201",
+  "source": "hivelocity/hivelocity",
+  "source_index": {
+    "documentation_paths": 13,
+    "example_paths": 14,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 13,
+    "revision": "v0.7.9",
+    "tree_sha": "3bd2e63f9c3390992830e5b8dd296bbdedd16c00",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "hivelocity_device",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "hivelocity_device",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "0.7.9"
+}

@@ -1,0 +1,1044 @@
+{
+  "description": "",
+  "docs": [
+    "docs/actions/mysql_instance_export_logs.md",
+    "docs/actions/mysql_instance_group_parameter_group_retry.md",
+    "docs/actions/mysql_instance_group_restart.md",
+    "docs/actions/mysql_instance_group_scale_in.md",
+    "docs/actions/mysql_instance_group_switchover.md",
+    "docs/actions/transit_gateway_attachment_approve.md",
+    "docs/actions/transit_gateway_attachment_reject.md",
+    "docs/data-sources/beyond_load_balancer.md",
+    "docs/data-sources/beyond_load_balancers.md",
+    "docs/data-sources/image.md",
+    "docs/data-sources/image_member.md",
+    "docs/data-sources/images.md",
+    "docs/data-sources/instance.md",
+    "docs/data-sources/instance_flavor.md",
+    "docs/data-sources/instance_flavors.md",
+    "docs/data-sources/instances.md",
+    "docs/data-sources/internet_gateway.md",
+    "docs/data-sources/internet_gateways.md",
+    "docs/data-sources/keypair.md",
+    "docs/data-sources/keypairs.md",
+    "docs/data-sources/kubernetes_engine_cluster.md",
+    "docs/data-sources/kubernetes_engine_cluster_nodes.md",
+    "docs/data-sources/kubernetes_engine_clusters.md",
+    "docs/data-sources/kubernetes_engine_images.md",
+    "docs/data-sources/kubernetes_engine_kubeconfig.md",
+    "docs/data-sources/kubernetes_engine_node_pool.md",
+    "docs/data-sources/kubernetes_engine_node_pools.md",
+    "docs/data-sources/kubernetes_engine_scheduled_scaling.md",
+    "docs/data-sources/kubernetes_engine_scheduled_scalings.md",
+    "docs/data-sources/kubernetes_engine_upgradable_versions.md",
+    "docs/data-sources/kubernetes_engine_versions.md",
+    "docs/data-sources/load_balancer.md",
+    "docs/data-sources/load_balancer_flavors.md",
+    "docs/data-sources/load_balancer_health_monitor.md",
+    "docs/data-sources/load_balancer_l7_policies.md",
+    "docs/data-sources/load_balancer_l7_policy.md",
+    "docs/data-sources/load_balancer_l7_policy_rule.md",
+    "docs/data-sources/load_balancer_l7_policy_rules.md",
+    "docs/data-sources/load_balancer_listener.md",
+    "docs/data-sources/load_balancer_listeners.md",
+    "docs/data-sources/load_balancer_secrets.md",
+    "docs/data-sources/load_balancer_target_group.md",
+    "docs/data-sources/load_balancer_target_group_members.md",
+    "docs/data-sources/load_balancer_target_groups.md",
+    "docs/data-sources/load_balancers.md",
+    "docs/data-sources/mysql_backup.md",
+    "docs/data-sources/mysql_backups.md",
+    "docs/data-sources/mysql_custom_parameter_group.md",
+    "docs/data-sources/mysql_custom_parameter_group_events.md",
+    "docs/data-sources/mysql_custom_parameter_groups.md",
+    "docs/data-sources/mysql_default_parameter_group.md",
+    "docs/data-sources/mysql_default_parameter_group_events.md",
+    "docs/data-sources/mysql_default_parameter_groups.md",
+    "docs/data-sources/mysql_engine_versions.md",
+    "docs/data-sources/mysql_flavors.md",
+    "docs/data-sources/mysql_instance_group.md",
+    "docs/data-sources/mysql_instance_group_restorable_time.md",
+    "docs/data-sources/mysql_instance_groups.md",
+    "docs/data-sources/mysql_instance_groups_using_custom_parameter_group.md",
+    "docs/data-sources/mysql_instance_groups_using_default_parameter_group.md",
+    "docs/data-sources/mysql_instances.md",
+    "docs/data-sources/network_interface.md",
+    "docs/data-sources/network_interfaces.md",
+    "docs/data-sources/project.md",
+    "docs/data-sources/public_ip.md",
+    "docs/data-sources/public_ips.md",
+    "docs/data-sources/route_table.md",
+    "docs/data-sources/route_tables.md",
+    "docs/data-sources/security_group.md",
+    "docs/data-sources/security_groups.md",
+    "docs/data-sources/subnet.md",
+    "docs/data-sources/subnet_share.md",
+    "docs/data-sources/subnets.md",
+    "docs/data-sources/transit_gateway.md",
+    "docs/data-sources/transit_gateway_attachment.md",
+    "docs/data-sources/transit_gateway_attachments.md",
+    "docs/data-sources/transit_gateway_route_table.md",
+    "docs/data-sources/transit_gateway_route_table_associations.md",
+    "docs/data-sources/transit_gateway_route_tables.md",
+    "docs/data-sources/transit_gateway_routes.md",
+    "docs/data-sources/transit_gateway_shares.md",
+    "docs/data-sources/transit_gateways.md",
+    "docs/data-sources/volume.md",
+    "docs/data-sources/volume_snapshot.md",
+    "docs/data-sources/volume_snapshots.md",
+    "docs/data-sources/volume_types.md",
+    "docs/data-sources/volumes.md",
+    "docs/data-sources/vpc.md",
+    "docs/data-sources/vpcs.md",
+    "docs/guides/version_0_5_0_upgrade.md",
+    "docs/index.md",
+    "docs/resources/beyond_load_balancer.md",
+    "docs/resources/image.md",
+    "docs/resources/image_member.md",
+    "docs/resources/instance.md",
+    "docs/resources/internet_gateway.md",
+    "docs/resources/internet_gateway_attachment.md",
+    "docs/resources/keypair.md",
+    "docs/resources/kubernetes_engine_cluster.md",
+    "docs/resources/kubernetes_engine_node_pool.md",
+    "docs/resources/kubernetes_engine_scheduled_scaling.md",
+    "docs/resources/load_balancer.md",
+    "docs/resources/load_balancer_health_monitor.md",
+    "docs/resources/load_balancer_l7_policy.md",
+    "docs/resources/load_balancer_l7_policy_rule.md",
+    "docs/resources/load_balancer_listener.md",
+    "docs/resources/load_balancer_target_group.md",
+    "docs/resources/load_balancer_target_group_member.md",
+    "docs/resources/load_balancer_target_group_members.md",
+    "docs/resources/mysql_backup.md",
+    "docs/resources/mysql_custom_parameter_group.md",
+    "docs/resources/mysql_instance_group.md",
+    "docs/resources/network_interface.md",
+    "docs/resources/public_ip.md",
+    "docs/resources/route_table.md",
+    "docs/resources/route_table_ingress_routing.md",
+    "docs/resources/security_group.md",
+    "docs/resources/subnet.md",
+    "docs/resources/subnet_share.md",
+    "docs/resources/transit_gateway.md",
+    "docs/resources/transit_gateway_attachment.md",
+    "docs/resources/transit_gateway_default_route_table.md",
+    "docs/resources/transit_gateway_route_table.md",
+    "docs/resources/transit_gateway_route_table_association.md",
+    "docs/resources/transit_gateway_share.md",
+    "docs/resources/volume.md",
+    "docs/resources/volume_snapshot.md",
+    "docs/resources/vpc.md"
+  ],
+  "examples": [],
+  "key": "kakaocloud",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/kakaoenterprise/kakaocloud/0.5.2/docs",
+  "published_at": "2026-10-23T05:32:56.428125Z",
+  "registry": "https://registry.terraform.io/v1/providers/kakaoenterprise/kakaocloud/0.5.2",
+  "registry_docs": [
+    {
+      "category": "actions",
+      "path": "docs/actions/mysql_instance_export_logs.md",
+      "slug": "mysql_instance_export_logs",
+      "subcategory": "MySQL",
+      "title": "mysql_instance_export_logs"
+    },
+    {
+      "category": "actions",
+      "path": "docs/actions/mysql_instance_group_parameter_group_retry.md",
+      "slug": "mysql_instance_group_parameter_group_retry",
+      "subcategory": "MySQL",
+      "title": "mysql_instance_group_parameter_group_retry"
+    },
+    {
+      "category": "actions",
+      "path": "docs/actions/mysql_instance_group_restart.md",
+      "slug": "mysql_instance_group_restart",
+      "subcategory": "MySQL",
+      "title": "mysql_instance_group_restart"
+    },
+    {
+      "category": "actions",
+      "path": "docs/actions/mysql_instance_group_scale_in.md",
+      "slug": "mysql_instance_group_scale_in",
+      "subcategory": "MySQL",
+      "title": "mysql_instance_group_scale_in"
+    },
+    {
+      "category": "actions",
+      "path": "docs/actions/mysql_instance_group_switchover.md",
+      "slug": "mysql_instance_group_switchover",
+      "subcategory": "MySQL",
+      "title": "mysql_instance_group_switchover"
+    },
+    {
+      "category": "actions",
+      "path": "docs/actions/transit_gateway_attachment_approve.md",
+      "slug": "transit_gateway_attachment_approve",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateway_attachment_approve"
+    },
+    {
+      "category": "actions",
+      "path": "docs/actions/transit_gateway_attachment_reject.md",
+      "slug": "transit_gateway_attachment_reject",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateway_attachment_reject"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beyond_load_balancer.md",
+      "slug": "beyond_load_balancer",
+      "subcategory": "Load Balancer",
+      "title": "beyond_load_balancer"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beyond_load_balancers.md",
+      "slug": "beyond_load_balancers",
+      "subcategory": "Load Balancer",
+      "title": "beyond_load_balancers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/image.md",
+      "slug": "image",
+      "subcategory": "Beyond Compute Service",
+      "title": "image"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/image_member.md",
+      "slug": "image_member",
+      "subcategory": "Beyond Compute Service",
+      "title": "image_member"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/images.md",
+      "slug": "images",
+      "subcategory": "Beyond Compute Service",
+      "title": "images"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/instance.md",
+      "slug": "instance",
+      "subcategory": "Beyond Compute Service",
+      "title": "instance"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/instance_flavor.md",
+      "slug": "instance_flavor",
+      "subcategory": "Beyond Compute Service",
+      "title": "instance_flavor"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/instance_flavors.md",
+      "slug": "instance_flavors",
+      "subcategory": "Beyond Compute Service",
+      "title": "instance_flavors"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/instances.md",
+      "slug": "instances",
+      "subcategory": "Beyond Compute Service",
+      "title": "instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/internet_gateway.md",
+      "slug": "internet_gateway",
+      "subcategory": "VPC",
+      "title": "internet_gateway"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/internet_gateways.md",
+      "slug": "internet_gateways",
+      "subcategory": "VPC",
+      "title": "internet_gateways"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/keypair.md",
+      "slug": "keypair",
+      "subcategory": "Beyond Compute Service",
+      "title": "keypair"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/keypairs.md",
+      "slug": "keypairs",
+      "subcategory": "Beyond Compute Service",
+      "title": "keypairs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_engine_cluster.md",
+      "slug": "kubernetes_engine_cluster",
+      "subcategory": "Kubernetes Engine",
+      "title": "kubernetes_engine_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_engine_cluster_nodes.md",
+      "slug": "kubernetes_engine_cluster_nodes",
+      "subcategory": "Kubernetes Engine",
+      "title": "kubernetes_engine_cluster_nodes"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_engine_clusters.md",
+      "slug": "kubernetes_engine_clusters",
+      "subcategory": "Kubernetes Engine",
+      "title": "kubernetes_engine_clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_engine_images.md",
+      "slug": "kubernetes_engine_images",
+      "subcategory": "Kubernetes Engine",
+      "title": "kubernetes_engine_images"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_engine_kubeconfig.md",
+      "slug": "kubernetes_engine_kubeconfig",
+      "subcategory": "Kubernetes Engine",
+      "title": "kubernetes_engine_kubeconfig"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_engine_node_pool.md",
+      "slug": "kubernetes_engine_node_pool",
+      "subcategory": "Kubernetes Engine",
+      "title": "kubernetes_engine_node_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_engine_node_pools.md",
+      "slug": "kubernetes_engine_node_pools",
+      "subcategory": "Kubernetes Engine",
+      "title": "kubernetes_engine_node_pools"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_engine_scheduled_scaling.md",
+      "slug": "kubernetes_engine_scheduled_scaling",
+      "subcategory": "Kubernetes Engine",
+      "title": "kubernetes_engine_scheduled_scaling"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_engine_scheduled_scalings.md",
+      "slug": "kubernetes_engine_scheduled_scalings",
+      "subcategory": "Kubernetes Engine",
+      "title": "kubernetes_engine_scheduled_scalings"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_engine_upgradable_versions.md",
+      "slug": "kubernetes_engine_upgradable_versions",
+      "subcategory": "Kubernetes Engine",
+      "title": "kubernetes_engine_upgradable_versions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_engine_versions.md",
+      "slug": "kubernetes_engine_versions",
+      "subcategory": "Kubernetes Engine",
+      "title": "kubernetes_engine_versions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/load_balancer.md",
+      "slug": "load_balancer",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/load_balancer_flavors.md",
+      "slug": "load_balancer_flavors",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_flavors"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/load_balancer_health_monitor.md",
+      "slug": "load_balancer_health_monitor",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_health_monitor"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/load_balancer_l7_policies.md",
+      "slug": "load_balancer_l7_policies",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_l7_policies"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/load_balancer_l7_policy.md",
+      "slug": "load_balancer_l7_policy",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_l7_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/load_balancer_l7_policy_rule.md",
+      "slug": "load_balancer_l7_policy_rule",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_l7_policy_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/load_balancer_l7_policy_rules.md",
+      "slug": "load_balancer_l7_policy_rules",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_l7_policy_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/load_balancer_listener.md",
+      "slug": "load_balancer_listener",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_listener"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/load_balancer_listeners.md",
+      "slug": "load_balancer_listeners",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_listeners"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/load_balancers.md",
+      "slug": "load_balancers",
+      "subcategory": "Load Balancer",
+      "title": "load_balancers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/load_balancer_secrets.md",
+      "slug": "load_balancer_secrets",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_secrets"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/load_balancer_target_group.md",
+      "slug": "load_balancer_target_group",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_target_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/load_balancer_target_group_members.md",
+      "slug": "load_balancer_target_group_members",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_target_group_members"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/load_balancer_target_groups.md",
+      "slug": "load_balancer_target_groups",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_target_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_backup.md",
+      "slug": "mysql_backup",
+      "subcategory": "MySQL",
+      "title": "mysql_backup"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_backups.md",
+      "slug": "mysql_backups",
+      "subcategory": "MySQL",
+      "title": "mysql_backups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_custom_parameter_group.md",
+      "slug": "mysql_custom_parameter_group",
+      "subcategory": "MySQL",
+      "title": "mysql_custom_parameter_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_custom_parameter_group_events.md",
+      "slug": "mysql_custom_parameter_group_events",
+      "subcategory": "MySQL",
+      "title": "mysql_custom_parameter_group_events"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_custom_parameter_groups.md",
+      "slug": "mysql_custom_parameter_groups",
+      "subcategory": "MySQL",
+      "title": "mysql_custom_parameter_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_default_parameter_group.md",
+      "slug": "mysql_default_parameter_group",
+      "subcategory": "MySQL",
+      "title": "mysql_default_parameter_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_default_parameter_group_events.md",
+      "slug": "mysql_default_parameter_group_events",
+      "subcategory": "MySQL",
+      "title": "mysql_default_parameter_group_events"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_default_parameter_groups.md",
+      "slug": "mysql_default_parameter_groups",
+      "subcategory": "MySQL",
+      "title": "mysql_default_parameter_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_engine_versions.md",
+      "slug": "mysql_engine_versions",
+      "subcategory": "MySQL",
+      "title": "mysql_engine_versions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_flavors.md",
+      "slug": "mysql_flavors",
+      "subcategory": "MySQL",
+      "title": "mysql_flavors"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_instance_group.md",
+      "slug": "mysql_instance_group",
+      "subcategory": "MySQL",
+      "title": "mysql_instance_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_instance_group_restorable_time.md",
+      "slug": "mysql_instance_group_restorable_time",
+      "subcategory": "MySQL",
+      "title": "mysql_instance_group_restorable_time"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_instance_groups.md",
+      "slug": "mysql_instance_groups",
+      "subcategory": "MySQL",
+      "title": "mysql_instance_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_instance_groups_using_custom_parameter_group.md",
+      "slug": "mysql_instance_groups_using_custom_parameter_group",
+      "subcategory": "MySQL",
+      "title": "mysql_instance_groups_using_custom_parameter_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_instance_groups_using_default_parameter_group.md",
+      "slug": "mysql_instance_groups_using_default_parameter_group",
+      "subcategory": "MySQL",
+      "title": "mysql_instance_groups_using_default_parameter_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_instances.md",
+      "slug": "mysql_instances",
+      "subcategory": "MySQL",
+      "title": "mysql_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/network_interface.md",
+      "slug": "network_interface",
+      "subcategory": "VPC",
+      "title": "network_interface"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/network_interfaces.md",
+      "slug": "network_interfaces",
+      "subcategory": "VPC",
+      "title": "network_interfaces"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project.md",
+      "slug": "project",
+      "subcategory": "Project",
+      "title": "project"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/public_ip.md",
+      "slug": "public_ip",
+      "subcategory": "VPC",
+      "title": "public_ip"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/public_ips.md",
+      "slug": "public_ips",
+      "subcategory": "VPC",
+      "title": "public_ips"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/route_table.md",
+      "slug": "route_table",
+      "subcategory": "VPC",
+      "title": "route_table"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/route_tables.md",
+      "slug": "route_tables",
+      "subcategory": "VPC",
+      "title": "route_tables"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/security_group.md",
+      "slug": "security_group",
+      "subcategory": "VPC",
+      "title": "security_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/security_groups.md",
+      "slug": "security_groups",
+      "subcategory": "VPC",
+      "title": "security_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/subnet.md",
+      "slug": "subnet",
+      "subcategory": "VPC",
+      "title": "subnet"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/subnets.md",
+      "slug": "subnets",
+      "subcategory": "VPC",
+      "title": "subnets"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/subnet_share.md",
+      "slug": "subnet_share",
+      "subcategory": "VPC",
+      "title": "subnet_share"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/transit_gateway.md",
+      "slug": "transit_gateway",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateway"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/transit_gateway_attachment.md",
+      "slug": "transit_gateway_attachment",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateway_attachment"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/transit_gateway_attachments.md",
+      "slug": "transit_gateway_attachments",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateway_attachments"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/transit_gateway_routes.md",
+      "slug": "transit_gateway_routes",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateway_routes"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/transit_gateway_route_table.md",
+      "slug": "transit_gateway_route_table",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateway_route_table"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/transit_gateway_route_table_associations.md",
+      "slug": "transit_gateway_route_table_associations",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateway_route_table_associations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/transit_gateway_route_tables.md",
+      "slug": "transit_gateway_route_tables",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateway_route_tables"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/transit_gateways.md",
+      "slug": "transit_gateways",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateways"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/transit_gateway_shares.md",
+      "slug": "transit_gateway_shares",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateway_shares"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/volume.md",
+      "slug": "volume",
+      "subcategory": "Beyond Compute Service",
+      "title": "volume"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/volumes.md",
+      "slug": "volumes",
+      "subcategory": "Beyond Compute Service",
+      "title": "volumes"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/volume_snapshot.md",
+      "slug": "volume_snapshot",
+      "subcategory": "Beyond Compute Service",
+      "title": "volume_snapshot"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/volume_snapshots.md",
+      "slug": "volume_snapshots",
+      "subcategory": "Beyond Compute Service",
+      "title": "volume_snapshots"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/volume_types.md",
+      "slug": "volume_types",
+      "subcategory": "Beyond Compute Service",
+      "title": "volume_types"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc.md",
+      "slug": "vpc",
+      "subcategory": "VPC",
+      "title": "vpc"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpcs.md",
+      "slug": "vpcs",
+      "subcategory": "VPC",
+      "title": "vpcs"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/version_0_5_0_upgrade.md",
+      "slug": "version_0_5_0_upgrade",
+      "subcategory": "Guides",
+      "title": "KakaoCloud Provider Version 0.5.0 Upgrade Guide"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beyond_load_balancer.md",
+      "slug": "beyond_load_balancer",
+      "subcategory": "Load Balancer",
+      "title": "beyond_load_balancer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/image.md",
+      "slug": "image",
+      "subcategory": "Beyond Compute Service",
+      "title": "image"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/image_member.md",
+      "slug": "image_member",
+      "subcategory": "Beyond Compute Service",
+      "title": "image_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/instance.md",
+      "slug": "instance",
+      "subcategory": "Beyond Compute Service",
+      "title": "instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/internet_gateway.md",
+      "slug": "internet_gateway",
+      "subcategory": "VPC",
+      "title": "internet_gateway"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/internet_gateway_attachment.md",
+      "slug": "internet_gateway_attachment",
+      "subcategory": "VPC",
+      "title": "internet_gateway_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/keypair.md",
+      "slug": "keypair",
+      "subcategory": "Beyond Compute Service",
+      "title": "keypair"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_engine_cluster.md",
+      "slug": "kubernetes_engine_cluster",
+      "subcategory": "Kubernetes Engine",
+      "title": "kubernetes_engine_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_engine_node_pool.md",
+      "slug": "kubernetes_engine_node_pool",
+      "subcategory": "Kubernetes Engine",
+      "title": "kubernetes_engine_node_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_engine_scheduled_scaling.md",
+      "slug": "kubernetes_engine_scheduled_scaling",
+      "subcategory": "Kubernetes Engine",
+      "title": "kubernetes_engine_scheduled_scaling"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/load_balancer.md",
+      "slug": "load_balancer",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/load_balancer_health_monitor.md",
+      "slug": "load_balancer_health_monitor",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_health_monitor"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/load_balancer_l7_policy.md",
+      "slug": "load_balancer_l7_policy",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_l7_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/load_balancer_l7_policy_rule.md",
+      "slug": "load_balancer_l7_policy_rule",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_l7_policy_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/load_balancer_listener.md",
+      "slug": "load_balancer_listener",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_listener"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/load_balancer_target_group.md",
+      "slug": "load_balancer_target_group",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_target_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/load_balancer_target_group_member.md",
+      "slug": "load_balancer_target_group_member",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_target_group_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/load_balancer_target_group_members.md",
+      "slug": "load_balancer_target_group_members",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_target_group_members"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mysql_backup.md",
+      "slug": "mysql_backup",
+      "subcategory": "MySQL",
+      "title": "mysql_backup"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mysql_custom_parameter_group.md",
+      "slug": "mysql_custom_parameter_group",
+      "subcategory": "MySQL",
+      "title": "mysql_custom_parameter_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mysql_instance_group.md",
+      "slug": "mysql_instance_group",
+      "subcategory": "MySQL",
+      "title": "mysql_instance_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_interface.md",
+      "slug": "network_interface",
+      "subcategory": "VPC",
+      "title": "network_interface"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/public_ip.md",
+      "slug": "public_ip",
+      "subcategory": "VPC",
+      "title": "public_ip"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/route_table.md",
+      "slug": "route_table",
+      "subcategory": "VPC",
+      "title": "route_table"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/route_table_ingress_routing.md",
+      "slug": "route_table_ingress_routing",
+      "subcategory": "VPC",
+      "title": "route_table_ingress_routing"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_group.md",
+      "slug": "security_group",
+      "subcategory": "VPC",
+      "title": "security_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/subnet.md",
+      "slug": "subnet",
+      "subcategory": "VPC",
+      "title": "subnet"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/subnet_share.md",
+      "slug": "subnet_share",
+      "subcategory": "VPC",
+      "title": "subnet_share"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/transit_gateway.md",
+      "slug": "transit_gateway",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateway"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/transit_gateway_attachment.md",
+      "slug": "transit_gateway_attachment",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateway_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/transit_gateway_default_route_table.md",
+      "slug": "transit_gateway_default_route_table",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateway_default_route_table"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/transit_gateway_route_table.md",
+      "slug": "transit_gateway_route_table",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateway_route_table"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/transit_gateway_route_table_association.md",
+      "slug": "transit_gateway_route_table_association",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateway_route_table_association"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/transit_gateway_share.md",
+      "slug": "transit_gateway_share",
+      "subcategory": "Transit Gateway",
+      "title": "transit_gateway_share"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/volume.md",
+      "slug": "volume",
+      "subcategory": "Beyond Compute Service",
+      "title": "volume"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/volume_snapshot.md",
+      "slug": "volume_snapshot",
+      "subcategory": "Beyond Compute Service",
+      "title": "volume_snapshot"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc.md",
+      "slug": "vpc",
+      "subcategory": "VPC",
+      "title": "vpc"
+    }
+  ],
+  "registry_docs_count": 128,
+  "repo": "kakaoenterprise/terraform-provider-kakaocloud",
+  "revision": "v0.5.2",
+  "sdk": "https://github.com/kakaoenterprise/terraform-provider-kakaocloud",
+  "skills": [],
+  "tree_sha": "f5b03eb219e0962cf6ad541e7ab2de5e28754ab4",
+  "truncated": false
+}

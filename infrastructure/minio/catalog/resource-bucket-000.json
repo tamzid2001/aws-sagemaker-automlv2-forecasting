@@ -1,0 +1,1 @@
+{"minio_bucket_metadata_import":{"attributes":{"bucket":{"required":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"imported_at":{"computed":true,"type":"string"},"metadata":{"required":true,"sensitive":true,"type":"string"},"triggers":{"optional":true,"type":["map","string"]}},"blocks":{}}}

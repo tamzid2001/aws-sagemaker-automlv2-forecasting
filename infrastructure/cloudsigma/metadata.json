@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "f8bfefd2d043900033f13642ed3ee7306b2fea1dd9d31ac0a62a7c79259edf84",
+  "category": "Regional IaaS",
+  "data_sources": 9,
+  "display_name": "CloudSigma",
+  "download_url": "https://github.com/cloudsigma/terraform-provider-cloudsigma/releases/download/v2.9.0/terraform-provider-cloudsigma_2.9.0_linux_amd64.zip",
+  "downloads": 106989,
+  "ephemeral_resources": 0,
+  "families": 12,
+  "functions": 0,
+  "key": "cloudsigma",
+  "name": "CloudSigma",
+  "provider_required": [],
+  "published_at": "2024-07-28T17:34:22Z",
+  "registry": "https://registry.terraform.io/providers/cloudsigma/cloudsigma/2.9.0/docs",
+  "repo": "https://github.com/cloudsigma/terraform-provider-cloudsigma",
+  "resources": 5,
+  "schema_sha256": "a859d767eff59bb059e6374c249f1e0f6331611f0df3b9b8a7a31d99ba6e1b28",
+  "source": "cloudsigma/cloudsigma",
+  "source_index": {
+    "documentation_paths": 16,
+    "example_paths": 34,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 16,
+    "revision": "v2.9.0",
+    "tree_sha": "2067a2dd976512dfd6529db9dbff53879e5d7cef",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "cloudsigma_tag",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "cloudsigma_tag",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "2.9.0"
+}

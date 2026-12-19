@@ -1,0 +1,41 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "flexibleengine": {
+        "source": "flexibleenginecloud/flexibleengine",
+        "version": "1.46.0"
+      }
+    }
+  },
+  "provider": {
+    "flexibleengine": {
+      "region": "${var.provider_region}"
+    }
+  },
+  "resource": {
+    "flexibleengine_cce_namespace": {
+      "example": {
+        "cluster_id": "${var.sandbox_cluster_id}",
+        "name": "${var.sandbox_name}"
+      }
+    }
+  },
+  "variable": {
+    "provider_region": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_cluster_id": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

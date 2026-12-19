@@ -1,0 +1,1 @@
+{"proxmox_acl":{"attributes":{"group_id":{"optional":true,"type":"string"},"id":{"computed":true,"type":"string"},"path":{"required":true,"type":"string"},"propagate":{"computed":true,"optional":true,"type":"bool"},"role_id":{"required":true,"type":"string"},"token_id":{"optional":true,"type":"string"},"user_id":{"optional":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"maas_reserved_ip":{"attributes":{"comment":{"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"ip":{"required":true,"type":"string"},"mac_address":{"required":true,"type":"string"},"subnet":{"computed":true,"optional":true,"type":"number"}},"blocks":{}}}

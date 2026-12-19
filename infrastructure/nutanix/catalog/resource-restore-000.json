@@ -1,0 +1,1 @@
+{"nutanix_restore_protected_resource_v2":{"attributes":{"cluster_ext_id":{"required":true,"type":"string"},"ext_id":{"required":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"restore_time":{"optional":true,"type":"string"}},"blocks":{}}}

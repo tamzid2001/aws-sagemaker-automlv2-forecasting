@@ -1,0 +1,332 @@
+{
+  "description": "",
+  "docs": [
+    "docs/data-sources/addon.md",
+    "docs/data-sources/app.md",
+    "docs/data-sources/pipeline.md",
+    "docs/data-sources/space.md",
+    "docs/data-sources/space_peering_info.md",
+    "docs/data-sources/team.md",
+    "docs/data-sources/team_members.md",
+    "docs/guides/security.md",
+    "docs/guides/upgrading.md",
+    "docs/index.md",
+    "docs/resources/account_feature.md",
+    "docs/resources/addon.md",
+    "docs/resources/addon_attachment.md",
+    "docs/resources/app.md",
+    "docs/resources/app_config_association.md",
+    "docs/resources/app_feature.md",
+    "docs/resources/app_release.md",
+    "docs/resources/app_webhook.md",
+    "docs/resources/build.md",
+    "docs/resources/collaborator.md",
+    "docs/resources/config.md",
+    "docs/resources/domain.md",
+    "docs/resources/drain.md",
+    "docs/resources/formation.md",
+    "docs/resources/pipeline.md",
+    "docs/resources/pipeline_config_var.md",
+    "docs/resources/pipeline_coupling.md",
+    "docs/resources/pipeline_promotion.md",
+    "docs/resources/review_app_config.md",
+    "docs/resources/slug.md",
+    "docs/resources/space.md",
+    "docs/resources/space_app_access.md",
+    "docs/resources/space_inbound_ruleset.md",
+    "docs/resources/space_peering_connection_accepter.md",
+    "docs/resources/space_vpn_connection.md",
+    "docs/resources/ssl.md",
+    "docs/resources/team_collaborator.md",
+    "docs/resources/team_member.md",
+    "docs/resources/telemetry_drain.md"
+  ],
+  "examples": [],
+  "key": "heroku",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/heroku/heroku/5.4.2/docs",
+  "published_at": "2026-10-22T17:44:20.099674Z",
+  "registry": "https://registry.terraform.io/v1/providers/heroku/heroku/5.4.2",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/addon.md",
+      "slug": "addon",
+      "subcategory": "",
+      "title": "addon"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/app.md",
+      "slug": "app",
+      "subcategory": "",
+      "title": "app"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pipeline.md",
+      "slug": "pipeline",
+      "subcategory": "",
+      "title": "pipeline"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/space.md",
+      "slug": "space",
+      "subcategory": "",
+      "title": "space"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/space_peering_info.md",
+      "slug": "space_peering_info",
+      "subcategory": "",
+      "title": "space_peering_info"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/team.md",
+      "slug": "team",
+      "subcategory": "",
+      "title": "team"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/team_members.md",
+      "slug": "team_members",
+      "subcategory": "",
+      "title": "team_members"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/security.md",
+      "slug": "security",
+      "subcategory": "",
+      "title": "Heroku: Secure Practices"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/upgrading.md",
+      "slug": "upgrading",
+      "subcategory": "",
+      "title": "Heroku: Upgrading the Provider"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/account_feature.md",
+      "slug": "account_feature",
+      "subcategory": "",
+      "title": "account_feature"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/addon.md",
+      "slug": "addon",
+      "subcategory": "",
+      "title": "addon"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/addon_attachment.md",
+      "slug": "addon_attachment",
+      "subcategory": "",
+      "title": "addon_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/app.md",
+      "slug": "app",
+      "subcategory": "",
+      "title": "app"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/app_config_association.md",
+      "slug": "app_config_association",
+      "subcategory": "",
+      "title": "app_config_association"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/app_feature.md",
+      "slug": "app_feature",
+      "subcategory": "",
+      "title": "app_feature"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/app_release.md",
+      "slug": "app_release",
+      "subcategory": "",
+      "title": "app_release"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/app_webhook.md",
+      "slug": "app_webhook",
+      "subcategory": "",
+      "title": "app_webhook"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/build.md",
+      "slug": "build",
+      "subcategory": "",
+      "title": "build"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/collaborator.md",
+      "slug": "collaborator",
+      "subcategory": "",
+      "title": "collaborator"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/config.md",
+      "slug": "config",
+      "subcategory": "",
+      "title": "config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/domain.md",
+      "slug": "domain",
+      "subcategory": "",
+      "title": "domain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/drain.md",
+      "slug": "drain",
+      "subcategory": "",
+      "title": "drain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/formation.md",
+      "slug": "formation",
+      "subcategory": "",
+      "title": "formation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pipeline.md",
+      "slug": "pipeline",
+      "subcategory": "",
+      "title": "pipeline"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pipeline_config_var.md",
+      "slug": "pipeline_config_var",
+      "subcategory": "",
+      "title": "pipeline_config_var"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pipeline_coupling.md",
+      "slug": "pipeline_coupling",
+      "subcategory": "",
+      "title": "pipeline_coupling"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pipeline_promotion.md",
+      "slug": "pipeline_promotion",
+      "subcategory": "",
+      "title": "pipeline_promotion"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/review_app_config.md",
+      "slug": "review_app_config",
+      "subcategory": "",
+      "title": "review_app_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/slug.md",
+      "slug": "slug",
+      "subcategory": "",
+      "title": "slug"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/space.md",
+      "slug": "space",
+      "subcategory": "",
+      "title": "space"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/space_app_access.md",
+      "slug": "space_app_access",
+      "subcategory": "",
+      "title": "space_app_access"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/space_inbound_ruleset.md",
+      "slug": "space_inbound_ruleset",
+      "subcategory": "",
+      "title": "space_inbound_ruleset"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/space_peering_connection_accepter.md",
+      "slug": "space_peering_connection_accepter",
+      "subcategory": "",
+      "title": "space_peering_connection_accepter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/space_vpn_connection.md",
+      "slug": "space_vpn_connection",
+      "subcategory": "",
+      "title": "space_vpn_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ssl.md",
+      "slug": "ssl",
+      "subcategory": "",
+      "title": "ssl"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/team_collaborator.md",
+      "slug": "team_collaborator",
+      "subcategory": "",
+      "title": "team_collaborator"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/team_member.md",
+      "slug": "team_member",
+      "subcategory": "",
+      "title": "team_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/telemetry_drain.md",
+      "slug": "telemetry_drain",
+      "subcategory": "",
+      "title": "telemetry_drain"
+    }
+  ],
+  "registry_docs_count": 39,
+  "repo": "heroku/terraform-provider-heroku",
+  "revision": "v5.4.2",
+  "sdk": "https://github.com/heroku/terraform-provider-heroku",
+  "skills": [],
+  "tree_sha": "f4e8c7bdbb98c3aa29ce81b7f7f17c124167a21a",
+  "truncated": false
+}

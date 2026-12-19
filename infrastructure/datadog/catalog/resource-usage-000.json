@@ -1,0 +1,1 @@
+{"datadog_usage_quota":{"attributes":{"enforced":{"required":true,"type":"bool"},"id":{"computed":true,"type":"string"},"org_public_id":{"computed":true,"type":"string"},"quota_id":{"computed":true,"type":"string"},"quota_namespace":{"required":true,"type":"string"},"scope":{"optional":true,"type":["map","string"]},"usage_limit":{"required":true,"type":"number"}},"blocks":{}}}

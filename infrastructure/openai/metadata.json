@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "e051a66a8427658a6031c28221795b696461ce2d23a157864f4159a023edb34b",
+  "category": "AI cloud API",
+  "data_sources": 69,
+  "display_name": "OpenAI",
+  "download_url": "https://github.com/openai/terraform-provider-openai/releases/download/v2.4.0/terraform-provider-openai_2.4.0_linux_amd64.zip",
+  "downloads": 239848,
+  "ephemeral_resources": 0,
+  "families": 18,
+  "functions": 0,
+  "key": "openai",
+  "name": "OpenAI",
+  "provider_required": [],
+  "published_at": "2026-12-16T16:12:08.717087Z",
+  "registry": "https://registry.terraform.io/providers/openai/openai/2.4.0/docs",
+  "repo": "https://github.com/openai/terraform-provider-openai",
+  "resources": 44,
+  "schema_sha256": "2fb7fb5b3d8ee34a9c7514e509d4f0690bb0edc21f088e8c5753e1bb0879172d",
+  "source": "openai/openai",
+  "source_index": {
+    "documentation_paths": 118,
+    "example_paths": 159,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 117,
+    "revision": "v2.4.0",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "openai_project",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "openai_project",
+    "validated": true
+  },
+  "tier": "partner-premier",
+  "verified": true,
+  "version": "2.4.0"
+}

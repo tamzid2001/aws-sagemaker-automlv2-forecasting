@@ -1,0 +1,1 @@
+{"vkcs_cloud_monitoring":{"attributes":{"id":{"computed":true,"type":"string"},"image_id":{"required":true,"type":"string"},"region":{"computed":true,"optional":true,"type":"string"},"script":{"computed":true,"sensitive":true,"type":"string"},"service_user_id":{"computed":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"attributes":{"fly_api_token":{"optional":true,"type":"string"},"fly_http_endpoint":{"optional":true,"type":"string"}},"blocks":{}}

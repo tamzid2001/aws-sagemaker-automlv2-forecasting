@@ -1,0 +1,128 @@
+{
+  "description": "",
+  "docs": [
+    "docs/data-sources/products.md",
+    "docs/data-sources/service.md",
+    "docs/data-sources/vpcs.md",
+    "docs/index.md",
+    "docs/resources/connector_s3.md",
+    "docs/resources/connector_src_postgres.md",
+    "docs/resources/ip_allow_list.md",
+    "docs/resources/log_exporter.md",
+    "docs/resources/metric_exporter.md",
+    "docs/resources/peering_connection.md",
+    "docs/resources/service.md",
+    "docs/resources/vpcs.md"
+  ],
+  "examples": [
+    "examples/data-sources/timescale_products/data-source.tf",
+    "examples/data-sources/timescale_vpcs/data-source.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/timescale_connector_s3/resource.tf",
+    "examples/resources/timescale_connector_src_postgres/resource.tf",
+    "examples/resources/timescale_ip_allow_list/resource.tf",
+    "examples/resources/timescale_log_exporter/resource.tf",
+    "examples/resources/timescale_metric_exporter/resource.tf",
+    "examples/resources/timescale_peering_connection/resource.tf",
+    "examples/resources/timescale_service/resource.tf",
+    "examples/resources/timescale_vpcs/resource.tf"
+  ],
+  "key": "timescale",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/timescale/timescale/2.17.0/docs",
+  "published_at": "2026-12-09T12:38:58.087275Z",
+  "registry": "https://registry.terraform.io/v1/providers/timescale/timescale/2.17.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/products.md",
+      "slug": "products",
+      "subcategory": "",
+      "title": "products"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service.md",
+      "slug": "service",
+      "subcategory": "",
+      "title": "service"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpcs.md",
+      "slug": "vpcs",
+      "subcategory": "",
+      "title": "vpcs"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/connector_s3.md",
+      "slug": "connector_s3",
+      "subcategory": "",
+      "title": "connector_s3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/connector_src_postgres.md",
+      "slug": "connector_src_postgres",
+      "subcategory": "",
+      "title": "connector_src_postgres"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ip_allow_list.md",
+      "slug": "ip_allow_list",
+      "subcategory": "",
+      "title": "ip_allow_list"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/log_exporter.md",
+      "slug": "log_exporter",
+      "subcategory": "",
+      "title": "log_exporter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/metric_exporter.md",
+      "slug": "metric_exporter",
+      "subcategory": "",
+      "title": "metric_exporter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/peering_connection.md",
+      "slug": "peering_connection",
+      "subcategory": "",
+      "title": "peering_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service.md",
+      "slug": "service",
+      "subcategory": "",
+      "title": "service"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpcs.md",
+      "slug": "vpcs",
+      "subcategory": "",
+      "title": "vpcs"
+    }
+  ],
+  "registry_docs_count": 12,
+  "repo": "timescale/terraform-provider-timescale",
+  "revision": "v2.17.0",
+  "sdk": "https://github.com/timescale/terraform-provider-timescale",
+  "skills": [],
+  "tree_sha": "cef8bf620a2f7d87a0e8a1dbece43cea4d4f0b66",
+  "truncated": false
+}

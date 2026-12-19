@@ -1,0 +1,1 @@
+{"fastly_tsig_keys":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"keys":{"computed":true,"type":["set",["object",{"algorithm":"string","description":"string","id":"string","name":"string"}]]},"total":{"computed":true,"optional":true,"type":"number"}},"blocks":{}}}

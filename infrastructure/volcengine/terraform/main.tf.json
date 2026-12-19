@@ -1,0 +1,35 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "volcengine": {
+        "source": "volcengine/volcengine",
+        "version": "0.0.196"
+      }
+    }
+  },
+  "provider": {
+    "volcengine": {
+      "region": "${var.provider_region}"
+    }
+  },
+  "resource": {
+    "volcengine_vpc": {
+      "example": {
+        "cidr_block": "${var.sandbox_cidr_block}"
+      }
+    }
+  },
+  "variable": {
+    "provider_region": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_cidr_block": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

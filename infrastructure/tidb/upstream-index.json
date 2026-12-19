@@ -1,0 +1,403 @@
+{
+  "archive_sha256": "b3a1b88fda66c509ea3941cf241f2169f2be00f9f44cc7e9581874b182060ed3",
+  "description": "Terraform TiDB Cloud Provider: Manage TiDB Cloud configurations as code through HashiCorp Terraform",
+  "docs": [
+    "docs/data-sources/backups.md",
+    "docs/data-sources/cluster_specs.md",
+    "docs/data-sources/clusters.md",
+    "docs/data-sources/dedicated_cloud_providers.md",
+    "docs/data-sources/dedicated_cluster.md",
+    "docs/data-sources/dedicated_clusters.md",
+    "docs/data-sources/dedicated_network_container.md",
+    "docs/data-sources/dedicated_network_containers.md",
+    "docs/data-sources/dedicated_node_group.md",
+    "docs/data-sources/dedicated_node_groups.md",
+    "docs/data-sources/dedicated_private_endpoint_connection.md",
+    "docs/data-sources/dedicated_private_endpoint_connections.md",
+    "docs/data-sources/dedicated_private_link_service.md",
+    "docs/data-sources/dedicated_region.md",
+    "docs/data-sources/dedicated_regions.md",
+    "docs/data-sources/dedicated_vpc_peering.md",
+    "docs/data-sources/dedicated_vpc_peerings.md",
+    "docs/data-sources/projects.md",
+    "docs/data-sources/restores.md",
+    "docs/data-sources/serverless_branch.md",
+    "docs/data-sources/serverless_branches.md",
+    "docs/data-sources/serverless_cluster.md",
+    "docs/data-sources/serverless_clusters.md",
+    "docs/data-sources/serverless_export.md",
+    "docs/data-sources/serverless_exports.md",
+    "docs/data-sources/serverless_regions.md",
+    "docs/data-sources/sql_user.md",
+    "docs/data-sources/sql_users.md",
+    "docs/index.md",
+    "docs/resources/backup.md",
+    "docs/resources/cluster.md",
+    "docs/resources/dedicated_cluster.md",
+    "docs/resources/dedicated_network_container.md",
+    "docs/resources/dedicated_node_group.md",
+    "docs/resources/dedicated_private_endpoint_connection.md",
+    "docs/resources/dedicated_vpc_peering.md",
+    "docs/resources/import.md",
+    "docs/resources/restore.md",
+    "docs/resources/serverless_branch.md",
+    "docs/resources/serverless_cluster.md",
+    "docs/resources/serverless_export.md",
+    "docs/resources/sql_user.md"
+  ],
+  "examples": [
+    "examples/data-sources/tidbcloud_backups/data-source.tf",
+    "examples/data-sources/tidbcloud_cluster_specs/data-source.tf",
+    "examples/data-sources/tidbcloud_clusters/data-source.tf",
+    "examples/data-sources/tidbcloud_dedicated_cloud_providers/data-source.tf",
+    "examples/data-sources/tidbcloud_dedicated_cluster/data-source.tf",
+    "examples/data-sources/tidbcloud_dedicated_clusters/data-source.tf",
+    "examples/data-sources/tidbcloud_dedicated_network_container/data-source.tf",
+    "examples/data-sources/tidbcloud_dedicated_network_containers/data-source.tf",
+    "examples/data-sources/tidbcloud_dedicated_node_group/data-source.tf",
+    "examples/data-sources/tidbcloud_dedicated_node_groups/data-source.tf",
+    "examples/data-sources/tidbcloud_dedicated_private_endpoint_connection/data-source.tf",
+    "examples/data-sources/tidbcloud_dedicated_private_endpoint_connections/data-source.tf",
+    "examples/data-sources/tidbcloud_dedicated_region/data-source.tf",
+    "examples/data-sources/tidbcloud_dedicated_regions/data-source.tf",
+    "examples/data-sources/tidbcloud_dedicated_vpc_peering/data-source.tf",
+    "examples/data-sources/tidbcloud_dedicated_vpc_peerings/data-source.tf",
+    "examples/data-sources/tidbcloud_private_link_service/data-source.tf",
+    "examples/data-sources/tidbcloud_projects/data-source.tf",
+    "examples/data-sources/tidbcloud_restores/data-source.tf",
+    "examples/data-sources/tidbcloud_serverless_branch/data-source.tf",
+    "examples/data-sources/tidbcloud_serverless_branches/data-source.tf",
+    "examples/data-sources/tidbcloud_serverless_cluster/data-source.tf",
+    "examples/data-sources/tidbcloud_serverless_clusters/data-source.tf",
+    "examples/data-sources/tidbcloud_serverless_export/data-source.tf",
+    "examples/data-sources/tidbcloud_serverless_exports/data-source.tf",
+    "examples/data-sources/tidbcloud_serverless_regions/data-source.tf",
+    "examples/data-sources/tidbcloud_sql_user/data-source.tf",
+    "examples/data-sources/tidbcloud_sql_users/data-source.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/tidbcloud_backup/resource.tf",
+    "examples/resources/tidbcloud_cluster/resource.tf",
+    "examples/resources/tidbcloud_dedicated_cluster/resource.tf",
+    "examples/resources/tidbcloud_dedicated_network_container/resource.tf",
+    "examples/resources/tidbcloud_dedicated_node_group/resource.tf",
+    "examples/resources/tidbcloud_dedicated_private_endpoint_connection/resource.tf",
+    "examples/resources/tidbcloud_dedicated_vpc_peering/resource.tf",
+    "examples/resources/tidbcloud_import/resource.tf",
+    "examples/resources/tidbcloud_restore/resource.tf",
+    "examples/resources/tidbcloud_serverless_branch/resource.tf",
+    "examples/resources/tidbcloud_serverless_cluster/resource.tf",
+    "examples/resources/tidbcloud_serverless_export/resource.tf",
+    "examples/resources/tidbcloud_sql_user/resource.tf",
+    "examples/workflows/tidbcloud_dedicated_tier/main.tf",
+    "examples/workflows/tidbcloud_serverless_tier/main.tf",
+    "examples/workflows/tidbcloud_serverless_using_project_name/main.tf"
+  ],
+  "key": "tidb",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/tidbcloud/tidbcloud/0.4.11/docs",
+  "published_at": "2026-07-03T03:34:13Z",
+  "registry": "https://registry.terraform.io/v1/providers/tidbcloud/tidbcloud/0.4.11",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/backups.md",
+      "slug": "backups",
+      "subcategory": "",
+      "title": "backups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/clusters.md",
+      "slug": "clusters",
+      "subcategory": "",
+      "title": "clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cluster_specs.md",
+      "slug": "cluster_specs",
+      "subcategory": "",
+      "title": "cluster_specs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_cloud_providers.md",
+      "slug": "dedicated_cloud_providers",
+      "subcategory": "",
+      "title": "dedicated_cloud_providers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_cluster.md",
+      "slug": "dedicated_cluster",
+      "subcategory": "",
+      "title": "dedicated_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_clusters.md",
+      "slug": "dedicated_clusters",
+      "subcategory": "",
+      "title": "dedicated_clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_network_container.md",
+      "slug": "dedicated_network_container",
+      "subcategory": "",
+      "title": "dedicated_network_container"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_network_containers.md",
+      "slug": "dedicated_network_containers",
+      "subcategory": "",
+      "title": "dedicated_network_containers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_node_group.md",
+      "slug": "dedicated_node_group",
+      "subcategory": "",
+      "title": "dedicated_node_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_node_groups.md",
+      "slug": "dedicated_node_groups",
+      "subcategory": "",
+      "title": "dedicated_node_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_private_endpoint_connection.md",
+      "slug": "dedicated_private_endpoint_connection",
+      "subcategory": "",
+      "title": "dedicated_private_endpoint_connection"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_private_endpoint_connections.md",
+      "slug": "dedicated_private_endpoint_connections",
+      "subcategory": "",
+      "title": "dedicated_private_endpoint_connections"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_private_link_service.md",
+      "slug": "dedicated_private_link_service",
+      "subcategory": "",
+      "title": "dedicated_private_link_service"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_region.md",
+      "slug": "dedicated_region",
+      "subcategory": "",
+      "title": "dedicated_region"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_regions.md",
+      "slug": "dedicated_regions",
+      "subcategory": "",
+      "title": "dedicated_regions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_vpc_peering.md",
+      "slug": "dedicated_vpc_peering",
+      "subcategory": "",
+      "title": "dedicated_vpc_peering"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_vpc_peerings.md",
+      "slug": "dedicated_vpc_peerings",
+      "subcategory": "",
+      "title": "dedicated_vpc_peerings"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/projects.md",
+      "slug": "projects",
+      "subcategory": "",
+      "title": "projects"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/restores.md",
+      "slug": "restores",
+      "subcategory": "",
+      "title": "restores"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/serverless_branch.md",
+      "slug": "serverless_branch",
+      "subcategory": "",
+      "title": "serverless_branch"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/serverless_branches.md",
+      "slug": "serverless_branches",
+      "subcategory": "",
+      "title": "serverless_branches"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/serverless_cluster.md",
+      "slug": "serverless_cluster",
+      "subcategory": "",
+      "title": "serverless_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/serverless_clusters.md",
+      "slug": "serverless_clusters",
+      "subcategory": "",
+      "title": "serverless_clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/serverless_export.md",
+      "slug": "serverless_export",
+      "subcategory": "",
+      "title": "serverless_export"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/serverless_exports.md",
+      "slug": "serverless_exports",
+      "subcategory": "",
+      "title": "serverless_exports"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/serverless_regions.md",
+      "slug": "serverless_regions",
+      "subcategory": "",
+      "title": "serverless_regions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sql_user.md",
+      "slug": "sql_user",
+      "subcategory": "",
+      "title": "sql_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sql_users.md",
+      "slug": "sql_users",
+      "subcategory": "",
+      "title": "sql_users"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/backup.md",
+      "slug": "backup",
+      "subcategory": "",
+      "title": "backup"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cluster.md",
+      "slug": "cluster",
+      "subcategory": "",
+      "title": "cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dedicated_cluster.md",
+      "slug": "dedicated_cluster",
+      "subcategory": "",
+      "title": "dedicated_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dedicated_network_container.md",
+      "slug": "dedicated_network_container",
+      "subcategory": "",
+      "title": "dedicated_network_container"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dedicated_node_group.md",
+      "slug": "dedicated_node_group",
+      "subcategory": "",
+      "title": "dedicated_node_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dedicated_private_endpoint_connection.md",
+      "slug": "dedicated_private_endpoint_connection",
+      "subcategory": "",
+      "title": "dedicated_private_endpoint_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dedicated_vpc_peering.md",
+      "slug": "dedicated_vpc_peering",
+      "subcategory": "",
+      "title": "dedicated_vpc_peering"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/import.md",
+      "slug": "import",
+      "subcategory": "",
+      "title": "import"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/restore.md",
+      "slug": "restore",
+      "subcategory": "",
+      "title": "restore"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/serverless_branch.md",
+      "slug": "serverless_branch",
+      "subcategory": "",
+      "title": "serverless_branch"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/serverless_cluster.md",
+      "slug": "serverless_cluster",
+      "subcategory": "",
+      "title": "serverless_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/serverless_export.md",
+      "slug": "serverless_export",
+      "subcategory": "",
+      "title": "serverless_export"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sql_user.md",
+      "slug": "sql_user",
+      "subcategory": "",
+      "title": "sql_user"
+    }
+  ],
+  "registry_docs_count": 42,
+  "repo": "tidbcloud/terraform-provider-tidbcloud",
+  "revision": "v0.4.11",
+  "sdk": "https://github.com/tidbcloud/terraform-provider-tidbcloud",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "2e11ed0b26d06aea73f5c1c9290d6e6620d7c00dbc8c74bd91da96eaa3a6ee70",
+  "category": "GPU cloud",
+  "data_sources": 67,
+  "display_name": "Nebius AI Cloud",
+  "download_url": "https://github.com/nebius/terraform-provider-nebius/releases/download/v0.6.99/terraform-provider-nebius_0.6.99_linux_amd64.zip",
+  "downloads": 838633,
+  "ephemeral_resources": 6,
+  "families": 20,
+  "functions": 0,
+  "key": "nebius",
+  "name": "Nebius AI Cloud",
+  "provider_required": [],
+  "published_at": "2026-12-17T09:43:47.979551Z",
+  "registry": "https://registry.terraform.io/providers/nebius/nebius/0.6.99/docs",
+  "repo": "https://github.com/nebius/terraform-provider-nebius",
+  "resources": 54,
+  "schema_sha256": "f670f16406e990394e39fe71cf58088a050c215b5f47831e709fe65b25641665",
+  "source": "nebius/nebius",
+  "source_index": {
+    "documentation_paths": 133,
+    "example_paths": 24,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 133,
+    "revision": "v0.6.99",
+    "tree_sha": "414fe1922f0283e75150ae77018ae7773f4275cb",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "nebius_vpc_v1_network",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "nebius_vpc_v1_network",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "0.6.99"
+}

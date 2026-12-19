@@ -1,0 +1,1 @@
+{"attributes":{"api_key":{"optional":true,"sensitive":true,"type":"string"},"api_url":{"optional":true,"type":"string"},"stream_api_url":{"optional":true,"type":"string"}},"blocks":{}}

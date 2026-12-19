@@ -1,0 +1,1 @@
+{"vcd_api_filter":{"attributes":{"api_filter_id":{"required":true,"type":"string"},"external_endpoint_id":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"url_matcher_pattern":{"computed":true,"type":"string"},"url_matcher_scope":{"computed":true,"type":"string"}},"blocks":{}}}

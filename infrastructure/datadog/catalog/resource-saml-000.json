@@ -1,0 +1,1 @@
+{"datadog_saml_idp_metadata":{"attributes":{"assertion_consumer_service":{"computed":true,"type":["list","string"]},"entity_id":{"computed":true,"type":"string"},"expires_at":{"computed":true,"type":"string"},"id":{"computed":true,"type":"string"},"idp_metadata":{"required":true,"type":"string"},"sso_url":{"computed":true,"type":"string"}},"blocks":{}}}

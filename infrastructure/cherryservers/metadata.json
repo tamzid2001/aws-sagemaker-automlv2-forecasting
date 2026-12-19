@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "82d9f818f0462facaec212289c7e2a94a03e738a27269a9c9ae2ac50eaba126e",
+  "category": "Bare metal and IaaS",
+  "data_sources": 9,
+  "display_name": "Cherry Servers",
+  "download_url": "https://github.com/cherryservers/terraform-provider-cherryservers/releases/download/v1.6.1/terraform-provider-cherryservers_1.6.1_linux_amd64.zip",
+  "downloads": 33451,
+  "ephemeral_resources": 0,
+  "families": 9,
+  "functions": 0,
+  "key": "cherryservers",
+  "name": "Cherry Servers",
+  "provider_required": [],
+  "published_at": "2026-10-20T15:58:02Z",
+  "registry": "https://registry.terraform.io/providers/cherryservers/cherryservers/1.6.1/docs",
+  "repo": "https://github.com/cherryservers/terraform-provider-cherryservers",
+  "resources": 4,
+  "schema_sha256": "61fdf3cf9b892de852b827088d4086c9b01f1d456792b75a6ca9849e0ee75690",
+  "source": "cherryservers/cherryservers",
+  "source_index": {
+    "documentation_paths": 14,
+    "example_paths": 18,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 14,
+    "revision": "v1.6.1",
+    "tree_sha": "64cebb4c415854655601fd62272a3de084eeec08",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "cherryservers_project",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "cherryservers_project",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "1.6.1"
+}

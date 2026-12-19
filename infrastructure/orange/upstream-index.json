@@ -1,0 +1,2898 @@
+{
+  "description": "Terraform flexibleengine provider",
+  "docs": [
+    "docs/data-sources/account.md",
+    "docs/data-sources/apig_environments.md",
+    "docs/data-sources/apig_groups.md",
+    "docs/data-sources/as_configurations.md",
+    "docs/data-sources/as_groups.md",
+    "docs/data-sources/availability_zones.md",
+    "docs/data-sources/blockstorage_availability_zones_v3.md",
+    "docs/data-sources/blockstorage_volume_v2.md",
+    "docs/data-sources/cbr_backup.md",
+    "docs/data-sources/cbr_vaults.md",
+    "docs/data-sources/cce_addon_template.md",
+    "docs/data-sources/cce_cluster_v3.md",
+    "docs/data-sources/cce_clusters.md",
+    "docs/data-sources/cce_node_ids_v3.md",
+    "docs/data-sources/cce_node_v3.md",
+    "docs/data-sources/cce_nodes.md",
+    "docs/data-sources/compute_availability_zones_v2.md",
+    "docs/data-sources/compute_bms_flavors_v2.md",
+    "docs/data-sources/compute_bms_keypairs_v2.md",
+    "docs/data-sources/compute_bms_nic_v2.md",
+    "docs/data-sources/compute_bms_server_v2.md",
+    "docs/data-sources/compute_flavors_v2.md",
+    "docs/data-sources/compute_instance_v2.md",
+    "docs/data-sources/compute_instances.md",
+    "docs/data-sources/compute_servergroups.md",
+    "docs/data-sources/csbs_backup_policy_v1.md",
+    "docs/data-sources/csbs_backup_v1.md",
+    "docs/data-sources/css_flavors.md",
+    "docs/data-sources/cts_tracker_v1.md",
+    "docs/data-sources/dcs_az_v1.md",
+    "docs/data-sources/dcs_flavors.md",
+    "docs/data-sources/dcs_instances.md",
+    "docs/data-sources/dcs_maintainwindow_v1.md",
+    "docs/data-sources/dcs_product_v1.md",
+    "docs/data-sources/dcs_templates.md",
+    "docs/data-sources/ddm_accounts.md",
+    "docs/data-sources/ddm_engines.md",
+    "docs/data-sources/ddm_flavors.md",
+    "docs/data-sources/ddm_instance_nodes.md",
+    "docs/data-sources/ddm_instances.md",
+    "docs/data-sources/ddm_schemas.md",
+    "docs/data-sources/dds_flavor_v3.md",
+    "docs/data-sources/dds_flavors_v3.md",
+    "docs/data-sources/dds_instances.md",
+    "docs/data-sources/dms_kafka_flavors.md",
+    "docs/data-sources/dms_kafka_instances.md",
+    "docs/data-sources/dms_maintainwindow.md",
+    "docs/data-sources/dms_product.md",
+    "docs/data-sources/dms_rocketmq_broker.md",
+    "docs/data-sources/dms_rocketmq_instances.md",
+    "docs/data-sources/dns_zone_v2.md",
+    "docs/data-sources/dws_flavors.md",
+    "docs/data-sources/elb_certificate.md",
+    "docs/data-sources/elb_flavors.md",
+    "docs/data-sources/elb_loadbalancers.md",
+    "docs/data-sources/enterprise_project.md",
+    "docs/data-sources/fgs_dependencies.md",
+    "docs/data-sources/gaussdb_cassandra_flavors.md",
+    "docs/data-sources/gaussdb_cassandra_instances.md",
+    "docs/data-sources/gaussdb_nosql_flavors.md",
+    "docs/data-sources/identity_custom_role_v3.md",
+    "docs/data-sources/identity_group.md",
+    "docs/data-sources/identity_project_v3.md",
+    "docs/data-sources/identity_projects.md",
+    "docs/data-sources/identity_role_v3.md",
+    "docs/data-sources/identity_users.md",
+    "docs/data-sources/images_image.md",
+    "docs/data-sources/images_image_v2.md",
+    "docs/data-sources/images_images.md",
+    "docs/data-sources/kms_data_key_v1.md",
+    "docs/data-sources/kms_key_v1.md",
+    "docs/data-sources/lb_certificate_v2.md",
+    "docs/data-sources/lb_listeners_v2.md",
+    "docs/data-sources/lb_loadbalancer_v2.md",
+    "docs/data-sources/modelarts_dataset_versions.md",
+    "docs/data-sources/modelarts_datasets.md",
+    "docs/data-sources/modelarts_model_templates.md",
+    "docs/data-sources/nat_gateway_v2.md",
+    "docs/data-sources/networking_network_v2.md",
+    "docs/data-sources/networking_port.md",
+    "docs/data-sources/networking_secgroup_v2.md",
+    "docs/data-sources/obs_bucket_object.md",
+    "docs/data-sources/obs_buckets.md",
+    "docs/data-sources/rds_backups.md",
+    "docs/data-sources/rds_engine_versions.md",
+    "docs/data-sources/rds_flavors_v1.md",
+    "docs/data-sources/rds_flavors_v3.md",
+    "docs/data-sources/rds_instances.md",
+    "docs/data-sources/rds_sqlserver_collations.md",
+    "docs/data-sources/rds_storage_types.md",
+    "docs/data-sources/rts_software_config_v1.md",
+    "docs/data-sources/rts_stack_resource_v1.md",
+    "docs/data-sources/rts_stack_v1.md",
+    "docs/data-sources/s3_bucket_object.md",
+    "docs/data-sources/sdrs_domain_v1.md",
+    "docs/data-sources/sfs_file_system_v2.md",
+    "docs/data-sources/sfs_turbos.md",
+    "docs/data-sources/smn_message_templates.md",
+    "docs/data-sources/smn_topics.md",
+    "docs/data-sources/sms_source_servers.md",
+    "docs/data-sources/vbs_backup_policy_v2.md",
+    "docs/data-sources/vbs_backup_v2.md",
+    "docs/data-sources/vpc_eip.md",
+    "docs/data-sources/vpc_peering_connection_v2.md",
+    "docs/data-sources/vpc_route_ids_v2.md",
+    "docs/data-sources/vpc_route_table.md",
+    "docs/data-sources/vpc_route_v2.md",
+    "docs/data-sources/vpc_subnet_ids_v1.md",
+    "docs/data-sources/vpc_subnet_v1.md",
+    "docs/data-sources/vpc_subnets.md",
+    "docs/data-sources/vpc_v1.md",
+    "docs/data-sources/vpcep_endpoints.md",
+    "docs/data-sources/vpcep_public_services.md",
+    "docs/data-sources/vpcs.md",
+    "docs/data-sources/waf_certificate.md",
+    "docs/data-sources/waf_dedicated_instances.md",
+    "docs/guides/remote-state-backend.md",
+    "docs/index.md",
+    "docs/resources/antiddos_v1.md",
+    "docs/resources/aom_service_discovery_rule.md",
+    "docs/resources/api_gateway_api.md",
+    "docs/resources/api_gateway_environment.md",
+    "docs/resources/api_gateway_group.md",
+    "docs/resources/apig_acl_policy.md",
+    "docs/resources/apig_acl_policy_associate.md",
+    "docs/resources/apig_api.md",
+    "docs/resources/apig_api_publishment.md",
+    "docs/resources/apig_appcode.md",
+    "docs/resources/apig_application.md",
+    "docs/resources/apig_application_authorization.md",
+    "docs/resources/apig_channel.md",
+    "docs/resources/apig_custom_authorizer.md",
+    "docs/resources/apig_environment.md",
+    "docs/resources/apig_group.md",
+    "docs/resources/apig_instance.md",
+    "docs/resources/apig_instance_routes.md",
+    "docs/resources/apig_response.md",
+    "docs/resources/apig_signature.md",
+    "docs/resources/apig_signature_associate.md",
+    "docs/resources/apig_throttling_policy.md",
+    "docs/resources/apig_throttling_policy_associate.md",
+    "docs/resources/apig_vpc_channel.md",
+    "docs/resources/as_configuration.md",
+    "docs/resources/as_group.md",
+    "docs/resources/as_instance_attach.md",
+    "docs/resources/as_lifecycle_hook_v1.md",
+    "docs/resources/as_notification.md",
+    "docs/resources/as_policy_v1.md",
+    "docs/resources/blockstorage_volume_v2.md",
+    "docs/resources/cbr_policy.md",
+    "docs/resources/cbr_vault.md",
+    "docs/resources/cce_addon_v3.md",
+    "docs/resources/cce_cluster_v3.md",
+    "docs/resources/cce_namespace.md",
+    "docs/resources/cce_node_pool_v3.md",
+    "docs/resources/cce_node_v3.md",
+    "docs/resources/cce_pvc.md",
+    "docs/resources/ces_alarmrule.md",
+    "docs/resources/compute_bms_server_v2.md",
+    "docs/resources/compute_floatingip_associate_v2.md",
+    "docs/resources/compute_floatingip_v2.md",
+    "docs/resources/compute_instance_v2.md",
+    "docs/resources/compute_interface_attach_v2.md",
+    "docs/resources/compute_keypair_v2.md",
+    "docs/resources/compute_servergroup_v2.md",
+    "docs/resources/compute_volume_attach_v2.md",
+    "docs/resources/csbs_backup_policy_v1.md",
+    "docs/resources/csbs_backup_v1.md",
+    "docs/resources/cse_microservice.md",
+    "docs/resources/cse_microservice_engine.md",
+    "docs/resources/cse_microservice_instance.md",
+    "docs/resources/css_cluster_v1.md",
+    "docs/resources/css_snapshot_v1.md",
+    "docs/resources/cts_tracker_v1.md",
+    "docs/resources/dcs_backup_v1.md",
+    "docs/resources/dcs_instance_v1.md",
+    "docs/resources/ddm_account.md",
+    "docs/resources/ddm_instance.md",
+    "docs/resources/ddm_schema.md",
+    "docs/resources/dds_audit_log_policy.md",
+    "docs/resources/dds_backup.md",
+    "docs/resources/dds_database_role.md",
+    "docs/resources/dds_database_user.md",
+    "docs/resources/dds_instance_v3.md",
+    "docs/resources/dds_parameter_template.md",
+    "docs/resources/dis_stream.md",
+    "docs/resources/dli_database.md",
+    "docs/resources/dli_datasource_connection.md",
+    "docs/resources/dli_flinksql_job.md",
+    "docs/resources/dli_global_variable.md",
+    "docs/resources/dli_package.md",
+    "docs/resources/dli_queue.md",
+    "docs/resources/dli_spark_job.md",
+    "docs/resources/dli_sql_job.md",
+    "docs/resources/dli_table.md",
+    "docs/resources/dli_template_flink.md",
+    "docs/resources/dms_kafka_instance.md",
+    "docs/resources/dms_kafka_topic.md",
+    "docs/resources/dms_kafka_user.md",
+    "docs/resources/dms_rocketmq_consumer_group.md",
+    "docs/resources/dms_rocketmq_instance.md",
+    "docs/resources/dms_rocketmq_topic.md",
+    "docs/resources/dms_rocketmq_user.md",
+    "docs/resources/dns_ptrrecord_v2.md",
+    "docs/resources/dns_recordset_v2.md",
+    "docs/resources/dns_zone_v2.md",
+    "docs/resources/drs_job.md",
+    "docs/resources/drs_replication_v2.md",
+    "docs/resources/drs_replicationconsistencygroup_v2.md",
+    "docs/resources/dws_cluster_v1.md",
+    "docs/resources/elb_backend.md",
+    "docs/resources/elb_certificate.md",
+    "docs/resources/elb_health.md",
+    "docs/resources/elb_ipgroup.md",
+    "docs/resources/elb_listener.md",
+    "docs/resources/elb_loadbalancer.md",
+    "docs/resources/elb_logtank.md",
+    "docs/resources/elb_security_policy.md",
+    "docs/resources/enterprise_project.md",
+    "docs/resources/fgs_dependency.md",
+    "docs/resources/fgs_function.md",
+    "docs/resources/fgs_trigger.md",
+    "docs/resources/fw_firewall_group_v2.md",
+    "docs/resources/fw_policy_v2.md",
+    "docs/resources/fw_rule_v2.md",
+    "docs/resources/gaussdb_cassandra_instance.md",
+    "docs/resources/gaussdb_influx_instance.md",
+    "docs/resources/identity_acl.md",
+    "docs/resources/identity_agency_v3.md",
+    "docs/resources/identity_group_membership_v3.md",
+    "docs/resources/identity_group_role_assignment.md",
+    "docs/resources/identity_group_v3.md",
+    "docs/resources/identity_project_v3.md",
+    "docs/resources/identity_provider.md",
+    "docs/resources/identity_provider_conversion.md",
+    "docs/resources/identity_role_assignment_v3.md",
+    "docs/resources/identity_role_v3.md",
+    "docs/resources/identity_user_v3.md",
+    "docs/resources/images_image.md",
+    "docs/resources/images_image_copy.md",
+    "docs/resources/images_image_share.md",
+    "docs/resources/images_image_share_accepter.md",
+    "docs/resources/images_image_v2.md",
+    "docs/resources/kms_grant.md",
+    "docs/resources/kms_key_v1.md",
+    "docs/resources/lb_certificate_v2.md",
+    "docs/resources/lb_l7policy_v2.md",
+    "docs/resources/lb_l7rule_v2.md",
+    "docs/resources/lb_listener_v2.md",
+    "docs/resources/lb_listener_v3.md",
+    "docs/resources/lb_loadbalancer_v2.md",
+    "docs/resources/lb_loadbalancer_v3.md",
+    "docs/resources/lb_member_v2.md",
+    "docs/resources/lb_member_v3.md",
+    "docs/resources/lb_monitor_v2.md",
+    "docs/resources/lb_monitor_v3.md",
+    "docs/resources/lb_pool_v2.md",
+    "docs/resources/lb_pool_v3.md",
+    "docs/resources/lb_whitelist_v2.md",
+    "docs/resources/lts_group.md",
+    "docs/resources/lts_topic.md",
+    "docs/resources/mls_instance_v1.md",
+    "docs/resources/modelarts_dataset.md",
+    "docs/resources/modelarts_dataset_version.md",
+    "docs/resources/mrs_cluster_v1.md",
+    "docs/resources/mrs_cluster_v2.md",
+    "docs/resources/mrs_hybrid_cluster_v1.md",
+    "docs/resources/mrs_job_v1.md",
+    "docs/resources/mrs_job_v2.md",
+    "docs/resources/nat_dnat_rule_v2.md",
+    "docs/resources/nat_gateway_v2.md",
+    "docs/resources/nat_private_dnat_rule.md",
+    "docs/resources/nat_private_gateway.md",
+    "docs/resources/nat_private_snat_rule.md",
+    "docs/resources/nat_private_transit_ip.md",
+    "docs/resources/nat_snat_rule_v2.md",
+    "docs/resources/network_acl.md",
+    "docs/resources/network_acl_rule.md",
+    "docs/resources/networking_floatingip_associate_v2.md",
+    "docs/resources/networking_floatingip_v2.md",
+    "docs/resources/networking_network_v2.md",
+    "docs/resources/networking_port_v2.md",
+    "docs/resources/networking_router_interface_v2.md",
+    "docs/resources/networking_router_route_v2.md",
+    "docs/resources/networking_router_v2.md",
+    "docs/resources/networking_secgroup_rule_v2.md",
+    "docs/resources/networking_secgroup_v2.md",
+    "docs/resources/networking_subnet_v2.md",
+    "docs/resources/networking_vip_associate_v2.md",
+    "docs/resources/networking_vip_v2.md",
+    "docs/resources/obs_bucket.md",
+    "docs/resources/obs_bucket_acl.md",
+    "docs/resources/obs_bucket_notifications.md",
+    "docs/resources/obs_bucket_object.md",
+    "docs/resources/obs_bucket_object_acl.md",
+    "docs/resources/obs_bucket_policy.md",
+    "docs/resources/obs_bucket_replication.md",
+    "docs/resources/rds_account.md",
+    "docs/resources/rds_backup.md",
+    "docs/resources/rds_cross_region_backup_strategy.md",
+    "docs/resources/rds_database.md",
+    "docs/resources/rds_database_privilege.md",
+    "docs/resources/rds_instance_v1.md",
+    "docs/resources/rds_instance_v3.md",
+    "docs/resources/rds_parametergroup_v3.md",
+    "docs/resources/rds_read_replica_v3.md",
+    "docs/resources/rds_sql_audit.md",
+    "docs/resources/rts_software_config_v1.md",
+    "docs/resources/rts_stack_v1.md",
+    "docs/resources/s3_bucket.md",
+    "docs/resources/s3_bucket_object.md",
+    "docs/resources/s3_bucket_policy.md",
+    "docs/resources/sdrs_drill_v1.md",
+    "docs/resources/sdrs_protectedinstance_v1.md",
+    "docs/resources/sdrs_protectiongroup_v1.md",
+    "docs/resources/sdrs_replication_attach_v1.md",
+    "docs/resources/sdrs_replication_pair_v1.md",
+    "docs/resources/sfs_access_rule_v2.md",
+    "docs/resources/sfs_file_system_v2.md",
+    "docs/resources/sfs_turbo.md",
+    "docs/resources/smn_message_template.md",
+    "docs/resources/smn_subscription_v2.md",
+    "docs/resources/smn_topic_v2.md",
+    "docs/resources/sms_server_template.md",
+    "docs/resources/sms_task.md",
+    "docs/resources/swr_organization.md",
+    "docs/resources/swr_organization_users.md",
+    "docs/resources/swr_repository.md",
+    "docs/resources/swr_repository_sharing.md",
+    "docs/resources/tms_tags.md",
+    "docs/resources/vbs_backup_policy_v2.md",
+    "docs/resources/vbs_backup_v2.md",
+    "docs/resources/vpc_eip.md",
+    "docs/resources/vpc_eip_associate.md",
+    "docs/resources/vpc_flow_log_v1.md",
+    "docs/resources/vpc_peering_connection_accepter_v2.md",
+    "docs/resources/vpc_peering_connection_v2.md",
+    "docs/resources/vpc_route.md",
+    "docs/resources/vpc_route_table.md",
+    "docs/resources/vpc_route_v2.md",
+    "docs/resources/vpc_subnet_v1.md",
+    "docs/resources/vpc_v1.md",
+    "docs/resources/vpcep_approval.md",
+    "docs/resources/vpcep_endpoint.md",
+    "docs/resources/vpcep_service.md",
+    "docs/resources/waf_certificate.md",
+    "docs/resources/waf_dedicated_certificate.md",
+    "docs/resources/waf_dedicated_domain.md",
+    "docs/resources/waf_dedicated_instance.md",
+    "docs/resources/waf_dedicated_policy.md",
+    "docs/resources/waf_domain.md",
+    "docs/resources/waf_policy.md",
+    "docs/resources/waf_rule_alarm_masking.md",
+    "docs/resources/waf_rule_blacklist.md",
+    "docs/resources/waf_rule_cc_protection.md",
+    "docs/resources/waf_rule_data_masking.md",
+    "docs/resources/waf_rule_precise_protection.md",
+    "docs/resources/waf_rule_web_tamper_protection.md"
+  ],
+  "examples": [
+    "examples/antiddos.tf",
+    "examples/csbs_backup.tf",
+    "examples/csbs_backup_policy.tf",
+    "examples/cts_tracker.tf",
+    "examples/instances.tf",
+    "examples/keypairs.tf",
+    "examples/loadbalancer.tf",
+    "examples/network.tf",
+    "examples/outputs.tf",
+    "examples/provider.tf",
+    "examples/secgroups.tf",
+    "examples/variables.tf",
+    "examples/vbs.tf"
+  ],
+  "key": "orange",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/flexibleenginecloud/flexibleengine/1.46.0/docs",
+  "published_at": "2024-03-20T08:12:46Z",
+  "registry": "https://registry.terraform.io/v1/providers/flexibleenginecloud/flexibleengine/1.46.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/account.md",
+      "slug": "account",
+      "subcategory": "",
+      "title": "account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/apig_environments.md",
+      "slug": "apig_environments",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_environments"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/apig_groups.md",
+      "slug": "apig_groups",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/as_configurations.md",
+      "slug": "as_configurations",
+      "subcategory": "Auto Scaling (AS)",
+      "title": "as_configurations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/as_groups.md",
+      "slug": "as_groups",
+      "subcategory": "Auto Scaling (AS)",
+      "title": "as_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/availability_zones.md",
+      "slug": "availability_zones",
+      "subcategory": "Data Sources",
+      "title": "availability_zones"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/blockstorage_availability_zones_v3.md",
+      "slug": "blockstorage_availability_zones_v3",
+      "subcategory": "Deprecated",
+      "title": "blockstorage_availability_zones_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/blockstorage_volume_v2.md",
+      "slug": "blockstorage_volume_v2",
+      "subcategory": "Elastic Volume Service (EVS)",
+      "title": "blockstorage_volume_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cbr_backup.md",
+      "slug": "cbr_backup",
+      "subcategory": "Cloud Backup and Recovery (CBR)",
+      "title": "cbr_backup"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cbr_vaults.md",
+      "slug": "cbr_vaults",
+      "subcategory": "Cloud Backup and Recovery (CBR)",
+      "title": "cbr_vaults"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cce_addon_template.md",
+      "slug": "cce_addon_template",
+      "subcategory": "Cloud Container Engine (CCE)",
+      "title": "cce_addon_template"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cce_clusters.md",
+      "slug": "cce_clusters",
+      "subcategory": "Cloud Container Engine (CCE)",
+      "title": "cce_clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cce_cluster_v3.md",
+      "slug": "cce_cluster_v3",
+      "subcategory": "Cloud Container Engine (CCE)",
+      "title": "cce_cluster_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cce_node_ids_v3.md",
+      "slug": "cce_node_ids_v3",
+      "subcategory": "Cloud Container Engine (CCE)",
+      "title": "cce_node_ids_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cce_nodes.md",
+      "slug": "cce_nodes",
+      "subcategory": "Cloud Container Engine (CCE)",
+      "title": "cce_nodes"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cce_node_v3.md",
+      "slug": "cce_node_v3",
+      "subcategory": "Cloud Container Engine (CCE)",
+      "title": "cce_node_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_availability_zones_v2.md",
+      "slug": "compute_availability_zones_v2",
+      "subcategory": "Deprecated",
+      "title": "compute_availability_zones_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_bms_flavors_v2.md",
+      "slug": "compute_bms_flavors_v2",
+      "subcategory": "Bare Metal Server (BMS)",
+      "title": "compute_bms_flavors_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_bms_keypairs_v2.md",
+      "slug": "compute_bms_keypairs_v2",
+      "subcategory": "Bare Metal Server (BMS)",
+      "title": "compute_bms_keypairs_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_bms_nic_v2.md",
+      "slug": "compute_bms_nic_v2",
+      "subcategory": "Bare Metal Server (BMS)",
+      "title": "compute_bms_nic_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_bms_server_v2.md",
+      "slug": "compute_bms_server_v2",
+      "subcategory": "Bare Metal Server (BMS)",
+      "title": "compute_bms_server_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_flavors_v2.md",
+      "slug": "compute_flavors_v2",
+      "subcategory": "Elastic Cloud Server (ECS)",
+      "title": "compute_flavors_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_instances.md",
+      "slug": "compute_instances",
+      "subcategory": "Elastic Cloud Server (ECS)",
+      "title": "compute_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_instance_v2.md",
+      "slug": "compute_instance_v2",
+      "subcategory": "Elastic Cloud Server (ECS)",
+      "title": "compute_instance_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_servergroups.md",
+      "slug": "compute_servergroups",
+      "subcategory": "Elastic Cloud Server (ECS)",
+      "title": "compute_servergroups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/csbs_backup_policy_v1.md",
+      "slug": "csbs_backup_policy_v1",
+      "subcategory": "Cloud Server Backup Service (CSBS)",
+      "title": "csbs_backup_policy_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/csbs_backup_v1.md",
+      "slug": "csbs_backup_v1",
+      "subcategory": "Cloud Server Backup Service (CSBS)",
+      "title": "csbs_backup_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/css_flavors.md",
+      "slug": "css_flavors",
+      "subcategory": "Cloud Search Service (CSS)",
+      "title": "css_flavors"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cts_tracker_v1.md",
+      "slug": "cts_tracker_v1",
+      "subcategory": "Cloud Trace Service (CTS)",
+      "title": "cts_tracker_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dcs_az_v1.md",
+      "slug": "dcs_az_v1",
+      "subcategory": "Deprecated",
+      "title": "dcs_az_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dcs_flavors.md",
+      "slug": "dcs_flavors",
+      "subcategory": "Distributed Cache Service (DCS)",
+      "title": "dcs_flavors"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dcs_instances.md",
+      "slug": "dcs_instances",
+      "subcategory": "Distributed Cache Service (DCS)",
+      "title": "dcs_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dcs_maintainwindow_v1.md",
+      "slug": "dcs_maintainwindow_v1",
+      "subcategory": "Distributed Cache Service (DCS)",
+      "title": "dcs_maintainwindow_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dcs_product_v1.md",
+      "slug": "dcs_product_v1",
+      "subcategory": "Distributed Cache Service (DCS)",
+      "title": "dcs_product_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dcs_templates.md",
+      "slug": "dcs_templates",
+      "subcategory": "Distributed Cache Service (DCS)",
+      "title": "dcs_templates"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ddm_accounts.md",
+      "slug": "ddm_accounts",
+      "subcategory": "Distributed Database Middleware (DDM)",
+      "title": "ddm_accounts"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ddm_engines.md",
+      "slug": "ddm_engines",
+      "subcategory": "Distributed Database Middleware (DDM)",
+      "title": "ddm_engines"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ddm_flavors.md",
+      "slug": "ddm_flavors",
+      "subcategory": "Distributed Database Middleware (DDM)",
+      "title": "ddm_flavors"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ddm_instance_nodes.md",
+      "slug": "ddm_instance_nodes",
+      "subcategory": "Distributed Database Middleware (DDM)",
+      "title": "ddm_instance_nodes"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ddm_instances.md",
+      "slug": "ddm_instances",
+      "subcategory": "Distributed Database Middleware (DDM)",
+      "title": "ddm_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ddm_schemas.md",
+      "slug": "ddm_schemas",
+      "subcategory": "Distributed Database Middleware (DDM)",
+      "title": "ddm_schemas"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dds_flavors_v3.md",
+      "slug": "dds_flavors_v3",
+      "subcategory": "Document Database Service (DDS)",
+      "title": "dds_flavors_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dds_flavor_v3.md",
+      "slug": "dds_flavor_v3",
+      "subcategory": "Document Database Service (DDS)",
+      "title": "dds_flavor_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dds_instances.md",
+      "slug": "dds_instances",
+      "subcategory": "Document Database Service (DDS)",
+      "title": "dds_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dms_kafka_flavors.md",
+      "slug": "dms_kafka_flavors",
+      "subcategory": "Distributed Message Service (DMS)",
+      "title": "dms_kafka_flavors"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dms_kafka_instances.md",
+      "slug": "dms_kafka_instances",
+      "subcategory": "Distributed Message Service (DMS)",
+      "title": "dms_kafka_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dms_maintainwindow.md",
+      "slug": "dms_maintainwindow",
+      "subcategory": "Distributed Message Service (DMS)",
+      "title": "dms_maintainwindow"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dms_product.md",
+      "slug": "dms_product",
+      "subcategory": "Distributed Message Service (DMS)",
+      "title": "dms_product"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dms_rocketmq_broker.md",
+      "slug": "dms_rocketmq_broker",
+      "subcategory": "Distributed Message Service (DMS)",
+      "title": "dms_rocketmq_broker"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dms_rocketmq_instances.md",
+      "slug": "dms_rocketmq_instances",
+      "subcategory": "Distributed Message Service (DMS)",
+      "title": "dms_rocketmq_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_zone_v2.md",
+      "slug": "dns_zone_v2",
+      "subcategory": "Domain Name Service (DNS)",
+      "title": "dns_zone_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dws_flavors.md",
+      "slug": "dws_flavors",
+      "subcategory": "Data Warehouse Service (DWS)",
+      "title": "dws_flavors"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/elb_certificate.md",
+      "slug": "elb_certificate",
+      "subcategory": "Elastic Load Balance (Dedicated ELB)",
+      "title": "elb_certificate"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/elb_flavors.md",
+      "slug": "elb_flavors",
+      "subcategory": "Elastic Load Balance (Dedicated ELB)",
+      "title": "elb_flavors"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/elb_loadbalancers.md",
+      "slug": "elb_loadbalancers",
+      "subcategory": "Elastic Load Balance (Dedicated ELB)",
+      "title": "elb_loadbalancers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/enterprise_project.md",
+      "slug": "enterprise_project",
+      "subcategory": "Enterprise Project Management Service (EPS)",
+      "title": "enterprise_project"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fgs_dependencies.md",
+      "slug": "fgs_dependencies",
+      "subcategory": "FunctionGraph",
+      "title": "fgs_dependencies"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/gaussdb_cassandra_flavors.md",
+      "slug": "gaussdb_cassandra_flavors",
+      "subcategory": "GaussDB NoSQL",
+      "title": "gaussdb_cassandra_flavors"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/gaussdb_cassandra_instances.md",
+      "slug": "gaussdb_cassandra_instances",
+      "subcategory": "GaussDB NoSQL",
+      "title": "gaussdb_cassandra_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/gaussdb_nosql_flavors.md",
+      "slug": "gaussdb_nosql_flavors",
+      "subcategory": "GaussDB NoSQL",
+      "title": "gaussdb_nosql_flavors"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/identity_custom_role_v3.md",
+      "slug": "identity_custom_role_v3",
+      "subcategory": "Identity and Access Management (IAM)",
+      "title": "identity_custom_role_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/identity_group.md",
+      "slug": "identity_group",
+      "subcategory": "Identity and Access Management (IAM)",
+      "title": "identity_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/identity_projects.md",
+      "slug": "identity_projects",
+      "subcategory": "Identity and Access Management (IAM)",
+      "title": "identity_projects"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/identity_project_v3.md",
+      "slug": "identity_project_v3",
+      "subcategory": "Identity and Access Management (IAM)",
+      "title": "identity_project_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/identity_role_v3.md",
+      "slug": "identity_role_v3",
+      "subcategory": "Identity and Access Management (IAM)",
+      "title": "identity_role_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/identity_users.md",
+      "slug": "identity_users",
+      "subcategory": "Identity and Access Management (IAM)",
+      "title": "identity_users"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/images_image.md",
+      "slug": "images_image",
+      "subcategory": "Image Management Service (IMS)",
+      "title": "images_image"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/images_images.md",
+      "slug": "images_images",
+      "subcategory": "Image Management Service (IMS)",
+      "title": "images_images"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/images_image_v2.md",
+      "slug": "images_image_v2",
+      "subcategory": "Deprecated",
+      "title": "images_image_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kms_data_key_v1.md",
+      "slug": "kms_data_key_v1",
+      "subcategory": "Key Management Service (KMS)",
+      "title": "kms_data_key_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kms_key_v1.md",
+      "slug": "kms_key_v1",
+      "subcategory": "Key Management Service (KMS)",
+      "title": "kms_key_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/lb_certificate_v2.md",
+      "slug": "lb_certificate_v2",
+      "subcategory": "Elastic Load Balance (ELB)",
+      "title": "lb_certificate_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/lb_listeners_v2.md",
+      "slug": "lb_listeners_v2",
+      "subcategory": "Elastic Load Balance (ELB)",
+      "title": "lb_listeners_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/lb_loadbalancer_v2.md",
+      "slug": "lb_loadbalancer_v2",
+      "subcategory": "Elastic Load Balance (ELB)",
+      "title": "lb_loadbalancer_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/modelarts_datasets.md",
+      "slug": "modelarts_datasets",
+      "subcategory": "AI Development Platform (ModelArts)",
+      "title": "modelarts_datasets"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/modelarts_dataset_versions.md",
+      "slug": "modelarts_dataset_versions",
+      "subcategory": "AI Development Platform (ModelArts)",
+      "title": "modelarts_dataset_versions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/modelarts_model_templates.md",
+      "slug": "modelarts_model_templates",
+      "subcategory": "AI Development Platform (ModelArts)",
+      "title": "modelarts_model_templates"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nat_gateway_v2.md",
+      "slug": "nat_gateway_v2",
+      "subcategory": "NAT Gateway (NAT)",
+      "title": "nat_gateway_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_network_v2.md",
+      "slug": "networking_network_v2",
+      "subcategory": "Deprecated",
+      "title": "networking_network_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_port.md",
+      "slug": "networking_port",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "networking_port"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_secgroup_v2.md",
+      "slug": "networking_secgroup_v2",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "networking_secgroup_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/obs_bucket_object.md",
+      "slug": "obs_bucket_object",
+      "subcategory": "Object Storage Service (OBS)",
+      "title": "obs_bucket_object"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/obs_buckets.md",
+      "slug": "obs_buckets",
+      "subcategory": "Object Storage Service (OBS)",
+      "title": "obs_buckets"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rds_backups.md",
+      "slug": "rds_backups",
+      "subcategory": "Relational Database Service (RDS)",
+      "title": "rds_backups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rds_engine_versions.md",
+      "slug": "rds_engine_versions",
+      "subcategory": "Relational Database Service (RDS)",
+      "title": "rds_engine_versions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rds_flavors_v1.md",
+      "slug": "rds_flavors_v1",
+      "subcategory": "Deprecated",
+      "title": "rds_flavors_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rds_flavors_v3.md",
+      "slug": "rds_flavors_v3",
+      "subcategory": "Relational Database Service (RDS)",
+      "title": "rds_flavors_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rds_instances.md",
+      "slug": "rds_instances",
+      "subcategory": "Relational Database Service (RDS)",
+      "title": "rds_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rds_sqlserver_collations.md",
+      "slug": "rds_sqlserver_collations",
+      "subcategory": "Relational Database Service (RDS)",
+      "title": "rds_sqlserver_collations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rds_storage_types.md",
+      "slug": "rds_storage_types",
+      "subcategory": "Relational Database Service (RDS)",
+      "title": "rds_storage_types"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rts_software_config_v1.md",
+      "slug": "rts_software_config_v1",
+      "subcategory": "Resource Template Service (RTS)",
+      "title": "rts_software_config_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rts_stack_resource_v1.md",
+      "slug": "rts_stack_resource_v1",
+      "subcategory": "Resource Template Service (RTS)",
+      "title": "rts_stack_resource_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rts_stack_v1.md",
+      "slug": "rts_stack_v1",
+      "subcategory": "Resource Template Service (RTS)",
+      "title": "rts_stack_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket_object.md",
+      "slug": "s3_bucket_object",
+      "subcategory": "Object Storage Service (OBS)",
+      "title": "s3_bucket_object"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sdrs_domain_v1.md",
+      "slug": "sdrs_domain_v1",
+      "subcategory": "Storage Disaster Recovery Service (SDRS)",
+      "title": "sdrs_domain_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sfs_file_system_v2.md",
+      "slug": "sfs_file_system_v2",
+      "subcategory": "Scalable File Service (SFS)",
+      "title": "sfs_file_system_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sfs_turbos.md",
+      "slug": "sfs_turbos",
+      "subcategory": "Scalable File Service (SFS)",
+      "title": "sfs_turbos"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/smn_message_templates.md",
+      "slug": "smn_message_templates",
+      "subcategory": "Simple Message Notification (SMN)",
+      "title": "smn_message_templates"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/smn_topics.md",
+      "slug": "smn_topics",
+      "subcategory": "Simple Message Notification (SMN)",
+      "title": "smn_topics"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sms_source_servers.md",
+      "slug": "sms_source_servers",
+      "subcategory": "Server Migration Service (SMS)",
+      "title": "sms_source_servers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vbs_backup_policy_v2.md",
+      "slug": "vbs_backup_policy_v2",
+      "subcategory": "Volume Backup Service (VBS)",
+      "title": "vbs_backup_policy_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vbs_backup_v2.md",
+      "slug": "vbs_backup_v2",
+      "subcategory": "Volume Backup Service (VBS)",
+      "title": "vbs_backup_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_eip.md",
+      "slug": "vpc_eip",
+      "subcategory": "Elastic IP (EIP)",
+      "title": "vpc_eip"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpcep_endpoints.md",
+      "slug": "vpcep_endpoints",
+      "subcategory": "VPC Endpoint (VPCEP)",
+      "title": "vpcep_endpoints"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpcep_public_services.md",
+      "slug": "vpcep_public_services",
+      "subcategory": "VPC Endpoint (VPCEP)",
+      "title": "vpcep_public_services"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_peering_connection_v2.md",
+      "slug": "vpc_peering_connection_v2",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "vpc_peering_connection_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_route_ids_v2.md",
+      "slug": "vpc_route_ids_v2",
+      "subcategory": "Deprecated",
+      "title": "vpc_route_ids_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_route_table.md",
+      "slug": "vpc_route_table",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "vpc_route_table"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_route_v2.md",
+      "slug": "vpc_route_v2",
+      "subcategory": "Deprecated",
+      "title": "vpc_route_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpcs.md",
+      "slug": "vpcs",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "vpcs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_subnet_ids_v1.md",
+      "slug": "vpc_subnet_ids_v1",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "vpc_subnet_ids_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_subnets.md",
+      "slug": "vpc_subnets",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "vpc_subnets"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_subnet_v1.md",
+      "slug": "vpc_subnet_v1",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "vpc_subnet_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_v1.md",
+      "slug": "vpc_v1",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "vpc_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/waf_certificate.md",
+      "slug": "waf_certificate",
+      "subcategory": "Web Application Firewall (WAF)",
+      "title": "waf_certificate"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/waf_dedicated_instances.md",
+      "slug": "waf_dedicated_instances",
+      "subcategory": "Web Application Firewall (WAF)",
+      "title": "waf_dedicated_instances"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/remote-state-backend.md",
+      "slug": "remote-state-backend",
+      "subcategory": "",
+      "title": "Configure Remote State Backend for FlexibleEngine"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/antiddos_v1.md",
+      "slug": "antiddos_v1",
+      "subcategory": "Anti-DDoS",
+      "title": "antiddos_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/aom_service_discovery_rule.md",
+      "slug": "aom_service_discovery_rule",
+      "subcategory": "Application Operations Management (AOM)",
+      "title": "aom_service_discovery_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_acl_policy.md",
+      "slug": "apig_acl_policy",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_acl_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_acl_policy_associate.md",
+      "slug": "apig_acl_policy_associate",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_acl_policy_associate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_api.md",
+      "slug": "apig_api",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_api"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_api_publishment.md",
+      "slug": "apig_api_publishment",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_api_publishment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_appcode.md",
+      "slug": "apig_appcode",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_appcode"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_application.md",
+      "slug": "apig_application",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_application"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_application_authorization.md",
+      "slug": "apig_application_authorization",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_application_authorization"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/api_gateway_api.md",
+      "slug": "api_gateway_api",
+      "subcategory": "API Gateway",
+      "title": "api_gateway_api"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/api_gateway_environment.md",
+      "slug": "api_gateway_environment",
+      "subcategory": "API Gateway",
+      "title": "api_gateway_environment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/api_gateway_group.md",
+      "slug": "api_gateway_group",
+      "subcategory": "API Gateway",
+      "title": "api_gateway_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_channel.md",
+      "slug": "apig_channel",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_channel"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_custom_authorizer.md",
+      "slug": "apig_custom_authorizer",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_custom_authorizer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_environment.md",
+      "slug": "apig_environment",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_environment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_group.md",
+      "slug": "apig_group",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_instance.md",
+      "slug": "apig_instance",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_instance_routes.md",
+      "slug": "apig_instance_routes",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_instance_routes"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_response.md",
+      "slug": "apig_response",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_response"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_signature.md",
+      "slug": "apig_signature",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_signature"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_signature_associate.md",
+      "slug": "apig_signature_associate",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_signature_associate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_throttling_policy.md",
+      "slug": "apig_throttling_policy",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_throttling_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_throttling_policy_associate.md",
+      "slug": "apig_throttling_policy_associate",
+      "subcategory": "API Gateway (Dedicated APIG)",
+      "title": "apig_throttling_policy_associate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apig_vpc_channel.md",
+      "slug": "apig_vpc_channel",
+      "subcategory": "Deprecated",
+      "title": "apig_vpc_channel"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/as_configuration.md",
+      "slug": "as_configuration",
+      "subcategory": "Auto Scaling (AS)",
+      "title": "as_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/as_group.md",
+      "slug": "as_group",
+      "subcategory": "Auto Scaling (AS)",
+      "title": "as_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/as_instance_attach.md",
+      "slug": "as_instance_attach",
+      "subcategory": "Auto Scaling (AS)",
+      "title": "as_instance_attach"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/as_lifecycle_hook_v1.md",
+      "slug": "as_lifecycle_hook_v1",
+      "subcategory": "Auto Scaling (AS)",
+      "title": "as_lifecycle_hook_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/as_notification.md",
+      "slug": "as_notification",
+      "subcategory": "Auto Scaling (AS)",
+      "title": "as_notification"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/as_policy_v1.md",
+      "slug": "as_policy_v1",
+      "subcategory": "Auto Scaling (AS)",
+      "title": "as_policy_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/blockstorage_volume_v2.md",
+      "slug": "blockstorage_volume_v2",
+      "subcategory": "Elastic Volume Service (EVS)",
+      "title": "blockstorage_volume_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cbr_policy.md",
+      "slug": "cbr_policy",
+      "subcategory": "Cloud Backup and Recovery (CBR)",
+      "title": "cbr_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cbr_vault.md",
+      "slug": "cbr_vault",
+      "subcategory": "Cloud Backup and Recovery (CBR)",
+      "title": "cbr_vault"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cce_addon_v3.md",
+      "slug": "cce_addon_v3",
+      "subcategory": "Cloud Container Engine (CCE)",
+      "title": "cce_addon_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cce_cluster_v3.md",
+      "slug": "cce_cluster_v3",
+      "subcategory": "Cloud Container Engine (CCE)",
+      "title": "cce_cluster_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cce_namespace.md",
+      "slug": "cce_namespace",
+      "subcategory": "Cloud Container Engine (CCE)",
+      "title": "cce_namespace"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cce_node_pool_v3.md",
+      "slug": "cce_node_pool_v3",
+      "subcategory": "Cloud Container Engine (CCE)",
+      "title": "cce_node_pool_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cce_node_v3.md",
+      "slug": "cce_node_v3",
+      "subcategory": "Cloud Container Engine (CCE)",
+      "title": "cce_node_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cce_pvc.md",
+      "slug": "cce_pvc",
+      "subcategory": "Cloud Container Engine (CCE)",
+      "title": "cce_pvc"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ces_alarmrule.md",
+      "slug": "ces_alarmrule",
+      "subcategory": "Cloud Eye (CES)",
+      "title": "ces_alarmrule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_bms_server_v2.md",
+      "slug": "compute_bms_server_v2",
+      "subcategory": "Bare Metal Server (BMS)",
+      "title": "compute_bms_server_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_floatingip_associate_v2.md",
+      "slug": "compute_floatingip_associate_v2",
+      "subcategory": "Elastic Cloud Server (ECS)",
+      "title": "compute_floatingip_associate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_floatingip_v2.md",
+      "slug": "compute_floatingip_v2",
+      "subcategory": "Deprecated",
+      "title": "compute_floatingip_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_instance_v2.md",
+      "slug": "compute_instance_v2",
+      "subcategory": "Elastic Cloud Server (ECS)",
+      "title": "compute_instance_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_interface_attach_v2.md",
+      "slug": "compute_interface_attach_v2",
+      "subcategory": "Elastic Cloud Server (ECS)",
+      "title": "compute_interface_attach_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_keypair_v2.md",
+      "slug": "compute_keypair_v2",
+      "subcategory": "Elastic Cloud Server (ECS)",
+      "title": "compute_keypair_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_servergroup_v2.md",
+      "slug": "compute_servergroup_v2",
+      "subcategory": "Elastic Cloud Server (ECS)",
+      "title": "compute_servergroup_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_volume_attach_v2.md",
+      "slug": "compute_volume_attach_v2",
+      "subcategory": "Elastic Cloud Server (ECS)",
+      "title": "compute_volume_attach_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/csbs_backup_policy_v1.md",
+      "slug": "csbs_backup_policy_v1",
+      "subcategory": "Cloud Server Backup Service (CSBS)",
+      "title": "csbs_backup_policy_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/csbs_backup_v1.md",
+      "slug": "csbs_backup_v1",
+      "subcategory": "Cloud Server Backup Service (CSBS)",
+      "title": "csbs_backup_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cse_microservice.md",
+      "slug": "cse_microservice",
+      "subcategory": "Cloud Service Engine (CSE)",
+      "title": "cse_microservice"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cse_microservice_engine.md",
+      "slug": "cse_microservice_engine",
+      "subcategory": "Cloud Service Engine (CSE)",
+      "title": "cse_microservice_engine"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cse_microservice_instance.md",
+      "slug": "cse_microservice_instance",
+      "subcategory": "Cloud Service Engine (CSE)",
+      "title": "cse_microservice_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/css_cluster_v1.md",
+      "slug": "css_cluster_v1",
+      "subcategory": "Cloud Search Service (CSS)",
+      "title": "css_cluster_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/css_snapshot_v1.md",
+      "slug": "css_snapshot_v1",
+      "subcategory": "Cloud Search Service (CSS)",
+      "title": "css_snapshot_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cts_tracker_v1.md",
+      "slug": "cts_tracker_v1",
+      "subcategory": "Cloud Trace Service (CTS)",
+      "title": "cts_tracker_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dcs_backup_v1.md",
+      "slug": "dcs_backup_v1",
+      "subcategory": "Distributed Cache Service (DCS)",
+      "title": "dcs_backup_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dcs_instance_v1.md",
+      "slug": "dcs_instance_v1",
+      "subcategory": "Distributed Cache Service (DCS)",
+      "title": "dcs_instance_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ddm_account.md",
+      "slug": "ddm_account",
+      "subcategory": "Distributed Database Middleware (DDM)",
+      "title": "ddm_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ddm_instance.md",
+      "slug": "ddm_instance",
+      "subcategory": "Distributed Database Middleware (DDM)",
+      "title": "ddm_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ddm_schema.md",
+      "slug": "ddm_schema",
+      "subcategory": "Distributed Database Middleware (DDM)",
+      "title": "ddm_schema"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dds_audit_log_policy.md",
+      "slug": "dds_audit_log_policy",
+      "subcategory": "Document Database Service (DDS)",
+      "title": "dds_audit_log_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dds_backup.md",
+      "slug": "dds_backup",
+      "subcategory": "Document Database Service (DDS)",
+      "title": "dds_backup"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dds_database_role.md",
+      "slug": "dds_database_role",
+      "subcategory": "Document Database Service (DDS)",
+      "title": "dds_database_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dds_database_user.md",
+      "slug": "dds_database_user",
+      "subcategory": "Document Database Service (DDS)",
+      "title": "dds_database_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dds_instance_v3.md",
+      "slug": "dds_instance_v3",
+      "subcategory": "Document Database Service (DDS)",
+      "title": "dds_instance_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dds_parameter_template.md",
+      "slug": "dds_parameter_template",
+      "subcategory": "Document Database Service (DDS)",
+      "title": "dds_parameter_template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dis_stream.md",
+      "slug": "dis_stream",
+      "subcategory": "Data Ingestion Service (DIS)",
+      "title": "dis_stream"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dli_database.md",
+      "slug": "dli_database",
+      "subcategory": "Data Lake Insight (DLI)",
+      "title": "dli_database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dli_datasource_connection.md",
+      "slug": "dli_datasource_connection",
+      "subcategory": "Data Lake Insight (DLI)",
+      "title": "dli_datasource_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dli_flinksql_job.md",
+      "slug": "dli_flinksql_job",
+      "subcategory": "Data Lake Insight (DLI)",
+      "title": "dli_flinksql_job"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dli_global_variable.md",
+      "slug": "dli_global_variable",
+      "subcategory": "Data Lake Insight (DLI)",
+      "title": "dli_global_variable"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dli_package.md",
+      "slug": "dli_package",
+      "subcategory": "Data Lake Insight (DLI)",
+      "title": "dli_package"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dli_queue.md",
+      "slug": "dli_queue",
+      "subcategory": "Data Lake Insight (DLI)",
+      "title": "dli_queue"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dli_spark_job.md",
+      "slug": "dli_spark_job",
+      "subcategory": "Data Lake Insight (DLI)",
+      "title": "dli_spark_job"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dli_sql_job.md",
+      "slug": "dli_sql_job",
+      "subcategory": "Data Lake Insight (DLI)",
+      "title": "dli_sql_job"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dli_table.md",
+      "slug": "dli_table",
+      "subcategory": "Data Lake Insight (DLI)",
+      "title": "dli_table"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dli_template_flink.md",
+      "slug": "dli_template_flink",
+      "subcategory": "Data Lake Insight (DLI)",
+      "title": "dli_template_flink"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dms_kafka_instance.md",
+      "slug": "dms_kafka_instance",
+      "subcategory": "Distributed Message Service (DMS)",
+      "title": "dms_kafka_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dms_kafka_topic.md",
+      "slug": "dms_kafka_topic",
+      "subcategory": "Distributed Message Service (DMS)",
+      "title": "dms_kafka_topic"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dms_kafka_user.md",
+      "slug": "dms_kafka_user",
+      "subcategory": "Distributed Message Service (DMS)",
+      "title": "dms_kafka_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dms_rocketmq_consumer_group.md",
+      "slug": "dms_rocketmq_consumer_group",
+      "subcategory": "Distributed Message Service (DMS)",
+      "title": "dms_rocketmq_consumer_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dms_rocketmq_instance.md",
+      "slug": "dms_rocketmq_instance",
+      "subcategory": "Distributed Message Service (DMS)",
+      "title": "dms_rocketmq_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dms_rocketmq_topic.md",
+      "slug": "dms_rocketmq_topic",
+      "subcategory": "Distributed Message Service (DMS)",
+      "title": "dms_rocketmq_topic"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dms_rocketmq_user.md",
+      "slug": "dms_rocketmq_user",
+      "subcategory": "Distributed Message Service (DMS)",
+      "title": "dms_rocketmq_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_ptrrecord_v2.md",
+      "slug": "dns_ptrrecord_v2",
+      "subcategory": "Domain Name Service (DNS)",
+      "title": "dns_ptrrecord_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_recordset_v2.md",
+      "slug": "dns_recordset_v2",
+      "subcategory": "Domain Name Service (DNS)",
+      "title": "dns_recordset_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_zone_v2.md",
+      "slug": "dns_zone_v2",
+      "subcategory": "Domain Name Service (DNS)",
+      "title": "dns_zone_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/drs_job.md",
+      "slug": "drs_job",
+      "subcategory": "Data Replication Service (DRS)",
+      "title": "drs_job"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/drs_replicationconsistencygroup_v2.md",
+      "slug": "drs_replicationconsistencygroup_v2",
+      "subcategory": "Deprecated",
+      "title": "drs_replicationconsistencygroup_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/drs_replication_v2.md",
+      "slug": "drs_replication_v2",
+      "subcategory": "Deprecated",
+      "title": "drs_replication_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dws_cluster_v1.md",
+      "slug": "dws_cluster_v1",
+      "subcategory": "Data Warehouse Service (DWS)",
+      "title": "dws_cluster_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/elb_backend.md",
+      "slug": "elb_backend",
+      "subcategory": "Deprecated",
+      "title": "elb_backend"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/elb_certificate.md",
+      "slug": "elb_certificate",
+      "subcategory": "Elastic Load Balance (Dedicated ELB)",
+      "title": "elb_certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/elb_health.md",
+      "slug": "elb_health",
+      "subcategory": "Deprecated",
+      "title": "elb_health"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/elb_ipgroup.md",
+      "slug": "elb_ipgroup",
+      "subcategory": "Elastic Load Balance (Dedicated ELB)",
+      "title": "elb_ipgroup"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/elb_listener.md",
+      "slug": "elb_listener",
+      "subcategory": "Deprecated",
+      "title": "elb_listener"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/elb_loadbalancer.md",
+      "slug": "elb_loadbalancer",
+      "subcategory": "Deprecated",
+      "title": "elb_loadbalancer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/elb_logtank.md",
+      "slug": "elb_logtank",
+      "subcategory": "Elastic Load Balance (Dedicated ELB)",
+      "title": "elb_logtank"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/elb_security_policy.md",
+      "slug": "elb_security_policy",
+      "subcategory": "Elastic Load Balance (Dedicated ELB)",
+      "title": "elb_security_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/enterprise_project.md",
+      "slug": "enterprise_project",
+      "subcategory": "Enterprise Project Management Service (EPS)",
+      "title": "enterprise_project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fgs_dependency.md",
+      "slug": "fgs_dependency",
+      "subcategory": "FunctionGraph",
+      "title": "fgs_dependency"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fgs_function.md",
+      "slug": "fgs_function",
+      "subcategory": "FunctionGraph",
+      "title": "fgs_function"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fgs_trigger.md",
+      "slug": "fgs_trigger",
+      "subcategory": "FunctionGraph",
+      "title": "fgs_trigger"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fw_firewall_group_v2.md",
+      "slug": "fw_firewall_group_v2",
+      "subcategory": "Network ACL",
+      "title": "fw_firewall_group_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fw_policy_v2.md",
+      "slug": "fw_policy_v2",
+      "subcategory": "Network ACL",
+      "title": "fw_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fw_rule_v2.md",
+      "slug": "fw_rule_v2",
+      "subcategory": "Network ACL",
+      "title": "fw_rule_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/gaussdb_cassandra_instance.md",
+      "slug": "gaussdb_cassandra_instance",
+      "subcategory": "GaussDB NoSQL",
+      "title": "gaussdb_cassandra_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/gaussdb_influx_instance.md",
+      "slug": "gaussdb_influx_instance",
+      "subcategory": "GaussDB NoSQL",
+      "title": "gaussdb_influx_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_acl.md",
+      "slug": "identity_acl",
+      "subcategory": "Identity and Access Management (IAM)",
+      "title": "identity_acl"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_agency_v3.md",
+      "slug": "identity_agency_v3",
+      "subcategory": "Identity and Access Management (IAM)",
+      "title": "identity_agency_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_group_membership_v3.md",
+      "slug": "identity_group_membership_v3",
+      "subcategory": "Identity and Access Management (IAM)",
+      "title": "identity_group_membership_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_group_role_assignment.md",
+      "slug": "identity_group_role_assignment",
+      "subcategory": "Identity and Access Management (IAM)",
+      "title": "identity_group_role_assignment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_group_v3.md",
+      "slug": "identity_group_v3",
+      "subcategory": "Identity and Access Management (IAM)",
+      "title": "identity_group_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_project_v3.md",
+      "slug": "identity_project_v3",
+      "subcategory": "Identity and Access Management (IAM)",
+      "title": "identity_project_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_provider.md",
+      "slug": "identity_provider",
+      "subcategory": "Identity and Access Management (IAM)",
+      "title": "identity_provider"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_provider_conversion.md",
+      "slug": "identity_provider_conversion",
+      "subcategory": "Identity and Access Management (IAM)",
+      "title": "identity_provider_conversion"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_role_assignment_v3.md",
+      "slug": "identity_role_assignment_v3",
+      "subcategory": "Deprecated",
+      "title": "identity_role_assignment_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_role_v3.md",
+      "slug": "identity_role_v3",
+      "subcategory": "Identity and Access Management (IAM)",
+      "title": "identity_role_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_user_v3.md",
+      "slug": "identity_user_v3",
+      "subcategory": "Identity and Access Management (IAM)",
+      "title": "identity_user_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/images_image.md",
+      "slug": "images_image",
+      "subcategory": "Image Management Service (IMS)",
+      "title": "images_image"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/images_image_copy.md",
+      "slug": "images_image_copy",
+      "subcategory": "Image Management Service (IMS)",
+      "title": "images_image_copy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/images_image_share.md",
+      "slug": "images_image_share",
+      "subcategory": "Image Management Service (IMS)",
+      "title": "images_image_share"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/images_image_share_accepter.md",
+      "slug": "images_image_share_accepter",
+      "subcategory": "Image Management Service (IMS)",
+      "title": "images_image_share_accepter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/images_image_v2.md",
+      "slug": "images_image_v2",
+      "subcategory": "Deprecated",
+      "title": "images_image_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_grant.md",
+      "slug": "kms_grant",
+      "subcategory": "Key Management Service (KMS)",
+      "title": "kms_grant"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_key_v1.md",
+      "slug": "kms_key_v1",
+      "subcategory": "Key Management Service (KMS)",
+      "title": "kms_key_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_certificate_v2.md",
+      "slug": "lb_certificate_v2",
+      "subcategory": "Deprecated",
+      "title": "lb_certificate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_l7policy_v2.md",
+      "slug": "lb_l7policy_v2",
+      "subcategory": "Elastic Load Balance (ELB)",
+      "title": "lb_l7policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_l7rule_v2.md",
+      "slug": "lb_l7rule_v2",
+      "subcategory": "Elastic Load Balance (ELB)",
+      "title": "lb_l7rule_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_listener_v2.md",
+      "slug": "lb_listener_v2",
+      "subcategory": "Elastic Load Balance (ELB)",
+      "title": "lb_listener_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_listener_v3.md",
+      "slug": "lb_listener_v3",
+      "subcategory": "Elastic Load Balance (Dedicated ELB)",
+      "title": "lb_listener_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_loadbalancer_v2.md",
+      "slug": "lb_loadbalancer_v2",
+      "subcategory": "Elastic Load Balance (ELB)",
+      "title": "lb_loadbalancer_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_loadbalancer_v3.md",
+      "slug": "lb_loadbalancer_v3",
+      "subcategory": "Elastic Load Balance (Dedicated ELB)",
+      "title": "lb_loadbalancer_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_member_v2.md",
+      "slug": "lb_member_v2",
+      "subcategory": "Elastic Load Balance (ELB)",
+      "title": "lb_member_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_member_v3.md",
+      "slug": "lb_member_v3",
+      "subcategory": "Elastic Load Balance (Dedicated ELB)",
+      "title": "lb_member_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_monitor_v2.md",
+      "slug": "lb_monitor_v2",
+      "subcategory": "Elastic Load Balance (ELB)",
+      "title": "lb_monitor_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_monitor_v3.md",
+      "slug": "lb_monitor_v3",
+      "subcategory": "Elastic Load Balance (Dedicated ELB)",
+      "title": "lb_monitor_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_pool_v2.md",
+      "slug": "lb_pool_v2",
+      "subcategory": "Elastic Load Balance (ELB)",
+      "title": "lb_pool_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_pool_v3.md",
+      "slug": "lb_pool_v3",
+      "subcategory": "Elastic Load Balance (Dedicated ELB)",
+      "title": "lb_pool_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_whitelist_v2.md",
+      "slug": "lb_whitelist_v2",
+      "subcategory": "Elastic Load Balance (ELB)",
+      "title": "lb_whitelist_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lts_group.md",
+      "slug": "lts_group",
+      "subcategory": "Log Tank Service (LTS)",
+      "title": "lts_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lts_topic.md",
+      "slug": "lts_topic",
+      "subcategory": "Log Tank Service (LTS)",
+      "title": "lts_topic"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mls_instance_v1.md",
+      "slug": "mls_instance_v1",
+      "subcategory": "Machine Learning Service (MLS)",
+      "title": "mls_instance_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/modelarts_dataset.md",
+      "slug": "modelarts_dataset",
+      "subcategory": "AI Development Platform (ModelArts)",
+      "title": "modelarts_dataset"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/modelarts_dataset_version.md",
+      "slug": "modelarts_dataset_version",
+      "subcategory": "AI Development Platform (ModelArts)",
+      "title": "modelarts_dataset_version"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mrs_cluster_v1.md",
+      "slug": "mrs_cluster_v1",
+      "subcategory": "Deprecated",
+      "title": "mrs_cluster_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mrs_cluster_v2.md",
+      "slug": "mrs_cluster_v2",
+      "subcategory": "MapReduce Service (MRS)",
+      "title": "mrs_cluster_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mrs_hybrid_cluster_v1.md",
+      "slug": "mrs_hybrid_cluster_v1",
+      "subcategory": "Deprecated",
+      "title": "mrs_hybrid_cluster_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mrs_job_v1.md",
+      "slug": "mrs_job_v1",
+      "subcategory": "Deprecated",
+      "title": "mrs_job_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mrs_job_v2.md",
+      "slug": "mrs_job_v2",
+      "subcategory": "MapReduce Service (MRS)",
+      "title": "mrs_job_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nat_dnat_rule_v2.md",
+      "slug": "nat_dnat_rule_v2",
+      "subcategory": "NAT Gateway (NAT)",
+      "title": "nat_dnat_rule_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nat_gateway_v2.md",
+      "slug": "nat_gateway_v2",
+      "subcategory": "NAT Gateway (NAT)",
+      "title": "nat_gateway_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nat_private_dnat_rule.md",
+      "slug": "nat_private_dnat_rule",
+      "subcategory": "NAT Gateway (NAT)",
+      "title": "nat_private_dnat_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nat_private_gateway.md",
+      "slug": "nat_private_gateway",
+      "subcategory": "NAT Gateway (NAT)",
+      "title": "nat_private_gateway"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nat_private_snat_rule.md",
+      "slug": "nat_private_snat_rule",
+      "subcategory": "NAT Gateway (NAT)",
+      "title": "nat_private_snat_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nat_private_transit_ip.md",
+      "slug": "nat_private_transit_ip",
+      "subcategory": "NAT Gateway (NAT)",
+      "title": "nat_private_transit_ip"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nat_snat_rule_v2.md",
+      "slug": "nat_snat_rule_v2",
+      "subcategory": "NAT Gateway (NAT)",
+      "title": "nat_snat_rule_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_acl.md",
+      "slug": "network_acl",
+      "subcategory": "Network ACL",
+      "title": "network_acl"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_acl_rule.md",
+      "slug": "network_acl_rule",
+      "subcategory": "Network ACL",
+      "title": "network_acl_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_floatingip_associate_v2.md",
+      "slug": "networking_floatingip_associate_v2",
+      "subcategory": "Deprecated",
+      "title": "networking_floatingip_associate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_floatingip_v2.md",
+      "slug": "networking_floatingip_v2",
+      "subcategory": "Deprecated",
+      "title": "networking_floatingip_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_network_v2.md",
+      "slug": "networking_network_v2",
+      "subcategory": "Deprecated",
+      "title": "networking_network_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_port_v2.md",
+      "slug": "networking_port_v2",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "networking_port_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_router_interface_v2.md",
+      "slug": "networking_router_interface_v2",
+      "subcategory": "Deprecated",
+      "title": "networking_router_interface_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_router_route_v2.md",
+      "slug": "networking_router_route_v2",
+      "subcategory": "Deprecated",
+      "title": "networking_router_route_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_router_v2.md",
+      "slug": "networking_router_v2",
+      "subcategory": "Deprecated",
+      "title": "networking_router_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_secgroup_rule_v2.md",
+      "slug": "networking_secgroup_rule_v2",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "networking_secgroup_rule_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_secgroup_v2.md",
+      "slug": "networking_secgroup_v2",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "networking_secgroup_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_subnet_v2.md",
+      "slug": "networking_subnet_v2",
+      "subcategory": "Deprecated",
+      "title": "networking_subnet_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_vip_associate_v2.md",
+      "slug": "networking_vip_associate_v2",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "networking_vip_associate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_vip_v2.md",
+      "slug": "networking_vip_v2",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "networking_vip_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/obs_bucket.md",
+      "slug": "obs_bucket",
+      "subcategory": "Object Storage Service (OBS)",
+      "title": "obs_bucket"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/obs_bucket_acl.md",
+      "slug": "obs_bucket_acl",
+      "subcategory": "Object Storage Service (OBS)",
+      "title": "obs_bucket_acl"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/obs_bucket_notifications.md",
+      "slug": "obs_bucket_notifications",
+      "subcategory": "Object Storage Service (OBS)",
+      "title": "obs_bucket_notifications"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/obs_bucket_object.md",
+      "slug": "obs_bucket_object",
+      "subcategory": "Object Storage Service (OBS)",
+      "title": "obs_bucket_object"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/obs_bucket_object_acl.md",
+      "slug": "obs_bucket_object_acl",
+      "subcategory": "Object Storage Service (OBS)",
+      "title": "obs_bucket_object_acl"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/obs_bucket_policy.md",
+      "slug": "obs_bucket_policy",
+      "subcategory": "Object Storage Service (OBS)",
+      "title": "obs_bucket_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/obs_bucket_replication.md",
+      "slug": "obs_bucket_replication",
+      "subcategory": "Object Storage Service (OBS)",
+      "title": "obs_bucket_replication"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rds_account.md",
+      "slug": "rds_account",
+      "subcategory": "Relational Database Service (RDS)",
+      "title": "rds_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rds_backup.md",
+      "slug": "rds_backup",
+      "subcategory": "Relational Database Service (RDS)",
+      "title": "rds_backup"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rds_cross_region_backup_strategy.md",
+      "slug": "rds_cross_region_backup_strategy",
+      "subcategory": "Relational Database Service (RDS)",
+      "title": "rds_cross_region_backup_strategy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rds_database.md",
+      "slug": "rds_database",
+      "subcategory": "Relational Database Service (RDS)",
+      "title": "rds_database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rds_database_privilege.md",
+      "slug": "rds_database_privilege",
+      "subcategory": "Relational Database Service (RDS)",
+      "title": "rds_database_privilege"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rds_instance_v1.md",
+      "slug": "rds_instance_v1",
+      "subcategory": "Deprecated",
+      "title": "rds_instance_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rds_instance_v3.md",
+      "slug": "rds_instance_v3",
+      "subcategory": "Relational Database Service (RDS)",
+      "title": "rds_instance_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rds_parametergroup_v3.md",
+      "slug": "rds_parametergroup_v3",
+      "subcategory": "Relational Database Service (RDS)",
+      "title": "rds_parametergroup_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rds_read_replica_v3.md",
+      "slug": "rds_read_replica_v3",
+      "subcategory": "Relational Database Service (RDS)",
+      "title": "rds_read_replica_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rds_sql_audit.md",
+      "slug": "rds_sql_audit",
+      "subcategory": "Relational Database Service (RDS)",
+      "title": "rds_sql_audit"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rts_software_config_v1.md",
+      "slug": "rts_software_config_v1",
+      "subcategory": "Resource Template Service (RTS)",
+      "title": "rts_software_config_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rts_stack_v1.md",
+      "slug": "rts_stack_v1",
+      "subcategory": "Resource Template Service (RTS)",
+      "title": "rts_stack_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket.md",
+      "slug": "s3_bucket",
+      "subcategory": "Object Storage Service (OBS)",
+      "title": "s3_bucket"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_object.md",
+      "slug": "s3_bucket_object",
+      "subcategory": "Object Storage Service (OBS)",
+      "title": "s3_bucket_object"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_policy.md",
+      "slug": "s3_bucket_policy",
+      "subcategory": "Object Storage Service (OBS)",
+      "title": "s3_bucket_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdrs_drill_v1.md",
+      "slug": "sdrs_drill_v1",
+      "subcategory": "Storage Disaster Recovery Service (SDRS)",
+      "title": "sdrs_drill_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdrs_protectedinstance_v1.md",
+      "slug": "sdrs_protectedinstance_v1",
+      "subcategory": "Storage Disaster Recovery Service (SDRS)",
+      "title": "sdrs_protectedinstance_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdrs_protectiongroup_v1.md",
+      "slug": "sdrs_protectiongroup_v1",
+      "subcategory": "Storage Disaster Recovery Service (SDRS)",
+      "title": "sdrs_protectiongroup_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdrs_replication_attach_v1.md",
+      "slug": "sdrs_replication_attach_v1",
+      "subcategory": "Storage Disaster Recovery Service (SDRS)",
+      "title": "sdrs_replication_attach_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdrs_replication_pair_v1.md",
+      "slug": "sdrs_replication_pair_v1",
+      "subcategory": "Storage Disaster Recovery Service (SDRS)",
+      "title": "sdrs_replication_pair_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sfs_access_rule_v2.md",
+      "slug": "sfs_access_rule_v2",
+      "subcategory": "Scalable File Service (SFS)",
+      "title": "sfs_access_rule_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sfs_file_system_v2.md",
+      "slug": "sfs_file_system_v2",
+      "subcategory": "Scalable File Service (SFS)",
+      "title": "sfs_file_system_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sfs_turbo.md",
+      "slug": "sfs_turbo",
+      "subcategory": "Scalable File Service (SFS)",
+      "title": "sfs_turbo"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/smn_message_template.md",
+      "slug": "smn_message_template",
+      "subcategory": "Simple Message Notification (SMN)",
+      "title": "smn_message_template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/smn_subscription_v2.md",
+      "slug": "smn_subscription_v2",
+      "subcategory": "Simple Message Notification (SMN)",
+      "title": "smn_subscription_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/smn_topic_v2.md",
+      "slug": "smn_topic_v2",
+      "subcategory": "Simple Message Notification (SMN)",
+      "title": "smn_topic_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sms_server_template.md",
+      "slug": "sms_server_template",
+      "subcategory": "Server Migration Service (SMS)",
+      "title": "sms_server_template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sms_task.md",
+      "slug": "sms_task",
+      "subcategory": "Server Migration Service (SMS)",
+      "title": "sms_task"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/swr_organization.md",
+      "slug": "swr_organization",
+      "subcategory": "Software Repository for Container (SWR)",
+      "title": "swr_organization"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/swr_organization_users.md",
+      "slug": "swr_organization_users",
+      "subcategory": "Software Repository for Container (SWR)",
+      "title": "swr_organization_users"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/swr_repository.md",
+      "slug": "swr_repository",
+      "subcategory": "Software Repository for Container (SWR)",
+      "title": "swr_repository"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/swr_repository_sharing.md",
+      "slug": "swr_repository_sharing",
+      "subcategory": "Software Repository for Container (SWR)",
+      "title": "swr_repository_sharing"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tms_tags.md",
+      "slug": "tms_tags",
+      "subcategory": "Tag Management Service (TMS)",
+      "title": "tms_tags"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vbs_backup_policy_v2.md",
+      "slug": "vbs_backup_policy_v2",
+      "subcategory": "Volume Backup Service (VBS)",
+      "title": "vbs_backup_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vbs_backup_v2.md",
+      "slug": "vbs_backup_v2",
+      "subcategory": "Volume Backup Service (VBS)",
+      "title": "vbs_backup_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_eip.md",
+      "slug": "vpc_eip",
+      "subcategory": "Elastic IP (EIP)",
+      "title": "vpc_eip"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_eip_associate.md",
+      "slug": "vpc_eip_associate",
+      "subcategory": "Elastic IP (EIP)",
+      "title": "vpc_eip_associate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpcep_approval.md",
+      "slug": "vpcep_approval",
+      "subcategory": "VPC Endpoint (VPCEP)",
+      "title": "vpcep_approval"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpcep_endpoint.md",
+      "slug": "vpcep_endpoint",
+      "subcategory": "VPC Endpoint (VPCEP)",
+      "title": "vpcep_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpcep_service.md",
+      "slug": "vpcep_service",
+      "subcategory": "VPC Endpoint (VPCEP)",
+      "title": "vpcep_service"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_flow_log_v1.md",
+      "slug": "vpc_flow_log_v1",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "vpc_flow_log_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_peering_connection_accepter_v2.md",
+      "slug": "vpc_peering_connection_accepter_v2",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "vpc_peering_connection_accepter_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_peering_connection_v2.md",
+      "slug": "vpc_peering_connection_v2",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "vpc_peering_connection_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_route.md",
+      "slug": "vpc_route",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "vpc_route"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_route_table.md",
+      "slug": "vpc_route_table",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "vpc_route_table"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_route_v2.md",
+      "slug": "vpc_route_v2",
+      "subcategory": "Deprecated",
+      "title": "vpc_route_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_subnet_v1.md",
+      "slug": "vpc_subnet_v1",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "vpc_subnet_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_v1.md",
+      "slug": "vpc_v1",
+      "subcategory": "Virtual Private Cloud (VPC)",
+      "title": "vpc_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/waf_certificate.md",
+      "slug": "waf_certificate",
+      "subcategory": "Web Application Firewall (WAF)",
+      "title": "waf_certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/waf_dedicated_certificate.md",
+      "slug": "waf_dedicated_certificate",
+      "subcategory": "Web Application Firewall (WAF)",
+      "title": "waf_dedicated_certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/waf_dedicated_domain.md",
+      "slug": "waf_dedicated_domain",
+      "subcategory": "Web Application Firewall (WAF)",
+      "title": "waf_dedicated_domain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/waf_dedicated_instance.md",
+      "slug": "waf_dedicated_instance",
+      "subcategory": "Web Application Firewall (WAF)",
+      "title": "waf_dedicated_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/waf_dedicated_policy.md",
+      "slug": "waf_dedicated_policy",
+      "subcategory": "Web Application Firewall (WAF)",
+      "title": "waf_dedicated_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/waf_domain.md",
+      "slug": "waf_domain",
+      "subcategory": "Web Application Firewall (WAF)",
+      "title": "waf_domain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/waf_policy.md",
+      "slug": "waf_policy",
+      "subcategory": "Web Application Firewall (WAF)",
+      "title": "waf_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/waf_rule_alarm_masking.md",
+      "slug": "waf_rule_alarm_masking",
+      "subcategory": "Web Application Firewall (WAF)",
+      "title": "waf_rule_alarm_masking"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/waf_rule_blacklist.md",
+      "slug": "waf_rule_blacklist",
+      "subcategory": "Web Application Firewall (WAF)",
+      "title": "waf_rule_blacklist"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/waf_rule_cc_protection.md",
+      "slug": "waf_rule_cc_protection",
+      "subcategory": "Web Application Firewall (WAF)",
+      "title": "waf_rule_cc_protection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/waf_rule_data_masking.md",
+      "slug": "waf_rule_data_masking",
+      "subcategory": "Web Application Firewall (WAF)",
+      "title": "waf_rule_data_masking"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/waf_rule_precise_protection.md",
+      "slug": "waf_rule_precise_protection",
+      "subcategory": "Web Application Firewall (WAF)",
+      "title": "waf_rule_precise_protection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/waf_rule_web_tamper_protection.md",
+      "slug": "waf_rule_web_tamper_protection",
+      "subcategory": "Web Application Firewall (WAF)",
+      "title": "waf_rule_web_tamper_protection"
+    }
+  ],
+  "registry_docs_count": 358,
+  "repo": "FlexibleEngineCloud/terraform-provider-flexibleengine",
+  "revision": "v1.46.0",
+  "sdk": "https://github.com/FlexibleEngineCloud/terraform-provider-flexibleengine",
+  "skills": [],
+  "tree_sha": "daeea5203b02b7885cf83cfdc7f597802ea453fb",
+  "truncated": false
+}

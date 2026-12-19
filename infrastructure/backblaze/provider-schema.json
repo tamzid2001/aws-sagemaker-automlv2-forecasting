@@ -1,0 +1,1 @@
+{"attributes":{"application_key":{"optional":true,"sensitive":true,"type":"string"},"application_key_id":{"optional":true,"sensitive":true,"type":"string"},"endpoint":{"optional":true,"type":"string"}},"blocks":{}}

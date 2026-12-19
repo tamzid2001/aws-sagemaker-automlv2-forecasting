@@ -1,0 +1,1 @@
+{"flexibleengine_sdrs_domain_v1":{"attributes":{"description":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

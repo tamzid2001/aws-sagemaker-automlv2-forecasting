@@ -1,0 +1,263 @@
+{
+  "description": "",
+  "docs": [
+    "docs/data-sources/aws_privatelink_endpoint.md",
+    "docs/data-sources/azure_privatelink_endpoint.md",
+    "docs/data-sources/deployment.md",
+    "docs/data-sources/deployment_templates.md",
+    "docs/data-sources/deployments.md",
+    "docs/data-sources/gcp_private_service_connect_endpoint.md",
+    "docs/data-sources/stack.md",
+    "docs/data-sources/traffic_filter.md",
+    "docs/guides/configuring-sso-ec-deployment.md",
+    "docs/index.md",
+    "docs/resources/deployment.md",
+    "docs/resources/deployment_elasticsearch_keystore.md",
+    "docs/resources/deployment_extension.md",
+    "docs/resources/deployment_traffic_filter.md",
+    "docs/resources/deployment_traffic_filter_association.md",
+    "docs/resources/elasticsearch_project.md",
+    "docs/resources/observability_project.md",
+    "docs/resources/organization.md",
+    "docs/resources/security_project.md",
+    "docs/resources/serverless_traffic_filter.md",
+    "docs/resources/snapshot_repository.md"
+  ],
+  "examples": [
+    "examples/data-sources/ec_aws_privatelink_endpoint/data-source.tf",
+    "examples/data-sources/ec_azure_privatelink_endpoint/data-source.tf",
+    "examples/data-sources/ec_deployment/data-source.tf",
+    "examples/data-sources/ec_deployment_templates/data-source.tf",
+    "examples/data-sources/ec_deployments/data-source.tf",
+    "examples/data-sources/ec_gcp_private_service_connect_endpoint/data-source.tf",
+    "examples/data-sources/ec_stack/data-source.tf",
+    "examples/data-sources/ec_traffic_filter/data-source.tf",
+    "examples/deployment_ccs/deployment.tf",
+    "examples/deployment_ccs/outputs.tf",
+    "examples/deployment_ec2_instance/aws_ec2.tf",
+    "examples/deployment_ec2_instance/elastic_deployment.tf",
+    "examples/deployment_ec2_instance/provider.tf",
+    "examples/deployment_ec2_instance/variables.tf",
+    "examples/deployment_with_init/deployment.tf",
+    "examples/deployment_with_init/es_config.sh",
+    "examples/deployment_with_init/main.tf",
+    "examples/deployment_with_init/provider.tf",
+    "examples/extension_bundle/extension.tf",
+    "examples/extension_bundle/files/content.json",
+    "examples/extension_bundle/outputs.tf",
+    "examples/resources/ec_deployment/basic/deployment.tf",
+    "examples/resources/ec_deployment/import.sh",
+    "examples/resources/ec_deployment/with-autoscaling/deployment.tf",
+    "examples/resources/ec_deployment/with-ccs/deployment.tf",
+    "examples/resources/ec_deployment/with-config/deployment.tf",
+    "examples/resources/ec_deployment/with-config/es.yaml",
+    "examples/resources/ec_deployment/with-config/outputs.tf",
+    "examples/resources/ec_deployment/with-keystore/deployment.tf",
+    "examples/resources/ec_deployment/with-o11y/deployment.tf",
+    "examples/resources/ec_deployment_elasticsearch_keystore/basic/resource.tf",
+    "examples/resources/ec_deployment_elasticsearch_keystore/gcs-snapshots/resource.tf",
+    "examples/resources/ec_deployment_extension/import.sh",
+    "examples/resources/ec_deployment_extension/with-file/resource.tf",
+    "examples/resources/ec_deployment_extension/with-url/resource.tf",
+    "examples/resources/ec_deployment_traffic_filter/azure/resource.tf",
+    "examples/resources/ec_deployment_traffic_filter/gcp/resource.tf",
+    "examples/resources/ec_deployment_traffic_filter/import.sh",
+    "examples/resources/ec_deployment_traffic_filter/ip/resource.tf",
+    "examples/resources/ec_deployment_traffic_filter_association/resource.tf",
+    "examples/resources/ec_elasticsearch_project/import.sh",
+    "examples/resources/ec_elasticsearch_project/resource.tf",
+    "examples/resources/ec_elasticsearch_project/with-audit-logging/resource.tf",
+    "examples/resources/ec_elasticsearch_project/with-min-search-vcu/resource.tf",
+    "examples/resources/ec_observability_project/import.sh",
+    "examples/resources/ec_observability_project/resource.tf",
+    "examples/resources/ec_observability_project/with-audit-logging/resource.tf",
+    "examples/resources/ec_organization/basic.tf",
+    "examples/resources/ec_organization/locals.tf",
+    "examples/resources/ec_security_project/import.sh",
+    "examples/resources/ec_security_project/resource.tf",
+    "examples/resources/ec_security_project/with-audit-logging/resource.tf",
+    "examples/resources/ec_serverless_traffic_filter/import.sh",
+    "examples/resources/ec_serverless_traffic_filter/resource.tf",
+    "examples/resources/ec_snapshot_repository/import.sh",
+    "examples/resources/ec_snapshot_repository/resource-azure.tf",
+    "examples/resources/ec_snapshot_repository/resource-gcs.tf",
+    "examples/resources/ec_snapshot_repository/resource-s3.tf"
+  ],
+  "key": "elastic",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/elastic/ec/0.15.0/docs",
+  "published_at": "2026-11-19T17:41:32Z",
+  "registry": "https://registry.terraform.io/v1/providers/elastic/ec/0.15.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/aws_privatelink_endpoint.md",
+      "slug": "aws_privatelink_endpoint",
+      "subcategory": "",
+      "title": "aws_privatelink_endpoint"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/azure_privatelink_endpoint.md",
+      "slug": "azure_privatelink_endpoint",
+      "subcategory": "",
+      "title": "azure_privatelink_endpoint"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/deployment.md",
+      "slug": "deployment",
+      "subcategory": "",
+      "title": "deployment"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/deployments.md",
+      "slug": "deployments",
+      "subcategory": "",
+      "title": "deployments"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/deployment_templates.md",
+      "slug": "deployment_templates",
+      "subcategory": "",
+      "title": "deployment_templates"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/gcp_private_service_connect_endpoint.md",
+      "slug": "gcp_private_service_connect_endpoint",
+      "subcategory": "",
+      "title": "gcp_private_service_connect_endpoint"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/stack.md",
+      "slug": "stack",
+      "subcategory": "",
+      "title": "stack"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/traffic_filter.md",
+      "slug": "traffic_filter",
+      "subcategory": "",
+      "title": "traffic_filter"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/configuring-sso-ec-deployment.md",
+      "slug": "configuring-sso-ec-deployment",
+      "subcategory": "",
+      "title": "Configuring an SSO provider for a deployment"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/deployment.md",
+      "slug": "deployment",
+      "subcategory": "",
+      "title": "deployment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/deployment_elasticsearch_keystore.md",
+      "slug": "deployment_elasticsearch_keystore",
+      "subcategory": "",
+      "title": "deployment_elasticsearch_keystore"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/deployment_extension.md",
+      "slug": "deployment_extension",
+      "subcategory": "",
+      "title": "deployment_extension"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/deployment_traffic_filter.md",
+      "slug": "deployment_traffic_filter",
+      "subcategory": "",
+      "title": "deployment_traffic_filter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/deployment_traffic_filter_association.md",
+      "slug": "deployment_traffic_filter_association",
+      "subcategory": "",
+      "title": "deployment_traffic_filter_association"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/elasticsearch_project.md",
+      "slug": "elasticsearch_project",
+      "subcategory": "",
+      "title": "elasticsearch_project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/observability_project.md",
+      "slug": "observability_project",
+      "subcategory": "",
+      "title": "observability_project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organization.md",
+      "slug": "organization",
+      "subcategory": "",
+      "title": "organization"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_project.md",
+      "slug": "security_project",
+      "subcategory": "",
+      "title": "security_project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/serverless_traffic_filter.md",
+      "slug": "serverless_traffic_filter",
+      "subcategory": "",
+      "title": "serverless_traffic_filter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/snapshot_repository.md",
+      "slug": "snapshot_repository",
+      "subcategory": "",
+      "title": "snapshot_repository"
+    }
+  ],
+  "registry_docs_count": 21,
+  "repo": "elastic/terraform-provider-ec",
+  "revision": "v0.15.0",
+  "sdk": "https://github.com/elastic/terraform-provider-ec",
+  "skills": [
+    ".agents/skills/existing-entity-requirements/SKILL.md",
+    ".agents/skills/new-entity-requirements/SKILL.md",
+    ".agents/skills/openspec-apply-change/SKILL.md",
+    ".agents/skills/openspec-archive-change/SKILL.md",
+    ".agents/skills/openspec-continue-change/SKILL.md",
+    ".agents/skills/openspec-explore/SKILL.md",
+    ".agents/skills/openspec-implementation-loop/SKILL.md",
+    ".agents/skills/openspec-new-change/SKILL.md",
+    ".agents/skills/openspec-propose/SKILL.md",
+    ".agents/skills/openspec-sync-specs/SKILL.md",
+    ".agents/skills/openspec-verify-change/SKILL.md",
+    ".agents/skills/pr-monitoring-loop/SKILL.md",
+    ".agents/skills/release/SKILL.md",
+    ".agents/skills/requirements-verification/SKILL.md",
+    ".agents/skills/schema-coverage/SKILL.md"
+  ],
+  "tree_sha": "27cbe776af6044ce4053ed7a14d2d066e4a3288a",
+  "truncated": false
+}

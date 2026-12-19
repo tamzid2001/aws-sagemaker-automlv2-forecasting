@@ -1,0 +1,1 @@
+{"serverscom_network_pool":{"attributes":{"cidr":{"computed":true,"optional":true,"type":"string"},"created_at":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"location_ids":{"computed":true,"type":["set","number"]},"title":{"computed":true,"type":"string"},"type":{"computed":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,155 @@
+{
+  "description": "Terraform provider for Cudo Compute",
+  "docs": [
+    "docs/data-sources/machine.md",
+    "docs/data-sources/network.md",
+    "docs/data-sources/security_group.md",
+    "docs/data-sources/storage_disk.md",
+    "docs/data-sources/vm.md",
+    "docs/data-sources/vm_data_centers.md",
+    "docs/data-sources/vm_images.md",
+    "docs/index.md",
+    "docs/resources/cluster.md",
+    "docs/resources/machine.md",
+    "docs/resources/network.md",
+    "docs/resources/security_group.md",
+    "docs/resources/storage_disk.md",
+    "docs/resources/vm.md",
+    "docs/resources/vm_image.md"
+  ],
+  "examples": [
+    "examples/data-sources/cudo_network/data-source.tf",
+    "examples/data-sources/cudo_security_group/data-source.tf",
+    "examples/data-sources/cudo_storage_disk/data-source.tf",
+    "examples/data-sources/cudo_vm/data-source.tf",
+    "examples/data-sources/cudo_vm_data_centers/data-source.tf",
+    "examples/data-sources/cudo_vm_images/data-source.tf",
+    "examples/main.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/cudo_machine/resource.tf",
+    "examples/resources/cudo_network/resource.tf",
+    "examples/resources/cudo_security_group/resource.tf",
+    "examples/resources/cudo_storage_disk/resource.tf",
+    "examples/resources/cudo_vm/resource.tf",
+    "examples/resources/cudo_vm_image/resource.tf"
+  ],
+  "key": "cudocompute",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/cudoventures/cudo/0.11.3/docs",
+  "published_at": "2026-01-05T16:08:34Z",
+  "registry": "https://registry.terraform.io/v1/providers/cudoventures/cudo/0.11.3",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/machine.md",
+      "slug": "machine",
+      "subcategory": "",
+      "title": "machine"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/network.md",
+      "slug": "network",
+      "subcategory": "",
+      "title": "network"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/security_group.md",
+      "slug": "security_group",
+      "subcategory": "",
+      "title": "security_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/storage_disk.md",
+      "slug": "storage_disk",
+      "subcategory": "",
+      "title": "storage_disk"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vm.md",
+      "slug": "vm",
+      "subcategory": "",
+      "title": "vm"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vm_data_centers.md",
+      "slug": "vm_data_centers",
+      "subcategory": "",
+      "title": "vm_data_centers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vm_images.md",
+      "slug": "vm_images",
+      "subcategory": "",
+      "title": "vm_images"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cluster.md",
+      "slug": "cluster",
+      "subcategory": "",
+      "title": "cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/machine.md",
+      "slug": "machine",
+      "subcategory": "",
+      "title": "machine"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network.md",
+      "slug": "network",
+      "subcategory": "",
+      "title": "network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_group.md",
+      "slug": "security_group",
+      "subcategory": "",
+      "title": "security_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_disk.md",
+      "slug": "storage_disk",
+      "subcategory": "",
+      "title": "storage_disk"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vm.md",
+      "slug": "vm",
+      "subcategory": "",
+      "title": "vm"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vm_image.md",
+      "slug": "vm_image",
+      "subcategory": "",
+      "title": "vm_image"
+    }
+  ],
+  "registry_docs_count": 15,
+  "repo": "CudoVentures/terraform-provider-cudo",
+  "revision": "v0.11.3",
+  "sdk": "https://github.com/CudoVentures/terraform-provider-cudo",
+  "skills": [],
+  "tree_sha": "8dc518c123fdc2625484f4144b9b9b65bd13cbfd",
+  "truncated": false
+}

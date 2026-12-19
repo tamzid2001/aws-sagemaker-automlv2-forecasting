@@ -1,0 +1,1 @@
+{"tailscale_webhook":{"attributes":{"endpoint_url":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"},"provider_type":{"optional":true,"type":"string"},"secret":{"computed":true,"sensitive":true,"type":"string"},"subscriptions":{"required":true,"type":["set","string"]}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"tailscale_4via6":{"attributes":{"cidr":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"},"ipv6":{"computed":true,"type":"string"},"site":{"required":true,"type":"number"}},"blocks":{}}}

@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "90955f2c3b5d23dec5e0c773eccfd1677f5e4cf2b2d3c1fa0636793dacbdec27",
+  "category": "Regional IaaS",
+  "data_sources": 35,
+  "display_name": "Sakura Cloud",
+  "download_url": "https://github.com/sacloud/terraform-provider-sakuracloud/releases/download/v2.36.2/terraform-provider-sakuracloud_2.36.2_linux_amd64.zip",
+  "downloads": 471233,
+  "ephemeral_resources": 0,
+  "families": 35,
+  "functions": 0,
+  "key": "sakura",
+  "name": "Sakura Cloud",
+  "provider_required": [],
+  "published_at": "2026-11-10T07:06:35Z",
+  "registry": "https://registry.terraform.io/providers/sacloud/sakuracloud/2.36.2/docs",
+  "repo": "https://github.com/sacloud/terraform-provider-sakuracloud",
+  "resources": 45,
+  "schema_sha256": "bce92c2d3fa8c3583eef8e52f71db08c36de107bb32d28ca83a8bb0062cf3f3c",
+  "source": "sacloud/sakuracloud",
+  "source_index": {
+    "documentation_paths": 83,
+    "example_paths": 83,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 83,
+    "revision": "v2.36.2",
+    "tree_sha": "7f6847add051a37cca734aa591b181f85dbc9e51",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "sakuracloud_zone",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "sakuracloud_zone",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "2.36.2"
+}

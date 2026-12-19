@@ -1,0 +1,25 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "yandex": {
+        "source": "yandex-cloud/yandex",
+        "version": "0.268.0"
+      }
+    }
+  },
+  "resource": {
+    "yandex_vpc_network": {
+      "example": {
+        "name": "${var.sandbox_name}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

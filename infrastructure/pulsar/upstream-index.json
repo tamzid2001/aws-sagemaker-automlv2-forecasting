@@ -1,0 +1,265 @@
+{
+  "archive_sha256": "6849b3a37fc3891c17b3d8a4c3c57127dfa458cbaccde8ee24ffdf64422872fe",
+  "description": "Terraform Provider for StreamNative",
+  "docs": [
+    "docs/data-sources/apikey.md",
+    "docs/data-sources/catalog.md",
+    "docs/data-sources/cloud_connection.md",
+    "docs/data-sources/cloud_environment.md",
+    "docs/data-sources/pool.md",
+    "docs/data-sources/pool_member.md",
+    "docs/data-sources/pulsar_cluster.md",
+    "docs/data-sources/pulsar_gateway.md",
+    "docs/data-sources/pulsar_instance.md",
+    "docs/data-sources/resources.md",
+    "docs/data-sources/rolebinding.md",
+    "docs/data-sources/secret.md",
+    "docs/data-sources/service_account.md",
+    "docs/data-sources/service_account_binding.md",
+    "docs/data-sources/volume.md",
+    "docs/index.md",
+    "docs/resources/apikey.md",
+    "docs/resources/catalog.md",
+    "docs/resources/cloud_connection.md",
+    "docs/resources/cloud_environment.md",
+    "docs/resources/pulsar_cluster.md",
+    "docs/resources/pulsar_gateway.md",
+    "docs/resources/pulsar_instance.md",
+    "docs/resources/rolebinding.md",
+    "docs/resources/secret.md",
+    "docs/resources/service_account.md",
+    "docs/resources/service_account_binding.md",
+    "docs/resources/volume.md"
+  ],
+  "examples": [
+    "examples/apikey/main.tf",
+    "examples/catalog/main.tf",
+    "examples/cloudconnection/main.tf",
+    "examples/cloudenvironment/main.tf",
+    "examples/pool/main.tf",
+    "examples/poolmember/main.tf",
+    "examples/provider/provider.tf",
+    "examples/pulsarclusters/byoc.tf",
+    "examples/pulsarclusters/hosted.tf",
+    "examples/pulsargateways/main.tf",
+    "examples/pulsarinstances/main.tf",
+    "examples/resources/main.tf",
+    "examples/rolebinding/main.tf",
+    "examples/secrets/main.tf",
+    "examples/serverless/main.tf",
+    "examples/serviceaccountbindings/main.tf",
+    "examples/serviceaccounts/main.tf",
+    "examples/ursa/main.tf",
+    "examples/volume/main.tf"
+  ],
+  "key": "pulsar",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/streamnative/streamnative/0.14.1/docs",
+  "published_at": "2026-04-07T03:17:04Z",
+  "registry": "https://registry.terraform.io/v1/providers/streamnative/streamnative/0.14.1",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/apikey.md",
+      "slug": "apikey",
+      "subcategory": "",
+      "title": "apikey"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/catalog.md",
+      "slug": "catalog",
+      "subcategory": "",
+      "title": "catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloud_connection.md",
+      "slug": "cloud_connection",
+      "subcategory": "",
+      "title": "cloud_connection"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloud_environment.md",
+      "slug": "cloud_environment",
+      "subcategory": "",
+      "title": "cloud_environment"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pool.md",
+      "slug": "pool",
+      "subcategory": "",
+      "title": "pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pool_member.md",
+      "slug": "pool_member",
+      "subcategory": "",
+      "title": "pool_member"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pulsar_cluster.md",
+      "slug": "pulsar_cluster",
+      "subcategory": "",
+      "title": "pulsar_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pulsar_gateway.md",
+      "slug": "pulsar_gateway",
+      "subcategory": "",
+      "title": "pulsar_gateway"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pulsar_instance.md",
+      "slug": "pulsar_instance",
+      "subcategory": "",
+      "title": "pulsar_instance"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/resources.md",
+      "slug": "resources",
+      "subcategory": "",
+      "title": "resources"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rolebinding.md",
+      "slug": "rolebinding",
+      "subcategory": "",
+      "title": "rolebinding"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/secret.md",
+      "slug": "secret",
+      "subcategory": "",
+      "title": "secret"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service_account.md",
+      "slug": "service_account",
+      "subcategory": "",
+      "title": "service_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service_account_binding.md",
+      "slug": "service_account_binding",
+      "subcategory": "",
+      "title": "service_account_binding"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/volume.md",
+      "slug": "volume",
+      "subcategory": "",
+      "title": "volume"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apikey.md",
+      "slug": "apikey",
+      "subcategory": "",
+      "title": "apikey"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/catalog.md",
+      "slug": "catalog",
+      "subcategory": "",
+      "title": "catalog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_connection.md",
+      "slug": "cloud_connection",
+      "subcategory": "",
+      "title": "cloud_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_environment.md",
+      "slug": "cloud_environment",
+      "subcategory": "",
+      "title": "cloud_environment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pulsar_cluster.md",
+      "slug": "pulsar_cluster",
+      "subcategory": "",
+      "title": "pulsar_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pulsar_gateway.md",
+      "slug": "pulsar_gateway",
+      "subcategory": "",
+      "title": "pulsar_gateway"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pulsar_instance.md",
+      "slug": "pulsar_instance",
+      "subcategory": "",
+      "title": "pulsar_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rolebinding.md",
+      "slug": "rolebinding",
+      "subcategory": "",
+      "title": "rolebinding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/secret.md",
+      "slug": "secret",
+      "subcategory": "",
+      "title": "secret"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account.md",
+      "slug": "service_account",
+      "subcategory": "",
+      "title": "service_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account_binding.md",
+      "slug": "service_account_binding",
+      "subcategory": "",
+      "title": "service_account_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/volume.md",
+      "slug": "volume",
+      "subcategory": "",
+      "title": "volume"
+    }
+  ],
+  "registry_docs_count": 28,
+  "repo": "streamnative/terraform-provider-streamnative",
+  "revision": "v0.14.1",
+  "sdk": "https://github.com/streamnative/terraform-provider-streamnative",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

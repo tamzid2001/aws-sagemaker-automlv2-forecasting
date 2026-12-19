@@ -1,0 +1,1109 @@
+{
+  "description": "",
+  "docs": [
+    "docs/data-sources/ai_v1_endpoint.md",
+    "docs/data-sources/applications_v1alpha1_k8s_release.md",
+    "docs/data-sources/billing_v1_pricing_policy.md",
+    "docs/data-sources/capacity_v1_capacity_allowance.md",
+    "docs/data-sources/capacity_v1_capacity_block_group.md",
+    "docs/data-sources/compute_v1_disk.md",
+    "docs/data-sources/compute_v1_disk_snapshot.md",
+    "docs/data-sources/compute_v1_filesystem.md",
+    "docs/data-sources/compute_v1_gpu_cluster.md",
+    "docs/data-sources/compute_v1_image.md",
+    "docs/data-sources/compute_v1_instance.md",
+    "docs/data-sources/compute_v1_nvl_instance_group.md",
+    "docs/data-sources/dns_v1_record.md",
+    "docs/data-sources/dns_v1_zone.md",
+    "docs/data-sources/iam_v1_access_permit.md",
+    "docs/data-sources/iam_v1_auth_public_key.md",
+    "docs/data-sources/iam_v1_federated_credentials.md",
+    "docs/data-sources/iam_v1_federation.md",
+    "docs/data-sources/iam_v1_federation_certificate.md",
+    "docs/data-sources/iam_v1_group.md",
+    "docs/data-sources/iam_v1_group_membership.md",
+    "docs/data-sources/iam_v1_invitation.md",
+    "docs/data-sources/iam_v1_project.md",
+    "docs/data-sources/iam_v1_service_account.md",
+    "docs/data-sources/iam_v1_tenant.md",
+    "docs/data-sources/iam_v1_tenant_user_account.md",
+    "docs/data-sources/iam_v2_access_key.md",
+    "docs/data-sources/iam_v2_project.md",
+    "docs/data-sources/iam_v2_tenant.md",
+    "docs/data-sources/kms_v1_asymmetric_key.md",
+    "docs/data-sources/kms_v1_symmetric_key.md",
+    "docs/data-sources/logging_v1_stream.md",
+    "docs/data-sources/mk8s_v1_cluster.md",
+    "docs/data-sources/mk8s_v1_node_group.md",
+    "docs/data-sources/mk8s_v1alpha1_cluster.md",
+    "docs/data-sources/mk8s_v1alpha1_node_group.md",
+    "docs/data-sources/msp_mlflow_v1alpha1_cluster.md",
+    "docs/data-sources/msp_postgresql_v1alpha1_cluster.md",
+    "docs/data-sources/mysterybox_v1_secret.md",
+    "docs/data-sources/mysterybox_v1_secret_payload_entry.md",
+    "docs/data-sources/mysterybox_v1_secret_version.md",
+    "docs/data-sources/parent_id.md",
+    "docs/data-sources/quotas_v1_quota_allowance.md",
+    "docs/data-sources/registry_v1_registry.md",
+    "docs/data-sources/secretstash_v1_secret.md",
+    "docs/data-sources/secretstash_v1_secret_payload_entry.md",
+    "docs/data-sources/secretstash_v1_secret_version.md",
+    "docs/data-sources/storage_v1_bucket.md",
+    "docs/data-sources/storage_v1_inventory.md",
+    "docs/data-sources/storage_v1_smart_cache.md",
+    "docs/data-sources/storage_v1_transfer.md",
+    "docs/data-sources/storage_v1alpha1_transfer.md",
+    "docs/data-sources/tunnel_v1_tunnel.md",
+    "docs/data-sources/vpc_v1_allocation.md",
+    "docs/data-sources/vpc_v1_default_network.md",
+    "docs/data-sources/vpc_v1_network.md",
+    "docs/data-sources/vpc_v1_pool.md",
+    "docs/data-sources/vpc_v1_route.md",
+    "docs/data-sources/vpc_v1_route_table.md",
+    "docs/data-sources/vpc_v1_security_group.md",
+    "docs/data-sources/vpc_v1_security_rule.md",
+    "docs/data-sources/vpc_v1_subnet.md",
+    "docs/data-sources/vpc_v1alpha1_allocation.md",
+    "docs/data-sources/vpc_v1alpha1_network.md",
+    "docs/data-sources/vpc_v1alpha1_pool.md",
+    "docs/data-sources/vpc_v1alpha1_scope.md",
+    "docs/data-sources/vpc_v1alpha1_subnet.md",
+    "docs/ephemeral-resources/iam_token.md",
+    "docs/ephemeral-resources/iam_v2_access_key_secret.md",
+    "docs/ephemeral-resources/mysterybox_v1_secret_payload.md",
+    "docs/ephemeral-resources/mysterybox_v1_secret_payload_entry.md",
+    "docs/ephemeral-resources/secretstash_v1_secret_payload.md",
+    "docs/ephemeral-resources/secretstash_v1_secret_payload_entry.md",
+    "docs/guides/authentication.md",
+    "docs/guides/install.md",
+    "docs/guides/quickstart.md",
+    "docs/guides/sensitive-values.md",
+    "docs/guides/store-terraform-state.md",
+    "docs/index.md",
+    "docs/resources/ai_v1_endpoint.md",
+    "docs/resources/applications_v1alpha1_k8s_release.md",
+    "docs/resources/billing_v1_pricing_policy.md",
+    "docs/resources/capacity_v1_capacity_allowance.md",
+    "docs/resources/compute_v1_disk.md",
+    "docs/resources/compute_v1_disk_snapshot.md",
+    "docs/resources/compute_v1_filesystem.md",
+    "docs/resources/compute_v1_gpu_cluster.md",
+    "docs/resources/compute_v1_instance.md",
+    "docs/resources/compute_v1_nvl_instance_group.md",
+    "docs/resources/dns_v1_record.md",
+    "docs/resources/dns_v1_zone.md",
+    "docs/resources/hash.md",
+    "docs/resources/iam_v1_access_permit.md",
+    "docs/resources/iam_v1_auth_public_key.md",
+    "docs/resources/iam_v1_federated_credentials.md",
+    "docs/resources/iam_v1_federation.md",
+    "docs/resources/iam_v1_federation_certificate.md",
+    "docs/resources/iam_v1_group.md",
+    "docs/resources/iam_v1_group_membership.md",
+    "docs/resources/iam_v1_invitation.md",
+    "docs/resources/iam_v1_service_account.md",
+    "docs/resources/iam_v2_access_key.md",
+    "docs/resources/iam_v2_project.md",
+    "docs/resources/kms_v1_asymmetric_key.md",
+    "docs/resources/kms_v1_symmetric_key.md",
+    "docs/resources/logging_v1_stream.md",
+    "docs/resources/mk8s_v1_cluster.md",
+    "docs/resources/mk8s_v1_node_group.md",
+    "docs/resources/mk8s_v1alpha1_cluster.md",
+    "docs/resources/mk8s_v1alpha1_node_group.md",
+    "docs/resources/msp_mlflow_v1alpha1_cluster.md",
+    "docs/resources/msp_postgresql_v1alpha1_cluster.md",
+    "docs/resources/mysterybox_v1_secret.md",
+    "docs/resources/mysterybox_v1_secret_version.md",
+    "docs/resources/quotas_v1_quota_allowance.md",
+    "docs/resources/registry_v1_registry.md",
+    "docs/resources/secretstash_v1_secret.md",
+    "docs/resources/secretstash_v1_secret_version.md",
+    "docs/resources/storage_v1_bucket.md",
+    "docs/resources/storage_v1_inventory.md",
+    "docs/resources/storage_v1_smart_cache.md",
+    "docs/resources/storage_v1_transfer.md",
+    "docs/resources/storage_v1alpha1_transfer.md",
+    "docs/resources/tunnel_v1_tunnel.md",
+    "docs/resources/vpc_v1_allocation.md",
+    "docs/resources/vpc_v1_network.md",
+    "docs/resources/vpc_v1_pool.md",
+    "docs/resources/vpc_v1_route.md",
+    "docs/resources/vpc_v1_route_table.md",
+    "docs/resources/vpc_v1_security_group.md",
+    "docs/resources/vpc_v1_security_rule.md",
+    "docs/resources/vpc_v1_subnet.md",
+    "docs/resources/vpc_v1alpha1_allocation.md"
+  ],
+  "examples": [
+    "examples/provider/provider-profile.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/nebius_compute_v1_disk/resource.tf",
+    "examples/resources/nebius_compute_v1_instance/resource.tf",
+    "examples/resources/nebius_hash/resource.tf",
+    "examples/resources/nebius_iam_v1_auth_public_key/resource.tf",
+    "examples/resources/nebius_iam_v1_service_account/resource.tf",
+    "examples/resources/nebius_iam_v2_access_key/resource.tf",
+    "examples/resources/nebius_mk8s_v1_cluster/resource.tf",
+    "examples/resources/nebius_mk8s_v1_node_group/resource.tf",
+    "examples/resources/nebius_msp_mlflow_v1alpha1_cluster/resource.tf",
+    "examples/resources/nebius_msp_postgresql_v1alpha1_cluster/resource.tf",
+    "examples/resources/nebius_mysterybox_v1_secret/resource.tf",
+    "examples/resources/nebius_mysterybox_v1_secret_version/resource.tf",
+    "examples/resources/nebius_quotas_v1_quota_allowance/resource.tf",
+    "examples/resources/nebius_registry_v1_registry/resource.tf",
+    "examples/resources/nebius_storage_v1_bucket/resource.tf",
+    "examples/resources/nebius_storage_v1_transfer/resource.tf",
+    "examples/resources/nebius_vpc_v1_allocation/resource.tf",
+    "examples/resources/nebius_vpc_v1_network/resource.tf",
+    "examples/resources/nebius_vpc_v1_pool/resource.tf",
+    "examples/resources/nebius_vpc_v1_security_group/resource.tf",
+    "examples/resources/nebius_vpc_v1_security_rule/resource.tf",
+    "examples/resources/nebius_vpc_v1_subnet/resource.tf"
+  ],
+  "key": "nebius",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/nebius/nebius/0.6.99/docs",
+  "published_at": "2026-12-17T09:43:47.979551Z",
+  "registry": "https://registry.terraform.io/v1/providers/nebius/nebius/0.6.99",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ai_v1_endpoint.md",
+      "slug": "ai_v1_endpoint",
+      "subcategory": "",
+      "title": "ai_v1_endpoint"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/applications_v1alpha1_k8s_release.md",
+      "slug": "applications_v1alpha1_k8s_release",
+      "subcategory": "",
+      "title": "applications_v1alpha1_k8s_release"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/billing_v1_pricing_policy.md",
+      "slug": "billing_v1_pricing_policy",
+      "subcategory": "",
+      "title": "billing_v1_pricing_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/capacity_v1_capacity_allowance.md",
+      "slug": "capacity_v1_capacity_allowance",
+      "subcategory": "",
+      "title": "capacity_v1_capacity_allowance"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/capacity_v1_capacity_block_group.md",
+      "slug": "capacity_v1_capacity_block_group",
+      "subcategory": "",
+      "title": "capacity_v1_capacity_block_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_v1_disk.md",
+      "slug": "compute_v1_disk",
+      "subcategory": "",
+      "title": "compute_v1_disk"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_v1_disk_snapshot.md",
+      "slug": "compute_v1_disk_snapshot",
+      "subcategory": "",
+      "title": "compute_v1_disk_snapshot"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_v1_filesystem.md",
+      "slug": "compute_v1_filesystem",
+      "subcategory": "",
+      "title": "compute_v1_filesystem"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_v1_gpu_cluster.md",
+      "slug": "compute_v1_gpu_cluster",
+      "subcategory": "",
+      "title": "compute_v1_gpu_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_v1_image.md",
+      "slug": "compute_v1_image",
+      "subcategory": "",
+      "title": "compute_v1_image"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_v1_instance.md",
+      "slug": "compute_v1_instance",
+      "subcategory": "",
+      "title": "compute_v1_instance"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_v1_nvl_instance_group.md",
+      "slug": "compute_v1_nvl_instance_group",
+      "subcategory": "",
+      "title": "compute_v1_nvl_instance_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_v1_record.md",
+      "slug": "dns_v1_record",
+      "subcategory": "",
+      "title": "dns_v1_record"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_v1_zone.md",
+      "slug": "dns_v1_zone",
+      "subcategory": "",
+      "title": "dns_v1_zone"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_v1_access_permit.md",
+      "slug": "iam_v1_access_permit",
+      "subcategory": "",
+      "title": "iam_v1_access_permit"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_v1_auth_public_key.md",
+      "slug": "iam_v1_auth_public_key",
+      "subcategory": "",
+      "title": "iam_v1_auth_public_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_v1_federated_credentials.md",
+      "slug": "iam_v1_federated_credentials",
+      "subcategory": "",
+      "title": "iam_v1_federated_credentials"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_v1_federation.md",
+      "slug": "iam_v1_federation",
+      "subcategory": "",
+      "title": "iam_v1_federation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_v1_federation_certificate.md",
+      "slug": "iam_v1_federation_certificate",
+      "subcategory": "",
+      "title": "iam_v1_federation_certificate"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_v1_group.md",
+      "slug": "iam_v1_group",
+      "subcategory": "",
+      "title": "iam_v1_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_v1_group_membership.md",
+      "slug": "iam_v1_group_membership",
+      "subcategory": "",
+      "title": "iam_v1_group_membership"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_v1_invitation.md",
+      "slug": "iam_v1_invitation",
+      "subcategory": "",
+      "title": "iam_v1_invitation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_v1_project.md",
+      "slug": "iam_v1_project",
+      "subcategory": "",
+      "title": "iam_v1_project"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_v1_service_account.md",
+      "slug": "iam_v1_service_account",
+      "subcategory": "",
+      "title": "iam_v1_service_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_v1_tenant.md",
+      "slug": "iam_v1_tenant",
+      "subcategory": "",
+      "title": "iam_v1_tenant"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_v1_tenant_user_account.md",
+      "slug": "iam_v1_tenant_user_account",
+      "subcategory": "",
+      "title": "iam_v1_tenant_user_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_v2_access_key.md",
+      "slug": "iam_v2_access_key",
+      "subcategory": "",
+      "title": "iam_v2_access_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_v2_project.md",
+      "slug": "iam_v2_project",
+      "subcategory": "",
+      "title": "iam_v2_project"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_v2_tenant.md",
+      "slug": "iam_v2_tenant",
+      "subcategory": "",
+      "title": "iam_v2_tenant"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kms_v1_asymmetric_key.md",
+      "slug": "kms_v1_asymmetric_key",
+      "subcategory": "",
+      "title": "kms_v1_asymmetric_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kms_v1_symmetric_key.md",
+      "slug": "kms_v1_symmetric_key",
+      "subcategory": "",
+      "title": "kms_v1_symmetric_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/logging_v1_stream.md",
+      "slug": "logging_v1_stream",
+      "subcategory": "",
+      "title": "logging_v1_stream"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mk8s_v1alpha1_cluster.md",
+      "slug": "mk8s_v1alpha1_cluster",
+      "subcategory": "",
+      "title": "mk8s_v1alpha1_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mk8s_v1alpha1_node_group.md",
+      "slug": "mk8s_v1alpha1_node_group",
+      "subcategory": "",
+      "title": "mk8s_v1alpha1_node_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mk8s_v1_cluster.md",
+      "slug": "mk8s_v1_cluster",
+      "subcategory": "",
+      "title": "mk8s_v1_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mk8s_v1_node_group.md",
+      "slug": "mk8s_v1_node_group",
+      "subcategory": "",
+      "title": "mk8s_v1_node_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/msp_mlflow_v1alpha1_cluster.md",
+      "slug": "msp_mlflow_v1alpha1_cluster",
+      "subcategory": "",
+      "title": "msp_mlflow_v1alpha1_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/msp_postgresql_v1alpha1_cluster.md",
+      "slug": "msp_postgresql_v1alpha1_cluster",
+      "subcategory": "",
+      "title": "msp_postgresql_v1alpha1_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysterybox_v1_secret.md",
+      "slug": "mysterybox_v1_secret",
+      "subcategory": "",
+      "title": "mysterybox_v1_secret"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysterybox_v1_secret_payload_entry.md",
+      "slug": "mysterybox_v1_secret_payload_entry",
+      "subcategory": "",
+      "title": "mysterybox_v1_secret_payload_entry"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysterybox_v1_secret_version.md",
+      "slug": "mysterybox_v1_secret_version",
+      "subcategory": "",
+      "title": "mysterybox_v1_secret_version"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/parent_id.md",
+      "slug": "parent_id",
+      "subcategory": "",
+      "title": "parent_id"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/quotas_v1_quota_allowance.md",
+      "slug": "quotas_v1_quota_allowance",
+      "subcategory": "",
+      "title": "quotas_v1_quota_allowance"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/registry_v1_registry.md",
+      "slug": "registry_v1_registry",
+      "subcategory": "",
+      "title": "registry_v1_registry"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/secretstash_v1_secret.md",
+      "slug": "secretstash_v1_secret",
+      "subcategory": "",
+      "title": "secretstash_v1_secret"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/secretstash_v1_secret_payload_entry.md",
+      "slug": "secretstash_v1_secret_payload_entry",
+      "subcategory": "",
+      "title": "secretstash_v1_secret_payload_entry"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/secretstash_v1_secret_version.md",
+      "slug": "secretstash_v1_secret_version",
+      "subcategory": "",
+      "title": "secretstash_v1_secret_version"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/storage_v1alpha1_transfer.md",
+      "slug": "storage_v1alpha1_transfer",
+      "subcategory": "",
+      "title": "storage_v1alpha1_transfer"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/storage_v1_bucket.md",
+      "slug": "storage_v1_bucket",
+      "subcategory": "",
+      "title": "storage_v1_bucket"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/storage_v1_inventory.md",
+      "slug": "storage_v1_inventory",
+      "subcategory": "",
+      "title": "storage_v1_inventory"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/storage_v1_smart_cache.md",
+      "slug": "storage_v1_smart_cache",
+      "subcategory": "",
+      "title": "storage_v1_smart_cache"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/storage_v1_transfer.md",
+      "slug": "storage_v1_transfer",
+      "subcategory": "",
+      "title": "storage_v1_transfer"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tunnel_v1_tunnel.md",
+      "slug": "tunnel_v1_tunnel",
+      "subcategory": "",
+      "title": "tunnel_v1_tunnel"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_v1_allocation.md",
+      "slug": "vpc_v1_allocation",
+      "subcategory": "",
+      "title": "vpc_v1_allocation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_v1alpha1_allocation.md",
+      "slug": "vpc_v1alpha1_allocation",
+      "subcategory": "",
+      "title": "vpc_v1alpha1_allocation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_v1alpha1_network.md",
+      "slug": "vpc_v1alpha1_network",
+      "subcategory": "",
+      "title": "vpc_v1alpha1_network"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_v1alpha1_pool.md",
+      "slug": "vpc_v1alpha1_pool",
+      "subcategory": "",
+      "title": "vpc_v1alpha1_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_v1alpha1_scope.md",
+      "slug": "vpc_v1alpha1_scope",
+      "subcategory": "",
+      "title": "vpc_v1alpha1_scope"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_v1alpha1_subnet.md",
+      "slug": "vpc_v1alpha1_subnet",
+      "subcategory": "",
+      "title": "vpc_v1alpha1_subnet"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_v1_default_network.md",
+      "slug": "vpc_v1_default_network",
+      "subcategory": "",
+      "title": "vpc_v1_default_network"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_v1_network.md",
+      "slug": "vpc_v1_network",
+      "subcategory": "",
+      "title": "vpc_v1_network"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_v1_pool.md",
+      "slug": "vpc_v1_pool",
+      "subcategory": "",
+      "title": "vpc_v1_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_v1_route.md",
+      "slug": "vpc_v1_route",
+      "subcategory": "",
+      "title": "vpc_v1_route"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_v1_route_table.md",
+      "slug": "vpc_v1_route_table",
+      "subcategory": "",
+      "title": "vpc_v1_route_table"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_v1_security_group.md",
+      "slug": "vpc_v1_security_group",
+      "subcategory": "",
+      "title": "vpc_v1_security_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_v1_security_rule.md",
+      "slug": "vpc_v1_security_rule",
+      "subcategory": "",
+      "title": "vpc_v1_security_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_v1_subnet.md",
+      "slug": "vpc_v1_subnet",
+      "subcategory": "",
+      "title": "vpc_v1_subnet"
+    },
+    {
+      "category": "ephemeral-resources",
+      "path": "docs/ephemeral-resources/iam_token.md",
+      "slug": "iam_token",
+      "subcategory": "",
+      "title": "iam_token"
+    },
+    {
+      "category": "ephemeral-resources",
+      "path": "docs/ephemeral-resources/iam_v2_access_key_secret.md",
+      "slug": "iam_v2_access_key_secret",
+      "subcategory": "",
+      "title": "iam_v2_access_key_secret"
+    },
+    {
+      "category": "ephemeral-resources",
+      "path": "docs/ephemeral-resources/mysterybox_v1_secret_payload.md",
+      "slug": "mysterybox_v1_secret_payload",
+      "subcategory": "",
+      "title": "mysterybox_v1_secret_payload"
+    },
+    {
+      "category": "ephemeral-resources",
+      "path": "docs/ephemeral-resources/mysterybox_v1_secret_payload_entry.md",
+      "slug": "mysterybox_v1_secret_payload_entry",
+      "subcategory": "",
+      "title": "mysterybox_v1_secret_payload_entry"
+    },
+    {
+      "category": "ephemeral-resources",
+      "path": "docs/ephemeral-resources/secretstash_v1_secret_payload.md",
+      "slug": "secretstash_v1_secret_payload",
+      "subcategory": "",
+      "title": "secretstash_v1_secret_payload"
+    },
+    {
+      "category": "ephemeral-resources",
+      "path": "docs/ephemeral-resources/secretstash_v1_secret_payload_entry.md",
+      "slug": "secretstash_v1_secret_payload_entry",
+      "subcategory": "",
+      "title": "secretstash_v1_secret_payload_entry"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/authentication.md",
+      "slug": "authentication",
+      "subcategory": "",
+      "title": "Nebius Provider: Authentication"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/install.md",
+      "slug": "install",
+      "subcategory": "",
+      "title": "Nebius Provider: Install"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/quickstart.md",
+      "slug": "quickstart",
+      "subcategory": "",
+      "title": "Nebius Provider: Quickstart"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/sensitive-values.md",
+      "slug": "sensitive-values",
+      "subcategory": "",
+      "title": "Nebius Provider: Sensitive Values"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/store-terraform-state.md",
+      "slug": "store-terraform-state",
+      "subcategory": "",
+      "title": "Nebius Provider: Store Terraform State"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ai_v1_endpoint.md",
+      "slug": "ai_v1_endpoint",
+      "subcategory": "",
+      "title": "ai_v1_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/applications_v1alpha1_k8s_release.md",
+      "slug": "applications_v1alpha1_k8s_release",
+      "subcategory": "",
+      "title": "applications_v1alpha1_k8s_release"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/billing_v1_pricing_policy.md",
+      "slug": "billing_v1_pricing_policy",
+      "subcategory": "",
+      "title": "billing_v1_pricing_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/capacity_v1_capacity_allowance.md",
+      "slug": "capacity_v1_capacity_allowance",
+      "subcategory": "",
+      "title": "capacity_v1_capacity_allowance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_v1_disk.md",
+      "slug": "compute_v1_disk",
+      "subcategory": "",
+      "title": "compute_v1_disk"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_v1_disk_snapshot.md",
+      "slug": "compute_v1_disk_snapshot",
+      "subcategory": "",
+      "title": "compute_v1_disk_snapshot"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_v1_filesystem.md",
+      "slug": "compute_v1_filesystem",
+      "subcategory": "",
+      "title": "compute_v1_filesystem"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_v1_gpu_cluster.md",
+      "slug": "compute_v1_gpu_cluster",
+      "subcategory": "",
+      "title": "compute_v1_gpu_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_v1_instance.md",
+      "slug": "compute_v1_instance",
+      "subcategory": "",
+      "title": "compute_v1_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_v1_nvl_instance_group.md",
+      "slug": "compute_v1_nvl_instance_group",
+      "subcategory": "",
+      "title": "compute_v1_nvl_instance_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_v1_record.md",
+      "slug": "dns_v1_record",
+      "subcategory": "",
+      "title": "dns_v1_record"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_v1_zone.md",
+      "slug": "dns_v1_zone",
+      "subcategory": "",
+      "title": "dns_v1_zone"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/hash.md",
+      "slug": "hash",
+      "subcategory": "",
+      "title": "hash"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_v1_access_permit.md",
+      "slug": "iam_v1_access_permit",
+      "subcategory": "",
+      "title": "iam_v1_access_permit"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_v1_auth_public_key.md",
+      "slug": "iam_v1_auth_public_key",
+      "subcategory": "",
+      "title": "iam_v1_auth_public_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_v1_federated_credentials.md",
+      "slug": "iam_v1_federated_credentials",
+      "subcategory": "",
+      "title": "iam_v1_federated_credentials"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_v1_federation.md",
+      "slug": "iam_v1_federation",
+      "subcategory": "",
+      "title": "iam_v1_federation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_v1_federation_certificate.md",
+      "slug": "iam_v1_federation_certificate",
+      "subcategory": "",
+      "title": "iam_v1_federation_certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_v1_group.md",
+      "slug": "iam_v1_group",
+      "subcategory": "",
+      "title": "iam_v1_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_v1_group_membership.md",
+      "slug": "iam_v1_group_membership",
+      "subcategory": "",
+      "title": "iam_v1_group_membership"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_v1_invitation.md",
+      "slug": "iam_v1_invitation",
+      "subcategory": "",
+      "title": "iam_v1_invitation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_v1_service_account.md",
+      "slug": "iam_v1_service_account",
+      "subcategory": "",
+      "title": "iam_v1_service_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_v2_access_key.md",
+      "slug": "iam_v2_access_key",
+      "subcategory": "",
+      "title": "iam_v2_access_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_v2_project.md",
+      "slug": "iam_v2_project",
+      "subcategory": "",
+      "title": "iam_v2_project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_v1_asymmetric_key.md",
+      "slug": "kms_v1_asymmetric_key",
+      "subcategory": "",
+      "title": "kms_v1_asymmetric_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_v1_symmetric_key.md",
+      "slug": "kms_v1_symmetric_key",
+      "subcategory": "",
+      "title": "kms_v1_symmetric_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/logging_v1_stream.md",
+      "slug": "logging_v1_stream",
+      "subcategory": "",
+      "title": "logging_v1_stream"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mk8s_v1alpha1_cluster.md",
+      "slug": "mk8s_v1alpha1_cluster",
+      "subcategory": "",
+      "title": "mk8s_v1alpha1_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mk8s_v1alpha1_node_group.md",
+      "slug": "mk8s_v1alpha1_node_group",
+      "subcategory": "",
+      "title": "mk8s_v1alpha1_node_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mk8s_v1_cluster.md",
+      "slug": "mk8s_v1_cluster",
+      "subcategory": "",
+      "title": "mk8s_v1_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mk8s_v1_node_group.md",
+      "slug": "mk8s_v1_node_group",
+      "subcategory": "",
+      "title": "mk8s_v1_node_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/msp_mlflow_v1alpha1_cluster.md",
+      "slug": "msp_mlflow_v1alpha1_cluster",
+      "subcategory": "",
+      "title": "msp_mlflow_v1alpha1_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/msp_postgresql_v1alpha1_cluster.md",
+      "slug": "msp_postgresql_v1alpha1_cluster",
+      "subcategory": "",
+      "title": "msp_postgresql_v1alpha1_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mysterybox_v1_secret.md",
+      "slug": "mysterybox_v1_secret",
+      "subcategory": "",
+      "title": "mysterybox_v1_secret"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mysterybox_v1_secret_version.md",
+      "slug": "mysterybox_v1_secret_version",
+      "subcategory": "",
+      "title": "mysterybox_v1_secret_version"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/quotas_v1_quota_allowance.md",
+      "slug": "quotas_v1_quota_allowance",
+      "subcategory": "",
+      "title": "quotas_v1_quota_allowance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/registry_v1_registry.md",
+      "slug": "registry_v1_registry",
+      "subcategory": "",
+      "title": "registry_v1_registry"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/secretstash_v1_secret.md",
+      "slug": "secretstash_v1_secret",
+      "subcategory": "",
+      "title": "secretstash_v1_secret"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/secretstash_v1_secret_version.md",
+      "slug": "secretstash_v1_secret_version",
+      "subcategory": "",
+      "title": "secretstash_v1_secret_version"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_v1alpha1_transfer.md",
+      "slug": "storage_v1alpha1_transfer",
+      "subcategory": "",
+      "title": "storage_v1alpha1_transfer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_v1_bucket.md",
+      "slug": "storage_v1_bucket",
+      "subcategory": "",
+      "title": "storage_v1_bucket"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_v1_inventory.md",
+      "slug": "storage_v1_inventory",
+      "subcategory": "",
+      "title": "storage_v1_inventory"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_v1_smart_cache.md",
+      "slug": "storage_v1_smart_cache",
+      "subcategory": "",
+      "title": "storage_v1_smart_cache"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_v1_transfer.md",
+      "slug": "storage_v1_transfer",
+      "subcategory": "",
+      "title": "storage_v1_transfer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tunnel_v1_tunnel.md",
+      "slug": "tunnel_v1_tunnel",
+      "subcategory": "",
+      "title": "tunnel_v1_tunnel"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_v1_allocation.md",
+      "slug": "vpc_v1_allocation",
+      "subcategory": "",
+      "title": "vpc_v1_allocation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_v1alpha1_allocation.md",
+      "slug": "vpc_v1alpha1_allocation",
+      "subcategory": "",
+      "title": "vpc_v1alpha1_allocation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_v1_network.md",
+      "slug": "vpc_v1_network",
+      "subcategory": "",
+      "title": "vpc_v1_network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_v1_pool.md",
+      "slug": "vpc_v1_pool",
+      "subcategory": "",
+      "title": "vpc_v1_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_v1_route.md",
+      "slug": "vpc_v1_route",
+      "subcategory": "",
+      "title": "vpc_v1_route"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_v1_route_table.md",
+      "slug": "vpc_v1_route_table",
+      "subcategory": "",
+      "title": "vpc_v1_route_table"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_v1_security_group.md",
+      "slug": "vpc_v1_security_group",
+      "subcategory": "",
+      "title": "vpc_v1_security_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_v1_security_rule.md",
+      "slug": "vpc_v1_security_rule",
+      "subcategory": "",
+      "title": "vpc_v1_security_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_v1_subnet.md",
+      "slug": "vpc_v1_subnet",
+      "subcategory": "",
+      "title": "vpc_v1_subnet"
+    }
+  ],
+  "registry_docs_count": 133,
+  "repo": "nebius/terraform-provider-nebius",
+  "revision": "v0.6.99",
+  "sdk": "https://github.com/nebius/terraform-provider-nebius",
+  "skills": [],
+  "tree_sha": "414fe1922f0283e75150ae77018ae7773f4275cb",
+  "truncated": false
+}

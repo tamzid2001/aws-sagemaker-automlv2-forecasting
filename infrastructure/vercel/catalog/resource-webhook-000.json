@@ -1,0 +1,1 @@
+{"vercel_webhook":{"attributes":{"endpoint":{"required":true,"type":"string"},"events":{"required":true,"type":["set","string"]},"id":{"computed":true,"type":"string"},"project_ids":{"optional":true,"type":["set","string"]},"secret":{"computed":true,"sensitive":true,"type":"string"},"team_id":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

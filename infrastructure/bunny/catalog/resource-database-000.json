@@ -1,0 +1,1 @@
+{"bunnynet_database":{"attributes":{"id":{"computed":true,"type":"string"},"name":{"required":true,"type":"string"},"regions_primary":{"required":true,"type":["set","string"]},"regions_replica":{"computed":true,"optional":true,"type":["set","string"]},"storage_region":{"computed":true,"optional":true,"type":"string"},"url":{"computed":true,"type":"string"}},"blocks":{}}}

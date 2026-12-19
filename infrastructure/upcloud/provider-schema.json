@@ -1,0 +1,1 @@
+{"attributes":{"password":{"optional":true,"type":"string"},"request_timeout_sec":{"optional":true,"type":"number"},"retry_max":{"optional":true,"type":"number"},"retry_wait_max_sec":{"optional":true,"type":"number"},"retry_wait_min_sec":{"optional":true,"type":"number"},"token":{"optional":true,"type":"string"},"username":{"optional":true,"type":"string"}},"blocks":{}}

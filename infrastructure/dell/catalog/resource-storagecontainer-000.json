@@ -1,0 +1,1 @@
+{"powerstore_storagecontainer":{"attributes":{"high_water_mark":{"computed":true,"optional":true,"type":"number"},"id":{"computed":true,"type":"string"},"name":{"required":true,"type":"string"},"quota":{"computed":true,"optional":true,"type":"number"},"storage_protocol":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

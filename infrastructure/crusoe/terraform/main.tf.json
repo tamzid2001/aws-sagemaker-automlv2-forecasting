@@ -1,0 +1,31 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "crusoe": {
+        "source": "crusoecloud/crusoe",
+        "version": "1.9.2"
+      }
+    }
+  },
+  "resource": {
+    "crusoe_vpc_network": {
+      "example": {
+        "cidr": "${var.sandbox_cidr}",
+        "name": "${var.sandbox_name}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_cidr": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

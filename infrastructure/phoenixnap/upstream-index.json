@@ -1,0 +1,244 @@
+{
+  "description": "Terraform provider for provisioning and managing Bare Metal Cloud resources",
+  "docs": [
+    "docs/data-sources/bgp_peer_group.md",
+    "docs/data-sources/events.md",
+    "docs/data-sources/invoices.md",
+    "docs/data-sources/ip_block.md",
+    "docs/data-sources/locations.md",
+    "docs/data-sources/private_network.md",
+    "docs/data-sources/product_availability.md",
+    "docs/data-sources/products.md",
+    "docs/data-sources/public_network.md",
+    "docs/data-sources/quota.md",
+    "docs/data-sources/rancher_cluster.md",
+    "docs/data-sources/reservation.md",
+    "docs/data-sources/server.md",
+    "docs/data-sources/ssh_key.md",
+    "docs/data-sources/storage_network.md",
+    "docs/data-sources/tag.md",
+    "docs/data-sources/transactions.md",
+    "docs/index.md",
+    "docs/resources/bgp_peer_group.md",
+    "docs/resources/ip_block.md",
+    "docs/resources/private_network.md",
+    "docs/resources/public_network.md",
+    "docs/resources/rancher_cluster.md",
+    "docs/resources/reservation.md",
+    "docs/resources/server.md",
+    "docs/resources/ssh_key.md",
+    "docs/resources/storage_network.md",
+    "docs/resources/tag.md"
+  ],
+  "examples": [],
+  "key": "phoenixnap",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/phoenixnap/pnap/0.34.3/docs",
+  "published_at": "2026-11-10T21:32:33Z",
+  "registry": "https://registry.terraform.io/v1/providers/phoenixnap/pnap/0.34.3",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/bgp_peer_group.md",
+      "slug": "bgp_peer_group",
+      "subcategory": "",
+      "title": "bgp_peer_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/events.md",
+      "slug": "events",
+      "subcategory": "",
+      "title": "events"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/invoices.md",
+      "slug": "invoices",
+      "subcategory": "",
+      "title": "invoices"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ip_block.md",
+      "slug": "ip_block",
+      "subcategory": "",
+      "title": "ip_block"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/locations.md",
+      "slug": "locations",
+      "subcategory": "",
+      "title": "locations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/private_network.md",
+      "slug": "private_network",
+      "subcategory": "",
+      "title": "private_network"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/product_availability.md",
+      "slug": "product_availability",
+      "subcategory": "",
+      "title": "product_availability"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/products.md",
+      "slug": "products",
+      "subcategory": "",
+      "title": "products"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/public_network.md",
+      "slug": "public_network",
+      "subcategory": "",
+      "title": "public_network"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/quota.md",
+      "slug": "quota",
+      "subcategory": "",
+      "title": "quota"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rancher_cluster.md",
+      "slug": "rancher_cluster",
+      "subcategory": "",
+      "title": "rancher_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/reservation.md",
+      "slug": "reservation",
+      "subcategory": "",
+      "title": "reservation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/server.md",
+      "slug": "server",
+      "subcategory": "",
+      "title": "server"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ssh_key.md",
+      "slug": "ssh_key",
+      "subcategory": "",
+      "title": "ssh_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/storage_network.md",
+      "slug": "storage_network",
+      "subcategory": "",
+      "title": "storage_network"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tag.md",
+      "slug": "tag",
+      "subcategory": "",
+      "title": "tag"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/transactions.md",
+      "slug": "transactions",
+      "subcategory": "",
+      "title": "transactions"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/bgp_peer_group.md",
+      "slug": "bgp_peer_group",
+      "subcategory": "",
+      "title": "bgp_peer_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ip_block.md",
+      "slug": "ip_block",
+      "subcategory": "",
+      "title": "ip_block"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/private_network.md",
+      "slug": "private_network",
+      "subcategory": "",
+      "title": "private_network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/public_network.md",
+      "slug": "public_network",
+      "subcategory": "",
+      "title": "public_network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rancher_cluster.md",
+      "slug": "rancher_cluster",
+      "subcategory": "",
+      "title": "rancher_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/reservation.md",
+      "slug": "reservation",
+      "subcategory": "",
+      "title": "reservation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server.md",
+      "slug": "server",
+      "subcategory": "",
+      "title": "server"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ssh_key.md",
+      "slug": "ssh_key",
+      "subcategory": "",
+      "title": "ssh_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_network.md",
+      "slug": "storage_network",
+      "subcategory": "",
+      "title": "storage_network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tag.md",
+      "slug": "tag",
+      "subcategory": "",
+      "title": "tag"
+    }
+  ],
+  "registry_docs_count": 28,
+  "repo": "phoenixnap/terraform-provider-pnap",
+  "revision": "v0.34.3",
+  "sdk": "https://github.com/phoenixnap/terraform-provider-pnap",
+  "skills": [],
+  "tree_sha": "df30d0a660610750f2060f9d97a70cf0629c9c75",
+  "truncated": false
+}

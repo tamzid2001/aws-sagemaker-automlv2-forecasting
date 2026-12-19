@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "678c2917203f140ac76d79245d46835317122c5ad5abf78aac463496ac0799f7",
+  "category": "Cloud network access",
+  "data_sources": 7,
+  "display_name": "Tailscale",
+  "download_url": "https://github.com/tailscale/terraform-provider-tailscale/releases/download/v0.30.0/terraform-provider-tailscale_0.30.0_linux_amd64.zip",
+  "downloads": 19758959,
+  "ephemeral_resources": 0,
+  "families": 16,
+  "functions": 0,
+  "key": "tailscale",
+  "name": "Tailscale",
+  "provider_required": [],
+  "published_at": "2026-11-13T22:11:18Z",
+  "registry": "https://registry.terraform.io/providers/tailscale/tailscale/0.30.0/docs",
+  "repo": "https://github.com/tailscale/terraform-provider-tailscale",
+  "resources": 20,
+  "schema_sha256": "018016f79477194fb8379ab85f570e7b055d54070953a9ebdda592ae9844bc08",
+  "source": "tailscale/tailscale",
+  "source_index": {
+    "documentation_paths": 28,
+    "example_paths": 44,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 28,
+    "revision": "v0.30.0",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "tailscale_service",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "tailscale_service",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "0.30.0"
+}

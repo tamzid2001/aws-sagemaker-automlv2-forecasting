@@ -1,0 +1,88 @@
+{
+  "archive_sha256": "e96aebf8fbfe54875194b9de95a0b3b936dd666ae962b8b572ea2141cb88cb58",
+  "description": "Terraform provider for controlling ZeroTier Central",
+  "docs": [
+    "docs/data-sources/members.md",
+    "docs/data-sources/network.md",
+    "docs/index.md",
+    "docs/resources/identity.md",
+    "docs/resources/member.md",
+    "docs/resources/network.md",
+    "docs/resources/token.md"
+  ],
+  "examples": [
+    "examples/data-sources/zerotier_members/data-source.tf",
+    "examples/data-sources/zerotier_network/data-source.tf",
+    "examples/main.tf",
+    "examples/outputs.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/zerotier_identity/resource.tf",
+    "examples/resources/zerotier_member/import.sh",
+    "examples/resources/zerotier_member/resource.tf",
+    "examples/resources/zerotier_network/import.sh",
+    "examples/resources/zerotier_network/resource.tf"
+  ],
+  "key": "zerotier",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/zerotier/zerotier/1.6.0/docs",
+  "published_at": "2024-08-16T18:06:08Z",
+  "registry": "https://registry.terraform.io/v1/providers/zerotier/zerotier/1.6.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/members.md",
+      "slug": "members",
+      "subcategory": "",
+      "title": "members"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/network.md",
+      "slug": "network",
+      "subcategory": "",
+      "title": "network"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity.md",
+      "slug": "identity",
+      "subcategory": "",
+      "title": "identity"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/member.md",
+      "slug": "member",
+      "subcategory": "",
+      "title": "member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network.md",
+      "slug": "network",
+      "subcategory": "",
+      "title": "network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/token.md",
+      "slug": "token",
+      "subcategory": "",
+      "title": "token"
+    }
+  ],
+  "registry_docs_count": 7,
+  "repo": "zerotier/terraform-provider-zerotier",
+  "revision": "v1.6.0",
+  "sdk": "https://github.com/zerotier/terraform-provider-zerotier",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

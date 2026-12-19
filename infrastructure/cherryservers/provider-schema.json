@@ -1,0 +1,1 @@
+{"attributes":{"api_key":{"optional":true,"sensitive":true,"type":"string"},"api_token":{"deprecated":true,"optional":true,"sensitive":true,"type":"string"}},"blocks":{}}

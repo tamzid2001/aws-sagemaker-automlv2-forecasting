@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "aaf95f6086303bee7b3db1a86ee0104ca2ac1e15d813497e5fc936e21f37df90",
+  "category": "Regional IaaS",
+  "data_sources": 82,
+  "display_name": "KakaoCloud",
+  "download_url": "https://github.com/kakaoenterprise/terraform-provider-kakaocloud/releases/download/v0.5.2/terraform-provider-kakaocloud_0.5.2_linux_amd64.zip",
+  "downloads": 35898,
+  "ephemeral_resources": 0,
+  "families": 23,
+  "functions": 0,
+  "key": "kakaocloud",
+  "name": "KakaoCloud",
+  "provider_required": [],
+  "published_at": "2026-10-23T05:32:56.428125Z",
+  "registry": "https://registry.terraform.io/providers/kakaoenterprise/kakaocloud/0.5.2/docs",
+  "repo": "https://github.com/kakaoenterprise/terraform-provider-kakaocloud",
+  "resources": 37,
+  "schema_sha256": "d43b238e40f6fe1a958640977b6e90726cc2bbef4494d299c91823e983bb62d5",
+  "source": "kakaoenterprise/kakaocloud",
+  "source_index": {
+    "documentation_paths": 128,
+    "example_paths": 0,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 128,
+    "revision": "v0.5.2",
+    "tree_sha": "f5b03eb219e0962cf6ad541e7ab2de5e28754ab4",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "kakaocloud_vpc",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "kakaocloud_vpc",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "0.5.2"
+}

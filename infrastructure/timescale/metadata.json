@@ -1,0 +1,47 @@
+{
+  "archive_sha256": "5b7af2abd5183192500e58eed92b8945e147fac8270dfcec048f2b486bea5baf",
+  "category": "Managed database",
+  "data_sources": 3,
+  "display_name": "TigerData (Timescale)",
+  "download_url": "https://github.com/timescale/terraform-provider-timescale/releases/download/v2.17.0/terraform-provider-timescale_2.17.0_linux_amd64.zip",
+  "downloads": 3194561,
+  "ephemeral_resources": 0,
+  "families": 8,
+  "functions": 0,
+  "key": "timescale",
+  "name": "TigerData (Timescale)",
+  "provider_required": [
+    "project_id"
+  ],
+  "published_at": "2026-12-09T12:38:58.087275Z",
+  "registry": "https://registry.terraform.io/providers/timescale/timescale/2.17.0/docs",
+  "repo": "https://github.com/timescale/terraform-provider-timescale",
+  "resources": 8,
+  "schema_sha256": "1e63e260983a1768cf8dd564dd67fadf3eadbee806227928874f848a971cc0bc",
+  "source": "timescale/timescale",
+  "source_index": {
+    "documentation_paths": 12,
+    "example_paths": 11,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 12,
+    "revision": "v2.17.0",
+    "tree_sha": "cef8bf620a2f7d87a0e8a1dbece43cea4d4f0b66",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "timescale_vpcs",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "timescale_vpcs",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "2.17.0"
+}

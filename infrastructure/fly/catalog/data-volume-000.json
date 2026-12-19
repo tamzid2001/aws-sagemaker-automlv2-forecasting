@@ -1,0 +1,1 @@
+{"fly_volume":{"attributes":{"app":{"required":true,"type":"string"},"id":{"required":true,"type":"string"},"name":{"computed":true,"type":"string"},"region":{"computed":true,"type":"string"},"size":{"computed":true,"type":"number"}},"blocks":{}}}

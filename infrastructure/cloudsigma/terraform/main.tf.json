@@ -1,0 +1,25 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "cloudsigma": {
+        "source": "cloudsigma/cloudsigma",
+        "version": "2.9.0"
+      }
+    }
+  },
+  "resource": {
+    "cloudsigma_tag": {
+      "example": {
+        "name": "${var.sandbox_name}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

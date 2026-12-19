@@ -1,0 +1,1 @@
+{"tailscale_acl":{"attributes":{"acl":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"},"overwrite_existing_content":{"optional":true,"type":"bool"},"reset_acl_on_destroy":{"optional":true,"type":"bool"}},"blocks":{}}}

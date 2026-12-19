@@ -1,0 +1,1 @@
+{"grafana_teams":{"attributes":{"id":{"computed":true,"type":"string"},"org_id":{"computed":true,"optional":true,"type":"string"},"query":{"optional":true,"type":"string"},"teams":{"computed":true,"type":["list",["object",{"email":"string","id":"number","member_count":"number","name":"string","org_id":"number","uid":"string"}]]}},"blocks":{}}}

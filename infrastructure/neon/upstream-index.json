@@ -1,0 +1,187 @@
+{
+  "description": "Terraform provider to manage Neon SaaS resources",
+  "docs": [
+    "docs/data-sources/branch_endpoints.md",
+    "docs/data-sources/branch_role_password.md",
+    "docs/data-sources/branch_roles.md",
+    "docs/data-sources/branches.md",
+    "docs/data-sources/project.md",
+    "docs/guides/e2e-example.md",
+    "docs/index.md",
+    "docs/resources/api_key.md",
+    "docs/resources/branch.md",
+    "docs/resources/branch_backup_schedule.md",
+    "docs/resources/database.md",
+    "docs/resources/endpoint.md",
+    "docs/resources/jwks_url.md",
+    "docs/resources/org_api_key.md",
+    "docs/resources/project.md",
+    "docs/resources/project_permission.md",
+    "docs/resources/role.md",
+    "docs/resources/vpc_endpoint_assignment.md",
+    "docs/resources/vpc_endpoint_restriction.md"
+  ],
+  "examples": [
+    "examples/e2e_example.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/neon_api_key/resource.tf",
+    "examples/resources/neon_branch/resource.tf",
+    "examples/resources/neon_branch_backup_schedule/resource.tf",
+    "examples/resources/neon_database/resource.tf",
+    "examples/resources/neon_endpoint/resource.tf",
+    "examples/resources/neon_jwks_url/resource.tf",
+    "examples/resources/neon_org_api_key/resource.tf",
+    "examples/resources/neon_project/resource.tf",
+    "examples/resources/neon_project_permission/resource.tf",
+    "examples/resources/neon_role/resource.tf",
+    "examples/resources/neon_vpc_endpoint_assignment/resource.tf",
+    "examples/resources/neon_vpc_endpoint_restriction/resource.tf"
+  ],
+  "key": "neon",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/kislerdm/neon/0.18.0/docs",
+  "published_at": "2026-09-11T23:27:05Z",
+  "registry": "https://registry.terraform.io/v1/providers/kislerdm/neon/0.18.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/branch_endpoints.md",
+      "slug": "branch_endpoints",
+      "subcategory": "",
+      "title": "branch_endpoints"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/branches.md",
+      "slug": "branches",
+      "subcategory": "",
+      "title": "branches"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/branch_role_password.md",
+      "slug": "branch_role_password",
+      "subcategory": "",
+      "title": "branch_role_password"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/branch_roles.md",
+      "slug": "branch_roles",
+      "subcategory": "",
+      "title": "branch_roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/e2e-example.md",
+      "slug": "e2e-example",
+      "subcategory": "",
+      "title": "End-to-end example: AWS Application"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/api_key.md",
+      "slug": "api_key",
+      "subcategory": "",
+      "title": "api_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/branch.md",
+      "slug": "branch",
+      "subcategory": "",
+      "title": "branch"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/branch_backup_schedule.md",
+      "slug": "branch_backup_schedule",
+      "subcategory": "",
+      "title": "branch_backup_schedule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/database.md",
+      "slug": "database",
+      "subcategory": "",
+      "title": "database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/endpoint.md",
+      "slug": "endpoint",
+      "subcategory": "",
+      "title": "endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/jwks_url.md",
+      "slug": "jwks_url",
+      "subcategory": "",
+      "title": "jwks_url"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/org_api_key.md",
+      "slug": "org_api_key",
+      "subcategory": "",
+      "title": "org_api_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_permission.md",
+      "slug": "project_permission",
+      "subcategory": "",
+      "title": "project_permission"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/role.md",
+      "slug": "role",
+      "subcategory": "",
+      "title": "role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_endpoint_assignment.md",
+      "slug": "vpc_endpoint_assignment",
+      "subcategory": "",
+      "title": "vpc_endpoint_assignment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_endpoint_restriction.md",
+      "slug": "vpc_endpoint_restriction",
+      "subcategory": "",
+      "title": "vpc_endpoint_restriction"
+    }
+  ],
+  "registry_docs_count": 19,
+  "repo": "kislerdm/terraform-provider-neon",
+  "revision": "v0.18.0",
+  "sdk": "https://github.com/kislerdm/terraform-provider-neon",
+  "skills": [],
+  "tree_sha": "9df0b432cab0f0ef8752d68477256ebb5df09e2f",
+  "truncated": false
+}

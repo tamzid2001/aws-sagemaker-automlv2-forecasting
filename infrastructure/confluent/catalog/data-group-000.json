@@ -1,0 +1,1 @@
+{"confluent_group_mapping":{"attributes":{"description":{"computed":true,"type":"string"},"display_name":{"computed":true,"optional":true,"type":"string"},"filter":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

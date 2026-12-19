@@ -1,0 +1,1 @@
+{"app":{"data":["fly_app"],"resource":["fly_app"]},"cert":{"data":["fly_cert"],"resource":["fly_cert"]},"ip":{"data":["fly_ip"],"resource":["fly_ip"]},"machine":{"resource":["fly_machine"]},"volume":{"data":["fly_volume"],"resource":["fly_volume"]}}

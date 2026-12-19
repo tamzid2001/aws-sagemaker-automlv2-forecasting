@@ -1,0 +1,125 @@
+{
+  "description": "Terraform Provider for Backblaze B2 Cloud Storage",
+  "docs": [
+    "docs/data-sources/account_info.md",
+    "docs/data-sources/application_key.md",
+    "docs/data-sources/bucket.md",
+    "docs/data-sources/bucket_file.md",
+    "docs/data-sources/bucket_file_signed_url.md",
+    "docs/data-sources/bucket_files.md",
+    "docs/data-sources/bucket_notification_rules.md",
+    "docs/index.md",
+    "docs/resources/application_key.md",
+    "docs/resources/bucket.md",
+    "docs/resources/bucket_file_version.md",
+    "docs/resources/bucket_notification_rules.md"
+  ],
+  "examples": [
+    "examples/application_key/main.tf",
+    "examples/bucket/main.tf",
+    "examples/bucket_file_lock/main.tf",
+    "examples/bucket_notification_rules/main.tf",
+    "examples/file_version_sse_c/main.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/b2_application_key/import.sh",
+    "examples/resources/b2_bucket/import.sh"
+  ],
+  "key": "backblaze",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/backblaze/b2/0.15.0/docs",
+  "published_at": "2026-12-02T20:27:04Z",
+  "registry": "https://registry.terraform.io/v1/providers/backblaze/b2/0.15.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/account_info.md",
+      "slug": "account_info",
+      "subcategory": "",
+      "title": "account_info"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/application_key.md",
+      "slug": "application_key",
+      "subcategory": "",
+      "title": "application_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/bucket.md",
+      "slug": "bucket",
+      "subcategory": "",
+      "title": "bucket"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/bucket_file.md",
+      "slug": "bucket_file",
+      "subcategory": "",
+      "title": "bucket_file"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/bucket_files.md",
+      "slug": "bucket_files",
+      "subcategory": "",
+      "title": "bucket_files"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/bucket_file_signed_url.md",
+      "slug": "bucket_file_signed_url",
+      "subcategory": "",
+      "title": "bucket_file_signed_url"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/bucket_notification_rules.md",
+      "slug": "bucket_notification_rules",
+      "subcategory": "",
+      "title": "bucket_notification_rules"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/application_key.md",
+      "slug": "application_key",
+      "subcategory": "",
+      "title": "application_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/bucket.md",
+      "slug": "bucket",
+      "subcategory": "",
+      "title": "bucket"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/bucket_file_version.md",
+      "slug": "bucket_file_version",
+      "subcategory": "",
+      "title": "bucket_file_version"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/bucket_notification_rules.md",
+      "slug": "bucket_notification_rules",
+      "subcategory": "",
+      "title": "bucket_notification_rules"
+    }
+  ],
+  "registry_docs_count": 12,
+  "repo": "Backblaze/terraform-provider-b2",
+  "revision": "v0.15.0",
+  "sdk": "https://github.com/Backblaze/terraform-provider-b2",
+  "skills": [],
+  "tree_sha": "b01d8ee10b9eb8805857adb7eae9450859716e76",
+  "truncated": false
+}

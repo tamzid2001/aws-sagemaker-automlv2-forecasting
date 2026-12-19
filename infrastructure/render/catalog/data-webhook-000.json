@@ -1,0 +1,1 @@
+{"render_webhook":{"attributes":{"enabled":{"computed":true,"type":"bool"},"event_filter":{"computed":true,"type":["list","string"]},"id":{"required":true,"type":"string"},"name":{"computed":true,"type":"string"},"secret":{"computed":true,"sensitive":true,"type":"string"},"url":{"computed":true,"type":"string"}},"blocks":{}}}

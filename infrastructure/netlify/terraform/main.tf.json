@@ -1,0 +1,16 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "netlify": {
+        "source": "netlify/netlify",
+        "version": "0.4.4"
+      }
+    }
+  },
+  "data": {
+    "netlify_team": {
+      "example": {}
+    }
+  }
+}

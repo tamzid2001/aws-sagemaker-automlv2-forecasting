@@ -1,0 +1,16 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "packetfabric": {
+        "source": "packetfabric/packetfabric",
+        "version": "1.9.3"
+      }
+    }
+  },
+  "data": {
+    "packetfabric_locations": {
+      "example": {}
+    }
+  }
+}

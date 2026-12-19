@@ -1,0 +1,1 @@
+{"attributes":{"apijwt":{"optional":true,"sensitive":true,"type":"string"},"apikey":{"optional":true,"sensitive":true,"type":"string"},"continuum_compat":{"optional":true,"type":"bool"}},"blocks":{}}

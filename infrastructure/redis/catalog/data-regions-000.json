@@ -1,0 +1,1 @@
+{"rediscloud_regions":{"attributes":{"id":{"computed":true,"type":"string"},"provider_name":{"optional":true,"type":"string"}},"blocks":{"regions":{"block":{"attributes":{"name":{"computed":true,"type":"string"},"provider_name":{"computed":true,"type":"string"},"region_id":{"computed":true,"type":"number"}},"blocks":{}},"mode":"set"}}}}

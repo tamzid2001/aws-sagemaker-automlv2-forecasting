@@ -1,0 +1,37 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "cloudamqp": {
+        "source": "cloudamqp/cloudamqp",
+        "version": "1.53.0"
+      }
+    }
+  },
+  "resource": {
+    "cloudamqp_vpc": {
+      "example": {
+        "name": "${var.sandbox_name}",
+        "region": "${var.sandbox_region}",
+        "subnet": "${var.sandbox_subnet}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_region": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_subnet": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"datadog_monitors":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"monitor_tags_filter":{"optional":true,"type":["list","string"]},"monitors":{"computed":true,"type":["list",["object",{"id":"number","name":"string","type":"string"}]]},"name_filter":{"optional":true,"type":"string"},"tags_filter":{"optional":true,"type":["list","string"]}},"blocks":{}}}

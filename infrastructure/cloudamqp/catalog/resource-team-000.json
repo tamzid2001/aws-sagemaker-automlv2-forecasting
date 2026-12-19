@@ -1,0 +1,1 @@
+{"cloudamqp_team_member":{"attributes":{"email":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"},"invite_id":{"computed":true,"type":"string"},"role":{"required":true,"type":"string"},"status":{"computed":true,"type":"string"},"tags":{"optional":true,"type":["set","string"]},"user_id":{"computed":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,1366 @@
+{
+  "description": "Terraform provider for MinIO and S3-compatible storage (R2, B2, Hetzner, Spaces) \u2014 buckets, IAM, replication, lifecycle, encryption & more.",
+  "docs": [
+    "docs/actions/pool_decommission_start.md",
+    "docs/actions/pool_rebalance_start.md",
+    "docs/actions/s3_abort_incomplete_uploads.md",
+    "docs/actions/service_restart.md",
+    "docs/agents/ai-coding-standards.md",
+    "docs/agents/documentation-workflow.md",
+    "docs/agents/release-process.md",
+    "docs/agents/testing-environment.md",
+    "docs/data-sources/access_keys.md",
+    "docs/data-sources/account_info.md",
+    "docs/data-sources/batch_job_template.md",
+    "docs/data-sources/batch_jobs.md",
+    "docs/data-sources/bucket_metadata_export.md",
+    "docs/data-sources/config_history.md",
+    "docs/data-sources/data_usage.md",
+    "docs/data-sources/health_status.md",
+    "docs/data-sources/iam_export.md",
+    "docs/data-sources/iam_group.md",
+    "docs/data-sources/iam_groups.md",
+    "docs/data-sources/iam_policy.md",
+    "docs/data-sources/iam_policy_document.md",
+    "docs/data-sources/iam_service_accounts.md",
+    "docs/data-sources/iam_user.md",
+    "docs/data-sources/iam_user_policies.md",
+    "docs/data-sources/iam_users.md",
+    "docs/data-sources/ilm_policy.md",
+    "docs/data-sources/ilm_tier_stats.md",
+    "docs/data-sources/ilm_tiers.md",
+    "docs/data-sources/kms_keys.md",
+    "docs/data-sources/kms_metrics.md",
+    "docs/data-sources/kms_status.md",
+    "docs/data-sources/license_info.md",
+    "docs/data-sources/notify_amqp.md",
+    "docs/data-sources/notify_elasticsearch.md",
+    "docs/data-sources/notify_kafka.md",
+    "docs/data-sources/notify_mqtt.md",
+    "docs/data-sources/notify_mysql.md",
+    "docs/data-sources/notify_nats.md",
+    "docs/data-sources/notify_nsq.md",
+    "docs/data-sources/notify_postgres.md",
+    "docs/data-sources/notify_redis.md",
+    "docs/data-sources/notify_webhook.md",
+    "docs/data-sources/pool_rebalance_status.md",
+    "docs/data-sources/pool_status.md",
+    "docs/data-sources/prometheus_scrape_config.md",
+    "docs/data-sources/s3_bucket.md",
+    "docs/data-sources/s3_bucket_anonymous_access.md",
+    "docs/data-sources/s3_bucket_cors_config.md",
+    "docs/data-sources/s3_bucket_encryption.md",
+    "docs/data-sources/s3_bucket_notification_config.md",
+    "docs/data-sources/s3_bucket_object_lock_configuration.md",
+    "docs/data-sources/s3_bucket_policy.md",
+    "docs/data-sources/s3_bucket_quota.md",
+    "docs/data-sources/s3_bucket_replication.md",
+    "docs/data-sources/s3_bucket_replication_metrics.md",
+    "docs/data-sources/s3_bucket_replication_status.md",
+    "docs/data-sources/s3_bucket_retention.md",
+    "docs/data-sources/s3_bucket_tags.md",
+    "docs/data-sources/s3_bucket_versioning.md",
+    "docs/data-sources/s3_buckets.md",
+    "docs/data-sources/s3_object.md",
+    "docs/data-sources/s3_objects.md",
+    "docs/data-sources/server_info.md",
+    "docs/data-sources/storage_info.md",
+    "docs/ephemeral-resources/sts_credentials.md",
+    "docs/index.md",
+    "docs/list-resources/iam_group.md",
+    "docs/list-resources/iam_policy.md",
+    "docs/list-resources/iam_service_account.md",
+    "docs/list-resources/iam_user.md",
+    "docs/list-resources/s3_bucket.md",
+    "docs/resources/accesskey.md",
+    "docs/resources/audit_kafka.md",
+    "docs/resources/audit_webhook.md",
+    "docs/resources/batch_job.md",
+    "docs/resources/bucket_metadata_import.md",
+    "docs/resources/config.md",
+    "docs/resources/config_restore.md",
+    "docs/resources/iam_group.md",
+    "docs/resources/iam_group_membership.md",
+    "docs/resources/iam_group_policy.md",
+    "docs/resources/iam_group_policy_attachment.md",
+    "docs/resources/iam_group_user_attachment.md",
+    "docs/resources/iam_idp_ldap.md",
+    "docs/resources/iam_idp_openid.md",
+    "docs/resources/iam_idp_plugin.md",
+    "docs/resources/iam_idp_tls.md",
+    "docs/resources/iam_import.md",
+    "docs/resources/iam_ldap_group_policy_attachment.md",
+    "docs/resources/iam_ldap_user_policy_attachment.md",
+    "docs/resources/iam_policy.md",
+    "docs/resources/iam_service_account.md",
+    "docs/resources/iam_user.md",
+    "docs/resources/iam_user_group_membership.md",
+    "docs/resources/iam_user_policy_attachment.md",
+    "docs/resources/ilm_policy.md",
+    "docs/resources/ilm_tier.md",
+    "docs/resources/kms_key.md",
+    "docs/resources/lambda_webhook.md",
+    "docs/resources/logger_webhook.md",
+    "docs/resources/notify_amqp.md",
+    "docs/resources/notify_elasticsearch.md",
+    "docs/resources/notify_kafka.md",
+    "docs/resources/notify_mqtt.md",
+    "docs/resources/notify_mysql.md",
+    "docs/resources/notify_nats.md",
+    "docs/resources/notify_nsq.md",
+    "docs/resources/notify_postgres.md",
+    "docs/resources/notify_redis.md",
+    "docs/resources/notify_webhook.md",
+    "docs/resources/pool_decommission.md",
+    "docs/resources/pool_rebalance.md",
+    "docs/resources/prometheus_bearer_token.md",
+    "docs/resources/s3_bucket.md",
+    "docs/resources/s3_bucket_anonymous_access.md",
+    "docs/resources/s3_bucket_cors.md",
+    "docs/resources/s3_bucket_lifecycle.md",
+    "docs/resources/s3_bucket_notification.md",
+    "docs/resources/s3_bucket_object_lock_configuration.md",
+    "docs/resources/s3_bucket_policy.md",
+    "docs/resources/s3_bucket_quota.md",
+    "docs/resources/s3_bucket_replication.md",
+    "docs/resources/s3_bucket_retention.md",
+    "docs/resources/s3_bucket_server_side_encryption.md",
+    "docs/resources/s3_bucket_tags.md",
+    "docs/resources/s3_bucket_versioning.md",
+    "docs/resources/s3_incomplete_upload_cleanup.md",
+    "docs/resources/s3_object.md",
+    "docs/resources/s3_object_legal_hold.md",
+    "docs/resources/s3_object_retention.md",
+    "docs/resources/s3_object_tags.md",
+    "docs/resources/server_config_api.md",
+    "docs/resources/server_config_batch.md",
+    "docs/resources/server_config_browser.md",
+    "docs/resources/server_config_compression.md",
+    "docs/resources/server_config_drive.md",
+    "docs/resources/server_config_etcd.md",
+    "docs/resources/server_config_heal.md",
+    "docs/resources/server_config_ilm.md",
+    "docs/resources/server_config_policy_plugin.md",
+    "docs/resources/server_config_region.md",
+    "docs/resources/server_config_scanner.md",
+    "docs/resources/server_config_site.md",
+    "docs/resources/server_config_storage_class.md",
+    "docs/resources/service_action.md",
+    "docs/resources/site_replication.md"
+  ],
+  "examples": [
+    "examples/accesskey/main.tf",
+    "examples/actions/minio_pool_decommission_start/action.tf",
+    "examples/actions/minio_pool_rebalance_start/action.tf",
+    "examples/actions/minio_s3_abort_incomplete_uploads/action.tf",
+    "examples/actions/minio_service_restart/action.tf",
+    "examples/bucket/bucket.tf",
+    "examples/bucket/main.tf",
+    "examples/bucket/output.tf",
+    "examples/bucket/variables.tf",
+    "examples/config/main.tf",
+    "examples/data-sources/minio_access_keys/data-source.tf",
+    "examples/data-sources/minio_account_info/data-source.tf",
+    "examples/data-sources/minio_batch_job_template/data-source.tf",
+    "examples/data-sources/minio_batch_jobs/data-source.tf",
+    "examples/data-sources/minio_bucket_metadata_export/data-source.tf",
+    "examples/data-sources/minio_config_history/data-source.tf",
+    "examples/data-sources/minio_data_usage/data-source.tf",
+    "examples/data-sources/minio_health_status/data-source.tf",
+    "examples/data-sources/minio_iam_export/data-source.tf",
+    "examples/data-sources/minio_iam_group/data-source.tf",
+    "examples/data-sources/minio_iam_groups/data-source.tf",
+    "examples/data-sources/minio_iam_policy/data-source.tf",
+    "examples/data-sources/minio_iam_policy_document/data-source.tf",
+    "examples/data-sources/minio_iam_service_accounts/data-source.tf",
+    "examples/data-sources/minio_iam_user/data-source.tf",
+    "examples/data-sources/minio_iam_user_policies/data-source.tf",
+    "examples/data-sources/minio_iam_users/data-source.tf",
+    "examples/data-sources/minio_ilm_policy/data-source.tf",
+    "examples/data-sources/minio_ilm_tier_stats/data-source.tf",
+    "examples/data-sources/minio_ilm_tiers/data-source.tf",
+    "examples/data-sources/minio_kms_keys/data-source.tf",
+    "examples/data-sources/minio_kms_metrics/data-source.tf",
+    "examples/data-sources/minio_kms_status/data-source.tf",
+    "examples/data-sources/minio_license_info/data-source.tf",
+    "examples/data-sources/minio_notify_amqp/data-source.tf",
+    "examples/data-sources/minio_notify_elasticsearch/data-source.tf",
+    "examples/data-sources/minio_notify_kafka/data-source.tf",
+    "examples/data-sources/minio_notify_mqtt/data-source.tf",
+    "examples/data-sources/minio_notify_mysql/data-source.tf",
+    "examples/data-sources/minio_notify_nats/data-source.tf",
+    "examples/data-sources/minio_notify_nsq/data-source.tf",
+    "examples/data-sources/minio_notify_postgres/data-source.tf",
+    "examples/data-sources/minio_notify_redis/data-source.tf",
+    "examples/data-sources/minio_notify_webhook/data-source.tf",
+    "examples/data-sources/minio_pool_rebalance_status/data-source.tf",
+    "examples/data-sources/minio_pool_status/data-source.tf",
+    "examples/data-sources/minio_prometheus_scrape_config/bearer_token.tf",
+    "examples/data-sources/minio_prometheus_scrape_config/complete/main.tf",
+    "examples/data-sources/minio_prometheus_scrape_config/data-source.tf",
+    "examples/data-sources/minio_s3_bucket/data-source.tf",
+    "examples/data-sources/minio_s3_bucket_anonymous_access/data-source.tf",
+    "examples/data-sources/minio_s3_bucket_cors_config/data-source.tf",
+    "examples/data-sources/minio_s3_bucket_encryption/data-source.tf",
+    "examples/data-sources/minio_s3_bucket_notification_config/data-source.tf",
+    "examples/data-sources/minio_s3_bucket_object_lock_configuration/data-source.tf",
+    "examples/data-sources/minio_s3_bucket_policy/data-source.tf",
+    "examples/data-sources/minio_s3_bucket_quota/data-source.tf",
+    "examples/data-sources/minio_s3_bucket_replication/data-source.tf",
+    "examples/data-sources/minio_s3_bucket_replication_metrics/data-source.tf",
+    "examples/data-sources/minio_s3_bucket_replication_status/data-source.tf",
+    "examples/data-sources/minio_s3_bucket_retention/data-source.tf",
+    "examples/data-sources/minio_s3_bucket_tags/data-source.tf",
+    "examples/data-sources/minio_s3_bucket_versioning/data-source.tf",
+    "examples/data-sources/minio_s3_buckets/data-source.tf",
+    "examples/data-sources/minio_s3_object/data-source.tf",
+    "examples/data-sources/minio_s3_objects/data-source.tf",
+    "examples/data-sources/minio_server_info/data-source.tf",
+    "examples/data-sources/minio_storage_info/data-source.tf",
+    "examples/ephemeral-resources/minio_sts_credentials/ephemeral-resource.tf",
+    "examples/group/group.tf",
+    "examples/group/main.tf",
+    "examples/group/output.tf",
+    "examples/group/variables.tf",
+    "examples/ldap/main.tf",
+    "examples/ldap/variables.tf",
+    "examples/list-resources/minio_iam_group/list-resource.tfquery.hcl",
+    "examples/list-resources/minio_iam_policy/list-resource.tfquery.hcl",
+    "examples/list-resources/minio_iam_service_account/list-resource.tfquery.hcl",
+    "examples/list-resources/minio_iam_user/list-resource.tfquery.hcl",
+    "examples/list-resources/minio_s3_bucket/list-resource.tfquery.hcl",
+    "examples/policy/main.tf",
+    "examples/policy/output.tf",
+    "examples/policy/policy.tf",
+    "examples/policy/variables.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/minio_accesskey/resource.tf",
+    "examples/resources/minio_audit_kafka/resource.tf",
+    "examples/resources/minio_audit_kafka/variables.tf",
+    "examples/resources/minio_audit_webhook/resource.tf",
+    "examples/resources/minio_audit_webhook/variables.tf",
+    "examples/resources/minio_batch_job/resource.tf",
+    "examples/resources/minio_bucket_metadata_import/resource.tf",
+    "examples/resources/minio_config/resource.tf",
+    "examples/resources/minio_config_restore/resource.tf",
+    "examples/resources/minio_iam_group/import-by-identity.tf",
+    "examples/resources/minio_iam_group/resource.tf",
+    "examples/resources/minio_iam_group_membership/resource.tf",
+    "examples/resources/minio_iam_group_policy/resource.tf",
+    "examples/resources/minio_iam_group_policy_attachment/resource.tf",
+    "examples/resources/minio_iam_group_user_attachment/resource.tf",
+    "examples/resources/minio_iam_idp_ldap/resource.tf",
+    "examples/resources/minio_iam_idp_ldap/variables.tf",
+    "examples/resources/minio_iam_idp_openid/resource.tf",
+    "examples/resources/minio_iam_idp_openid/variables.tf",
+    "examples/resources/minio_iam_idp_plugin/resource.tf",
+    "examples/resources/minio_iam_idp_plugin/variables.tf",
+    "examples/resources/minio_iam_idp_tls/resource.tf",
+    "examples/resources/minio_iam_import/providers.tf",
+    "examples/resources/minio_iam_import/resource.tf",
+    "examples/resources/minio_iam_ldap_group_policy_attachment/resource.tf",
+    "examples/resources/minio_iam_ldap_user_policy_attachment/resource.tf",
+    "examples/resources/minio_iam_policy/import-by-identity.tf",
+    "examples/resources/minio_iam_policy/resource.tf",
+    "examples/resources/minio_iam_service_account/import-by-identity.tf",
+    "examples/resources/minio_iam_service_account/resource.tf",
+    "examples/resources/minio_iam_user/import-by-identity.tf",
+    "examples/resources/minio_iam_user/resource.tf",
+    "examples/resources/minio_iam_user_group_membership/resource.tf",
+    "examples/resources/minio_iam_user_policy_attachment/main.tf",
+    "examples/resources/minio_iam_user_policy_attachment/resource.tf",
+    "examples/resources/minio_iam_user_policy_attachment/variables.tf",
+    "examples/resources/minio_ilm_policy/abort_multipart_upload.tf",
+    "examples/resources/minio_ilm_policy/resource.tf",
+    "examples/resources/minio_ilm_tier/resource.tf",
+    "examples/resources/minio_ilm_tier/variables.tf",
+    "examples/resources/minio_kms_key/resource.tf",
+    "examples/resources/minio_lambda_webhook/resource.tf",
+    "examples/resources/minio_lambda_webhook/variables.tf",
+    "examples/resources/minio_logger_webhook/resource.tf",
+    "examples/resources/minio_logger_webhook/variables.tf",
+    "examples/resources/minio_notify_amqp/resource.tf",
+    "examples/resources/minio_notify_elasticsearch/resource.tf",
+    "examples/resources/minio_notify_elasticsearch/variables.tf",
+    "examples/resources/minio_notify_kafka/resource.tf",
+    "examples/resources/minio_notify_kafka/variables.tf",
+    "examples/resources/minio_notify_mqtt/resource.tf",
+    "examples/resources/minio_notify_mqtt/variables.tf",
+    "examples/resources/minio_notify_mysql/resource.tf",
+    "examples/resources/minio_notify_nats/resource.tf",
+    "examples/resources/minio_notify_nats/variables.tf",
+    "examples/resources/minio_notify_nsq/resource.tf",
+    "examples/resources/minio_notify_postgres/resource.tf",
+    "examples/resources/minio_notify_redis/resource.tf",
+    "examples/resources/minio_notify_redis/variables.tf",
+    "examples/resources/minio_notify_webhook/resource.tf",
+    "examples/resources/minio_notify_webhook/variables.tf",
+    "examples/resources/minio_pool_decommission/resource.tf",
+    "examples/resources/minio_pool_rebalance/resource.tf",
+    "examples/resources/minio_prometheus_bearer_token/resource.tf",
+    "examples/resources/minio_prometheus_bearer_token/scrape_config.tf",
+    "examples/resources/minio_s3_bucket/data_lake.tf",
+    "examples/resources/minio_s3_bucket/import-by-identity.tf",
+    "examples/resources/minio_s3_bucket/resource.tf",
+    "examples/resources/minio_s3_bucket_anonymous_access/resource.tf",
+    "examples/resources/minio_s3_bucket_cors/buckets.tf",
+    "examples/resources/minio_s3_bucket_cors/resource.tf",
+    "examples/resources/minio_s3_bucket_lifecycle/resource.tf",
+    "examples/resources/minio_s3_bucket_notification/resource.tf",
+    "examples/resources/minio_s3_bucket_object_lock_configuration/resource.tf",
+    "examples/resources/minio_s3_bucket_policy/resource.tf",
+    "examples/resources/minio_s3_bucket_quota/resource.tf",
+    "examples/resources/minio_s3_bucket_replication/main.tf",
+    "examples/resources/minio_s3_bucket_replication/resource.tf",
+    "examples/resources/minio_s3_bucket_replication/variables.tf",
+    "examples/resources/minio_s3_bucket_retention/main.tf",
+    "examples/resources/minio_s3_bucket_retention/resource.tf",
+    "examples/resources/minio_s3_bucket_retention/variables.tf",
+    "examples/resources/minio_s3_bucket_server_side_encryption/resource.tf",
+    "examples/resources/minio_s3_bucket_tags/resource.tf",
+    "examples/resources/minio_s3_bucket_versioning/resource.tf",
+    "examples/resources/minio_s3_incomplete_upload_cleanup/resource.tf",
+    "examples/resources/minio_s3_object/main.tf",
+    "examples/resources/minio_s3_object/resource.tf",
+    "examples/resources/minio_s3_object/variables.tf",
+    "examples/resources/minio_s3_object_legal_hold/resource.tf",
+    "examples/resources/minio_s3_object_retention/resource.tf",
+    "examples/resources/minio_s3_object_tags/buckets.tf",
+    "examples/resources/minio_s3_object_tags/resource.tf",
+    "examples/resources/minio_server_config_api/resource.tf",
+    "examples/resources/minio_server_config_batch/resource.tf",
+    "examples/resources/minio_server_config_browser/resource.tf",
+    "examples/resources/minio_server_config_compression/resource.tf",
+    "examples/resources/minio_server_config_drive/resource.tf",
+    "examples/resources/minio_server_config_etcd/resource.tf",
+    "examples/resources/minio_server_config_heal/resource.tf",
+    "examples/resources/minio_server_config_ilm/resource.tf",
+    "examples/resources/minio_server_config_policy_plugin/resource.tf",
+    "examples/resources/minio_server_config_policy_plugin/variables.tf",
+    "examples/resources/minio_server_config_region/resource.tf",
+    "examples/resources/minio_server_config_scanner/resource.tf",
+    "examples/resources/minio_server_config_site/resource.tf",
+    "examples/resources/minio_server_config_storage_class/resource.tf",
+    "examples/resources/minio_service_action/resource.tf",
+    "examples/resources/minio_site_replication/resource.tf",
+    "examples/resources/minio_site_replication/versions.tf",
+    "examples/serviceaccount/main.tf",
+    "examples/serviceaccount/output.tf",
+    "examples/serviceaccount/serviceaccount.tf",
+    "examples/serviceaccount/variables.tf",
+    "examples/user/main.tf",
+    "examples/user/output.tf",
+    "examples/user/user.tf",
+    "examples/user/variables.tf"
+  ],
+  "key": "minio",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/aminueza/minio/3.49.0/docs",
+  "published_at": "2026-12-19T00:26:13Z",
+  "registry": "https://registry.terraform.io/v1/providers/aminueza/minio/3.49.0",
+  "registry_docs": [
+    {
+      "category": "actions",
+      "path": "docs/actions/pool_decommission_start.md",
+      "slug": "pool_decommission_start",
+      "subcategory": "Server",
+      "title": "pool_decommission_start"
+    },
+    {
+      "category": "actions",
+      "path": "docs/actions/pool_rebalance_start.md",
+      "slug": "pool_rebalance_start",
+      "subcategory": "Server",
+      "title": "pool_rebalance_start"
+    },
+    {
+      "category": "actions",
+      "path": "docs/actions/s3_abort_incomplete_uploads.md",
+      "slug": "s3_abort_incomplete_uploads",
+      "subcategory": "S3 Objects",
+      "title": "s3_abort_incomplete_uploads"
+    },
+    {
+      "category": "actions",
+      "path": "docs/actions/service_restart.md",
+      "slug": "service_restart",
+      "subcategory": "Server",
+      "title": "service_restart"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/access_keys.md",
+      "slug": "access_keys",
+      "subcategory": "IAM",
+      "title": "access_keys"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/account_info.md",
+      "slug": "account_info",
+      "subcategory": "IAM",
+      "title": "account_info"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/batch_jobs.md",
+      "slug": "batch_jobs",
+      "subcategory": "Server",
+      "title": "batch_jobs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/batch_job_template.md",
+      "slug": "batch_job_template",
+      "subcategory": "Server",
+      "title": "batch_job_template"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/bucket_metadata_export.md",
+      "slug": "bucket_metadata_export",
+      "subcategory": "S3 Buckets",
+      "title": "bucket_metadata_export"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/config_history.md",
+      "slug": "config_history",
+      "subcategory": "Server",
+      "title": "config_history"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/data_usage.md",
+      "slug": "data_usage",
+      "subcategory": "Server",
+      "title": "data_usage"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/health_status.md",
+      "slug": "health_status",
+      "subcategory": "Server",
+      "title": "health_status"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_export.md",
+      "slug": "iam_export",
+      "subcategory": "IAM",
+      "title": "iam_export"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_group.md",
+      "slug": "iam_group",
+      "subcategory": "IAM",
+      "title": "iam_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_groups.md",
+      "slug": "iam_groups",
+      "subcategory": "IAM",
+      "title": "iam_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_policy.md",
+      "slug": "iam_policy",
+      "subcategory": "IAM",
+      "title": "iam_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_policy_document.md",
+      "slug": "iam_policy_document",
+      "subcategory": "IAM",
+      "title": "iam_policy_document"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_service_accounts.md",
+      "slug": "iam_service_accounts",
+      "subcategory": "IAM",
+      "title": "iam_service_accounts"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_user.md",
+      "slug": "iam_user",
+      "subcategory": "IAM",
+      "title": "iam_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_user_policies.md",
+      "slug": "iam_user_policies",
+      "subcategory": "IAM",
+      "title": "iam_user_policies"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_users.md",
+      "slug": "iam_users",
+      "subcategory": "IAM",
+      "title": "iam_users"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ilm_policy.md",
+      "slug": "ilm_policy",
+      "subcategory": "ILM",
+      "title": "ilm_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ilm_tiers.md",
+      "slug": "ilm_tiers",
+      "subcategory": "ILM",
+      "title": "ilm_tiers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ilm_tier_stats.md",
+      "slug": "ilm_tier_stats",
+      "subcategory": "ILM",
+      "title": "ilm_tier_stats"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kms_keys.md",
+      "slug": "kms_keys",
+      "subcategory": "Server",
+      "title": "kms_keys"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kms_metrics.md",
+      "slug": "kms_metrics",
+      "subcategory": "Server",
+      "title": "kms_metrics"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kms_status.md",
+      "slug": "kms_status",
+      "subcategory": "Server",
+      "title": "kms_status"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/license_info.md",
+      "slug": "license_info",
+      "subcategory": "Server",
+      "title": "license_info"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/notify_amqp.md",
+      "slug": "notify_amqp",
+      "subcategory": "Notifications",
+      "title": "notify_amqp"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/notify_elasticsearch.md",
+      "slug": "notify_elasticsearch",
+      "subcategory": "Notifications",
+      "title": "notify_elasticsearch"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/notify_kafka.md",
+      "slug": "notify_kafka",
+      "subcategory": "Notifications",
+      "title": "notify_kafka"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/notify_mqtt.md",
+      "slug": "notify_mqtt",
+      "subcategory": "Notifications",
+      "title": "notify_mqtt"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/notify_mysql.md",
+      "slug": "notify_mysql",
+      "subcategory": "Notifications",
+      "title": "notify_mysql"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/notify_nats.md",
+      "slug": "notify_nats",
+      "subcategory": "Notifications",
+      "title": "notify_nats"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/notify_nsq.md",
+      "slug": "notify_nsq",
+      "subcategory": "Notifications",
+      "title": "notify_nsq"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/notify_postgres.md",
+      "slug": "notify_postgres",
+      "subcategory": "Notifications",
+      "title": "notify_postgres"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/notify_redis.md",
+      "slug": "notify_redis",
+      "subcategory": "Notifications",
+      "title": "notify_redis"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/notify_webhook.md",
+      "slug": "notify_webhook",
+      "subcategory": "Notifications",
+      "title": "notify_webhook"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pool_rebalance_status.md",
+      "slug": "pool_rebalance_status",
+      "subcategory": "Server",
+      "title": "pool_rebalance_status"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pool_status.md",
+      "slug": "pool_status",
+      "subcategory": "Server",
+      "title": "pool_status"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/prometheus_scrape_config.md",
+      "slug": "prometheus_scrape_config",
+      "subcategory": "Server",
+      "title": "prometheus_scrape_config"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket.md",
+      "slug": "s3_bucket",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket_anonymous_access.md",
+      "slug": "s3_bucket_anonymous_access",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_anonymous_access"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket_cors_config.md",
+      "slug": "s3_bucket_cors_config",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_cors_config"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket_encryption.md",
+      "slug": "s3_bucket_encryption",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_encryption"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket_notification_config.md",
+      "slug": "s3_bucket_notification_config",
+      "subcategory": "Notifications",
+      "title": "s3_bucket_notification_config"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket_object_lock_configuration.md",
+      "slug": "s3_bucket_object_lock_configuration",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_object_lock_configuration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket_policy.md",
+      "slug": "s3_bucket_policy",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket_quota.md",
+      "slug": "s3_bucket_quota",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_quota"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket_replication.md",
+      "slug": "s3_bucket_replication",
+      "subcategory": "Replication",
+      "title": "s3_bucket_replication"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket_replication_metrics.md",
+      "slug": "s3_bucket_replication_metrics",
+      "subcategory": "Replication",
+      "title": "s3_bucket_replication_metrics"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket_replication_status.md",
+      "slug": "s3_bucket_replication_status",
+      "subcategory": "Replication",
+      "title": "s3_bucket_replication_status"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket_retention.md",
+      "slug": "s3_bucket_retention",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_retention"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_buckets.md",
+      "slug": "s3_buckets",
+      "subcategory": "S3 Buckets",
+      "title": "s3_buckets"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket_tags.md",
+      "slug": "s3_bucket_tags",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_tags"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket_versioning.md",
+      "slug": "s3_bucket_versioning",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_versioning"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_object.md",
+      "slug": "s3_object",
+      "subcategory": "S3 Objects",
+      "title": "s3_object"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_objects.md",
+      "slug": "s3_objects",
+      "subcategory": "S3 Objects",
+      "title": "s3_objects"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/server_info.md",
+      "slug": "server_info",
+      "subcategory": "Server",
+      "title": "server_info"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/storage_info.md",
+      "slug": "storage_info",
+      "subcategory": "Server",
+      "title": "storage_info"
+    },
+    {
+      "category": "ephemeral-resources",
+      "path": "docs/ephemeral-resources/sts_credentials.md",
+      "slug": "sts_credentials",
+      "subcategory": "IAM",
+      "title": "sts_credentials"
+    },
+    {
+      "category": "list-resources",
+      "path": "docs/list-resources/iam_group.md",
+      "slug": "iam_group",
+      "subcategory": "IAM",
+      "title": "iam_group"
+    },
+    {
+      "category": "list-resources",
+      "path": "docs/list-resources/iam_policy.md",
+      "slug": "iam_policy",
+      "subcategory": "IAM",
+      "title": "iam_policy"
+    },
+    {
+      "category": "list-resources",
+      "path": "docs/list-resources/iam_service_account.md",
+      "slug": "iam_service_account",
+      "subcategory": "IAM",
+      "title": "iam_service_account"
+    },
+    {
+      "category": "list-resources",
+      "path": "docs/list-resources/iam_user.md",
+      "slug": "iam_user",
+      "subcategory": "IAM",
+      "title": "iam_user"
+    },
+    {
+      "category": "list-resources",
+      "path": "docs/list-resources/s3_bucket.md",
+      "slug": "s3_bucket",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/accesskey.md",
+      "slug": "accesskey",
+      "subcategory": "IAM",
+      "title": "accesskey"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/audit_kafka.md",
+      "slug": "audit_kafka",
+      "subcategory": "Server",
+      "title": "audit_kafka"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/audit_webhook.md",
+      "slug": "audit_webhook",
+      "subcategory": "Server",
+      "title": "audit_webhook"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/batch_job.md",
+      "slug": "batch_job",
+      "subcategory": "Server",
+      "title": "batch_job"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/bucket_metadata_import.md",
+      "slug": "bucket_metadata_import",
+      "subcategory": "S3 Buckets",
+      "title": "bucket_metadata_import"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/config.md",
+      "slug": "config",
+      "subcategory": "Server",
+      "title": "config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/config_restore.md",
+      "slug": "config_restore",
+      "subcategory": "Server",
+      "title": "config_restore"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_group.md",
+      "slug": "iam_group",
+      "subcategory": "IAM",
+      "title": "iam_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_group_membership.md",
+      "slug": "iam_group_membership",
+      "subcategory": "IAM",
+      "title": "iam_group_membership"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_group_policy.md",
+      "slug": "iam_group_policy",
+      "subcategory": "IAM",
+      "title": "iam_group_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_group_policy_attachment.md",
+      "slug": "iam_group_policy_attachment",
+      "subcategory": "IAM",
+      "title": "iam_group_policy_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_group_user_attachment.md",
+      "slug": "iam_group_user_attachment",
+      "subcategory": "IAM",
+      "title": "iam_group_user_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_idp_ldap.md",
+      "slug": "iam_idp_ldap",
+      "subcategory": "IAM",
+      "title": "iam_idp_ldap"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_idp_openid.md",
+      "slug": "iam_idp_openid",
+      "subcategory": "IAM",
+      "title": "iam_idp_openid"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_idp_plugin.md",
+      "slug": "iam_idp_plugin",
+      "subcategory": "IAM",
+      "title": "iam_idp_plugin"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_idp_tls.md",
+      "slug": "iam_idp_tls",
+      "subcategory": "IAM",
+      "title": "iam_idp_tls"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_import.md",
+      "slug": "iam_import",
+      "subcategory": "IAM",
+      "title": "iam_import"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_ldap_group_policy_attachment.md",
+      "slug": "iam_ldap_group_policy_attachment",
+      "subcategory": "IAM",
+      "title": "iam_ldap_group_policy_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_ldap_user_policy_attachment.md",
+      "slug": "iam_ldap_user_policy_attachment",
+      "subcategory": "IAM",
+      "title": "iam_ldap_user_policy_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_policy.md",
+      "slug": "iam_policy",
+      "subcategory": "IAM",
+      "title": "iam_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_service_account.md",
+      "slug": "iam_service_account",
+      "subcategory": "IAM",
+      "title": "iam_service_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_user.md",
+      "slug": "iam_user",
+      "subcategory": "IAM",
+      "title": "iam_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_user_group_membership.md",
+      "slug": "iam_user_group_membership",
+      "subcategory": "IAM",
+      "title": "iam_user_group_membership"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_user_policy_attachment.md",
+      "slug": "iam_user_policy_attachment",
+      "subcategory": "IAM",
+      "title": "iam_user_policy_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ilm_policy.md",
+      "slug": "ilm_policy",
+      "subcategory": "ILM",
+      "title": "ilm_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ilm_tier.md",
+      "slug": "ilm_tier",
+      "subcategory": "ILM",
+      "title": "ilm_tier"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_key.md",
+      "slug": "kms_key",
+      "subcategory": "Server",
+      "title": "kms_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lambda_webhook.md",
+      "slug": "lambda_webhook",
+      "subcategory": "Server",
+      "title": "lambda_webhook"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/logger_webhook.md",
+      "slug": "logger_webhook",
+      "subcategory": "Server",
+      "title": "logger_webhook"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/notify_amqp.md",
+      "slug": "notify_amqp",
+      "subcategory": "Notifications",
+      "title": "notify_amqp"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/notify_elasticsearch.md",
+      "slug": "notify_elasticsearch",
+      "subcategory": "Notifications",
+      "title": "notify_elasticsearch"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/notify_kafka.md",
+      "slug": "notify_kafka",
+      "subcategory": "Notifications",
+      "title": "notify_kafka"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/notify_mqtt.md",
+      "slug": "notify_mqtt",
+      "subcategory": "Notifications",
+      "title": "notify_mqtt"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/notify_mysql.md",
+      "slug": "notify_mysql",
+      "subcategory": "Notifications",
+      "title": "notify_mysql"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/notify_nats.md",
+      "slug": "notify_nats",
+      "subcategory": "Notifications",
+      "title": "notify_nats"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/notify_nsq.md",
+      "slug": "notify_nsq",
+      "subcategory": "Notifications",
+      "title": "notify_nsq"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/notify_postgres.md",
+      "slug": "notify_postgres",
+      "subcategory": "Notifications",
+      "title": "notify_postgres"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/notify_redis.md",
+      "slug": "notify_redis",
+      "subcategory": "Notifications",
+      "title": "notify_redis"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/notify_webhook.md",
+      "slug": "notify_webhook",
+      "subcategory": "Notifications",
+      "title": "notify_webhook"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pool_decommission.md",
+      "slug": "pool_decommission",
+      "subcategory": "Server",
+      "title": "pool_decommission"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pool_rebalance.md",
+      "slug": "pool_rebalance",
+      "subcategory": "Server",
+      "title": "pool_rebalance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/prometheus_bearer_token.md",
+      "slug": "prometheus_bearer_token",
+      "subcategory": "Server",
+      "title": "prometheus_bearer_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket.md",
+      "slug": "s3_bucket",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_anonymous_access.md",
+      "slug": "s3_bucket_anonymous_access",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_anonymous_access"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_cors.md",
+      "slug": "s3_bucket_cors",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_cors"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_lifecycle.md",
+      "slug": "s3_bucket_lifecycle",
+      "subcategory": "ILM",
+      "title": "s3_bucket_lifecycle"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_notification.md",
+      "slug": "s3_bucket_notification",
+      "subcategory": "Notifications",
+      "title": "s3_bucket_notification"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_object_lock_configuration.md",
+      "slug": "s3_bucket_object_lock_configuration",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_object_lock_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_policy.md",
+      "slug": "s3_bucket_policy",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_quota.md",
+      "slug": "s3_bucket_quota",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_quota"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_replication.md",
+      "slug": "s3_bucket_replication",
+      "subcategory": "Replication",
+      "title": "s3_bucket_replication"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_retention.md",
+      "slug": "s3_bucket_retention",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_retention"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_server_side_encryption.md",
+      "slug": "s3_bucket_server_side_encryption",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_server_side_encryption"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_tags.md",
+      "slug": "s3_bucket_tags",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_tags"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_versioning.md",
+      "slug": "s3_bucket_versioning",
+      "subcategory": "S3 Buckets",
+      "title": "s3_bucket_versioning"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_incomplete_upload_cleanup.md",
+      "slug": "s3_incomplete_upload_cleanup",
+      "subcategory": "S3 Objects",
+      "title": "s3_incomplete_upload_cleanup"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_object.md",
+      "slug": "s3_object",
+      "subcategory": "S3 Objects",
+      "title": "s3_object"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_object_legal_hold.md",
+      "slug": "s3_object_legal_hold",
+      "subcategory": "S3 Objects",
+      "title": "s3_object_legal_hold"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_object_retention.md",
+      "slug": "s3_object_retention",
+      "subcategory": "S3 Objects",
+      "title": "s3_object_retention"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_object_tags.md",
+      "slug": "s3_object_tags",
+      "subcategory": "S3 Objects",
+      "title": "s3_object_tags"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server_config_api.md",
+      "slug": "server_config_api",
+      "subcategory": "Server",
+      "title": "server_config_api"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server_config_batch.md",
+      "slug": "server_config_batch",
+      "subcategory": "Server",
+      "title": "server_config_batch"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server_config_browser.md",
+      "slug": "server_config_browser",
+      "subcategory": "Server",
+      "title": "server_config_browser"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server_config_compression.md",
+      "slug": "server_config_compression",
+      "subcategory": "Server",
+      "title": "server_config_compression"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server_config_drive.md",
+      "slug": "server_config_drive",
+      "subcategory": "Server",
+      "title": "server_config_drive"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server_config_etcd.md",
+      "slug": "server_config_etcd",
+      "subcategory": "Server",
+      "title": "server_config_etcd"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server_config_heal.md",
+      "slug": "server_config_heal",
+      "subcategory": "Server",
+      "title": "server_config_heal"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server_config_ilm.md",
+      "slug": "server_config_ilm",
+      "subcategory": "Server",
+      "title": "server_config_ilm"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server_config_policy_plugin.md",
+      "slug": "server_config_policy_plugin",
+      "subcategory": "Server",
+      "title": "server_config_policy_plugin"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server_config_region.md",
+      "slug": "server_config_region",
+      "subcategory": "Server",
+      "title": "server_config_region"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server_config_scanner.md",
+      "slug": "server_config_scanner",
+      "subcategory": "Server",
+      "title": "server_config_scanner"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server_config_site.md",
+      "slug": "server_config_site",
+      "subcategory": "Server",
+      "title": "server_config_site"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server_config_storage_class.md",
+      "slug": "server_config_storage_class",
+      "subcategory": "Server",
+      "title": "server_config_storage_class"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_action.md",
+      "slug": "service_action",
+      "subcategory": "Server",
+      "title": "service_action"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/site_replication.md",
+      "slug": "site_replication",
+      "subcategory": "Replication",
+      "title": "site_replication"
+    }
+  ],
+  "registry_docs_count": 142,
+  "repo": "aminueza/terraform-provider-minio",
+  "revision": "v3.49.0",
+  "sdk": "https://github.com/aminueza/terraform-provider-minio",
+  "skills": [
+    "skills/terraform-minio/SKILL.md"
+  ],
+  "tree_sha": "2a6f65763afde61e5caf0f3ef98ac10cde30ccf0",
+  "truncated": false
+}

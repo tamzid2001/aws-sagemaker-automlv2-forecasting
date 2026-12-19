@@ -1,0 +1,470 @@
+{
+  "description": "Terraform Crusoe Cloud provider",
+  "docs": [
+    "docs/data-sources/compute_custom_image.md",
+    "docs/data-sources/compute_instance.md",
+    "docs/data-sources/compute_instance_groups.md",
+    "docs/data-sources/ib_networks.md",
+    "docs/data-sources/instance_templates.md",
+    "docs/data-sources/kubeconfig.md",
+    "docs/data-sources/kubernetes_addons.md",
+    "docs/data-sources/kubernetes_available_addons.md",
+    "docs/data-sources/kubernetes_cluster.md",
+    "docs/data-sources/kubernetes_node_pool.md",
+    "docs/data-sources/load_balancer.md",
+    "docs/data-sources/projects.md",
+    "docs/data-sources/registry_images.md",
+    "docs/data-sources/registry_manifests.md",
+    "docs/data-sources/registry_repositories.md",
+    "docs/data-sources/registry_tokens.md",
+    "docs/data-sources/storage_disks.md",
+    "docs/data-sources/storage_s3_buckets.md",
+    "docs/data-sources/storage_s3_keys.md",
+    "docs/data-sources/transport_networks.md",
+    "docs/data-sources/vpc_networks.md",
+    "docs/data-sources/vpc_subnets.md",
+    "docs/guides/migrating-to-transport-resources.md",
+    "docs/index.md",
+    "docs/resources/compute_instance.md",
+    "docs/resources/compute_instance_by_template.md",
+    "docs/resources/compute_instance_group.md",
+    "docs/resources/ib_partition.md",
+    "docs/resources/instance_template.md",
+    "docs/resources/kubeconfig.md",
+    "docs/resources/kubernetes_addon.md",
+    "docs/resources/kubernetes_cluster.md",
+    "docs/resources/kubernetes_node_pool.md",
+    "docs/resources/load_balancer.md",
+    "docs/resources/project.md",
+    "docs/resources/registry_repository.md",
+    "docs/resources/registry_token.md",
+    "docs/resources/storage_disk.md",
+    "docs/resources/storage_s3_bucket.md",
+    "docs/resources/storage_s3_key.md",
+    "docs/resources/transport_partition.md",
+    "docs/resources/vpc_firewall_rule.md",
+    "docs/resources/vpc_network.md",
+    "docs/resources/vpc_subnet.md"
+  ],
+  "examples": [
+    "examples/custom-images/main.tf",
+    "examples/data-sources/crusoe_compute_custom_image/data-source.tf",
+    "examples/data-sources/crusoe_compute_instance/data-source.tf",
+    "examples/data-sources/crusoe_compute_instance_groups/data-source.tf",
+    "examples/data-sources/crusoe_ib_networks/data-source.tf",
+    "examples/data-sources/crusoe_instance_templates/data-source.tf",
+    "examples/data-sources/crusoe_kubeconfig/data-source.tf",
+    "examples/data-sources/crusoe_kubernetes_addons/data-source.tf",
+    "examples/data-sources/crusoe_kubernetes_available_addons/data-source.tf",
+    "examples/data-sources/crusoe_kubernetes_cluster/data-source.tf",
+    "examples/data-sources/crusoe_kubernetes_node_pool/data-source.tf",
+    "examples/data-sources/crusoe_load_balancer/data-source.tf",
+    "examples/data-sources/crusoe_projects/data-source.tf",
+    "examples/data-sources/crusoe_registry_images/data-source.tf",
+    "examples/data-sources/crusoe_registry_manifests/data-source.tf",
+    "examples/data-sources/crusoe_registry_repositories/data-source.tf",
+    "examples/data-sources/crusoe_registry_tokens/data-source.tf",
+    "examples/data-sources/crusoe_storage_disks/data-source.tf",
+    "examples/data-sources/crusoe_storage_s3_buckets/data-source.tf",
+    "examples/data-sources/crusoe_storage_s3_keys/data-source.tf",
+    "examples/data-sources/crusoe_transport_networks/data-source.tf",
+    "examples/data-sources/crusoe_vpc_networks/data-source.tf",
+    "examples/data-sources/crusoe_vpc_subnets/data-source.tf",
+    "examples/infiniband/main.tf",
+    "examples/infiniband/tests/integration.tftest.hcl",
+    "examples/infiniband/tests/unit.tftest.hcl",
+    "examples/instance-groups/main.tf",
+    "examples/instance-groups/tests/integration.tftest.hcl",
+    "examples/instance-groups/tests/unit.tftest.hcl",
+    "examples/instance-templates/main.tf",
+    "examples/instance-templates/tests/integration.tftest.hcl",
+    "examples/instance-templates/tests/unit.tftest.hcl",
+    "examples/kubernetes/main.tf",
+    "examples/kubernetes/tests/integration.tftest.hcl",
+    "examples/kubernetes/tests/unit.tftest.hcl",
+    "examples/load-balancers/main.tf",
+    "examples/load-balancers/tests/integration.tftest.hcl",
+    "examples/load-balancers/tests/unit.tftest.hcl",
+    "examples/project-variable/main.tf",
+    "examples/project-variable/tests/integration.tftest.hcl",
+    "examples/project-variable/tests/unit.tftest.hcl",
+    "examples/provider/provider.tf",
+    "examples/registry/main.tf",
+    "examples/resources/crusoe_compute_instance/import.sh",
+    "examples/resources/crusoe_compute_instance/resource.tf",
+    "examples/resources/crusoe_compute_instance_by_template/import.sh",
+    "examples/resources/crusoe_compute_instance_by_template/resource.tf",
+    "examples/resources/crusoe_compute_instance_group/import.sh",
+    "examples/resources/crusoe_compute_instance_group/resource.tf",
+    "examples/resources/crusoe_ib_partition/import.sh",
+    "examples/resources/crusoe_ib_partition/resource.tf",
+    "examples/resources/crusoe_instance_template/import.sh",
+    "examples/resources/crusoe_instance_template/resource.tf",
+    "examples/resources/crusoe_kubeconfig/resource.tf",
+    "examples/resources/crusoe_kubernetes_addon/import.sh",
+    "examples/resources/crusoe_kubernetes_addon/resource.tf",
+    "examples/resources/crusoe_kubernetes_cluster/import.sh",
+    "examples/resources/crusoe_kubernetes_cluster/resource.tf",
+    "examples/resources/crusoe_kubernetes_node_pool/import.sh",
+    "examples/resources/crusoe_kubernetes_node_pool/resource.tf",
+    "examples/resources/crusoe_load_balancer/import.sh",
+    "examples/resources/crusoe_load_balancer/resource.tf",
+    "examples/resources/crusoe_project/import.sh",
+    "examples/resources/crusoe_project/resource.tf",
+    "examples/resources/crusoe_registry_repository/import.sh",
+    "examples/resources/crusoe_registry_repository/resource.tf",
+    "examples/resources/crusoe_registry_token/import.sh",
+    "examples/resources/crusoe_registry_token/resource.tf",
+    "examples/resources/crusoe_storage_disk/import.sh",
+    "examples/resources/crusoe_storage_disk/resource.tf",
+    "examples/resources/crusoe_storage_s3_bucket/import.sh",
+    "examples/resources/crusoe_storage_s3_bucket/resource.tf",
+    "examples/resources/crusoe_storage_s3_key/import.sh",
+    "examples/resources/crusoe_storage_s3_key/resource.tf",
+    "examples/resources/crusoe_transport_partition/import.sh",
+    "examples/resources/crusoe_transport_partition/resource.tf",
+    "examples/resources/crusoe_vpc_firewall_rule/import.sh",
+    "examples/resources/crusoe_vpc_firewall_rule/resource.tf",
+    "examples/resources/crusoe_vpc_network/import.sh",
+    "examples/resources/crusoe_vpc_network/resource.tf",
+    "examples/resources/crusoe_vpc_subnet/import.sh",
+    "examples/resources/crusoe_vpc_subnet/resource.tf",
+    "examples/run_terraform_tests.sh",
+    "examples/s3-bucket/main.tf",
+    "examples/s3-keys/main.tf",
+    "examples/transport-networks/main.tf",
+    "examples/transport-networks/tests/integration.tftest.hcl",
+    "examples/transport-networks/tests/unit.tftest.hcl",
+    "examples/vms/main.tf",
+    "examples/vms/tests/integration.tftest.hcl",
+    "examples/vms/tests/unit.tftest.hcl",
+    "examples/vpc-networks/main.tf",
+    "examples/vpc-networks/tests/integration.tftest.hcl",
+    "examples/vpc-networks/tests/unit.tftest.hcl"
+  ],
+  "key": "crusoe",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/crusoecloud/crusoe/1.9.2/docs",
+  "published_at": "2026-12-11T20:16:29Z",
+  "registry": "https://registry.terraform.io/v1/providers/crusoecloud/crusoe/1.9.2",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_custom_image.md",
+      "slug": "compute_custom_image",
+      "subcategory": "",
+      "title": "compute_custom_image"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_instance.md",
+      "slug": "compute_instance",
+      "subcategory": "",
+      "title": "compute_instance"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_instance_groups.md",
+      "slug": "compute_instance_groups",
+      "subcategory": "",
+      "title": "compute_instance_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ib_networks.md",
+      "slug": "ib_networks",
+      "subcategory": "",
+      "title": "ib_networks"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/instance_templates.md",
+      "slug": "instance_templates",
+      "subcategory": "",
+      "title": "instance_templates"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubeconfig.md",
+      "slug": "kubeconfig",
+      "subcategory": "",
+      "title": "kubeconfig"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_addons.md",
+      "slug": "kubernetes_addons",
+      "subcategory": "",
+      "title": "kubernetes_addons"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_available_addons.md",
+      "slug": "kubernetes_available_addons",
+      "subcategory": "",
+      "title": "kubernetes_available_addons"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_cluster.md",
+      "slug": "kubernetes_cluster",
+      "subcategory": "",
+      "title": "kubernetes_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_node_pool.md",
+      "slug": "kubernetes_node_pool",
+      "subcategory": "",
+      "title": "kubernetes_node_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/load_balancer.md",
+      "slug": "load_balancer",
+      "subcategory": "",
+      "title": "load_balancer"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/projects.md",
+      "slug": "projects",
+      "subcategory": "",
+      "title": "projects"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/registry_images.md",
+      "slug": "registry_images",
+      "subcategory": "",
+      "title": "registry_images"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/registry_manifests.md",
+      "slug": "registry_manifests",
+      "subcategory": "",
+      "title": "registry_manifests"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/registry_repositories.md",
+      "slug": "registry_repositories",
+      "subcategory": "",
+      "title": "registry_repositories"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/registry_tokens.md",
+      "slug": "registry_tokens",
+      "subcategory": "",
+      "title": "registry_tokens"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/storage_disks.md",
+      "slug": "storage_disks",
+      "subcategory": "",
+      "title": "storage_disks"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/storage_s3_buckets.md",
+      "slug": "storage_s3_buckets",
+      "subcategory": "",
+      "title": "storage_s3_buckets"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/storage_s3_keys.md",
+      "slug": "storage_s3_keys",
+      "subcategory": "",
+      "title": "storage_s3_keys"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/transport_networks.md",
+      "slug": "transport_networks",
+      "subcategory": "",
+      "title": "transport_networks"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_networks.md",
+      "slug": "vpc_networks",
+      "subcategory": "",
+      "title": "vpc_networks"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_subnets.md",
+      "slug": "vpc_subnets",
+      "subcategory": "",
+      "title": "vpc_subnets"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migrating-to-transport-resources.md",
+      "slug": "migrating-to-transport-resources",
+      "subcategory": "",
+      "title": "Migrating to the transport resources"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_instance.md",
+      "slug": "compute_instance",
+      "subcategory": "",
+      "title": "compute_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_instance_by_template.md",
+      "slug": "compute_instance_by_template",
+      "subcategory": "",
+      "title": "compute_instance_by_template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_instance_group.md",
+      "slug": "compute_instance_group",
+      "subcategory": "",
+      "title": "compute_instance_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ib_partition.md",
+      "slug": "ib_partition",
+      "subcategory": "",
+      "title": "ib_partition"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/instance_template.md",
+      "slug": "instance_template",
+      "subcategory": "",
+      "title": "instance_template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubeconfig.md",
+      "slug": "kubeconfig",
+      "subcategory": "",
+      "title": "kubeconfig"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_addon.md",
+      "slug": "kubernetes_addon",
+      "subcategory": "",
+      "title": "kubernetes_addon"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_cluster.md",
+      "slug": "kubernetes_cluster",
+      "subcategory": "",
+      "title": "kubernetes_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_node_pool.md",
+      "slug": "kubernetes_node_pool",
+      "subcategory": "",
+      "title": "kubernetes_node_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/load_balancer.md",
+      "slug": "load_balancer",
+      "subcategory": "",
+      "title": "load_balancer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/registry_repository.md",
+      "slug": "registry_repository",
+      "subcategory": "",
+      "title": "registry_repository"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/registry_token.md",
+      "slug": "registry_token",
+      "subcategory": "",
+      "title": "registry_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_disk.md",
+      "slug": "storage_disk",
+      "subcategory": "",
+      "title": "storage_disk"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_s3_bucket.md",
+      "slug": "storage_s3_bucket",
+      "subcategory": "",
+      "title": "storage_s3_bucket"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_s3_key.md",
+      "slug": "storage_s3_key",
+      "subcategory": "",
+      "title": "storage_s3_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/transport_partition.md",
+      "slug": "transport_partition",
+      "subcategory": "",
+      "title": "transport_partition"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_firewall_rule.md",
+      "slug": "vpc_firewall_rule",
+      "subcategory": "",
+      "title": "vpc_firewall_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_network.md",
+      "slug": "vpc_network",
+      "subcategory": "",
+      "title": "vpc_network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_subnet.md",
+      "slug": "vpc_subnet",
+      "subcategory": "",
+      "title": "vpc_subnet"
+    }
+  ],
+  "registry_docs_count": 44,
+  "repo": "crusoecloud/terraform-provider-crusoe",
+  "revision": "v1.9.2",
+  "sdk": "https://github.com/crusoecloud/terraform-provider-crusoe",
+  "skills": [
+    ".claude/skills/changelog/SKILL.md",
+    ".claude/skills/derive-schema-descriptions/SKILL.md"
+  ],
+  "tree_sha": "494ba4121fd4459f86aea8ff1721d261e65127a8",
+  "truncated": false
+}

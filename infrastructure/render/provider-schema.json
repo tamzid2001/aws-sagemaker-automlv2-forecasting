@@ -1,0 +1,1 @@
+{"attributes":{"api_key":{"optional":true,"sensitive":true,"type":"string"},"owner_id":{"optional":true,"type":"string"},"skip_deploy_after_service_update":{"optional":true,"type":"bool"},"wait_for_deploy_completion":{"optional":true,"type":"bool"}},"blocks":{}}

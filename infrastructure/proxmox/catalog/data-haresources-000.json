@@ -1,0 +1,1 @@
+{"proxmox_haresources":{"attributes":{"id":{"computed":true,"type":"string"},"resource_ids":{"computed":true,"type":["set","string"]},"type":{"optional":true,"type":"string"}},"blocks":{}}}

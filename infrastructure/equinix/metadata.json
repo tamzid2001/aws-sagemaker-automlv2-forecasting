@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "19bb60e8fbb75a77c78f7be3fad7bafa9f53684a66dfec201ed4d815381170f2",
+  "category": "Colocation and interconnection",
+  "data_sources": 51,
+  "display_name": "Equinix",
+  "download_url": "https://github.com/equinix/terraform-provider-equinix/releases/download/v5.4.1/terraform-provider-equinix_5.4.1_linux_amd64.zip",
+  "downloads": 7947093,
+  "ephemeral_resources": 0,
+  "families": 2,
+  "functions": 0,
+  "key": "equinix",
+  "name": "Equinix",
+  "provider_required": [],
+  "published_at": "2026-12-02T22:00:20.060412Z",
+  "registry": "https://registry.terraform.io/providers/equinix/equinix/5.4.1/docs",
+  "repo": "https://github.com/equinix/terraform-provider-equinix",
+  "resources": 28,
+  "schema_sha256": "86110de8c6c86f23cf5a246494a02a9d01a48f77458a741b05d6de356866e1a6",
+  "source": "equinix/equinix",
+  "source_index": {
+    "documentation_paths": 82,
+    "example_paths": 130,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 82,
+    "revision": "v5.4.1",
+    "tree_sha": "a34ef10db0e3575b49e5e3f9ba4a19d50e230e95",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "equinix_fabric_network",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "equinix_fabric_network",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "5.4.1"
+}

@@ -1,0 +1,1 @@
+{"fastly_dns_zones":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"total":{"computed":true,"optional":true,"type":"number"},"zones":{"computed":true,"type":["set",["object",{"description":"string","id":"string","name":"string"}]]}},"blocks":{}}}

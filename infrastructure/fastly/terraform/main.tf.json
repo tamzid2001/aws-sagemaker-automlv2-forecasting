@@ -1,0 +1,37 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "fastly": {
+        "source": "fastly/fastly",
+        "version": "10.6.0"
+      }
+    }
+  },
+  "resource": {
+    "fastly_bot_management_workspace": {
+      "example": {
+        "protection_mode": "${var.sandbox_protection_mode}",
+        "workspace_id": "${var.sandbox_workspace_id}",
+        "name": "${var.sandbox_name}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_protection_mode": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_workspace_id": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

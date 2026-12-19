@@ -1,0 +1,1 @@
+{"datadog_permissions":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"include_restricted":{"optional":true,"type":"bool"},"permissions":{"computed":true,"type":["map","string"]}},"blocks":{}}}

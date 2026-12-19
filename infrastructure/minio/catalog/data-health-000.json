@@ -1,0 +1,1 @@
+{"minio_health_status":{"attributes":{"healthy":{"computed":true,"type":"bool"},"id":{"computed":true,"type":"string"},"live":{"computed":true,"type":"bool"},"read_quorum":{"computed":true,"type":"bool"},"ready":{"computed":true,"type":"bool"},"safe_for_maintenance":{"computed":true,"type":"bool"},"write_quorum":{"computed":true,"type":"bool"}},"blocks":{}}}

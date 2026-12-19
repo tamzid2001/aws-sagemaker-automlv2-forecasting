@@ -1,0 +1,1 @@
+{"datadog_api_key":{"attributes":{"exact_match":{"optional":true,"type":"bool"},"id":{"optional":true,"type":"string"},"key":{"computed":true,"sensitive":true,"type":"string"},"name":{"optional":true,"type":"string"},"remote_config_read_enabled":{"computed":true,"type":"bool"}},"blocks":{},"deprecated":true}}

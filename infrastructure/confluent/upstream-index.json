@@ -1,0 +1,1546 @@
+{
+  "description": "Terraform Provider for Confluent",
+  "docs": [
+    "docs/DEVELOPING.md",
+    "docs/DRIFT_TEST_TEMPLATE.md",
+    "docs/LIVE_TESTING_TEMPLATE.md",
+    "docs/data-sources/confluent_access_point.md",
+    "docs/data-sources/confluent_business_metadata.md",
+    "docs/data-sources/confluent_business_metadata_binding.md",
+    "docs/data-sources/confluent_byok_key.md",
+    "docs/data-sources/confluent_catalog_integration.md",
+    "docs/data-sources/confluent_certificate_authority.md",
+    "docs/data-sources/confluent_certificate_pool.md",
+    "docs/data-sources/confluent_cluster_link.md",
+    "docs/data-sources/confluent_connect_artifact.md",
+    "docs/data-sources/confluent_dns_forwarder.md",
+    "docs/data-sources/confluent_dns_record.md",
+    "docs/data-sources/confluent_endpoint.md",
+    "docs/data-sources/confluent_environment.md",
+    "docs/data-sources/confluent_environments.md",
+    "docs/data-sources/confluent_flink_artifact.md",
+    "docs/data-sources/confluent_flink_compute_pool.md",
+    "docs/data-sources/confluent_flink_compute_pool_config.md",
+    "docs/data-sources/confluent_flink_connection.md",
+    "docs/data-sources/confluent_flink_materialized_table.md",
+    "docs/data-sources/confluent_flink_region.md",
+    "docs/data-sources/confluent_gateway.md",
+    "docs/data-sources/confluent_gateways.md",
+    "docs/data-sources/confluent_group_mapping.md",
+    "docs/data-sources/confluent_identity_pool.md",
+    "docs/data-sources/confluent_identity_provider.md",
+    "docs/data-sources/confluent_invitation.md",
+    "docs/data-sources/confluent_ip_addresses.md",
+    "docs/data-sources/confluent_ip_filter.md",
+    "docs/data-sources/confluent_ip_group.md",
+    "docs/data-sources/confluent_kafka_client_quota.md",
+    "docs/data-sources/confluent_kafka_cluster.md",
+    "docs/data-sources/confluent_kafka_clusters.md",
+    "docs/data-sources/confluent_kafka_topic.md",
+    "docs/data-sources/confluent_ksql_cluster.md",
+    "docs/data-sources/confluent_network.md",
+    "docs/data-sources/confluent_network_link_endpoint.md",
+    "docs/data-sources/confluent_network_link_service.md",
+    "docs/data-sources/confluent_notification_type.md",
+    "docs/data-sources/confluent_notifications_integration.md",
+    "docs/data-sources/confluent_notifications_resource_preference.md",
+    "docs/data-sources/confluent_notifications_resource_subscription.md",
+    "docs/data-sources/confluent_notifications_subscription.md",
+    "docs/data-sources/confluent_organization.md",
+    "docs/data-sources/confluent_peering.md",
+    "docs/data-sources/confluent_plugin.md",
+    "docs/data-sources/confluent_private_link_access.md",
+    "docs/data-sources/confluent_private_link_attachment.md",
+    "docs/data-sources/confluent_private_link_attachment_connection.md",
+    "docs/data-sources/confluent_provider_integration.md",
+    "docs/data-sources/confluent_provider_integration_authorization.md",
+    "docs/data-sources/confluent_provider_integration_setup.md",
+    "docs/data-sources/confluent_role_binding.md",
+    "docs/data-sources/confluent_rtce_topic.md",
+    "docs/data-sources/confluent_schema.md",
+    "docs/data-sources/confluent_schema_registry_cluster.md",
+    "docs/data-sources/confluent_schema_registry_cluster_config.md",
+    "docs/data-sources/confluent_schema_registry_cluster_mode.md",
+    "docs/data-sources/confluent_schema_registry_clusters.md",
+    "docs/data-sources/confluent_schema_registry_dek.md",
+    "docs/data-sources/confluent_schema_registry_kek.md",
+    "docs/data-sources/confluent_schemas.md",
+    "docs/data-sources/confluent_service_account.md",
+    "docs/data-sources/confluent_subject_config.md",
+    "docs/data-sources/confluent_subject_mode.md",
+    "docs/data-sources/confluent_switchover_endpoint.md",
+    "docs/data-sources/confluent_switchover_endpoints.md",
+    "docs/data-sources/confluent_switchover_pair.md",
+    "docs/data-sources/confluent_switchover_pairs.md",
+    "docs/data-sources/confluent_tableflow_topic.md",
+    "docs/data-sources/confluent_tag.md",
+    "docs/data-sources/confluent_tag_binding.md",
+    "docs/data-sources/confluent_transit_gateway_attachment.md",
+    "docs/data-sources/confluent_user.md",
+    "docs/data-sources/confluent_users.md",
+    "docs/guides/community-contributed-examples.md",
+    "docs/guides/migration-guide-oauth.md",
+    "docs/guides/resource-importer.md",
+    "docs/guides/sample-project.md",
+    "docs/guides/supported-examples.md",
+    "docs/guides/upgrade-guide-0.11.0.md",
+    "docs/guides/upgrade-guide-0.12.0.md",
+    "docs/guides/upgrade-guide-0.7.0.md",
+    "docs/guides/version-2-upgrade.md",
+    "docs/index.md",
+    "docs/resources/confluent_access_point.md",
+    "docs/resources/confluent_api_key.md",
+    "docs/resources/confluent_business_metadata.md",
+    "docs/resources/confluent_business_metadata_binding.md",
+    "docs/resources/confluent_byok_key.md",
+    "docs/resources/confluent_catalog_entity_attributes.md",
+    "docs/resources/confluent_catalog_integration.md",
+    "docs/resources/confluent_certificate_authority.md",
+    "docs/resources/confluent_certificate_pool.md",
+    "docs/resources/confluent_cluster_link.md",
+    "docs/resources/confluent_connect_artifact.md",
+    "docs/resources/confluent_connector.md",
+    "docs/resources/confluent_custom_connector_plugin.md",
+    "docs/resources/confluent_custom_connector_plugin_version.md",
+    "docs/resources/confluent_dns_forwarder.md",
+    "docs/resources/confluent_dns_record.md",
+    "docs/resources/confluent_environment.md",
+    "docs/resources/confluent_flink_artifact.md",
+    "docs/resources/confluent_flink_compute_pool.md",
+    "docs/resources/confluent_flink_compute_pool_config.md",
+    "docs/resources/confluent_flink_connection.md",
+    "docs/resources/confluent_flink_materialized_table.md",
+    "docs/resources/confluent_flink_statement.md",
+    "docs/resources/confluent_gateway.md",
+    "docs/resources/confluent_group_mapping.md",
+    "docs/resources/confluent_identity_pool.md",
+    "docs/resources/confluent_identity_provider.md",
+    "docs/resources/confluent_invitation.md",
+    "docs/resources/confluent_ip_filter.md",
+    "docs/resources/confluent_ip_group.md",
+    "docs/resources/confluent_kafka_acl.md",
+    "docs/resources/confluent_kafka_client_quota.md",
+    "docs/resources/confluent_kafka_cluster.md",
+    "docs/resources/confluent_kafka_cluster_config.md",
+    "docs/resources/confluent_kafka_mirror_topic.md",
+    "docs/resources/confluent_kafka_topic.md",
+    "docs/resources/confluent_ksql_cluster.md",
+    "docs/resources/confluent_network.md",
+    "docs/resources/confluent_network_link_endpoint.md",
+    "docs/resources/confluent_network_link_service.md",
+    "docs/resources/confluent_notifications_integration.md",
+    "docs/resources/confluent_notifications_resource_preference.md",
+    "docs/resources/confluent_notifications_resource_subscription.md",
+    "docs/resources/confluent_notifications_subscription.md",
+    "docs/resources/confluent_peering.md",
+    "docs/resources/confluent_plugin.md",
+    "docs/resources/confluent_private_link_access.md",
+    "docs/resources/confluent_private_link_attachment.md",
+    "docs/resources/confluent_private_link_attachment_connection.md",
+    "docs/resources/confluent_provider_integration.md",
+    "docs/resources/confluent_provider_integration_authorization.md",
+    "docs/resources/confluent_provider_integration_setup.md",
+    "docs/resources/confluent_role_binding.md",
+    "docs/resources/confluent_rtce_topic.md",
+    "docs/resources/confluent_schema.md",
+    "docs/resources/confluent_schema_exporter.md",
+    "docs/resources/confluent_schema_registry_cluster_config.md",
+    "docs/resources/confluent_schema_registry_cluster_mode.md",
+    "docs/resources/confluent_schema_registry_dek.md",
+    "docs/resources/confluent_schema_registry_kek.md",
+    "docs/resources/confluent_service_account.md",
+    "docs/resources/confluent_subject_config.md",
+    "docs/resources/confluent_subject_mode.md",
+    "docs/resources/confluent_switchover_endpoint.md",
+    "docs/resources/confluent_switchover_pair.md",
+    "docs/resources/confluent_tableflow_topic.md",
+    "docs/resources/confluent_tag.md",
+    "docs/resources/confluent_tag_binding.md",
+    "docs/resources/confluent_tf_importer.md",
+    "docs/resources/confluent_transit_gateway_attachment.md",
+    "docs/upgrade-guide-1.16.0.md"
+  ],
+  "examples": [
+    "examples/configurations/advanced-bidirectional-cluster-link-rbac/main.tf",
+    "examples/configurations/advanced-bidirectional-cluster-link-rbac/outputs.tf",
+    "examples/configurations/advanced-bidirectional-cluster-link-rbac/variables.tf",
+    "examples/configurations/authentication-using-oauth/azure-entra-id/main.tf",
+    "examples/configurations/authentication-using-oauth/azure-entra-id/variables.tf",
+    "examples/configurations/authentication-using-oauth/okta/main.tf",
+    "examples/configurations/authentication-using-oauth/okta/variables.tf",
+    "examples/configurations/authentication-using-oauth/schema-exporter/main.tf",
+    "examples/configurations/authentication-using-oauth/schema-exporter/variables.tf",
+    "examples/configurations/azure-key-vault/main.tf",
+    "examples/configurations/azure-key-vault/variables.tf",
+    "examples/configurations/basic-kafka-acls-with-alias/main.tf",
+    "examples/configurations/basic-kafka-acls-with-alias/outputs.tf",
+    "examples/configurations/basic-kafka-acls-with-alias/variables.tf",
+    "examples/configurations/basic-kafka-acls/main.tf",
+    "examples/configurations/basic-kafka-acls/outputs.tf",
+    "examples/configurations/basic-kafka-acls/variables.tf",
+    "examples/configurations/cloud-importer/main.tf",
+    "examples/configurations/cloud-importer/variables.tf",
+    "examples/configurations/cluster-link-over-aws-private-link-networks/aws-privatelink-endpoint/privatelink.tf",
+    "examples/configurations/cluster-link-over-aws-private-link-networks/aws-privatelink-endpoint/variables.tf",
+    "examples/configurations/cluster-link-over-aws-private-link-networks/cluster-link.tf",
+    "examples/configurations/cluster-link-over-aws-private-link-networks/main.tf",
+    "examples/configurations/cluster-link-over-aws-private-link-networks/outputs.tf",
+    "examples/configurations/cluster-link-over-aws-private-link-networks/variables.tf",
+    "examples/configurations/cluster-link-using-oauth/advanced-bidirectional-cluster-link-using-oauth/main.tf",
+    "examples/configurations/cluster-link-using-oauth/advanced-bidirectional-cluster-link-using-oauth/variables.tf",
+    "examples/configurations/cluster-link-using-oauth/destination-initiated-cluster-link-using-oauth/main.tf",
+    "examples/configurations/cluster-link-using-oauth/destination-initiated-cluster-link-using-oauth/variables.tf",
+    "examples/configurations/cluster-link-using-oauth/regular-bidirectional-cluster-link-using-oauth/main.tf",
+    "examples/configurations/cluster-link-using-oauth/regular-bidirectional-cluster-link-using-oauth/variables.tf",
+    "examples/configurations/connect-artifact/main.tf",
+    "examples/configurations/connect-artifact/variables.tf",
+    "examples/configurations/connectors/custom-datagen-source-connector/main.tf",
+    "examples/configurations/connectors/custom-datagen-source-connector/outputs.tf",
+    "examples/configurations/connectors/custom-datagen-source-connector/variables.tf",
+    "examples/configurations/connectors/dynamo-db-sink-connector/main.tf",
+    "examples/configurations/connectors/dynamo-db-sink-connector/outputs.tf",
+    "examples/configurations/connectors/dynamo-db-sink-connector/variables.tf",
+    "examples/configurations/connectors/elasticsearch-sink-connector/main.tf",
+    "examples/configurations/connectors/elasticsearch-sink-connector/outputs.tf",
+    "examples/configurations/connectors/elasticsearch-sink-connector/variables.tf",
+    "examples/configurations/connectors/manage-offsets-github-source-connector/main.tf",
+    "examples/configurations/connectors/manage-offsets-github-source-connector/outputs.tf",
+    "examples/configurations/connectors/manage-offsets-github-source-connector/variables.tf",
+    "examples/configurations/connectors/manage-offsets-mongo-db-source-connector/main.tf",
+    "examples/configurations/connectors/manage-offsets-mongo-db-source-connector/outputs.tf",
+    "examples/configurations/connectors/manage-offsets-mongo-db-source-connector/variables.tf",
+    "examples/configurations/connectors/manage-offsets-mysql-sink-connector/main.tf",
+    "examples/configurations/connectors/manage-offsets-mysql-sink-connector/variables.tf",
+    "examples/configurations/connectors/managed-datagen-source-connector/main.tf",
+    "examples/configurations/connectors/managed-datagen-source-connector/outputs.tf",
+    "examples/configurations/connectors/managed-datagen-source-connector/variables.tf",
+    "examples/configurations/connectors/mongo-db-sink-connector/main.tf",
+    "examples/configurations/connectors/mongo-db-sink-connector/outputs.tf",
+    "examples/configurations/connectors/mongo-db-sink-connector/variables.tf",
+    "examples/configurations/connectors/mongo-db-source-connector/main.tf",
+    "examples/configurations/connectors/mongo-db-source-connector/outputs.tf",
+    "examples/configurations/connectors/mongo-db-source-connector/variables.tf",
+    "examples/configurations/connectors/postgre-sql-cdc-debezium-source-connector/main.tf",
+    "examples/configurations/connectors/postgre-sql-cdc-debezium-source-connector/outputs.tf",
+    "examples/configurations/connectors/postgre-sql-cdc-debezium-source-connector/variables.tf",
+    "examples/configurations/connectors/s3-sink-connector-assume-role/iam_role_module/main.tf",
+    "examples/configurations/connectors/s3-sink-connector-assume-role/iam_role_module/variables.tf",
+    "examples/configurations/connectors/s3-sink-connector-assume-role/main.tf",
+    "examples/configurations/connectors/s3-sink-connector-assume-role/outputs.tf",
+    "examples/configurations/connectors/s3-sink-connector-assume-role/variables.tf",
+    "examples/configurations/connectors/s3-sink-connector/main.tf",
+    "examples/configurations/connectors/s3-sink-connector/outputs.tf",
+    "examples/configurations/connectors/s3-sink-connector/variables.tf",
+    "examples/configurations/connectors/snowflake-sink-connector/main.tf",
+    "examples/configurations/connectors/snowflake-sink-connector/outputs.tf",
+    "examples/configurations/connectors/snowflake-sink-connector/variables.tf",
+    "examples/configurations/connectors/sql-server-cdc-debezium-source-connector/main.tf",
+    "examples/configurations/connectors/sql-server-cdc-debezium-source-connector/outputs.tf",
+    "examples/configurations/connectors/sql-server-cdc-debezium-source-connector/variables.tf",
+    "examples/configurations/create-default-topic-and-return-kafka-api-keys-to-consume-and-produce/confluent_kafka_topic_api_keys_module/main.tf",
+    "examples/configurations/create-default-topic-and-return-kafka-api-keys-to-consume-and-produce/confluent_kafka_topic_api_keys_module/outputs.tf",
+    "examples/configurations/create-default-topic-and-return-kafka-api-keys-to-consume-and-produce/confluent_kafka_topic_api_keys_module/variables.tf",
+    "examples/configurations/create-default-topic-and-return-kafka-api-keys-to-consume-and-produce/main.tf",
+    "examples/configurations/create-default-topic-and-return-kafka-api-keys-to-consume-and-produce/outputs.tf",
+    "examples/configurations/create-default-topic-and-return-kafka-api-keys-to-consume-and-produce/variables.tf",
+    "examples/configurations/dedicated-private-service-connect-gcp-kafka-acls/main.tf",
+    "examples/configurations/dedicated-private-service-connect-gcp-kafka-acls/outputs.tf",
+    "examples/configurations/dedicated-private-service-connect-gcp-kafka-acls/variables.tf",
+    "examples/configurations/dedicated-private-service-connect-gcp-kafka-rbac/main.tf",
+    "examples/configurations/dedicated-private-service-connect-gcp-kafka-rbac/outputs.tf",
+    "examples/configurations/dedicated-private-service-connect-gcp-kafka-rbac/variables.tf",
+    "examples/configurations/dedicated-privatelink-aws-kafka-acls/main.tf",
+    "examples/configurations/dedicated-privatelink-aws-kafka-acls/outputs.tf",
+    "examples/configurations/dedicated-privatelink-aws-kafka-acls/variables.tf",
+    "examples/configurations/dedicated-privatelink-aws-kafka-rbac/main.tf",
+    "examples/configurations/dedicated-privatelink-aws-kafka-rbac/outputs.tf",
+    "examples/configurations/dedicated-privatelink-aws-kafka-rbac/variables.tf",
+    "examples/configurations/dedicated-privatelink-azure-kafka-acls/main.tf",
+    "examples/configurations/dedicated-privatelink-azure-kafka-acls/outputs.tf",
+    "examples/configurations/dedicated-privatelink-azure-kafka-acls/variables.tf",
+    "examples/configurations/dedicated-privatelink-azure-kafka-rbac/main.tf",
+    "examples/configurations/dedicated-privatelink-azure-kafka-rbac/outputs.tf",
+    "examples/configurations/dedicated-privatelink-azure-kafka-rbac/variables.tf",
+    "examples/configurations/dedicated-public-aws-byok-kafka-acls/main.tf",
+    "examples/configurations/dedicated-public-aws-byok-kafka-acls/outputs.tf",
+    "examples/configurations/dedicated-public-aws-byok-kafka-acls/variables.tf",
+    "examples/configurations/dedicated-public-azure-byok-kafka-acls/main.tf",
+    "examples/configurations/dedicated-public-azure-byok-kafka-acls/outputs.tf",
+    "examples/configurations/dedicated-public-azure-byok-kafka-acls/variables.tf",
+    "examples/configurations/dedicated-public-gcp-byok-kafka-acls/main.tf",
+    "examples/configurations/dedicated-public-gcp-byok-kafka-acls/outputs.tf",
+    "examples/configurations/dedicated-public-gcp-byok-kafka-acls/variables.tf",
+    "examples/configurations/dedicated-public-kafka-acls/main.tf",
+    "examples/configurations/dedicated-public-kafka-acls/outputs.tf",
+    "examples/configurations/dedicated-public-kafka-acls/variables.tf",
+    "examples/configurations/dedicated-public-kafka-rbac/main.tf",
+    "examples/configurations/dedicated-public-kafka-rbac/outputs.tf",
+    "examples/configurations/dedicated-public-kafka-rbac/variables.tf",
+    "examples/configurations/dedicated-transit-gateway-attachment-aws-kafka-acls/main.tf",
+    "examples/configurations/dedicated-transit-gateway-attachment-aws-kafka-acls/outputs.tf",
+    "examples/configurations/dedicated-transit-gateway-attachment-aws-kafka-acls/variables.tf",
+    "examples/configurations/dedicated-transit-gateway-attachment-aws-kafka-rbac/main.tf",
+    "examples/configurations/dedicated-transit-gateway-attachment-aws-kafka-rbac/outputs.tf",
+    "examples/configurations/dedicated-transit-gateway-attachment-aws-kafka-rbac/variables.tf",
+    "examples/configurations/dedicated-vnet-peering-azure-kafka-acls/main.tf",
+    "examples/configurations/dedicated-vnet-peering-azure-kafka-acls/outputs.tf",
+    "examples/configurations/dedicated-vnet-peering-azure-kafka-acls/variables.tf",
+    "examples/configurations/dedicated-vnet-peering-azure-kafka-rbac/main.tf",
+    "examples/configurations/dedicated-vnet-peering-azure-kafka-rbac/outputs.tf",
+    "examples/configurations/dedicated-vnet-peering-azure-kafka-rbac/variables.tf",
+    "examples/configurations/dedicated-vpc-peering-aws-kafka-acls/main.tf",
+    "examples/configurations/dedicated-vpc-peering-aws-kafka-acls/outputs.tf",
+    "examples/configurations/dedicated-vpc-peering-aws-kafka-acls/variables.tf",
+    "examples/configurations/dedicated-vpc-peering-aws-kafka-rbac/main.tf",
+    "examples/configurations/dedicated-vpc-peering-aws-kafka-rbac/outputs.tf",
+    "examples/configurations/dedicated-vpc-peering-aws-kafka-rbac/variables.tf",
+    "examples/configurations/dedicated-vpc-peering-gcp-kafka-acls/main.tf",
+    "examples/configurations/dedicated-vpc-peering-gcp-kafka-acls/outputs.tf",
+    "examples/configurations/dedicated-vpc-peering-gcp-kafka-acls/variables.tf",
+    "examples/configurations/dedicated-vpc-peering-gcp-kafka-rbac/main.tf",
+    "examples/configurations/dedicated-vpc-peering-gcp-kafka-rbac/outputs.tf",
+    "examples/configurations/dedicated-vpc-peering-gcp-kafka-rbac/variables.tf",
+    "examples/configurations/dedicated-vpc-peering-v2-aws-kafka-acls/main.tf",
+    "examples/configurations/dedicated-vpc-peering-v2-aws-kafka-acls/outputs.tf",
+    "examples/configurations/dedicated-vpc-peering-v2-aws-kafka-acls/variables.tf",
+    "examples/configurations/destination-initiated-cluster-link-rbac/main.tf",
+    "examples/configurations/destination-initiated-cluster-link-rbac/outputs.tf",
+    "examples/configurations/destination-initiated-cluster-link-rbac/variables.tf",
+    "examples/configurations/dns-forwarder/main.tf",
+    "examples/configurations/dns-forwarder/variables.tf",
+    "examples/configurations/enterprise-ingress-azure/main.tf",
+    "examples/configurations/enterprise-ingress-azure/outputs.tf",
+    "examples/configurations/enterprise-ingress-azure/variables.tf",
+    "examples/configurations/enterprise-ingress-gcp/main.tf",
+    "examples/configurations/enterprise-ingress-gcp/outputs.tf",
+    "examples/configurations/enterprise-ingress-gcp/variables.tf",
+    "examples/configurations/enterprise-pni-aws-kafka-rbac/main.tf",
+    "examples/configurations/enterprise-pni-aws-kafka-rbac/outputs.tf",
+    "examples/configurations/enterprise-pni-aws-kafka-rbac/variables.tf",
+    "examples/configurations/enterprise-privatelinkattachment-aws-kafka-acls/aws-privatelink-endpoint/privatelink.tf",
+    "examples/configurations/enterprise-privatelinkattachment-aws-kafka-acls/aws-privatelink-endpoint/variables.tf",
+    "examples/configurations/enterprise-privatelinkattachment-aws-kafka-acls/main.tf",
+    "examples/configurations/enterprise-privatelinkattachment-aws-kafka-acls/outputs.tf",
+    "examples/configurations/enterprise-privatelinkattachment-aws-kafka-acls/variables.tf",
+    "examples/configurations/enterprise-privatelinkattachment-azure-kafka-acls/azure-privatelink-endpoint/privatelink.tf",
+    "examples/configurations/enterprise-privatelinkattachment-azure-kafka-acls/azure-privatelink-endpoint/variables.tf",
+    "examples/configurations/enterprise-privatelinkattachment-azure-kafka-acls/main.tf",
+    "examples/configurations/enterprise-privatelinkattachment-azure-kafka-acls/outputs.tf",
+    "examples/configurations/enterprise-privatelinkattachment-azure-kafka-acls/variables.tf",
+    "examples/configurations/field-level-encryption-schema/main.tf",
+    "examples/configurations/field-level-encryption-schema/variables.tf",
+    "examples/configurations/flink-carry-over-offset-between-statements/main.tf",
+    "examples/configurations/flink-carry-over-offset-between-statements/variables.tf",
+    "examples/configurations/flink-connection/main.tf",
+    "examples/configurations/flink-connection/variables.tf",
+    "examples/configurations/flink-quickstart-2/main.tf",
+    "examples/configurations/flink-quickstart-2/variables.tf",
+    "examples/configurations/flink-quickstart/main.tf",
+    "examples/configurations/flink-quickstart/variables.tf",
+    "examples/configurations/flink_artifact/main.tf",
+    "examples/configurations/flink_artifact/variables.tf",
+    "examples/configurations/freight-aws-kafka-rbac/main.tf",
+    "examples/configurations/freight-aws-kafka-rbac/outputs.tf",
+    "examples/configurations/freight-aws-kafka-rbac/variables.tf",
+    "examples/configurations/hashicorp-vault/main.tf",
+    "examples/configurations/hashicorp-vault/variables.tf",
+    "examples/configurations/kafka-importer/main.tf",
+    "examples/configurations/kafka-importer/variables.tf",
+    "examples/configurations/kafka-ops-env-admin-product-team/env-admin-product-team/main.tf",
+    "examples/configurations/kafka-ops-env-admin-product-team/env-admin-product-team/outputs.tf",
+    "examples/configurations/kafka-ops-env-admin-product-team/env-admin-product-team/variables.tf",
+    "examples/configurations/kafka-ops-env-admin-product-team/kafka-ops-team/main.tf",
+    "examples/configurations/kafka-ops-env-admin-product-team/kafka-ops-team/outputs.tf",
+    "examples/configurations/kafka-ops-env-admin-product-team/kafka-ops-team/variables.tf",
+    "examples/configurations/kafka-ops-kafka-admin-product-team/kafka-admin-product-team/main.tf",
+    "examples/configurations/kafka-ops-kafka-admin-product-team/kafka-admin-product-team/outputs.tf",
+    "examples/configurations/kafka-ops-kafka-admin-product-team/kafka-admin-product-team/variables.tf",
+    "examples/configurations/kafka-ops-kafka-admin-product-team/kafka-ops-team/main.tf",
+    "examples/configurations/kafka-ops-kafka-admin-product-team/kafka-ops-team/outputs.tf",
+    "examples/configurations/kafka-ops-kafka-admin-product-team/kafka-ops-team/variables.tf",
+    "examples/configurations/ksql-acls/main.tf",
+    "examples/configurations/ksql-acls/outputs.tf",
+    "examples/configurations/ksql-acls/variables.tf",
+    "examples/configurations/ksql-rbac/main.tf",
+    "examples/configurations/ksql-rbac/outputs.tf",
+    "examples/configurations/ksql-rbac/variables.tf",
+    "examples/configurations/manage-topics-via-json/confluent_kafka_topics_module/main.tf",
+    "examples/configurations/manage-topics-via-json/confluent_kafka_topics_module/outputs.tf",
+    "examples/configurations/manage-topics-via-json/confluent_kafka_topics_module/variables.tf",
+    "examples/configurations/manage-topics-via-json/main.tf",
+    "examples/configurations/manage-topics-via-json/outputs.tf",
+    "examples/configurations/manage-topics-via-json/topics.json",
+    "examples/configurations/manage-topics-via-json/variables.tf",
+    "examples/configurations/managing-single-kafka-cluster/main.tf",
+    "examples/configurations/managing-single-kafka-cluster/variables.tf",
+    "examples/configurations/managing-single-schema-registry-cluster/main.tf",
+    "examples/configurations/managing-single-schema-registry-cluster/variables.tf",
+    "examples/configurations/multiple-event-types-avro-schema/main.tf",
+    "examples/configurations/multiple-event-types-avro-schema/outputs.tf",
+    "examples/configurations/multiple-event-types-avro-schema/variables.tf",
+    "examples/configurations/multiple-event-types-proto-schema/main.tf",
+    "examples/configurations/multiple-event-types-proto-schema/outputs.tf",
+    "examples/configurations/multiple-event-types-proto-schema/variables.tf",
+    "examples/configurations/network-access-point-gcp-private-service-connect/main.tf",
+    "examples/configurations/network-access-point-gcp-private-service-connect/variables.tf",
+    "examples/configurations/private-flink-quickstart/aws-privatelink-endpoint/privatelink.tf",
+    "examples/configurations/private-flink-quickstart/aws-privatelink-endpoint/variables.tf",
+    "examples/configurations/private-flink-quickstart/main.tf",
+    "examples/configurations/private-flink-quickstart/variables.tf",
+    "examples/configurations/private-link-schema-registry/aws-private-link-endpoint/privatelink.tf",
+    "examples/configurations/private-link-schema-registry/aws-private-link-endpoint/variables.tf",
+    "examples/configurations/private-link-schema-registry/main.tf",
+    "examples/configurations/private-link-schema-registry/variables.tf",
+    "examples/configurations/provider-integration-aws/main.tf",
+    "examples/configurations/provider-integration-aws/variables.tf",
+    "examples/configurations/regular-bidirectional-cluster-link-rbac/main.tf",
+    "examples/configurations/regular-bidirectional-cluster-link-rbac/outputs.tf",
+    "examples/configurations/regular-bidirectional-cluster-link-rbac/variables.tf",
+    "examples/configurations/schema-linking/main.tf",
+    "examples/configurations/schema-linking/outputs.tf",
+    "examples/configurations/schema-linking/variables.tf",
+    "examples/configurations/schema-registry-importer/main.tf",
+    "examples/configurations/schema-registry-importer/variables.tf",
+    "examples/configurations/single-event-types-avro-schema/main.tf",
+    "examples/configurations/single-event-types-avro-schema/outputs.tf",
+    "examples/configurations/single-event-types-avro-schema/variables.tf",
+    "examples/configurations/single-event-types-proto-schema-with-alias/main.tf",
+    "examples/configurations/single-event-types-proto-schema-with-alias/outputs.tf",
+    "examples/configurations/single-event-types-proto-schema-with-alias/variables.tf",
+    "examples/configurations/single-event-types-proto-schema/main.tf",
+    "examples/configurations/single-event-types-proto-schema/outputs.tf",
+    "examples/configurations/single-event-types-proto-schema/variables.tf",
+    "examples/configurations/source-initiated-cluster-link-rbac/main.tf",
+    "examples/configurations/source-initiated-cluster-link-rbac/outputs.tf",
+    "examples/configurations/source-initiated-cluster-link-rbac/variables.tf",
+    "examples/configurations/standard-kafka-acls/main.tf",
+    "examples/configurations/standard-kafka-acls/outputs.tf",
+    "examples/configurations/standard-kafka-acls/variables.tf",
+    "examples/configurations/standard-kafka-rbac/main.tf",
+    "examples/configurations/standard-kafka-rbac/outputs.tf",
+    "examples/configurations/standard-kafka-rbac/variables.tf",
+    "examples/configurations/stream-catalog/main.tf",
+    "examples/configurations/stream-catalog/outputs.tf",
+    "examples/configurations/stream-catalog/variables.tf",
+    "examples/configurations/switchover-pair/main.tf",
+    "examples/configurations/switchover-pair/variables.tf",
+    "examples/configurations/tableflow/byob-aws-storage/iam_role_module/main.tf",
+    "examples/configurations/tableflow/byob-aws-storage/iam_role_module/variables.tf",
+    "examples/configurations/tableflow/byob-aws-storage/main.tf",
+    "examples/configurations/tableflow/byob-aws-storage/outputs.tf",
+    "examples/configurations/tableflow/byob-aws-storage/variables.tf",
+    "examples/configurations/tableflow/confluent-managed-storage/main.tf",
+    "examples/configurations/tableflow/confluent-managed-storage/outputs.tf",
+    "examples/configurations/tableflow/confluent-managed-storage/variables.tf",
+    "examples/configurations/tableflow/datagen-connector-byob-aws-storage/iam_role_module/main.tf",
+    "examples/configurations/tableflow/datagen-connector-byob-aws-storage/iam_role_module/variables.tf",
+    "examples/configurations/tableflow/datagen-connector-byob-aws-storage/main.tf",
+    "examples/configurations/tableflow/datagen-connector-byob-aws-storage/outputs.tf",
+    "examples/configurations/tableflow/datagen-connector-byob-aws-storage/variables.tf",
+    "examples/configurations/tableflow/datagen-connector-confluent-managed-storage/main.tf",
+    "examples/configurations/tableflow/datagen-connector-confluent-managed-storage/outputs.tf",
+    "examples/configurations/tableflow/datagen-connector-confluent-managed-storage/variables.tf",
+    "examples/configurations/topic-as-a-service/main.tf",
+    "examples/configurations/topic-as-a-service/outputs.tf",
+    "examples/configurations/topic-as-a-service/topic_as_a_service_module/main.tf",
+    "examples/configurations/topic-as-a-service/topic_as_a_service_module/outputs.tf",
+    "examples/configurations/topic-as-a-service/topic_as_a_service_module/variables.tf",
+    "examples/configurations/topic-as-a-service/variables.tf"
+  ],
+  "key": "confluent",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/confluentinc/confluent/2.97.0/docs",
+  "published_at": "2026-12-18T02:38:25Z",
+  "registry": "https://registry.terraform.io/v1/providers/confluentinc/confluent/2.97.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_access_point.md",
+      "slug": "confluent_access_point",
+      "subcategory": "",
+      "title": "confluent_access_point"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_business_metadata.md",
+      "slug": "confluent_business_metadata",
+      "subcategory": "",
+      "title": "confluent_business_metadata"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_business_metadata_binding.md",
+      "slug": "confluent_business_metadata_binding",
+      "subcategory": "",
+      "title": "confluent_business_metadata_binding"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_byok_key.md",
+      "slug": "confluent_byok_key",
+      "subcategory": "",
+      "title": "confluent_byok_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_catalog_integration.md",
+      "slug": "confluent_catalog_integration",
+      "subcategory": "",
+      "title": "confluent_catalog_integration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_certificate_authority.md",
+      "slug": "confluent_certificate_authority",
+      "subcategory": "",
+      "title": "confluent_certificate_authority"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_certificate_pool.md",
+      "slug": "confluent_certificate_pool",
+      "subcategory": "",
+      "title": "confluent_certificate_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_cluster_link.md",
+      "slug": "confluent_cluster_link",
+      "subcategory": "",
+      "title": "confluent_cluster_link"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_connect_artifact.md",
+      "slug": "confluent_connect_artifact",
+      "subcategory": "",
+      "title": "confluent_connect_artifact"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_dns_forwarder.md",
+      "slug": "confluent_dns_forwarder",
+      "subcategory": "",
+      "title": "confluent_dns_forwarder"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_dns_record.md",
+      "slug": "confluent_dns_record",
+      "subcategory": "",
+      "title": "confluent_dns_record"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_endpoint.md",
+      "slug": "confluent_endpoint",
+      "subcategory": "",
+      "title": "confluent_endpoint"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_environment.md",
+      "slug": "confluent_environment",
+      "subcategory": "",
+      "title": "confluent_environment"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_environments.md",
+      "slug": "confluent_environments",
+      "subcategory": "",
+      "title": "confluent_environments"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_flink_artifact.md",
+      "slug": "confluent_flink_artifact",
+      "subcategory": "",
+      "title": "confluent_flink_artifact"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_flink_compute_pool.md",
+      "slug": "confluent_flink_compute_pool",
+      "subcategory": "",
+      "title": "confluent_flink_compute_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_flink_compute_pool_config.md",
+      "slug": "confluent_flink_compute_pool_config",
+      "subcategory": "",
+      "title": "confluent_flink_compute_pool_config"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_flink_connection.md",
+      "slug": "confluent_flink_connection",
+      "subcategory": "",
+      "title": "confluent_flink_connection"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_flink_materialized_table.md",
+      "slug": "confluent_flink_materialized_table",
+      "subcategory": "",
+      "title": "confluent_flink_materialized_table"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_flink_region.md",
+      "slug": "confluent_flink_region",
+      "subcategory": "",
+      "title": "confluent_flink_region"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_gateway.md",
+      "slug": "confluent_gateway",
+      "subcategory": "",
+      "title": "confluent_gateway"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_gateways.md",
+      "slug": "confluent_gateways",
+      "subcategory": "",
+      "title": "confluent_gateways"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_group_mapping.md",
+      "slug": "confluent_group_mapping",
+      "subcategory": "",
+      "title": "confluent_group_mapping"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_identity_pool.md",
+      "slug": "confluent_identity_pool",
+      "subcategory": "",
+      "title": "confluent_identity_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_identity_provider.md",
+      "slug": "confluent_identity_provider",
+      "subcategory": "",
+      "title": "confluent_identity_provider"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_invitation.md",
+      "slug": "confluent_invitation",
+      "subcategory": "",
+      "title": "confluent_invitation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_ip_addresses.md",
+      "slug": "confluent_ip_addresses",
+      "subcategory": "",
+      "title": "confluent_ip_addresses"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_ip_filter.md",
+      "slug": "confluent_ip_filter",
+      "subcategory": "",
+      "title": "confluent_ip_filter"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_ip_group.md",
+      "slug": "confluent_ip_group",
+      "subcategory": "",
+      "title": "confluent_ip_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_kafka_client_quota.md",
+      "slug": "confluent_kafka_client_quota",
+      "subcategory": "",
+      "title": "confluent_kafka_client_quota"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_kafka_cluster.md",
+      "slug": "confluent_kafka_cluster",
+      "subcategory": "",
+      "title": "confluent_kafka_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_kafka_clusters.md",
+      "slug": "confluent_kafka_clusters",
+      "subcategory": "",
+      "title": "confluent_kafka_clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_kafka_topic.md",
+      "slug": "confluent_kafka_topic",
+      "subcategory": "",
+      "title": "confluent_kafka_topic"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_ksql_cluster.md",
+      "slug": "confluent_ksql_cluster",
+      "subcategory": "",
+      "title": "confluent_ksql_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_network.md",
+      "slug": "confluent_network",
+      "subcategory": "",
+      "title": "confluent_network"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_network_link_endpoint.md",
+      "slug": "confluent_network_link_endpoint",
+      "subcategory": "",
+      "title": "confluent_network_link_endpoint"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_network_link_service.md",
+      "slug": "confluent_network_link_service",
+      "subcategory": "",
+      "title": "confluent_network_link_service"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_notifications_integration.md",
+      "slug": "confluent_notifications_integration",
+      "subcategory": "",
+      "title": "confluent_notifications_integration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_notifications_resource_preference.md",
+      "slug": "confluent_notifications_resource_preference",
+      "subcategory": "",
+      "title": "confluent_notifications_resource_preference"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_notifications_resource_subscription.md",
+      "slug": "confluent_notifications_resource_subscription",
+      "subcategory": "",
+      "title": "confluent_notifications_resource_subscription"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_notifications_subscription.md",
+      "slug": "confluent_notifications_subscription",
+      "subcategory": "",
+      "title": "confluent_notifications_subscription"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_notification_type.md",
+      "slug": "confluent_notification_type",
+      "subcategory": "",
+      "title": "confluent_notification_type"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_organization.md",
+      "slug": "confluent_organization",
+      "subcategory": "",
+      "title": "confluent_organization"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_peering.md",
+      "slug": "confluent_peering",
+      "subcategory": "",
+      "title": "confluent_peering"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_plugin.md",
+      "slug": "confluent_plugin",
+      "subcategory": "",
+      "title": "confluent_plugin"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_private_link_access.md",
+      "slug": "confluent_private_link_access",
+      "subcategory": "",
+      "title": "confluent_private_link_access"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_private_link_attachment.md",
+      "slug": "confluent_private_link_attachment",
+      "subcategory": "",
+      "title": "confluent_private_link_attachment"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_private_link_attachment_connection.md",
+      "slug": "confluent_private_link_attachment_connection",
+      "subcategory": "",
+      "title": "confluent_private_link_attachment_connection"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_provider_integration.md",
+      "slug": "confluent_provider_integration",
+      "subcategory": "",
+      "title": "confluent_provider_integration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_provider_integration_authorization.md",
+      "slug": "confluent_provider_integration_authorization",
+      "subcategory": "",
+      "title": "confluent_provider_integration_authorization"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_provider_integration_setup.md",
+      "slug": "confluent_provider_integration_setup",
+      "subcategory": "",
+      "title": "confluent_provider_integration_setup"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_role_binding.md",
+      "slug": "confluent_role_binding",
+      "subcategory": "",
+      "title": "confluent_role_binding"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_rtce_topic.md",
+      "slug": "confluent_rtce_topic",
+      "subcategory": "",
+      "title": "confluent_rtce_topic"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_schema.md",
+      "slug": "confluent_schema",
+      "subcategory": "",
+      "title": "confluent_schema"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_schema_registry_cluster.md",
+      "slug": "confluent_schema_registry_cluster",
+      "subcategory": "",
+      "title": "confluent_schema_registry_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_schema_registry_cluster_config.md",
+      "slug": "confluent_schema_registry_cluster_config",
+      "subcategory": "",
+      "title": "confluent_schema_registry_cluster_config"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_schema_registry_cluster_mode.md",
+      "slug": "confluent_schema_registry_cluster_mode",
+      "subcategory": "",
+      "title": "confluent_schema_registry_cluster_mode"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_schema_registry_clusters.md",
+      "slug": "confluent_schema_registry_clusters",
+      "subcategory": "",
+      "title": "confluent_schema_registry_clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_schema_registry_dek.md",
+      "slug": "confluent_schema_registry_dek",
+      "subcategory": "",
+      "title": "confluent_schema_registry_dek"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_schema_registry_kek.md",
+      "slug": "confluent_schema_registry_kek",
+      "subcategory": "",
+      "title": "confluent_schema_registry_kek"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_schemas.md",
+      "slug": "confluent_schemas",
+      "subcategory": "",
+      "title": "confluent_schemas"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_service_account.md",
+      "slug": "confluent_service_account",
+      "subcategory": "",
+      "title": "confluent_service_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_subject_config.md",
+      "slug": "confluent_subject_config",
+      "subcategory": "",
+      "title": "confluent_subject_config"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_subject_mode.md",
+      "slug": "confluent_subject_mode",
+      "subcategory": "",
+      "title": "confluent_subject_mode"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_switchover_endpoint.md",
+      "slug": "confluent_switchover_endpoint",
+      "subcategory": "",
+      "title": "confluent_switchover_endpoint"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_switchover_endpoints.md",
+      "slug": "confluent_switchover_endpoints",
+      "subcategory": "",
+      "title": "confluent_switchover_endpoints"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_switchover_pair.md",
+      "slug": "confluent_switchover_pair",
+      "subcategory": "",
+      "title": "confluent_switchover_pair"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_switchover_pairs.md",
+      "slug": "confluent_switchover_pairs",
+      "subcategory": "",
+      "title": "confluent_switchover_pairs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_tableflow_topic.md",
+      "slug": "confluent_tableflow_topic",
+      "subcategory": "",
+      "title": "confluent_tableflow_topic"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_tag.md",
+      "slug": "confluent_tag",
+      "subcategory": "",
+      "title": "confluent_tag"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_tag_binding.md",
+      "slug": "confluent_tag_binding",
+      "subcategory": "",
+      "title": "confluent_tag_binding"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_transit_gateway_attachment.md",
+      "slug": "confluent_transit_gateway_attachment",
+      "subcategory": "",
+      "title": "confluent_transit_gateway_attachment"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_user.md",
+      "slug": "confluent_user",
+      "subcategory": "",
+      "title": "confluent_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/confluent_users.md",
+      "slug": "confluent_users",
+      "subcategory": "",
+      "title": "confluent_users"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/community-contributed-examples.md",
+      "slug": "community-contributed-examples",
+      "subcategory": "",
+      "title": "community-contributed-examples"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-guide-oauth.md",
+      "slug": "migration-guide-oauth",
+      "subcategory": "",
+      "title": "Confluent Provider 2.46.0: Upgrade Guide for OAuth Authentication Migration"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/resource-importer.md",
+      "slug": "resource-importer",
+      "subcategory": "",
+      "title": "Resource Importer"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/sample-project.md",
+      "slug": "sample-project",
+      "subcategory": "",
+      "title": "Sample Project"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/supported-examples.md",
+      "slug": "supported-examples",
+      "subcategory": "",
+      "title": "Supported Examples"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/upgrade-guide-0.11.0.md",
+      "slug": "upgrade-guide-0.11.0",
+      "subcategory": "",
+      "title": "Confluent Provider 0.11.0: Upgrade Guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/upgrade-guide-0.12.0.md",
+      "slug": "upgrade-guide-0.12.0",
+      "subcategory": "",
+      "title": "Confluent Provider 0.12.0: Upgrade Guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/upgrade-guide-0.7.0.md",
+      "slug": "upgrade-guide-0.7.0",
+      "subcategory": "",
+      "title": "Confluent Provider 0.7.0: Upgrade Guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/version-2-upgrade.md",
+      "slug": "version-2-upgrade",
+      "subcategory": "",
+      "title": "Confluent Provider 2.0.0: Upgrade Guide"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_access_point.md",
+      "slug": "confluent_access_point",
+      "subcategory": "",
+      "title": "confluent_access_point"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_api_key.md",
+      "slug": "confluent_api_key",
+      "subcategory": "",
+      "title": "confluent_api_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_business_metadata.md",
+      "slug": "confluent_business_metadata",
+      "subcategory": "",
+      "title": "confluent_business_metadata"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_business_metadata_binding.md",
+      "slug": "confluent_business_metadata_binding",
+      "subcategory": "",
+      "title": "confluent_business_metadata_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_byok_key.md",
+      "slug": "confluent_byok_key",
+      "subcategory": "",
+      "title": "confluent_byok_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_catalog_entity_attributes.md",
+      "slug": "confluent_catalog_entity_attributes",
+      "subcategory": "",
+      "title": "confluent_catalog_entity_attributes"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_catalog_integration.md",
+      "slug": "confluent_catalog_integration",
+      "subcategory": "",
+      "title": "confluent_catalog_integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_certificate_authority.md",
+      "slug": "confluent_certificate_authority",
+      "subcategory": "",
+      "title": "confluent_certificate_authority"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_certificate_pool.md",
+      "slug": "confluent_certificate_pool",
+      "subcategory": "",
+      "title": "confluent_certificate_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_cluster_link.md",
+      "slug": "confluent_cluster_link",
+      "subcategory": "",
+      "title": "confluent_cluster_link"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_connect_artifact.md",
+      "slug": "confluent_connect_artifact",
+      "subcategory": "",
+      "title": "confluent_connect_artifact"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_connector.md",
+      "slug": "confluent_connector",
+      "subcategory": "",
+      "title": "confluent_connector"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_custom_connector_plugin.md",
+      "slug": "confluent_custom_connector_plugin",
+      "subcategory": "",
+      "title": "confluent_custom_connector_plugin"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_custom_connector_plugin_version.md",
+      "slug": "confluent_custom_connector_plugin_version",
+      "subcategory": "",
+      "title": "confluent_custom_connector_plugin_version"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_dns_forwarder.md",
+      "slug": "confluent_dns_forwarder",
+      "subcategory": "",
+      "title": "confluent_dns_forwarder"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_dns_record.md",
+      "slug": "confluent_dns_record",
+      "subcategory": "",
+      "title": "confluent_dns_record"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_environment.md",
+      "slug": "confluent_environment",
+      "subcategory": "",
+      "title": "confluent_environment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_flink_artifact.md",
+      "slug": "confluent_flink_artifact",
+      "subcategory": "",
+      "title": "confluent_flink_artifact"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_flink_compute_pool.md",
+      "slug": "confluent_flink_compute_pool",
+      "subcategory": "",
+      "title": "confluent_flink_compute_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_flink_compute_pool_config.md",
+      "slug": "confluent_flink_compute_pool_config",
+      "subcategory": "",
+      "title": "confluent_flink_compute_pool_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_flink_connection.md",
+      "slug": "confluent_flink_connection",
+      "subcategory": "",
+      "title": "confluent_flink_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_flink_materialized_table.md",
+      "slug": "confluent_flink_materialized_table",
+      "subcategory": "",
+      "title": "confluent_flink_materialized_table"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_flink_statement.md",
+      "slug": "confluent_flink_statement",
+      "subcategory": "",
+      "title": "confluent_flink_statement"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_gateway.md",
+      "slug": "confluent_gateway",
+      "subcategory": "",
+      "title": "confluent_gateway"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_group_mapping.md",
+      "slug": "confluent_group_mapping",
+      "subcategory": "",
+      "title": "confluent_group_mapping"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_identity_pool.md",
+      "slug": "confluent_identity_pool",
+      "subcategory": "",
+      "title": "confluent_identity_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_identity_provider.md",
+      "slug": "confluent_identity_provider",
+      "subcategory": "",
+      "title": "confluent_identity_provider"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_invitation.md",
+      "slug": "confluent_invitation",
+      "subcategory": "",
+      "title": "confluent_invitation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_ip_filter.md",
+      "slug": "confluent_ip_filter",
+      "subcategory": "",
+      "title": "confluent_ip_filter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_ip_group.md",
+      "slug": "confluent_ip_group",
+      "subcategory": "",
+      "title": "confluent_ip_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_kafka_acl.md",
+      "slug": "confluent_kafka_acl",
+      "subcategory": "",
+      "title": "confluent_kafka_acl"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_kafka_client_quota.md",
+      "slug": "confluent_kafka_client_quota",
+      "subcategory": "",
+      "title": "confluent_kafka_client_quota"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_kafka_cluster.md",
+      "slug": "confluent_kafka_cluster",
+      "subcategory": "",
+      "title": "confluent_kafka_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_kafka_cluster_config.md",
+      "slug": "confluent_kafka_cluster_config",
+      "subcategory": "",
+      "title": "confluent_kafka_cluster_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_kafka_mirror_topic.md",
+      "slug": "confluent_kafka_mirror_topic",
+      "subcategory": "",
+      "title": "confluent_kafka_mirror_topic"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_kafka_topic.md",
+      "slug": "confluent_kafka_topic",
+      "subcategory": "",
+      "title": "confluent_kafka_topic"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_ksql_cluster.md",
+      "slug": "confluent_ksql_cluster",
+      "subcategory": "",
+      "title": "confluent_ksql_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_network.md",
+      "slug": "confluent_network",
+      "subcategory": "",
+      "title": "confluent_network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_network_link_endpoint.md",
+      "slug": "confluent_network_link_endpoint",
+      "subcategory": "",
+      "title": "confluent_network_link_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_network_link_service.md",
+      "slug": "confluent_network_link_service",
+      "subcategory": "",
+      "title": "confluent_network_link_service"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_notifications_integration.md",
+      "slug": "confluent_notifications_integration",
+      "subcategory": "",
+      "title": "confluent_notifications_integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_notifications_resource_preference.md",
+      "slug": "confluent_notifications_resource_preference",
+      "subcategory": "",
+      "title": "confluent_notifications_resource_preference"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_notifications_resource_subscription.md",
+      "slug": "confluent_notifications_resource_subscription",
+      "subcategory": "",
+      "title": "confluent_notifications_resource_subscription"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_notifications_subscription.md",
+      "slug": "confluent_notifications_subscription",
+      "subcategory": "",
+      "title": "confluent_notifications_subscription"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_peering.md",
+      "slug": "confluent_peering",
+      "subcategory": "",
+      "title": "confluent_peering"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_plugin.md",
+      "slug": "confluent_plugin",
+      "subcategory": "",
+      "title": "confluent_plugin"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_private_link_access.md",
+      "slug": "confluent_private_link_access",
+      "subcategory": "",
+      "title": "confluent_private_link_access"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_private_link_attachment.md",
+      "slug": "confluent_private_link_attachment",
+      "subcategory": "",
+      "title": "confluent_private_link_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_private_link_attachment_connection.md",
+      "slug": "confluent_private_link_attachment_connection",
+      "subcategory": "",
+      "title": "confluent_private_link_attachment_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_provider_integration.md",
+      "slug": "confluent_provider_integration",
+      "subcategory": "",
+      "title": "confluent_provider_integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_provider_integration_authorization.md",
+      "slug": "confluent_provider_integration_authorization",
+      "subcategory": "",
+      "title": "confluent_provider_integration_authorization"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_provider_integration_setup.md",
+      "slug": "confluent_provider_integration_setup",
+      "subcategory": "",
+      "title": "confluent_provider_integration_setup"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_role_binding.md",
+      "slug": "confluent_role_binding",
+      "subcategory": "",
+      "title": "confluent_role_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_rtce_topic.md",
+      "slug": "confluent_rtce_topic",
+      "subcategory": "",
+      "title": "confluent_rtce_topic"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_schema.md",
+      "slug": "confluent_schema",
+      "subcategory": "",
+      "title": "confluent_schema"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_schema_exporter.md",
+      "slug": "confluent_schema_exporter",
+      "subcategory": "",
+      "title": "confluent_schema_exporter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_schema_registry_cluster_config.md",
+      "slug": "confluent_schema_registry_cluster_config",
+      "subcategory": "",
+      "title": "confluent_schema_registry_cluster_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_schema_registry_cluster_mode.md",
+      "slug": "confluent_schema_registry_cluster_mode",
+      "subcategory": "",
+      "title": "confluent_schema_registry_cluster_mode"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_schema_registry_dek.md",
+      "slug": "confluent_schema_registry_dek",
+      "subcategory": "",
+      "title": "confluent_schema_registry_dek"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_schema_registry_kek.md",
+      "slug": "confluent_schema_registry_kek",
+      "subcategory": "",
+      "title": "confluent_schema_registry_kek"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_service_account.md",
+      "slug": "confluent_service_account",
+      "subcategory": "",
+      "title": "confluent_service_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_subject_config.md",
+      "slug": "confluent_subject_config",
+      "subcategory": "",
+      "title": "confluent_subject_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_subject_mode.md",
+      "slug": "confluent_subject_mode",
+      "subcategory": "",
+      "title": "confluent_subject_mode"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_switchover_endpoint.md",
+      "slug": "confluent_switchover_endpoint",
+      "subcategory": "",
+      "title": "confluent_switchover_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_switchover_pair.md",
+      "slug": "confluent_switchover_pair",
+      "subcategory": "",
+      "title": "confluent_switchover_pair"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_tableflow_topic.md",
+      "slug": "confluent_tableflow_topic",
+      "subcategory": "",
+      "title": "confluent_tableflow_topic"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_tag.md",
+      "slug": "confluent_tag",
+      "subcategory": "",
+      "title": "confluent_tag"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_tag_binding.md",
+      "slug": "confluent_tag_binding",
+      "subcategory": "",
+      "title": "confluent_tag_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_tf_importer.md",
+      "slug": "confluent_tf_importer",
+      "subcategory": "",
+      "title": "confluent_tf_importer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/confluent_transit_gateway_attachment.md",
+      "slug": "confluent_transit_gateway_attachment",
+      "subcategory": "",
+      "title": "confluent_transit_gateway_attachment"
+    }
+  ],
+  "registry_docs_count": 154,
+  "repo": "confluentinc/terraform-provider-confluent",
+  "revision": "v2.97.0",
+  "sdk": "https://github.com/confluentinc/terraform-provider-confluent",
+  "skills": [
+    ".claude/skills/docs-drift/SKILL.md",
+    ".claude/skills/issue-dedup/SKILL.md",
+    ".claude/skills/pr-review/SKILL.md"
+  ],
+  "tree_sha": "d499bb164ef4e2d93e01692bd42f20bc0097d4b0",
+  "truncated": false
+}

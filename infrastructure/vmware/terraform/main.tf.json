@@ -1,0 +1,47 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "vcd": {
+        "source": "vmware/vcd",
+        "version": "3.14.2"
+      }
+    }
+  },
+  "provider": {
+    "vcd": {
+      "org": "${var.provider_org}",
+      "url": "${var.provider_url}"
+    }
+  },
+  "resource": {
+    "vcd_vapp_org_network": {
+      "example": {
+        "org_network_name": "${var.sandbox_org_network_name}",
+        "vapp_name": "${var.sandbox_vapp_name}"
+      }
+    }
+  },
+  "variable": {
+    "provider_org": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "provider_url": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_org_network_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_vapp_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

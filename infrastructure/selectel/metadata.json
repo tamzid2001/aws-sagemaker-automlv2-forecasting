@@ -1,0 +1,51 @@
+{
+  "archive_sha256": "1a675a30bff7068fbf090ad6ceae30714ed7b4642c044e187ee62317fdf01563",
+  "category": "Regional IaaS",
+  "data_sources": 46,
+  "display_name": "Selectel",
+  "download_url": "https://github.com/selectel/terraform-provider-selectel/releases/download/v9.11.0/terraform-provider-selectel_9.11.0_linux_amd64.zip",
+  "downloads": 4379253,
+  "ephemeral_resources": 0,
+  "families": 13,
+  "functions": 0,
+  "key": "selectel",
+  "name": "Selectel",
+  "provider_required": [
+    "auth_region",
+    "auth_url",
+    "domain_name",
+    "password",
+    "username"
+  ],
+  "published_at": "2026-12-18T08:30:06Z",
+  "registry": "https://registry.terraform.io/providers/selectel/selectel/9.11.0/docs",
+  "repo": "https://github.com/selectel/terraform-provider-selectel",
+  "resources": 86,
+  "schema_sha256": "a1f487eb364222e1b59d7157ec7eaa5879a86830cee515c8dcd91b5f71adab6f",
+  "source": "selectel/selectel",
+  "source_index": {
+    "documentation_paths": 138,
+    "example_paths": 279,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 137,
+    "revision": "v9.11.0",
+    "tree_sha": "4b1ca6394667922161eeef64a82773a3b678ee82",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "selectel_dedicated_os_v1",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "selectel_dedicated_os_v1",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "9.11.0"
+}

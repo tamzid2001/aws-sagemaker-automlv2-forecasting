@@ -1,0 +1,1 @@
+{"maas_static_route":{"attributes":{"destination":{"required":true,"type":"string"},"gateway_ip":{"required":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"metric":{"optional":true,"type":"number"},"source":{"required":true,"type":"string"}},"blocks":{}}}

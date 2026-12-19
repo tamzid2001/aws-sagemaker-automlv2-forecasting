@@ -1,0 +1,56 @@
+{
+  "archive_sha256": "600f6462fc973629d33a78fea32ab7ff7b401a86d42fd8afa325fbaded17e85c",
+  "category": "Database platform",
+  "data_sources": 4,
+  "display_name": "Supabase",
+  "download_url": "https://github.com/supabase/terraform-provider-supabase/releases/download/v1.12.1/terraform-provider-supabase_1.12.1_linux_amd64.zip",
+  "downloads": 2059374,
+  "ephemeral_resources": 0,
+  "families": 9,
+  "functions": 0,
+  "key": "supabase",
+  "name": "Supabase",
+  "provider_required": [],
+  "published_at": "2026-12-08T21:06:07.912502Z",
+  "registry": "https://registry.terraform.io/providers/supabase/supabase/1.12.1/docs",
+  "repo": "https://github.com/supabase/terraform-provider-supabase",
+  "resources": 7,
+  "schema_sha256": "3e1e8cc3fa40eec62c52edd0eba0126a82eea82430605b5b8bbd1065ccec4d2e",
+  "source": "supabase/supabase",
+  "source_index": {
+    "documentation_paths": 13,
+    "example_paths": 33,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 13,
+    "revision": "v1.12.1",
+    "tree_sha": "7620d58cfff2f6ff3f6c0524c372d845388e4fba",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [
+          {
+            "severity": "error",
+            "summary": "Invalid Attribute Combination"
+          }
+        ],
+        "kind": "resource",
+        "name": "supabase_project",
+        "valid": false
+      },
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "supabase_branch",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "supabase_branch",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "1.12.1"
+}

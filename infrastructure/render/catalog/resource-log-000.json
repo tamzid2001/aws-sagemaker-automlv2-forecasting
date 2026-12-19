@@ -1,0 +1,1 @@
+{"render_log_stream":{"attributes":{"endpoint":{"optional":true,"type":"string"},"preview":{"required":true,"type":"string"},"token":{"optional":true,"sensitive":true,"type":"string"}},"blocks":{}}}

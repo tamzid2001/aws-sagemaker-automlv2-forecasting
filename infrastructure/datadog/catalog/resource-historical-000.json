@@ -1,0 +1,1 @@
+{"datadog_historical_metrics_configuration":{"attributes":{"id":{"computed":true,"type":"string"},"name":{"required":true,"type":"string"}},"blocks":{}}}

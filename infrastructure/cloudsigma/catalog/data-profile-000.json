@@ -1,0 +1,1 @@
+{"cloudsigma_profile":{"attributes":{"address":{"computed":true,"type":"string"},"company":{"computed":true,"type":"string"},"first_name":{"computed":true,"type":"string"},"id":{"computed":true,"type":"string"},"last_name":{"computed":true,"type":"string"},"title":{"computed":true,"type":"string"},"uuid":{"computed":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"upcloud_tags":{"attributes":{"id":{"computed":true,"type":"string"}},"blocks":{"tags":{"block":{"attributes":{"description":{"computed":true,"type":"string"},"name":{"computed":true,"type":"string"},"servers":{"computed":true,"type":["set","string"]}},"blocks":{}},"mode":"set"}}}}

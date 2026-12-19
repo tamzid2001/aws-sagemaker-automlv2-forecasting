@@ -1,0 +1,1 @@
+{"attributes":{"zerotier_central_token":{"required":true,"type":"string"},"zerotier_central_url":{"optional":true,"type":"string"}},"blocks":{}}

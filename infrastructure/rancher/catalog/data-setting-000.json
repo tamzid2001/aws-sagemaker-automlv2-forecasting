@@ -1,0 +1,1 @@
+{"rancher2_setting":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"},"value":{"computed":true,"type":"string"}},"blocks":{}}}

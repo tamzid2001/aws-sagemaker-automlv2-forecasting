@@ -1,0 +1,1 @@
+{"neon_database":{"attributes":{"branch_id":{"required":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"},"owner_name":{"required":true,"type":"string"},"project_id":{"required":true,"type":"string"}},"blocks":{}}}

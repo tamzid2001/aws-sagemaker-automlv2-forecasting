@@ -1,0 +1,56 @@
+{
+  "archive_sha256": "ed5f142a8b0627bcc2ae1d47bb750146701aed3b21485c3cf2bcc80fcf93deab",
+  "category": "Regional IaaS",
+  "data_sources": 17,
+  "display_name": "UpCloud",
+  "download_url": "https://github.com/UpCloudLtd/terraform-provider-upcloud/releases/download/v5.50.1/terraform-provider-upcloud_5.50.1_linux_amd64.zip",
+  "downloads": 6305613,
+  "ephemeral_resources": 2,
+  "families": 19,
+  "functions": 0,
+  "key": "upcloud",
+  "name": "UpCloud",
+  "provider_required": [],
+  "published_at": "2026-12-07T09:51:25Z",
+  "registry": "https://registry.terraform.io/providers/upcloudltd/upcloud/5.50.1/docs",
+  "repo": "https://github.com/UpCloudLtd/terraform-provider-upcloud",
+  "resources": 48,
+  "schema_sha256": "3f61b116e1c536cf034aa1285cb6aaf3578b123b525e69ae7a100993135cfc81",
+  "source": "upcloudltd/upcloud",
+  "source_index": {
+    "documentation_paths": 71,
+    "example_paths": 74,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 71,
+    "revision": "v5.50.1",
+    "tree_sha": "60861a8c16477742a6001526e098409b63ecd910",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [
+          {
+            "severity": "error",
+            "summary": "Invalid Block"
+          }
+        ],
+        "kind": "resource",
+        "name": "upcloud_network",
+        "valid": false
+      },
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "upcloud_managed_object_storage_bucket",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "upcloud_managed_object_storage_bucket",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "5.50.1"
+}

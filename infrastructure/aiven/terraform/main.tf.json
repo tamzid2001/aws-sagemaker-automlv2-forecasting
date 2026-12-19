@@ -1,0 +1,37 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "aiven": {
+        "source": "aiven/aiven",
+        "version": "4.68.1"
+      }
+    }
+  },
+  "resource": {
+    "aiven_organization_vpc": {
+      "example": {
+        "cloud_name": "${var.sandbox_cloud_name}",
+        "network_cidr": "${var.sandbox_network_cidr}",
+        "organization_id": "${var.sandbox_organization_id}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_cloud_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_network_cidr": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_organization_id": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

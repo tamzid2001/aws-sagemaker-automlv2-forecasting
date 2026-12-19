@@ -1,0 +1,1 @@
+{"confluent_service_account":{"attributes":{"api_version":{"computed":true,"type":"string"},"description":{"computed":true,"type":"string"},"display_name":{"computed":true,"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"kind":{"computed":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"civo_reserved_ip":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"ip":{"computed":true,"type":"string"},"name":{"required":true,"type":"string"},"region":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

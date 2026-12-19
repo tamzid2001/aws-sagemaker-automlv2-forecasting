@@ -1,0 +1,1 @@
+{"app":{"data":["koyeb_app"],"resource":["koyeb_app"]},"domain":{"data":["koyeb_domain"],"resource":["koyeb_domain"]},"secret":{"data":["koyeb_secret"],"resource":["koyeb_secret"]},"service":{"data":["koyeb_service","koyeb_service_pool"],"resource":["koyeb_service","koyeb_service_pool","koyeb_service_pool_claim"]},"volume":{"resource":["koyeb_volume"]}}

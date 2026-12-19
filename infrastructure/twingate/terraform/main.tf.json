@@ -1,0 +1,25 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "twingate": {
+        "source": "twingate/twingate",
+        "version": "5.3.1"
+      }
+    }
+  },
+  "resource": {
+    "twingate_remote_network": {
+      "example": {
+        "name": "${var.sandbox_name}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

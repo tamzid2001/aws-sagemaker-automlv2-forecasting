@@ -1,0 +1,1 @@
+{"exoscale_anti_affinity_group":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"instances":{"computed":true,"type":["set","string"]},"name":{"computed":true,"optional":true,"type":"string"}},"blocks":{"timeouts":{"block":{"attributes":{"read":{"optional":true,"type":"string"}},"blocks":{}},"mode":"single"}}}}

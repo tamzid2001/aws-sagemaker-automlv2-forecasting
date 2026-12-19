@@ -1,0 +1,1397 @@
+{
+  "description": "Terraform Selectel provider",
+  "docs": [
+    "docs/acc-tests.md",
+    "docs/data-sources/cloudbackup_checkpoint_v2.md",
+    "docs/data-sources/cloudbackup_plan_v2.md",
+    "docs/data-sources/compute_availability_zones_v2.md",
+    "docs/data-sources/compute_flavor_v2.md",
+    "docs/data-sources/compute_image_ids_v2.md",
+    "docs/data-sources/compute_image_v2.md",
+    "docs/data-sources/compute_instance_v2.md",
+    "docs/data-sources/compute_keypair_v2.md",
+    "docs/data-sources/compute_servergroup_v2.md",
+    "docs/data-sources/compute_snapshot_v3.md",
+    "docs/data-sources/compute_volume_type_v3.md",
+    "docs/data-sources/compute_volume_v3.md",
+    "docs/data-sources/dbaas_available_extension_v1.md",
+    "docs/data-sources/dbaas_clickhouse_configuration_parameter_v2.md",
+    "docs/data-sources/dbaas_configuration_parameter_v1.md",
+    "docs/data-sources/dbaas_datastore_type_v1.md",
+    "docs/data-sources/dbaas_datastore_type_v2.md",
+    "docs/data-sources/dbaas_flavor_v1.md",
+    "docs/data-sources/dbaas_flavor_v2.md",
+    "docs/data-sources/dbaas_prometheus_metric_token_v1.md",
+    "docs/data-sources/dbaas_roles_v1.md",
+    "docs/data-sources/dbaas_user_setting_parameter_v1.md",
+    "docs/data-sources/dedicated_configuration_v1.md",
+    "docs/data-sources/dedicated_location_v1.md",
+    "docs/data-sources/dedicated_os_v1.md",
+    "docs/data-sources/dedicated_private_subnet_v1.md",
+    "docs/data-sources/dedicated_public_subnet_v1.md",
+    "docs/data-sources/dedicated_servers_v1.md",
+    "docs/data-sources/domains_domain_v1.md",
+    "docs/data-sources/domains_rrset_v2.md",
+    "docs/data-sources/domains_zone_v2.md",
+    "docs/data-sources/filestorage_availability_zones_v2.md",
+    "docs/data-sources/filestorage_share_v2.md",
+    "docs/data-sources/global_router_quota_v1.md",
+    "docs/data-sources/global_router_service_v1.md",
+    "docs/data-sources/global_router_zone_group_v1.md",
+    "docs/data-sources/global_router_zone_v1.md",
+    "docs/data-sources/mks_admission_controllers_v1.md",
+    "docs/data-sources/mks_feature_gates_v1.md",
+    "docs/data-sources/mks_kube_versions_v1.md",
+    "docs/data-sources/mks_kubeconfig_v1.md",
+    "docs/data-sources/vpc_network_subnet_v2.md",
+    "docs/data-sources/vpc_network_v2.md",
+    "docs/data-sources/vpc_port_v2.md",
+    "docs/data-sources/vpc_router_v2.md",
+    "docs/data-sources/vpc_secgroup_v2.md",
+    "docs/guides/upgrading_to_version_4.md",
+    "docs/guides/upgrading_to_version_5.md",
+    "docs/guides/upgrading_to_version_6.md",
+    "docs/guides/upgrading_to_version_9_1.md",
+    "docs/index.md",
+    "docs/resources/cloudbackup_plan_v2.md",
+    "docs/resources/compute_flavor_v2.md",
+    "docs/resources/compute_image_access_accept_v2.md",
+    "docs/resources/compute_image_access_v2.md",
+    "docs/resources/compute_image_v2.md",
+    "docs/resources/compute_instance_v2.md",
+    "docs/resources/compute_interface_attach_v2.md",
+    "docs/resources/compute_keypair_v2.md",
+    "docs/resources/compute_servergroup_v2.md",
+    "docs/resources/compute_volume_attach_v2.md",
+    "docs/resources/compute_volume_v3.md",
+    "docs/resources/craas_registry_v1.md",
+    "docs/resources/craas_token_v1.md",
+    "docs/resources/craas_token_v2.md",
+    "docs/resources/dbaas_clickhouse_datastore_v2.md",
+    "docs/resources/dbaas_clickhouse_shard_group_v2.md",
+    "docs/resources/dbaas_database_v1.md",
+    "docs/resources/dbaas_datastore_v1.md",
+    "docs/resources/dbaas_extension_v1.md",
+    "docs/resources/dbaas_firewall_v1.md",
+    "docs/resources/dbaas_grant_v1.md",
+    "docs/resources/dbaas_kafka_acl_v1.md",
+    "docs/resources/dbaas_kafka_datastore_v1.md",
+    "docs/resources/dbaas_kafka_topic_v1.md",
+    "docs/resources/dbaas_mysql_database_v1.md",
+    "docs/resources/dbaas_mysql_datastore_v1.md",
+    "docs/resources/dbaas_opensearch_datastore_v2.md",
+    "docs/resources/dbaas_postgresql_database_v1.md",
+    "docs/resources/dbaas_postgresql_datastore_v1.md",
+    "docs/resources/dbaas_postgresql_extension_v1.md",
+    "docs/resources/dbaas_postgresql_logical_replication_slot_v1.md",
+    "docs/resources/dbaas_prometheus_metric_token_v1.md",
+    "docs/resources/dbaas_redis_datastore_v1.md",
+    "docs/resources/dbaas_user_v1.md",
+    "docs/resources/dedicated_private_subnet_v1.md",
+    "docs/resources/dedicated_server_v1.md",
+    "docs/resources/dedicated_ssh_keys_v1.md",
+    "docs/resources/domains_domain_v1.md",
+    "docs/resources/domains_record_v1.md",
+    "docs/resources/domains_rrset_v2.md",
+    "docs/resources/domains_zone_v2.md",
+    "docs/resources/filestorage_share_access_v2.md",
+    "docs/resources/filestorage_share_v2.md",
+    "docs/resources/global_router_dedicated_network_v1.md",
+    "docs/resources/global_router_dedicated_subnet_v1.md",
+    "docs/resources/global_router_router_v1.md",
+    "docs/resources/global_router_static_route_v1.md",
+    "docs/resources/global_router_vpc_network_v1.md",
+    "docs/resources/global_router_vpc_subnet_v1.md",
+    "docs/resources/iam_group_membership_v1.md",
+    "docs/resources/iam_group_v1.md",
+    "docs/resources/iam_oidc_federation_group_mappings_v1.md",
+    "docs/resources/iam_oidc_federation_v1.md",
+    "docs/resources/iam_s3_credentials_v1.md",
+    "docs/resources/iam_saml_federation_certificate_v1.md",
+    "docs/resources/iam_saml_federation_group_mappings_v1.md",
+    "docs/resources/iam_saml_federation_v1.md",
+    "docs/resources/iam_serviceuser_v1.md",
+    "docs/resources/iam_user_v1.md",
+    "docs/resources/mks_cluster_v1.md",
+    "docs/resources/mks_nodegroup_v1.md",
+    "docs/resources/private_dns_service_v1.md",
+    "docs/resources/private_dns_zone_v1.md",
+    "docs/resources/secretsmanager_certificate_v1.md",
+    "docs/resources/secretsmanager_secret_v1.md",
+    "docs/resources/vpc_floatingip_associate_v2.md",
+    "docs/resources/vpc_floatingip_v2.md",
+    "docs/resources/vpc_keypair_v2.md",
+    "docs/resources/vpc_license_v2.md",
+    "docs/resources/vpc_network_subnet_route_v2.md",
+    "docs/resources/vpc_network_subnet_v2.md",
+    "docs/resources/vpc_network_v2.md",
+    "docs/resources/vpc_port_forwarding_v2.md",
+    "docs/resources/vpc_port_secgroup_associate_v2.md",
+    "docs/resources/vpc_port_v2.md",
+    "docs/resources/vpc_project_v2.md",
+    "docs/resources/vpc_public_port_v1.md",
+    "docs/resources/vpc_public_subnet_v2.md",
+    "docs/resources/vpc_rbac_policy_v2.md",
+    "docs/resources/vpc_router_interface_v2.md",
+    "docs/resources/vpc_router_route_v2.md",
+    "docs/resources/vpc_router_routes_v2.md",
+    "docs/resources/vpc_router_v2.md",
+    "docs/resources/vpc_secgroup_rule_v2.md",
+    "docs/resources/vpc_secgroup_v2.md",
+    "docs/resources/vpc_subnet_v2.md"
+  ],
+  "examples": [
+    "examples/data-sources/cloudbackup_checkpoint_v2/example_1.tf",
+    "examples/data-sources/cloudbackup_plan_v2/example_1.tf",
+    "examples/data-sources/dbaas_available_extension_v1/example_1.tf",
+    "examples/data-sources/dbaas_clickhouse_configuration_parameter_v2/example_1.tf",
+    "examples/data-sources/dbaas_configuration_parameter_v1/example_1.tf",
+    "examples/data-sources/dbaas_datastore_type_v1/example_1.tf",
+    "examples/data-sources/dbaas_datastore_type_v1/example_2.tf",
+    "examples/data-sources/dbaas_datastore_type_v1/example_3.tf",
+    "examples/data-sources/dbaas_datastore_type_v1/example_4.tf",
+    "examples/data-sources/dbaas_datastore_type_v1/example_5.tf",
+    "examples/data-sources/dbaas_datastore_type_v1/example_6.tf",
+    "examples/data-sources/dbaas_datastore_type_v1/example_7.tf",
+    "examples/data-sources/dbaas_datastore_type_v1/example_8.tf",
+    "examples/data-sources/dbaas_datastore_type_v2/example_1.tf",
+    "examples/data-sources/dbaas_datastore_type_v2/example_10.tf",
+    "examples/data-sources/dbaas_datastore_type_v2/example_2.tf",
+    "examples/data-sources/dbaas_datastore_type_v2/example_3.tf",
+    "examples/data-sources/dbaas_datastore_type_v2/example_4.tf",
+    "examples/data-sources/dbaas_datastore_type_v2/example_5.tf",
+    "examples/data-sources/dbaas_datastore_type_v2/example_6.tf",
+    "examples/data-sources/dbaas_datastore_type_v2/example_7.tf",
+    "examples/data-sources/dbaas_datastore_type_v2/example_8.tf",
+    "examples/data-sources/dbaas_datastore_type_v2/example_9.tf",
+    "examples/data-sources/dbaas_flavor_v1/example_1.tf",
+    "examples/data-sources/dbaas_flavor_v2/example_1.tf",
+    "examples/data-sources/dbaas_flavor_v2/example_2.tf",
+    "examples/data-sources/dbaas_prometheus_metric_token_v1/example_1.tf",
+    "examples/data-sources/dbaas_roles_v1/example_1.tf",
+    "examples/data-sources/dbaas_user_setting_parameter_v1/example_1.tf",
+    "examples/data-sources/dbaas_user_setting_parameter_v1/example_2.tf",
+    "examples/data-sources/dedicated_configuration_v1/example_1.tf",
+    "examples/data-sources/dedicated_configuration_v1/example_2.tf",
+    "examples/data-sources/dedicated_configuration_v1/example_3.tf",
+    "examples/data-sources/dedicated_configuration_v1/example_4.tf",
+    "examples/data-sources/dedicated_location_v1/example_1.tf",
+    "examples/data-sources/dedicated_os_v1/example_1.tf",
+    "examples/data-sources/dedicated_private_subnet_v1/example_1.tf",
+    "examples/data-sources/dedicated_public_subnet_v1/example_1.tf",
+    "examples/data-sources/dedicated_servers_v1/example_1.tf",
+    "examples/data-sources/domains_domain_v1/example_1.tf",
+    "examples/data-sources/domains_rrset_v2/example_1.tf",
+    "examples/data-sources/domains_zone_v2/example_1.tf",
+    "examples/data-sources/global_router_quota_v1/example_1.tf",
+    "examples/data-sources/global_router_service_v1/example_1.tf",
+    "examples/data-sources/global_router_zone_group_v1/example_1.tf",
+    "examples/data-sources/global_router_zone_v1/example_1.tf",
+    "examples/data-sources/mks_admission_controllers_v1/example_1.tf",
+    "examples/data-sources/mks_feature_gates_v1/example_1.tf",
+    "examples/data-sources/mks_kube_versions_v1/example_1.tf",
+    "examples/data-sources/mks_kubeconfig_v1/example_1.tf",
+    "examples/data-sources/mks_kubeconfig_v1/example_2.tf",
+    "examples/data-sources/selectel_compute_availability_zones_v2/data-source.tf",
+    "examples/data-sources/selectel_compute_flavor_v2/data-source.tf",
+    "examples/data-sources/selectel_compute_image_ids_v2/data-source.tf",
+    "examples/data-sources/selectel_compute_image_v2/data-source.tf",
+    "examples/data-sources/selectel_compute_instance_v2/data-source.tf",
+    "examples/data-sources/selectel_compute_keypair_v2/data-source.tf",
+    "examples/data-sources/selectel_compute_servergroup_v2/data-source.tf",
+    "examples/data-sources/selectel_compute_snapshot_v3/data-source.tf",
+    "examples/data-sources/selectel_compute_volume_type_v3/data-source.tf",
+    "examples/data-sources/selectel_compute_volume_v3/data-source.tf",
+    "examples/data-sources/selectel_filestorage_availability_zones_v2/data-source.tf",
+    "examples/data-sources/selectel_filestorage_share_v2/data-source.tf",
+    "examples/data-sources/selectel_vpc_network_subnet_v2/data-source.tf",
+    "examples/data-sources/selectel_vpc_network_v2/data-source.tf",
+    "examples/data-sources/selectel_vpc_port_v2/data-source.tf",
+    "examples/data-sources/selectel_vpc_router_v2/data-source.tf",
+    "examples/data-sources/selectel_vpc_secgroup_v2/data-source_1.tf",
+    "examples/data-sources/selectel_vpc_secgroup_v2/data-source_2.tf",
+    "examples/example_1.tf",
+    "examples/example_2.tf",
+    "examples/example_3.tf",
+    "examples/example_4.tf",
+    "examples/project-with-floating-ips/main.tf",
+    "examples/project-with-floating-ips/outputs.tf",
+    "examples/resources/cloudbackup_plan_v2/example_1.tf",
+    "examples/resources/craas_registry_v1/example_1.tf",
+    "examples/resources/craas_token_v1/example_1.tf",
+    "examples/resources/craas_token_v1/example_2.tf",
+    "examples/resources/craas_token_v2/example_1.tf",
+    "examples/resources/craas_token_v2/example_2.tf",
+    "examples/resources/dbaas_clickhouse_datastore_v2/example_1.tf",
+    "examples/resources/dbaas_clickhouse_shard_group_v2/example_1.tf",
+    "examples/resources/dbaas_database_v1/example_1.tf",
+    "examples/resources/dbaas_datastore_v1/example_1.tf",
+    "examples/resources/dbaas_extension_v1/example_1.tf",
+    "examples/resources/dbaas_firewall_v1/example_1.tf",
+    "examples/resources/dbaas_firewall_v1/example_2.tf",
+    "examples/resources/dbaas_firewall_v1/example_3.tf",
+    "examples/resources/dbaas_firewall_v1/example_4.tf",
+    "examples/resources/dbaas_grant_v1/example_1.tf",
+    "examples/resources/dbaas_grant_v1/example_2.tf",
+    "examples/resources/dbaas_kafka_acl_v1/example_1.tf",
+    "examples/resources/dbaas_kafka_datastore_v1/example_1.tf",
+    "examples/resources/dbaas_kafka_topic_v1/example_1.tf",
+    "examples/resources/dbaas_mysql_database_v1/example_1.tf",
+    "examples/resources/dbaas_mysql_datastore_v1/example_1.tf",
+    "examples/resources/dbaas_postgresql_database_v1/example_1.tf",
+    "examples/resources/dbaas_postgresql_datastore_v1/example_1.tf",
+    "examples/resources/dbaas_postgresql_datastore_v1/example_2.tf",
+    "examples/resources/dbaas_postgresql_extension_v1/example_1.tf",
+    "examples/resources/dbaas_postgresql_logical_replication_slot_v1/example_1.tf",
+    "examples/resources/dbaas_prometheus_metric_token_v1/example_1.tf",
+    "examples/resources/dbaas_redis_datastore_v1/example_1.tf",
+    "examples/resources/dbaas_user_v1/example_1.tf",
+    "examples/resources/dbaas_user_v1/example_2.tf",
+    "examples/resources/dbaas_user_v1/example_3.tf",
+    "examples/resources/dedicated_private_subnet_v1/example_1.tf",
+    "examples/resources/dedicated_server_v1/example_1.tf",
+    "examples/resources/dedicated_server_v1/example_2.tf",
+    "examples/resources/dedicated_server_v1/example_3.tf",
+    "examples/resources/dedicated_ssh_keys_v1/example_1.tf",
+    "examples/resources/domains_domain_v1/example_1.tf",
+    "examples/resources/domains_record_v1/example_1.tf",
+    "examples/resources/domains_record_v1/example_10.tf",
+    "examples/resources/domains_record_v1/example_2.tf",
+    "examples/resources/domains_record_v1/example_3.tf",
+    "examples/resources/domains_record_v1/example_4.tf",
+    "examples/resources/domains_record_v1/example_5.tf",
+    "examples/resources/domains_record_v1/example_6.tf",
+    "examples/resources/domains_record_v1/example_7.tf",
+    "examples/resources/domains_record_v1/example_8.tf",
+    "examples/resources/domains_record_v1/example_9.tf",
+    "examples/resources/domains_rrset_v2/example_1.tf",
+    "examples/resources/domains_rrset_v2/example_10.tf",
+    "examples/resources/domains_rrset_v2/example_2.tf",
+    "examples/resources/domains_rrset_v2/example_3.tf",
+    "examples/resources/domains_rrset_v2/example_4.tf",
+    "examples/resources/domains_rrset_v2/example_5.tf",
+    "examples/resources/domains_rrset_v2/example_6.tf",
+    "examples/resources/domains_rrset_v2/example_7.tf",
+    "examples/resources/domains_rrset_v2/example_8.tf",
+    "examples/resources/domains_rrset_v2/example_9.tf",
+    "examples/resources/domains_zone_v2/example_1.tf",
+    "examples/resources/global_router_dedicated_network_v1/example_1.tf",
+    "examples/resources/global_router_dedicated_subnet_v1/example_1.tf",
+    "examples/resources/global_router_router_v1/example_1.tf",
+    "examples/resources/global_router_static_route_v1/example_1.tf",
+    "examples/resources/global_router_vpc_network_v1/example_1.tf",
+    "examples/resources/global_router_vpc_subnet_v1/example_1.tf",
+    "examples/resources/iam_group_membership_v1/example_1.tf",
+    "examples/resources/iam_group_v1/example_1.tf",
+    "examples/resources/iam_oidc_federation_group_mappings_v1/example_1.tf",
+    "examples/resources/iam_oidc_federation_v1/example_1.tf",
+    "examples/resources/iam_s3_credentials_v1/example_1.tf",
+    "examples/resources/iam_saml_federation_certificate_v1/example_1.tf",
+    "examples/resources/iam_saml_federation_group_mappings_v1/example_1.tf",
+    "examples/resources/iam_saml_federation_v1/example_1.tf",
+    "examples/resources/iam_serviceuser_v1/example_1.tf",
+    "examples/resources/iam_user_v1/example_1.tf",
+    "examples/resources/mks_cluster_v1/example_1.tf",
+    "examples/resources/mks_cluster_v1/example_2.tf",
+    "examples/resources/mks_nodegroup_v1/example_1.tf",
+    "examples/resources/private_dns_service_v1/example_1.tf",
+    "examples/resources/private_dns_zone_v1/example_1.tf",
+    "examples/resources/secretsmanager_certificate_v1/example_1.tf",
+    "examples/resources/secretsmanager_certificate_v1/example_2.tf",
+    "examples/resources/secretsmanager_certificate_v1/versioning.tf",
+    "examples/resources/secretsmanager_secret_v1/example_1.tf",
+    "examples/resources/secretsmanager_secret_v1/versioning.tf",
+    "examples/resources/selectel_compute_flavor_v2/import-by-string-id.tf",
+    "examples/resources/selectel_compute_flavor_v2/import.sh",
+    "examples/resources/selectel_compute_flavor_v2/resource.tf",
+    "examples/resources/selectel_compute_flavor_v2/resource_gpu.tf",
+    "examples/resources/selectel_compute_image_access_accept_v2/import-by-string-id.tf",
+    "examples/resources/selectel_compute_image_access_accept_v2/import.sh",
+    "examples/resources/selectel_compute_image_access_accept_v2/resource.tf",
+    "examples/resources/selectel_compute_image_access_v2/import-by-string-id.tf",
+    "examples/resources/selectel_compute_image_access_v2/import.sh",
+    "examples/resources/selectel_compute_image_access_v2/resource.tf",
+    "examples/resources/selectel_compute_image_v2/import-by-string-id.tf",
+    "examples/resources/selectel_compute_image_v2/import.sh",
+    "examples/resources/selectel_compute_image_v2/resource.tf",
+    "examples/resources/selectel_compute_image_v2/resource_url.tf",
+    "examples/resources/selectel_compute_instance_v2/import-by-string-id.tf",
+    "examples/resources/selectel_compute_instance_v2/import.sh",
+    "examples/resources/selectel_compute_instance_v2/resource.tf",
+    "examples/resources/selectel_compute_instance_v2/resource_local_disk.tf",
+    "examples/resources/selectel_compute_instance_v2/resource_placement_group.tf",
+    "examples/resources/selectel_compute_interface_attach_v2/import-by-string-id.tf",
+    "examples/resources/selectel_compute_interface_attach_v2/import.sh",
+    "examples/resources/selectel_compute_interface_attach_v2/resource.tf",
+    "examples/resources/selectel_compute_interface_attach_v2/resource_network.tf",
+    "examples/resources/selectel_compute_keypair_v2/import-by-string-id.tf",
+    "examples/resources/selectel_compute_keypair_v2/import.sh",
+    "examples/resources/selectel_compute_keypair_v2/resource.tf",
+    "examples/resources/selectel_compute_servergroup_v2/import-by-string-id.tf",
+    "examples/resources/selectel_compute_servergroup_v2/import.sh",
+    "examples/resources/selectel_compute_servergroup_v2/resource.tf",
+    "examples/resources/selectel_compute_volume_attach_v2/import-by-string-id.tf",
+    "examples/resources/selectel_compute_volume_attach_v2/import.sh",
+    "examples/resources/selectel_compute_volume_attach_v2/resource.tf",
+    "examples/resources/selectel_compute_volume_v3/import-by-string-id.tf",
+    "examples/resources/selectel_compute_volume_v3/import.sh",
+    "examples/resources/selectel_compute_volume_v3/resource.tf",
+    "examples/resources/selectel_compute_volume_v3/resource_iops.tf",
+    "examples/resources/selectel_compute_volume_v3/resource_snapshot.tf",
+    "examples/resources/selectel_filestorage_share_access_v2/import-by-string-id.tf",
+    "examples/resources/selectel_filestorage_share_access_v2/import.sh",
+    "examples/resources/selectel_filestorage_share_access_v2/resource.tf",
+    "examples/resources/selectel_filestorage_share_access_v2/resource_subnet.tf",
+    "examples/resources/selectel_filestorage_share_v2/import-by-string-id.tf",
+    "examples/resources/selectel_filestorage_share_v2/import.sh",
+    "examples/resources/selectel_filestorage_share_v2/resource.tf",
+    "examples/resources/selectel_filestorage_share_v2/resource_availability_zone.tf",
+    "examples/resources/selectel_filestorage_share_v2/resource_cifs.tf",
+    "examples/resources/selectel_vpc_floatingip_associate_v2/import-by-identity.tf",
+    "examples/resources/selectel_vpc_floatingip_associate_v2/import-by-string-id.tf",
+    "examples/resources/selectel_vpc_floatingip_associate_v2/import.sh",
+    "examples/resources/selectel_vpc_floatingip_associate_v2/resource.tf",
+    "examples/resources/selectel_vpc_network_subnet_route_v2/import-by-identity.tf",
+    "examples/resources/selectel_vpc_network_subnet_route_v2/import-by-string-id.tf",
+    "examples/resources/selectel_vpc_network_subnet_route_v2/import.sh",
+    "examples/resources/selectel_vpc_network_subnet_route_v2/resource.tf",
+    "examples/resources/selectel_vpc_network_subnet_v2/import-by-identity.tf",
+    "examples/resources/selectel_vpc_network_subnet_v2/import-by-string-id.tf",
+    "examples/resources/selectel_vpc_network_subnet_v2/import.sh",
+    "examples/resources/selectel_vpc_network_subnet_v2/resource.tf",
+    "examples/resources/selectel_vpc_network_v2/import-by-identity.tf",
+    "examples/resources/selectel_vpc_network_v2/import-by-string-id.tf",
+    "examples/resources/selectel_vpc_network_v2/import.sh",
+    "examples/resources/selectel_vpc_network_v2/resource.tf",
+    "examples/resources/selectel_vpc_port_forwarding_v2/import-by-identity.tf",
+    "examples/resources/selectel_vpc_port_forwarding_v2/import-by-string-id.tf",
+    "examples/resources/selectel_vpc_port_forwarding_v2/import.sh",
+    "examples/resources/selectel_vpc_port_forwarding_v2/resource.tf",
+    "examples/resources/selectel_vpc_port_secgroup_associate_v2/import-by-identity.tf",
+    "examples/resources/selectel_vpc_port_secgroup_associate_v2/import-by-string-id.tf",
+    "examples/resources/selectel_vpc_port_secgroup_associate_v2/import.sh",
+    "examples/resources/selectel_vpc_port_secgroup_associate_v2/resource_1.tf",
+    "examples/resources/selectel_vpc_port_secgroup_associate_v2/resource_2.tf",
+    "examples/resources/selectel_vpc_port_v2/import-by-identity.tf",
+    "examples/resources/selectel_vpc_port_v2/import-by-string-id.tf",
+    "examples/resources/selectel_vpc_port_v2/import.sh",
+    "examples/resources/selectel_vpc_port_v2/resource.tf",
+    "examples/resources/selectel_vpc_public_port_v1/import-by-identity.tf",
+    "examples/resources/selectel_vpc_public_port_v1/import-by-string-id.tf",
+    "examples/resources/selectel_vpc_public_port_v1/import.sh",
+    "examples/resources/selectel_vpc_public_port_v1/resource.tf",
+    "examples/resources/selectel_vpc_public_subnet_v2/import.sh",
+    "examples/resources/selectel_vpc_public_subnet_v2/resource.tf",
+    "examples/resources/selectel_vpc_rbac_policy_v2/import-by-identity.tf",
+    "examples/resources/selectel_vpc_rbac_policy_v2/import-by-string-id.tf",
+    "examples/resources/selectel_vpc_rbac_policy_v2/import.sh",
+    "examples/resources/selectel_vpc_rbac_policy_v2/resource.tf",
+    "examples/resources/selectel_vpc_router_interface_v2/import-by-identity.tf",
+    "examples/resources/selectel_vpc_router_interface_v2/import-by-string-id.tf",
+    "examples/resources/selectel_vpc_router_interface_v2/import.sh",
+    "examples/resources/selectel_vpc_router_interface_v2/resource_1.tf",
+    "examples/resources/selectel_vpc_router_interface_v2/resource_2.tf",
+    "examples/resources/selectel_vpc_router_route_v2/import-by-identity.tf",
+    "examples/resources/selectel_vpc_router_route_v2/import-by-string-id.tf",
+    "examples/resources/selectel_vpc_router_route_v2/import.sh",
+    "examples/resources/selectel_vpc_router_route_v2/resource.tf",
+    "examples/resources/selectel_vpc_router_routes_v2/import-by-identity.tf",
+    "examples/resources/selectel_vpc_router_routes_v2/import-by-string-id.tf",
+    "examples/resources/selectel_vpc_router_routes_v2/import.sh",
+    "examples/resources/selectel_vpc_router_routes_v2/resource.tf",
+    "examples/resources/selectel_vpc_router_v2/import-by-identity.tf",
+    "examples/resources/selectel_vpc_router_v2/import-by-string-id.tf",
+    "examples/resources/selectel_vpc_router_v2/import.sh",
+    "examples/resources/selectel_vpc_router_v2/resource.tf",
+    "examples/resources/selectel_vpc_router_v2/resource_ha.tf",
+    "examples/resources/selectel_vpc_secgroup_rule_v2/import-by-identity.tf",
+    "examples/resources/selectel_vpc_secgroup_rule_v2/import-by-string-id.tf",
+    "examples/resources/selectel_vpc_secgroup_rule_v2/import.sh",
+    "examples/resources/selectel_vpc_secgroup_rule_v2/resource_1.tf",
+    "examples/resources/selectel_vpc_secgroup_rule_v2/resource_2.tf",
+    "examples/resources/selectel_vpc_secgroup_v2/import-by-identity.tf",
+    "examples/resources/selectel_vpc_secgroup_v2/import-by-string-id.tf",
+    "examples/resources/selectel_vpc_secgroup_v2/import.sh",
+    "examples/resources/selectel_vpc_secgroup_v2/resource_1.tf",
+    "examples/resources/selectel_vpc_secgroup_v2/resource_2.tf",
+    "examples/resources/vpc_floatingip_v2/example_1.tf",
+    "examples/resources/vpc_keypair_v2/example_1.tf",
+    "examples/resources/vpc_license_v2/example_1.tf",
+    "examples/resources/vpc_project_v2/example_1.tf",
+    "examples/resources/vpc_project_v2/example_2.tf",
+    "examples/resources/vpc_subnet_v2/example_1.tf"
+  ],
+  "key": "selectel",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/selectel/selectel/9.11.0/docs",
+  "published_at": "2026-12-18T08:30:06Z",
+  "registry": "https://registry.terraform.io/v1/providers/selectel/selectel/9.11.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloudbackup_checkpoint_v2.md",
+      "slug": "cloudbackup_checkpoint_v2",
+      "subcategory": "",
+      "title": "cloudbackup_checkpoint_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloudbackup_plan_v2.md",
+      "slug": "cloudbackup_plan_v2",
+      "subcategory": "",
+      "title": "cloudbackup_plan_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_availability_zones_v2.md",
+      "slug": "compute_availability_zones_v2",
+      "subcategory": "",
+      "title": "compute_availability_zones_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_flavor_v2.md",
+      "slug": "compute_flavor_v2",
+      "subcategory": "",
+      "title": "compute_flavor_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_image_ids_v2.md",
+      "slug": "compute_image_ids_v2",
+      "subcategory": "",
+      "title": "compute_image_ids_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_image_v2.md",
+      "slug": "compute_image_v2",
+      "subcategory": "",
+      "title": "compute_image_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_instance_v2.md",
+      "slug": "compute_instance_v2",
+      "subcategory": "",
+      "title": "compute_instance_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_keypair_v2.md",
+      "slug": "compute_keypair_v2",
+      "subcategory": "",
+      "title": "compute_keypair_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_servergroup_v2.md",
+      "slug": "compute_servergroup_v2",
+      "subcategory": "",
+      "title": "compute_servergroup_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_snapshot_v3.md",
+      "slug": "compute_snapshot_v3",
+      "subcategory": "",
+      "title": "compute_snapshot_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_volume_type_v3.md",
+      "slug": "compute_volume_type_v3",
+      "subcategory": "",
+      "title": "compute_volume_type_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_volume_v3.md",
+      "slug": "compute_volume_v3",
+      "subcategory": "",
+      "title": "compute_volume_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_available_extension_v1.md",
+      "slug": "dbaas_available_extension_v1",
+      "subcategory": "",
+      "title": "dbaas_available_extension_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_clickhouse_configuration_parameter_v2.md",
+      "slug": "dbaas_clickhouse_configuration_parameter_v2",
+      "subcategory": "",
+      "title": "dbaas_clickhouse_configuration_parameter_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_configuration_parameter_v1.md",
+      "slug": "dbaas_configuration_parameter_v1",
+      "subcategory": "",
+      "title": "dbaas_configuration_parameter_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_datastore_type_v1.md",
+      "slug": "dbaas_datastore_type_v1",
+      "subcategory": "",
+      "title": "dbaas_datastore_type_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_datastore_type_v2.md",
+      "slug": "dbaas_datastore_type_v2",
+      "subcategory": "",
+      "title": "dbaas_datastore_type_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_flavor_v1.md",
+      "slug": "dbaas_flavor_v1",
+      "subcategory": "",
+      "title": "dbaas_flavor_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_flavor_v2.md",
+      "slug": "dbaas_flavor_v2",
+      "subcategory": "",
+      "title": "dbaas_flavor_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_prometheus_metric_token_v1.md",
+      "slug": "dbaas_prometheus_metric_token_v1",
+      "subcategory": "",
+      "title": "dbaas_prometheus_metric_token_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_roles_v1.md",
+      "slug": "dbaas_roles_v1",
+      "subcategory": "",
+      "title": "dbaas_roles_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_user_setting_parameter_v1.md",
+      "slug": "dbaas_user_setting_parameter_v1",
+      "subcategory": "",
+      "title": "dbaas_user_setting_parameter_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_configuration_v1.md",
+      "slug": "dedicated_configuration_v1",
+      "subcategory": "",
+      "title": "dedicated_configuration_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_location_v1.md",
+      "slug": "dedicated_location_v1",
+      "subcategory": "",
+      "title": "dedicated_location_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_os_v1.md",
+      "slug": "dedicated_os_v1",
+      "subcategory": "",
+      "title": "dedicated_os_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_private_subnet_v1.md",
+      "slug": "dedicated_private_subnet_v1",
+      "subcategory": "",
+      "title": "dedicated_private_subnet_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_public_subnet_v1.md",
+      "slug": "dedicated_public_subnet_v1",
+      "subcategory": "",
+      "title": "dedicated_public_subnet_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_servers_v1.md",
+      "slug": "dedicated_servers_v1",
+      "subcategory": "",
+      "title": "dedicated_servers_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/domains_domain_v1.md",
+      "slug": "domains_domain_v1",
+      "subcategory": "",
+      "title": "domains_domain_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/domains_rrset_v2.md",
+      "slug": "domains_rrset_v2",
+      "subcategory": "",
+      "title": "domains_rrset_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/domains_zone_v2.md",
+      "slug": "domains_zone_v2",
+      "subcategory": "",
+      "title": "domains_zone_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/filestorage_availability_zones_v2.md",
+      "slug": "filestorage_availability_zones_v2",
+      "subcategory": "",
+      "title": "filestorage_availability_zones_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/filestorage_share_v2.md",
+      "slug": "filestorage_share_v2",
+      "subcategory": "",
+      "title": "filestorage_share_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/global_router_quota_v1.md",
+      "slug": "global_router_quota_v1",
+      "subcategory": "",
+      "title": "global_router_quota_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/global_router_service_v1.md",
+      "slug": "global_router_service_v1",
+      "subcategory": "",
+      "title": "global_router_service_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/global_router_zone_group_v1.md",
+      "slug": "global_router_zone_group_v1",
+      "subcategory": "",
+      "title": "global_router_zone_group_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/global_router_zone_v1.md",
+      "slug": "global_router_zone_v1",
+      "subcategory": "",
+      "title": "global_router_zone_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mks_admission_controllers_v1.md",
+      "slug": "mks_admission_controllers_v1",
+      "subcategory": "",
+      "title": "mks_admission_controllers_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mks_feature_gates_v1.md",
+      "slug": "mks_feature_gates_v1",
+      "subcategory": "",
+      "title": "mks_feature_gates_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mks_kubeconfig_v1.md",
+      "slug": "mks_kubeconfig_v1",
+      "subcategory": "",
+      "title": "mks_kubeconfig_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mks_kube_versions_v1.md",
+      "slug": "mks_kube_versions_v1",
+      "subcategory": "",
+      "title": "mks_kube_versions_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_network_subnet_v2.md",
+      "slug": "vpc_network_subnet_v2",
+      "subcategory": "",
+      "title": "vpc_network_subnet_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_network_v2.md",
+      "slug": "vpc_network_v2",
+      "subcategory": "",
+      "title": "vpc_network_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_port_v2.md",
+      "slug": "vpc_port_v2",
+      "subcategory": "",
+      "title": "vpc_port_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_router_v2.md",
+      "slug": "vpc_router_v2",
+      "subcategory": "",
+      "title": "vpc_router_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_secgroup_v2.md",
+      "slug": "vpc_secgroup_v2",
+      "subcategory": "",
+      "title": "vpc_secgroup_v2"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/upgrading_to_version_4.md",
+      "slug": "upgrading_to_version_4",
+      "subcategory": "",
+      "title": "Upgrading Terraform Selectel Provider to version 4.0.0"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/upgrading_to_version_5.md",
+      "slug": "upgrading_to_version_5",
+      "subcategory": "",
+      "title": "Upgrading Terraform Selectel Provider to version 5.0.0"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/upgrading_to_version_6.md",
+      "slug": "upgrading_to_version_6",
+      "subcategory": "",
+      "title": "Upgrading Terraform Selectel Provider to version 6.0.0"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/upgrading_to_version_9_1.md",
+      "slug": "upgrading_to_version_9_1",
+      "subcategory": "",
+      "title": "Upgrading Terraform Selectel Provider to version 9.1.0 and later"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloudbackup_plan_v2.md",
+      "slug": "cloudbackup_plan_v2",
+      "subcategory": "",
+      "title": "cloudbackup_plan_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_flavor_v2.md",
+      "slug": "compute_flavor_v2",
+      "subcategory": "",
+      "title": "compute_flavor_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_image_access_accept_v2.md",
+      "slug": "compute_image_access_accept_v2",
+      "subcategory": "",
+      "title": "compute_image_access_accept_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_image_access_v2.md",
+      "slug": "compute_image_access_v2",
+      "subcategory": "",
+      "title": "compute_image_access_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_image_v2.md",
+      "slug": "compute_image_v2",
+      "subcategory": "",
+      "title": "compute_image_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_instance_v2.md",
+      "slug": "compute_instance_v2",
+      "subcategory": "",
+      "title": "compute_instance_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_interface_attach_v2.md",
+      "slug": "compute_interface_attach_v2",
+      "subcategory": "",
+      "title": "compute_interface_attach_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_keypair_v2.md",
+      "slug": "compute_keypair_v2",
+      "subcategory": "",
+      "title": "compute_keypair_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_servergroup_v2.md",
+      "slug": "compute_servergroup_v2",
+      "subcategory": "",
+      "title": "compute_servergroup_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_volume_attach_v2.md",
+      "slug": "compute_volume_attach_v2",
+      "subcategory": "",
+      "title": "compute_volume_attach_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_volume_v3.md",
+      "slug": "compute_volume_v3",
+      "subcategory": "",
+      "title": "compute_volume_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/craas_registry_v1.md",
+      "slug": "craas_registry_v1",
+      "subcategory": "",
+      "title": "craas_registry_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/craas_token_v1.md",
+      "slug": "craas_token_v1",
+      "subcategory": "",
+      "title": "craas_token_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/craas_token_v2.md",
+      "slug": "craas_token_v2",
+      "subcategory": "",
+      "title": "craas_token_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_clickhouse_datastore_v2.md",
+      "slug": "dbaas_clickhouse_datastore_v2",
+      "subcategory": "",
+      "title": "dbaas_clickhouse_datastore_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_clickhouse_shard_group_v2.md",
+      "slug": "dbaas_clickhouse_shard_group_v2",
+      "subcategory": "",
+      "title": "dbaas_clickhouse_shard_group_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_database_v1.md",
+      "slug": "dbaas_database_v1",
+      "subcategory": "",
+      "title": "dbaas_database_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_datastore_v1.md",
+      "slug": "dbaas_datastore_v1",
+      "subcategory": "",
+      "title": "dbaas_datastore_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_extension_v1.md",
+      "slug": "dbaas_extension_v1",
+      "subcategory": "",
+      "title": "dbaas_extension_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_firewall_v1.md",
+      "slug": "dbaas_firewall_v1",
+      "subcategory": "",
+      "title": "dbaas_firewall_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_grant_v1.md",
+      "slug": "dbaas_grant_v1",
+      "subcategory": "",
+      "title": "dbaas_grant_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_kafka_acl_v1.md",
+      "slug": "dbaas_kafka_acl_v1",
+      "subcategory": "",
+      "title": "dbaas_kafka_acl_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_kafka_datastore_v1.md",
+      "slug": "dbaas_kafka_datastore_v1",
+      "subcategory": "",
+      "title": "dbaas_kafka_datastore_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_kafka_topic_v1.md",
+      "slug": "dbaas_kafka_topic_v1",
+      "subcategory": "",
+      "title": "dbaas_kafka_topic_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_mysql_database_v1.md",
+      "slug": "dbaas_mysql_database_v1",
+      "subcategory": "",
+      "title": "dbaas_mysql_database_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_mysql_datastore_v1.md",
+      "slug": "dbaas_mysql_datastore_v1",
+      "subcategory": "",
+      "title": "dbaas_mysql_datastore_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_opensearch_datastore_v2.md",
+      "slug": "dbaas_opensearch_datastore_v2",
+      "subcategory": "",
+      "title": "dbaas_opensearch_datastore_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_postgresql_database_v1.md",
+      "slug": "dbaas_postgresql_database_v1",
+      "subcategory": "",
+      "title": "dbaas_postgresql_database_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_postgresql_datastore_v1.md",
+      "slug": "dbaas_postgresql_datastore_v1",
+      "subcategory": "",
+      "title": "dbaas_postgresql_datastore_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_postgresql_extension_v1.md",
+      "slug": "dbaas_postgresql_extension_v1",
+      "subcategory": "",
+      "title": "dbaas_postgresql_extension_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_postgresql_logical_replication_slot_v1.md",
+      "slug": "dbaas_postgresql_logical_replication_slot_v1",
+      "subcategory": "",
+      "title": "dbaas_postgresql_logical_replication_slot_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_prometheus_metric_token_v1.md",
+      "slug": "dbaas_prometheus_metric_token_v1",
+      "subcategory": "",
+      "title": "dbaas_prometheus_metric_token_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_redis_datastore_v1.md",
+      "slug": "dbaas_redis_datastore_v1",
+      "subcategory": "",
+      "title": "dbaas_redis_datastore_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_user_v1.md",
+      "slug": "dbaas_user_v1",
+      "subcategory": "",
+      "title": "dbaas_user_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dedicated_private_subnet_v1.md",
+      "slug": "dedicated_private_subnet_v1",
+      "subcategory": "",
+      "title": "dedicated_private_subnet_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dedicated_server_v1.md",
+      "slug": "dedicated_server_v1",
+      "subcategory": "",
+      "title": "dedicated_server_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dedicated_ssh_keys_v1.md",
+      "slug": "dedicated_ssh_keys_v1",
+      "subcategory": "",
+      "title": "dedicated_ssh_keys_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/domains_domain_v1.md",
+      "slug": "domains_domain_v1",
+      "subcategory": "",
+      "title": "domains_domain_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/domains_record_v1.md",
+      "slug": "domains_record_v1",
+      "subcategory": "",
+      "title": "domains_record_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/domains_rrset_v2.md",
+      "slug": "domains_rrset_v2",
+      "subcategory": "",
+      "title": "domains_rrset_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/domains_zone_v2.md",
+      "slug": "domains_zone_v2",
+      "subcategory": "",
+      "title": "domains_zone_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/filestorage_share_access_v2.md",
+      "slug": "filestorage_share_access_v2",
+      "subcategory": "",
+      "title": "filestorage_share_access_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/filestorage_share_v2.md",
+      "slug": "filestorage_share_v2",
+      "subcategory": "",
+      "title": "filestorage_share_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/global_router_dedicated_network_v1.md",
+      "slug": "global_router_dedicated_network_v1",
+      "subcategory": "",
+      "title": "global_router_dedicated_network_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/global_router_dedicated_subnet_v1.md",
+      "slug": "global_router_dedicated_subnet_v1",
+      "subcategory": "",
+      "title": "global_router_dedicated_subnet_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/global_router_router_v1.md",
+      "slug": "global_router_router_v1",
+      "subcategory": "",
+      "title": "global_router_router_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/global_router_static_route_v1.md",
+      "slug": "global_router_static_route_v1",
+      "subcategory": "",
+      "title": "global_router_static_route_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/global_router_vpc_network_v1.md",
+      "slug": "global_router_vpc_network_v1",
+      "subcategory": "",
+      "title": "global_router_vpc_network_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/global_router_vpc_subnet_v1.md",
+      "slug": "global_router_vpc_subnet_v1",
+      "subcategory": "",
+      "title": "global_router_vpc_subnet_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_group_membership_v1.md",
+      "slug": "iam_group_membership_v1",
+      "subcategory": "",
+      "title": "iam_group_membership_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_group_v1.md",
+      "slug": "iam_group_v1",
+      "subcategory": "",
+      "title": "iam_group_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_oidc_federation_group_mappings_v1.md",
+      "slug": "iam_oidc_federation_group_mappings_v1",
+      "subcategory": "",
+      "title": "iam_oidc_federation_group_mappings_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_oidc_federation_v1.md",
+      "slug": "iam_oidc_federation_v1",
+      "subcategory": "",
+      "title": "iam_oidc_federation_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_s3_credentials_v1.md",
+      "slug": "iam_s3_credentials_v1",
+      "subcategory": "",
+      "title": "iam_s3_credentials_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_saml_federation_certificate_v1.md",
+      "slug": "iam_saml_federation_certificate_v1",
+      "subcategory": "",
+      "title": "iam_saml_federation_certificate_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_saml_federation_group_mappings_v1.md",
+      "slug": "iam_saml_federation_group_mappings_v1",
+      "subcategory": "",
+      "title": "iam_saml_federation_group_mappings_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_saml_federation_v1.md",
+      "slug": "iam_saml_federation_v1",
+      "subcategory": "",
+      "title": "iam_saml_federation_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_serviceuser_v1.md",
+      "slug": "iam_serviceuser_v1",
+      "subcategory": "",
+      "title": "iam_serviceuser_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_user_v1.md",
+      "slug": "iam_user_v1",
+      "subcategory": "",
+      "title": "iam_user_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mks_cluster_v1.md",
+      "slug": "mks_cluster_v1",
+      "subcategory": "",
+      "title": "mks_cluster_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mks_nodegroup_v1.md",
+      "slug": "mks_nodegroup_v1",
+      "subcategory": "",
+      "title": "mks_nodegroup_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/private_dns_service_v1.md",
+      "slug": "private_dns_service_v1",
+      "subcategory": "",
+      "title": "private_dns_service_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/private_dns_zone_v1.md",
+      "slug": "private_dns_zone_v1",
+      "subcategory": "",
+      "title": "private_dns_zone_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/secretsmanager_certificate_v1.md",
+      "slug": "secretsmanager_certificate_v1",
+      "subcategory": "",
+      "title": "secretsmanager_certificate_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/secretsmanager_secret_v1.md",
+      "slug": "secretsmanager_secret_v1",
+      "subcategory": "",
+      "title": "secretsmanager_secret_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_floatingip_associate_v2.md",
+      "slug": "vpc_floatingip_associate_v2",
+      "subcategory": "",
+      "title": "vpc_floatingip_associate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_floatingip_v2.md",
+      "slug": "vpc_floatingip_v2",
+      "subcategory": "",
+      "title": "vpc_floatingip_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_keypair_v2.md",
+      "slug": "vpc_keypair_v2",
+      "subcategory": "",
+      "title": "vpc_keypair_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_license_v2.md",
+      "slug": "vpc_license_v2",
+      "subcategory": "",
+      "title": "vpc_license_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_network_subnet_route_v2.md",
+      "slug": "vpc_network_subnet_route_v2",
+      "subcategory": "",
+      "title": "vpc_network_subnet_route_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_network_subnet_v2.md",
+      "slug": "vpc_network_subnet_v2",
+      "subcategory": "",
+      "title": "vpc_network_subnet_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_network_v2.md",
+      "slug": "vpc_network_v2",
+      "subcategory": "",
+      "title": "vpc_network_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_port_forwarding_v2.md",
+      "slug": "vpc_port_forwarding_v2",
+      "subcategory": "",
+      "title": "vpc_port_forwarding_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_port_secgroup_associate_v2.md",
+      "slug": "vpc_port_secgroup_associate_v2",
+      "subcategory": "",
+      "title": "vpc_port_secgroup_associate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_port_v2.md",
+      "slug": "vpc_port_v2",
+      "subcategory": "",
+      "title": "vpc_port_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_project_v2.md",
+      "slug": "vpc_project_v2",
+      "subcategory": "",
+      "title": "vpc_project_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_public_port_v1.md",
+      "slug": "vpc_public_port_v1",
+      "subcategory": "",
+      "title": "vpc_public_port_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_public_subnet_v2.md",
+      "slug": "vpc_public_subnet_v2",
+      "subcategory": "",
+      "title": "vpc_public_subnet_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_rbac_policy_v2.md",
+      "slug": "vpc_rbac_policy_v2",
+      "subcategory": "",
+      "title": "vpc_rbac_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_router_interface_v2.md",
+      "slug": "vpc_router_interface_v2",
+      "subcategory": "",
+      "title": "vpc_router_interface_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_router_routes_v2.md",
+      "slug": "vpc_router_routes_v2",
+      "subcategory": "",
+      "title": "vpc_router_routes_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_router_route_v2.md",
+      "slug": "vpc_router_route_v2",
+      "subcategory": "",
+      "title": "vpc_router_route_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_router_v2.md",
+      "slug": "vpc_router_v2",
+      "subcategory": "",
+      "title": "vpc_router_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_secgroup_rule_v2.md",
+      "slug": "vpc_secgroup_rule_v2",
+      "subcategory": "",
+      "title": "vpc_secgroup_rule_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_secgroup_v2.md",
+      "slug": "vpc_secgroup_v2",
+      "subcategory": "",
+      "title": "vpc_secgroup_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_subnet_v2.md",
+      "slug": "vpc_subnet_v2",
+      "subcategory": "",
+      "title": "vpc_subnet_v2"
+    }
+  ],
+  "registry_docs_count": 137,
+  "repo": "selectel/terraform-provider-selectel",
+  "revision": "v9.11.0",
+  "sdk": "https://github.com/selectel/terraform-provider-selectel",
+  "skills": [],
+  "tree_sha": "4b1ca6394667922161eeef64a82773a3b678ee82",
+  "truncated": false
+}

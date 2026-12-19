@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "cf1d7c2a0f2b4219d824e9be1d5486e84bb923d4047e29125a01ab0a6dc9a991",
+  "category": "Regional IaaS",
+  "data_sources": 100,
+  "display_name": "Kingsoft Cloud",
+  "download_url": "https://github.com/kingsoftcloud/terraform-provider-ksyun/releases/download/v1.27.5/terraform-provider-ksyun_1.27.5_linux_amd64.zip",
+  "downloads": 187322,
+  "ephemeral_resources": 0,
+  "families": 75,
+  "functions": 0,
+  "key": "kingsoft",
+  "name": "Kingsoft Cloud",
+  "provider_required": [],
+  "published_at": "2026-12-16T06:33:41Z",
+  "registry": "https://registry.terraform.io/providers/kingsoftcloud/ksyun/1.27.5/docs",
+  "repo": "https://github.com/kingsoftcloud/terraform-provider-ksyun",
+  "resources": 122,
+  "schema_sha256": "1e4c3460c702e27749ece22b0ff946ffda64676078114425bd82fca1f2680679",
+  "source": "kingsoftcloud/ksyun",
+  "source_index": {
+    "documentation_paths": 216,
+    "example_paths": 147,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 216,
+    "revision": "v1.27.5",
+    "tree_sha": "b9621d582a855bb3737b09a79baf645f7da046be",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "ksyun_vpc",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "ksyun_vpc",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "1.27.5"
+}

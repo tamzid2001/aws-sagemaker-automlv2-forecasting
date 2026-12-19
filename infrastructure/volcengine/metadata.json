@@ -1,0 +1,47 @@
+{
+  "archive_sha256": "3547d86cc57e6cf34742bc0966f0a367f4e351780dbc11f84444afb3ff76e3cb",
+  "category": "Regional IaaS",
+  "data_sources": 408,
+  "display_name": "Volcengine",
+  "download_url": "https://github.com/volcengine/terraform-provider-volcengine/releases/download/v0.0.196/terraform-provider-volcengine_0.0.196_linux_amd64.zip",
+  "downloads": 326604,
+  "ephemeral_resources": 0,
+  "families": 78,
+  "functions": 0,
+  "key": "volcengine",
+  "name": "Volcengine",
+  "provider_required": [
+    "region"
+  ],
+  "published_at": "2026-04-10T07:13:28Z",
+  "registry": "https://registry.terraform.io/providers/volcengine/volcengine/0.0.196/docs",
+  "repo": "https://github.com/volcengine/terraform-provider-volcengine",
+  "resources": 408,
+  "schema_sha256": "ac4e289591c8697c07b21629df6096a5728a1e4bd1505299bffedf6397cff2f7",
+  "source": "volcengine/volcengine",
+  "source_index": {
+    "documentation_paths": 804,
+    "example_paths": 818,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 804,
+    "revision": "v0.0.196",
+    "tree_sha": "8cff1813fa4e48937d4ae3a5ac26e86096f2d398",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "volcengine_vpc",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "volcengine_vpc",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "0.0.196"
+}

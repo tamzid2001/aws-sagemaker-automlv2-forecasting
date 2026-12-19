@@ -1,0 +1,1 @@
+{"fastly_package_hash":{"attributes":{"content":{"optional":true,"type":"string"},"filename":{"optional":true,"type":"string"},"hash":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

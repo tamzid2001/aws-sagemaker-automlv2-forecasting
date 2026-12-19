@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "60ee2fc0d688cd896194b8704be77dc6b62832dfc207089081659651d2a4b8ab",
+  "category": "Regional IaaS",
+  "data_sources": 4,
+  "display_name": "Cleura",
+  "download_url": "https://github.com/cleura/terraform-provider-cleura/releases/download/v0.4.1/terraform-provider-cleura_0.4.1_linux_amd64.zip",
+  "downloads": 6323,
+  "ephemeral_resources": 0,
+  "families": 3,
+  "functions": 0,
+  "key": "cleura",
+  "name": "Cleura",
+  "provider_required": [],
+  "published_at": "2026-12-04T08:26:36.246926Z",
+  "registry": "https://registry.terraform.io/providers/cleura/cleura/0.4.1/docs",
+  "repo": "https://github.com/cleura/terraform-provider-cleura",
+  "resources": 7,
+  "schema_sha256": "adc2deaa1104b25395cb52a35f1ea4c7ff4de707cff5a20e407c48769aca85e3",
+  "source": "cleura/cleura",
+  "source_index": {
+    "documentation_paths": 15,
+    "example_paths": 21,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 15,
+    "revision": "v0.4.1",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "cleura_openstack_project",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "cleura_openstack_project",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "0.4.1"
+}

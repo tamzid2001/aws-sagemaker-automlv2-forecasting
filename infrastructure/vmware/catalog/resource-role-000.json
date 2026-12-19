@@ -1,0 +1,1 @@
+{"vcd_role":{"attributes":{"bundle_key":{"computed":true,"type":"string"},"description":{"required":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"},"org":{"optional":true,"type":"string"},"read_only":{"computed":true,"type":"bool"},"rights":{"optional":true,"type":["set","string"]}},"blocks":{}}}

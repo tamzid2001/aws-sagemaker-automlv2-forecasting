@@ -1,0 +1,1 @@
+{"minio_kms_key":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"key_id":{"required":true,"type":"string"}},"blocks":{}}}

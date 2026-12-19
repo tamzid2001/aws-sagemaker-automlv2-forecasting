@@ -1,0 +1,31 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "pnap": {
+        "source": "phoenixnap/pnap",
+        "version": "0.34.3"
+      }
+    }
+  },
+  "resource": {
+    "pnap_private_network": {
+      "example": {
+        "location": "${var.sandbox_location}",
+        "name": "${var.sandbox_name}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_location": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

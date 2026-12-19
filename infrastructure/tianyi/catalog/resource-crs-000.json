@@ -1,0 +1,1 @@
+{"ctyun_crs_vpc_attach":{"attributes":{"id":{"computed":true,"type":"string"},"region_id":{"computed":true,"optional":true,"type":"string"},"subnet_id":{"optional":true,"type":"string"},"vpc_id":{"required":true,"type":"string"}},"blocks":{}}}

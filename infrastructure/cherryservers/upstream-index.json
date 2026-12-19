@@ -1,0 +1,151 @@
+{
+  "description": "Terraform CherryServers provider",
+  "docs": [
+    "docs/data-sources/cycles.md",
+    "docs/data-sources/ip.md",
+    "docs/data-sources/plan.md",
+    "docs/data-sources/plans.md",
+    "docs/data-sources/project.md",
+    "docs/data-sources/region.md",
+    "docs/data-sources/regions.md",
+    "docs/data-sources/server.md",
+    "docs/data-sources/ssh_key.md",
+    "docs/index.md",
+    "docs/resources/ip.md",
+    "docs/resources/project.md",
+    "docs/resources/server.md",
+    "docs/resources/ssh_key.md"
+  ],
+  "examples": [
+    "examples/data-sources/cherryservers_cycles/data-source.tf",
+    "examples/data-sources/cherryservers_ip/data-source.tf",
+    "examples/data-sources/cherryservers_plan/data-source.tf",
+    "examples/data-sources/cherryservers_plans/data-source.tf",
+    "examples/data-sources/cherryservers_project/data-source.tf",
+    "examples/data-sources/cherryservers_region/data-source.tf",
+    "examples/data-sources/cherryservers_regions/data-source.tf",
+    "examples/data-sources/cherryservers_server/data-source.tf",
+    "examples/data-sources/cherryservers_ssh_key/data-source.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/cherryservers_ip/import.sh",
+    "examples/resources/cherryservers_ip/resource.tf",
+    "examples/resources/cherryservers_project/import.sh",
+    "examples/resources/cherryservers_project/resource.tf",
+    "examples/resources/cherryservers_server/import.sh",
+    "examples/resources/cherryservers_server/resource.tf",
+    "examples/resources/cherryservers_ssh_key/import.sh",
+    "examples/resources/cherryservers_ssh_key/resource.tf"
+  ],
+  "key": "cherryservers",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/cherryservers/cherryservers/1.6.1/docs",
+  "published_at": "2026-10-20T15:58:02Z",
+  "registry": "https://registry.terraform.io/v1/providers/cherryservers/cherryservers/1.6.1",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cycles.md",
+      "slug": "cycles",
+      "subcategory": "",
+      "title": "cycles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ip.md",
+      "slug": "ip",
+      "subcategory": "",
+      "title": "ip"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/plan.md",
+      "slug": "plan",
+      "subcategory": "",
+      "title": "plan"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/plans.md",
+      "slug": "plans",
+      "subcategory": "",
+      "title": "plans"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/region.md",
+      "slug": "region",
+      "subcategory": "",
+      "title": "region"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/regions.md",
+      "slug": "regions",
+      "subcategory": "",
+      "title": "regions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/server.md",
+      "slug": "server",
+      "subcategory": "",
+      "title": "server"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ssh_key.md",
+      "slug": "ssh_key",
+      "subcategory": "",
+      "title": "ssh_key"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ip.md",
+      "slug": "ip",
+      "subcategory": "",
+      "title": "ip"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server.md",
+      "slug": "server",
+      "subcategory": "",
+      "title": "server"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ssh_key.md",
+      "slug": "ssh_key",
+      "subcategory": "",
+      "title": "ssh_key"
+    }
+  ],
+  "registry_docs_count": 14,
+  "repo": "cherryservers/terraform-provider-cherryservers",
+  "revision": "v1.6.1",
+  "sdk": "https://github.com/cherryservers/terraform-provider-cherryservers",
+  "skills": [],
+  "tree_sha": "64cebb4c415854655601fd62272a3de084eeec08",
+  "truncated": false
+}

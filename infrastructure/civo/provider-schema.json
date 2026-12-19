@@ -1,0 +1,1 @@
+{"attributes":{"api_endpoint":{"optional":true,"type":"string"},"credentials_file":{"optional":true,"type":"string"},"region":{"optional":true,"type":"string"},"token":{"optional":true,"sensitive":true,"type":"string"}},"blocks":{}}

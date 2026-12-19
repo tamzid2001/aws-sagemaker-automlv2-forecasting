@@ -158,3 +158,7 @@ a live-tested deployment workflow.
 ## Expanded infrastructure catalog (15 additional providers)
 
 This original five-provider SDK catalog is preserved. See [EXPANSION.md](EXPANSION.md) for the 15 additional providers: 13,597 Terraform resource/data-source/ephemeral/function object launchers, 1,126 naming-family launchers, 6,342 REST API operations, 546 indexed upstream skill manifests, and 15 validated Terraform starter stacks. The object types use a different counting methodology from the original 1,166 SDK/API service scripts; do not treat the combined count as distinct marketed products. See [EXPANSION_VALIDATION.md](EXPANSION_VALIDATION.md).
+
+## 75 additional cloud and data-infrastructure platforms
+
+See [EXPANSION_75.md](EXPANSION_75.md) for all 75 provider directories, source links and counts; [EXPANSION_75_VALIDATION.md](EXPANSION_75_VALIDATION.md) for the schema extraction and offline verification. This adds 8,183 object launchers (4,404 managed resources, 3,765 data sources, 12 ephemeral resources, 2 functions), 1,764 naming-family launchers, 2,552 REST operations, 199 inspected upstream agent-skill manifests, and 75 validated Terraform starters. See [agent toolkit references](next-tools/MCP_PROVIDERS.md) and [upstream skills](next-tools/UPSTREAM_SKILLS.md). Coverage is pinned-schema coverage, not every marketed product or live-tested API. No paid cloud operations ran.

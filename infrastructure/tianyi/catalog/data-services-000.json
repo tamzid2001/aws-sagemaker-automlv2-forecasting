@@ -1,0 +1,1 @@
+{"ctyun_services":{"attributes":{"name":{"optional":true,"type":"string"},"services":{"computed":true,"nested":{"attributes":{"code":{"computed":true,"type":"string"},"description":{"computed":true,"type":"string"},"id":{"computed":true,"type":"number"},"name":{"computed":true,"type":"string"}},"blocks":{},"mode":"list"}},"type":{"optional":true,"type":"string"}},"blocks":{}}}

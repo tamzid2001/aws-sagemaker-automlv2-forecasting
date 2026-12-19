@@ -1,0 +1,1 @@
+{"mongodbatlas_mongodb_employee_access_grant":{"attributes":{"cluster_name":{"required":true,"type":"string"},"expiration_time":{"required":true,"type":"string"},"grant_type":{"required":true,"type":"string"},"project_id":{"required":true,"type":"string"}},"blocks":{}}}

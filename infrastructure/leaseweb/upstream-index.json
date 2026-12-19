@@ -1,0 +1,321 @@
+{
+  "description": "The Leaseweb terraform provider plugin",
+  "docs": [
+    "docs/data-sources/dedicated_server.md",
+    "docs/data-sources/dedicated_server_control_panels.md",
+    "docs/data-sources/dedicated_server_credential.md",
+    "docs/data-sources/dedicated_server_operating_systems.md",
+    "docs/data-sources/dedicated_servers.md",
+    "docs/data-sources/dns_resource_record_sets.md",
+    "docs/data-sources/ipmgmt_ips.md",
+    "docs/data-sources/ipmgmt_null_route_history.md",
+    "docs/data-sources/public_cloud_credential.md",
+    "docs/data-sources/public_cloud_images.md",
+    "docs/data-sources/public_cloud_instances.md",
+    "docs/data-sources/public_cloud_isos.md",
+    "docs/data-sources/public_cloud_load_balancer_listeners.md",
+    "docs/data-sources/public_cloud_load_balancers.md",
+    "docs/data-sources/public_cloud_target_groups.md",
+    "docs/index.md",
+    "docs/resources/dedicated_server.md",
+    "docs/resources/dedicated_server_credential.md",
+    "docs/resources/dedicated_server_installation.md",
+    "docs/resources/dedicated_server_notification_setting_bandwidth.md",
+    "docs/resources/dedicated_server_notification_setting_datatraffic.md",
+    "docs/resources/dns_resource_record_set.md",
+    "docs/resources/ipmgmt_ip.md",
+    "docs/resources/ipmgmt_null_route.md",
+    "docs/resources/public_cloud_credential.md",
+    "docs/resources/public_cloud_image.md",
+    "docs/resources/public_cloud_instance.md",
+    "docs/resources/public_cloud_instance_iso.md",
+    "docs/resources/public_cloud_ip.md",
+    "docs/resources/public_cloud_load_balancer.md",
+    "docs/resources/public_cloud_load_balancer_listener.md",
+    "docs/resources/public_cloud_target_group.md"
+  ],
+  "examples": [
+    "examples/data-sources/leaseweb_dedicated_server/data-source.tf",
+    "examples/data-sources/leaseweb_dedicated_server_control_panels/data-source.tf",
+    "examples/data-sources/leaseweb_dedicated_server_credential/data-source.tf",
+    "examples/data-sources/leaseweb_dedicated_server_operating_systems/data-source.tf",
+    "examples/data-sources/leaseweb_dedicated_servers/data-source.tf",
+    "examples/data-sources/leaseweb_dns_resource_record_sets/data-source.tf",
+    "examples/data-sources/leaseweb_ipmgmt_ips/data-source.tf",
+    "examples/data-sources/leaseweb_null_route_history/data-source.tf",
+    "examples/data-sources/leaseweb_public_cloud_credential/data-source.tf",
+    "examples/data-sources/leaseweb_public_cloud_images/data-source.tf",
+    "examples/data-sources/leaseweb_public_cloud_instances/data-source.tf",
+    "examples/data-sources/leaseweb_public_cloud_isos/data-source.tf",
+    "examples/data-sources/leaseweb_public_cloud_load_balancer_listeners/data-source.tf",
+    "examples/data-sources/leaseweb_public_cloud_load_balancers/data-source.tf",
+    "examples/data-sources/leaseweb_public_cloud_target_groups/data-source.tf",
+    "examples/provider/multiple_providers.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/leaseweb_dedicated_server/import.sh",
+    "examples/resources/leaseweb_dedicated_server/resource.tf",
+    "examples/resources/leaseweb_dedicated_server_credential/resource.tf",
+    "examples/resources/leaseweb_dedicated_server_installation/import.sh",
+    "examples/resources/leaseweb_dedicated_server_installation/resource.tf",
+    "examples/resources/leaseweb_dedicated_server_notification_setting_bandwidth/resource.tf",
+    "examples/resources/leaseweb_dedicated_server_notification_setting_datatraffic/resource.tf",
+    "examples/resources/leaseweb_dns_resource_record_set/import.sh",
+    "examples/resources/leaseweb_dns_resource_record_set/resource.tf",
+    "examples/resources/leaseweb_ipmgmt_ip/import.sh",
+    "examples/resources/leaseweb_ipmgmt_ip/resource.tf",
+    "examples/resources/leaseweb_ipmgmt_null_route/import.sh",
+    "examples/resources/leaseweb_ipmgmt_null_route/resource.tf",
+    "examples/resources/leaseweb_public_cloud_credential/resource.tf",
+    "examples/resources/leaseweb_public_cloud_image/resource.tf",
+    "examples/resources/leaseweb_public_cloud_instance/import.sh",
+    "examples/resources/leaseweb_public_cloud_instance/resource.tf",
+    "examples/resources/leaseweb_public_cloud_instance_iso/import.sh",
+    "examples/resources/leaseweb_public_cloud_instance_iso/resource.tf",
+    "examples/resources/leaseweb_public_cloud_ip/import.sh",
+    "examples/resources/leaseweb_public_cloud_ip/resource.tf",
+    "examples/resources/leaseweb_public_cloud_load_balancer/import.sh",
+    "examples/resources/leaseweb_public_cloud_load_balancer/resource.tf",
+    "examples/resources/leaseweb_public_cloud_load_balancer_listener/import.sh",
+    "examples/resources/leaseweb_public_cloud_load_balancer_listener/resource.tf",
+    "examples/resources/leaseweb_public_cloud_target_group/import.sh",
+    "examples/resources/leaseweb_public_cloud_target_group/resource.tf"
+  ],
+  "key": "leaseweb",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/leaseweb/leaseweb/1.32.1/docs",
+  "published_at": "2026-10-23T11:43:47Z",
+  "registry": "https://registry.terraform.io/v1/providers/leaseweb/leaseweb/1.32.1",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_server.md",
+      "slug": "dedicated_server",
+      "subcategory": "",
+      "title": "dedicated_server"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_server_control_panels.md",
+      "slug": "dedicated_server_control_panels",
+      "subcategory": "",
+      "title": "dedicated_server_control_panels"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_server_credential.md",
+      "slug": "dedicated_server_credential",
+      "subcategory": "",
+      "title": "dedicated_server_credential"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_server_operating_systems.md",
+      "slug": "dedicated_server_operating_systems",
+      "subcategory": "",
+      "title": "dedicated_server_operating_systems"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_servers.md",
+      "slug": "dedicated_servers",
+      "subcategory": "",
+      "title": "dedicated_servers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_resource_record_sets.md",
+      "slug": "dns_resource_record_sets",
+      "subcategory": "",
+      "title": "dns_resource_record_sets"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ipmgmt_ips.md",
+      "slug": "ipmgmt_ips",
+      "subcategory": "",
+      "title": "ipmgmt_ips"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ipmgmt_null_route_history.md",
+      "slug": "ipmgmt_null_route_history",
+      "subcategory": "",
+      "title": "ipmgmt_null_route_history"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/public_cloud_credential.md",
+      "slug": "public_cloud_credential",
+      "subcategory": "",
+      "title": "public_cloud_credential"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/public_cloud_images.md",
+      "slug": "public_cloud_images",
+      "subcategory": "",
+      "title": "public_cloud_images"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/public_cloud_instances.md",
+      "slug": "public_cloud_instances",
+      "subcategory": "",
+      "title": "public_cloud_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/public_cloud_isos.md",
+      "slug": "public_cloud_isos",
+      "subcategory": "",
+      "title": "public_cloud_isos"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/public_cloud_load_balancer_listeners.md",
+      "slug": "public_cloud_load_balancer_listeners",
+      "subcategory": "",
+      "title": "public_cloud_load_balancer_listeners"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/public_cloud_load_balancers.md",
+      "slug": "public_cloud_load_balancers",
+      "subcategory": "",
+      "title": "public_cloud_load_balancers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/public_cloud_target_groups.md",
+      "slug": "public_cloud_target_groups",
+      "subcategory": "",
+      "title": "public_cloud_target_groups"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dedicated_server.md",
+      "slug": "dedicated_server",
+      "subcategory": "",
+      "title": "dedicated_server"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dedicated_server_credential.md",
+      "slug": "dedicated_server_credential",
+      "subcategory": "",
+      "title": "dedicated_server_credential"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dedicated_server_installation.md",
+      "slug": "dedicated_server_installation",
+      "subcategory": "",
+      "title": "dedicated_server_installation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dedicated_server_notification_setting_bandwidth.md",
+      "slug": "dedicated_server_notification_setting_bandwidth",
+      "subcategory": "",
+      "title": "dedicated_server_notification_setting_bandwidth"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dedicated_server_notification_setting_datatraffic.md",
+      "slug": "dedicated_server_notification_setting_datatraffic",
+      "subcategory": "",
+      "title": "dedicated_server_notification_setting_datatraffic"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_resource_record_set.md",
+      "slug": "dns_resource_record_set",
+      "subcategory": "",
+      "title": "dns_resource_record_set"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ipmgmt_ip.md",
+      "slug": "ipmgmt_ip",
+      "subcategory": "",
+      "title": "ipmgmt_ip"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ipmgmt_null_route.md",
+      "slug": "ipmgmt_null_route",
+      "subcategory": "",
+      "title": "ipmgmt_null_route"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/public_cloud_credential.md",
+      "slug": "public_cloud_credential",
+      "subcategory": "",
+      "title": "public_cloud_credential"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/public_cloud_image.md",
+      "slug": "public_cloud_image",
+      "subcategory": "",
+      "title": "public_cloud_image"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/public_cloud_instance.md",
+      "slug": "public_cloud_instance",
+      "subcategory": "",
+      "title": "public_cloud_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/public_cloud_instance_iso.md",
+      "slug": "public_cloud_instance_iso",
+      "subcategory": "",
+      "title": "public_cloud_instance_iso"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/public_cloud_ip.md",
+      "slug": "public_cloud_ip",
+      "subcategory": "",
+      "title": "public_cloud_ip"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/public_cloud_load_balancer.md",
+      "slug": "public_cloud_load_balancer",
+      "subcategory": "",
+      "title": "public_cloud_load_balancer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/public_cloud_load_balancer_listener.md",
+      "slug": "public_cloud_load_balancer_listener",
+      "subcategory": "",
+      "title": "public_cloud_load_balancer_listener"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/public_cloud_target_group.md",
+      "slug": "public_cloud_target_group",
+      "subcategory": "",
+      "title": "public_cloud_target_group"
+    }
+  ],
+  "registry_docs_count": 32,
+  "repo": "LeaseWeb/terraform-provider-leaseweb",
+  "revision": "v1.32.1",
+  "sdk": "https://github.com/LeaseWeb/terraform-provider-leaseweb",
+  "skills": [],
+  "tree_sha": "508ef21812c25306035d396e26246a58cdc7b3d4",
+  "truncated": false
+}

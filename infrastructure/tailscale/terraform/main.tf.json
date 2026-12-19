@@ -1,0 +1,31 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "tailscale": {
+        "source": "tailscale/tailscale",
+        "version": "0.30.0"
+      }
+    }
+  },
+  "resource": {
+    "tailscale_service": {
+      "example": {
+        "name": "${var.sandbox_name}",
+        "ports": "${var.sandbox_ports}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_ports": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

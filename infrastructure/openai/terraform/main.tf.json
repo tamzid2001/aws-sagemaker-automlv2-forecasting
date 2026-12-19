@@ -1,0 +1,25 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "openai": {
+        "source": "openai/openai",
+        "version": "2.4.0"
+      }
+    }
+  },
+  "resource": {
+    "openai_project": {
+      "example": {
+        "name": "${var.sandbox_name}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"mongodbatlas_access_list_api_key":{"attributes":{"api_key_id":{"required":true,"type":"string"},"cidr_block":{"computed":true,"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"ip_address":{"computed":true,"optional":true,"type":"string"},"org_id":{"required":true,"type":"string"}},"blocks":{}}}

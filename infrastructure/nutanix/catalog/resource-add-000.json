@@ -1,0 +1,1 @@
+{"nutanix_add_domain_v2":{"attributes":{"domain_ext_id":{"required":true,"type":"string"},"ext_id":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"links":{"computed":true,"type":["list",["object",{"href":"string","rel":"string"}]]},"tenant_id":{"computed":true,"type":"string"}},"blocks":{}}}

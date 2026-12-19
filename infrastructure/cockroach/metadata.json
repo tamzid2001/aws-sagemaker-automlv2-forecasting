@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "c6f163f47417031866513538ff95cec2a4295f848988a258c8c448c361048e2a",
+  "category": "Managed database",
+  "data_sources": 9,
+  "display_name": "CockroachDB Cloud",
+  "download_url": "https://github.com/cockroachdb/terraform-provider-cockroach/releases/download/v1.27.0/terraform-provider-cockroach_1.27.0_linux_amd64.zip",
+  "downloads": 4226619,
+  "ephemeral_resources": 0,
+  "families": 26,
+  "functions": 0,
+  "key": "cockroach",
+  "name": "CockroachDB Cloud",
+  "provider_required": [],
+  "published_at": "2026-12-18T16:49:30Z",
+  "registry": "https://registry.terraform.io/providers/cockroachdb/cockroach/1.27.0/docs",
+  "repo": "https://github.com/cockroachdb/terraform-provider-cockroach",
+  "resources": 32,
+  "schema_sha256": "9e29098bd8971084129f5b7bcb00e05493d7d58e9ed1f51cce4fdfb1091e7f50",
+  "source": "cockroachdb/cockroach",
+  "source_index": {
+    "documentation_paths": 45,
+    "example_paths": 90,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 45,
+    "revision": "v1.27.0",
+    "tree_sha": "10da799299ccd9df6d7cbe1ddd55b0f522d19571",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "cockroach_folder",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "cockroach_folder",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "1.27.0"
+}

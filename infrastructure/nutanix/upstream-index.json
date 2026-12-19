@@ -1,0 +1,3408 @@
+{
+  "archive_sha256": "edbb78e4f65bfac5546d7686b81910fdd94d214bc9f452072728042da438cc56",
+  "description": "Terraform Nutanix Provider",
+  "docs": [
+    "website/docs/d/access_control_policies.html.markdown",
+    "website/docs/d/access_control_policy.html.markdown",
+    "website/docs/d/ad_group_category_mapping_v2.html.markdown",
+    "website/docs/d/ad_group_category_mappings_v2.html.markdown",
+    "website/docs/d/address_group.html.markdown",
+    "website/docs/d/address_group_v2.html.markdown",
+    "website/docs/d/address_groups.html.markdown",
+    "website/docs/d/address_groups_v2.html.markdown",
+    "website/docs/d/authorization_policies_v2.html.markdown",
+    "website/docs/d/authorization_policy_v2.html.markdown",
+    "website/docs/d/blueprint_runtime_editables.html.markdown",
+    "website/docs/d/categories_v2.html.markdown",
+    "website/docs/d/category_key.html.markdown",
+    "website/docs/d/category_v2.html.markdown",
+    "website/docs/d/cluster.html.markdown",
+    "website/docs/d/cluster_profile_v2.html.markdown",
+    "website/docs/d/cluster_profiles_v2.html.markdown",
+    "website/docs/d/cluster_v2.html.markdown",
+    "website/docs/d/clusters.html.markdown",
+    "website/docs/d/clusters_v2.html.markdown",
+    "website/docs/d/directory_server_config_v2.html.markdown",
+    "website/docs/d/directory_server_configs_v2.html.markdown",
+    "website/docs/d/directory_service_users_search_v2.html.markdown",
+    "website/docs/d/directory_service_v2.html.markdown",
+    "website/docs/d/directory_services_v2.html.markdown",
+    "website/docs/d/domains_v2.html.markdown",
+    "website/docs/d/effective_image_rate_limit_policies_v2.html.markdown",
+    "website/docs/d/entity_group_v2.html.markdown",
+    "website/docs/d/entity_groups_v2.html.markdown",
+    "website/docs/d/floating_ip.html.markdown",
+    "website/docs/d/floating_ip_v2.html.markdown",
+    "website/docs/d/floating_ips.html.markdown",
+    "website/docs/d/floating_ips_v2.html.markdown",
+    "website/docs/d/foundation_central_get_api_key.html.markdown",
+    "website/docs/d/foundation_central_imaged_cluster_details.html.markdown",
+    "website/docs/d/foundation_central_imaged_node_details.html.markdown",
+    "website/docs/d/foundation_central_list_all_api_keys.html.markdown",
+    "website/docs/d/foundation_central_list_all_imaged_clusters.html.markdown",
+    "website/docs/d/foundation_central_list_all_imaged_nodes.html.markdown",
+    "website/docs/d/foundation_discover_nodes.html.markdown",
+    "website/docs/d/foundation_hypervisor_isos.html.markdown",
+    "website/docs/d/foundation_node_network_details.html.markdown",
+    "website/docs/d/foundation_nos_packages.html.markdown",
+    "website/docs/d/host.html.markdown",
+    "website/docs/d/host_v2.html.markdown",
+    "website/docs/d/hosts.html.markdown",
+    "website/docs/d/hosts_v2.html.markdown",
+    "website/docs/d/iam_entities_v2.html.markdown",
+    "website/docs/d/iam_entity_v2.html.markdown",
+    "website/docs/d/image.html.markdown",
+    "website/docs/d/image_placement_policies_v2.html.markdown",
+    "website/docs/d/image_placement_policy_v2.html.markdown",
+    "website/docs/d/image_rate_limit_policies_v2.html.markdown",
+    "website/docs/d/image_rate_limit_policy_v2.html.markdown",
+    "website/docs/d/image_v2.html.markdown",
+    "website/docs/d/images_v2.html.markdown",
+    "website/docs/d/karbon_cluster.html.markdown",
+    "website/docs/d/karbon_cluster_kubeconfig.html.markdown",
+    "website/docs/d/karbon_cluster_ssh.html.markdown",
+    "website/docs/d/karbon_clusters.html.markdown",
+    "website/docs/d/karbon_private_registries.html.markdown",
+    "website/docs/d/karbon_private_registry.html.markdown",
+    "website/docs/d/key_management_server_v2.html.markdown",
+    "website/docs/d/key_management_servers_v2.html.markdown",
+    "website/docs/d/lcm_config_v2.html.markdown",
+    "website/docs/d/lcm_entities_v2.html.markdown",
+    "website/docs/d/lcm_entity_v2.html.markdown",
+    "website/docs/d/lcm_status_v2.html.markdown",
+    "website/docs/d/local_domain_v2.html.markdown",
+    "website/docs/d/locations_v2.html.markdown",
+    "website/docs/d/ndb_clone.html.markdown",
+    "website/docs/d/ndb_clones.html.markdown",
+    "website/docs/d/ndb_cluster.html.markdown",
+    "website/docs/d/ndb_clusters.html.markdown",
+    "website/docs/d/ndb_database.html.markdown",
+    "website/docs/d/ndb_databases.html.markdown",
+    "website/docs/d/ndb_dbserver.html.markdown",
+    "website/docs/d/ndb_dbservers.html.markdown",
+    "website/docs/d/ndb_maintenance_window.html.markdown",
+    "website/docs/d/ndb_maintenance_windows.html.markdown",
+    "website/docs/d/ndb_network.html.markdown",
+    "website/docs/d/ndb_network_available_ips.html.markdown",
+    "website/docs/d/ndb_networks.html.markdown",
+    "website/docs/d/ndb_profile.html.markdown",
+    "website/docs/d/ndb_profiles.html.markdown",
+    "website/docs/d/ndb_sla.html.markdown",
+    "website/docs/d/ndb_slas.html.markdown",
+    "website/docs/d/ndb_snapshot.html.markdown",
+    "website/docs/d/ndb_snapshots.html.markdown",
+    "website/docs/d/ndb_tag.html.markdown",
+    "website/docs/d/ndb_tags.html.markdown",
+    "website/docs/d/ndb_time_machine.html.markdown",
+    "website/docs/d/ndb_time_machine_capability.html.markdown",
+    "website/docs/d/ndb_time_machines.html.markdown",
+    "website/docs/d/network_function_v2.html.markdown",
+    "website/docs/d/network_functions_v2.html.markdown",
+    "website/docs/d/network_security_policies_v2.html.markdown",
+    "website/docs/d/network_security_policy_v2.html.markdown",
+    "website/docs/d/network_security_rule.html.markdown",
+    "website/docs/d/ngt_configuration_v2.html.markdown",
+    "website/docs/d/node_schedulable_statuses_v2.html.markdown",
+    "website/docs/d/nutanix_network_security_policy_rules_v2.html.markdown",
+    "website/docs/d/object_store_certificate_v2.html.markdown",
+    "website/docs/d/object_store_certificates_v2.html.markdown",
+    "website/docs/d/object_store_v2.html.markdown",
+    "website/docs/d/object_stores_v2.html.markdown",
+    "website/docs/d/operation_v2.html.markdown",
+    "website/docs/d/operations_v2.html.markdown",
+    "website/docs/d/ova_v2.html.markdown",
+    "website/docs/d/ovas_v2.html.markdown",
+    "website/docs/d/pbr.html.markdown",
+    "website/docs/d/pbr_v2.html.markdown",
+    "website/docs/d/pbrs.html.markdown",
+    "website/docs/d/pbrs_v2.html.markdown",
+    "website/docs/d/pc_backup_target_v2.html.markdown",
+    "website/docs/d/pc_backup_targets_v2.html.markdown",
+    "website/docs/d/pc_restore_point_v2.html.markdown",
+    "website/docs/d/pc_restore_points_v2.html.markdown",
+    "website/docs/d/pc_restore_source_v2.html.markdown",
+    "website/docs/d/pc_v2.html.markdown",
+    "website/docs/d/pcs_v2.html.markdown",
+    "website/docs/d/permission.html.markdown",
+    "website/docs/d/permissions.html.markdown",
+    "website/docs/d/project.html.markdown",
+    "website/docs/d/project_v2.html.markdown",
+    "website/docs/d/projects.html.markdown",
+    "website/docs/d/projects_v2.html.markdown",
+    "website/docs/d/protected_resource_v2.html.markdown",
+    "website/docs/d/protection_policies_v2.html.markdown",
+    "website/docs/d/protection_policy_v2.html.markdown",
+    "website/docs/d/protection_rule.markdown",
+    "website/docs/d/protection_rules.markdown",
+    "website/docs/d/recovery_plan.markdown",
+    "website/docs/d/recovery_plans.markdown",
+    "website/docs/d/recovery_point_v2.html.markdown",
+    "website/docs/d/recovery_points_v2.html.markdown",
+    "website/docs/d/registered_domain_v2.html.markdown",
+    "website/docs/d/registered_domains_v2.html.markdown",
+    "website/docs/d/resource_group_v2.html.markdown",
+    "website/docs/d/resource_groups_v2.html.markdown",
+    "website/docs/d/restorable_pcs_v2.html.markdown",
+    "website/docs/d/role.html.markdown",
+    "website/docs/d/role_membership_summary_v2.html.markdown",
+    "website/docs/d/role_membership_v2.html.markdown",
+    "website/docs/d/role_memberships_v2.html.markdown",
+    "website/docs/d/role_v2.html.markdown",
+    "website/docs/d/roles.html.markdown",
+    "website/docs/d/roles_v2.html.markdown",
+    "website/docs/d/route_table_v2.html.markdown",
+    "website/docs/d/route_tables_v2.html.markdown",
+    "website/docs/d/route_v2.html.markdown",
+    "website/docs/d/routes_v2.html.markdown",
+    "website/docs/d/saml_idp_v2.html.markdown",
+    "website/docs/d/saml_idps_v2.html.markdown",
+    "website/docs/d/self_service_app.html.markdown",
+    "website/docs/d/self_service_app_snapshots.html.markdown",
+    "website/docs/d/self_service_snapshot_policy_list.html.markdown",
+    "website/docs/d/service_group_v2.html.markdown",
+    "website/docs/d/service_groups_v2.html.markdown",
+    "website/docs/d/snmp_config_v2.html.markdown",
+    "website/docs/d/snmp_trap_v2.html.markdown",
+    "website/docs/d/snmp_user_v2.html.markdown",
+    "website/docs/d/ssl_certificate_v2.html.markdown",
+    "website/docs/d/static_routes.html.markdown",
+    "website/docs/d/stigs_v2.html.markdown",
+    "website/docs/d/storage_container_v2.html.markdown",
+    "website/docs/d/storage_containers_v2.html.markdown",
+    "website/docs/d/storage_policies_v2.html.markdown",
+    "website/docs/d/storage_policy_v2.html.markdown",
+    "website/docs/d/storage_stats_info_v2.html.markdown",
+    "website/docs/d/subnet.html.markdown",
+    "website/docs/d/subnet_v2.html.markdown",
+    "website/docs/d/subnets.html.markdown",
+    "website/docs/d/subnets_v2.html.markdown",
+    "website/docs/d/system_user_passwords_v2.html.markdown",
+    "website/docs/d/template_placement_policies_v2.html.markdown",
+    "website/docs/d/template_placement_policy_v2.html.markdown",
+    "website/docs/d/template_v2.html.markdown",
+    "website/docs/d/templates_v2.html.markdown",
+    "website/docs/d/tenant_domain_allocation_v2.html.markdown",
+    "website/docs/d/tenant_domain_allocations_v2.html.markdown",
+    "website/docs/d/tenant_membership_v2.html.markdown",
+    "website/docs/d/tenant_memberships_v2.html.markdown",
+    "website/docs/d/tenant_v2.html.markdown",
+    "website/docs/d/tenants_v2.html.markdown",
+    "website/docs/d/user.html.markdown",
+    "website/docs/d/user_group.html.markdown",
+    "website/docs/d/user_group_v2.html.markdown",
+    "website/docs/d/user_groups.html.markdown",
+    "website/docs/d/user_groups_v2.html.markdown",
+    "website/docs/d/user_key_v2.html.markdown",
+    "website/docs/d/user_keys_v2.html.markdown",
+    "website/docs/d/user_v2.html.markdown",
+    "website/docs/d/users.html.markdown",
+    "website/docs/d/users_v2.html.markdown",
+    "website/docs/d/virtual_machine.html.markdown",
+    "website/docs/d/virtual_machine_v2.html.markdown",
+    "website/docs/d/virtual_machines_v2.html.markdown",
+    "website/docs/d/virtual_switch_v2.html.markdown",
+    "website/docs/d/virtual_switches_v2.html.markdown",
+    "website/docs/d/vm_anti_affinity_policies_v2.html.markdown",
+    "website/docs/d/vm_anti_affinity_policy_v2.html.markdown",
+    "website/docs/d/vm_guest_customization_profile_v2.html.markdown",
+    "website/docs/d/vm_guest_customization_profiles_v2.html.markdown",
+    "website/docs/d/vm_host_affinity_policies_v2.html.markdown",
+    "website/docs/d/vm_host_affinity_policy_v2.html.markdown",
+    "website/docs/d/vm_recovery_point_info_v2.html.markdown",
+    "website/docs/d/vm_startup_policies_v2.html.markdown",
+    "website/docs/d/vm_startup_policy_dependency_conflict_dependee_vms_v2.html.markdown",
+    "website/docs/d/vm_startup_policy_dependency_conflict_dependent_vms_v2.html.markdown",
+    "website/docs/d/vm_startup_policy_dependency_conflict_v2.html.markdown",
+    "website/docs/d/vm_startup_policy_dependency_conflicts_v2.html.markdown",
+    "website/docs/d/vm_startup_policy_start_condition_conflict_dependee_vms_v2.html.markdown",
+    "website/docs/d/vm_startup_policy_start_condition_conflict_dependent_vms_v2.html.markdown",
+    "website/docs/d/vm_startup_policy_start_condition_conflict_v2.html.markdown",
+    "website/docs/d/vm_startup_policy_start_condition_conflicts_v2.html.markdown",
+    "website/docs/d/vm_startup_policy_v2.html.markdown",
+    "website/docs/d/vm_startup_policy_vm_compliance_states_v2.html.markdown",
+    "website/docs/d/volume_group_disk_v2.html.markdown",
+    "website/docs/d/volume_group_disks_v2.html.markdown",
+    "website/docs/d/volume_group_v2.html.markdown",
+    "website/docs/d/volume_groups_v2.html.markdown",
+    "website/docs/d/volume_iscsi_client_v2.html.markdown",
+    "website/docs/d/volume_iscsi_clients_v2.html.markdown",
+    "website/docs/d/vpc.html.markdown",
+    "website/docs/d/vpc_v2.html.markdown",
+    "website/docs/d/vpc_virtual_switch_mappings_v2.html.markdown",
+    "website/docs/d/vpcs.html.markdown",
+    "website/docs/d/vpcs_v2.html.markdown",
+    "website/docs/guides/projects_2_0.html.markdown",
+    "website/docs/guides/v1_to_v2_migration_guide.html.markdown",
+    "website/docs/guides/writeonly_credentials.html.markdown",
+    "website/docs/index.html.markdown",
+    "website/docs/r/access_control_policy.html.markdown",
+    "website/docs/r/ad_group_category_mapping_v2.html.markdown",
+    "website/docs/r/add_domain_v2.html.markdown",
+    "website/docs/r/address_group.html.markdown",
+    "website/docs/r/address_group_v2.html.markdown",
+    "website/docs/r/associate_category_to_volume_group_v2.html.markdown",
+    "website/docs/r/authorization_policy_v2.html.markdown",
+    "website/docs/r/category_key.markdown",
+    "website/docs/r/category_v2.html.markdown",
+    "website/docs/r/category_value.markdown",
+    "website/docs/r/cluster_add_node_v2.html.markdown",
+    "website/docs/r/cluster_category_associations_v2.html.markdown",
+    "website/docs/r/cluster_profile_v2.html.markdown",
+    "website/docs/r/cluster_v2.html.markdown",
+    "website/docs/r/clusters_discover_unconfigured_nodes_v2.html.markdown",
+    "website/docs/r/clusters_unconfigured_node_networks_v2.html.markdown",
+    "website/docs/r/deploy_template_v2.html.markdown",
+    "website/docs/r/directory_server_config_v2.html.markdown",
+    "website/docs/r/directory_services_v2.html.markdown",
+    "website/docs/r/entity_group_v2.html.markdown",
+    "website/docs/r/floating_ip.html.markdown",
+    "website/docs/r/floating_ip_v2.html.markdown",
+    "website/docs/r/foundation_central_api_key.html.markdown",
+    "website/docs/r/foundation_central_image_cluster.html.markdown",
+    "website/docs/r/foundation_central_onboard_nodes.html.markdown",
+    "website/docs/r/foundation_image.html.markdown",
+    "website/docs/r/foundation_image_nodes.html.markdown",
+    "website/docs/r/foundation_ipmi_config.html.markdown",
+    "website/docs/r/image.html.markdown",
+    "website/docs/r/image_placement_policy_v2.html.markdown",
+    "website/docs/r/image_rate_limit_policy_v2.html.markdown",
+    "website/docs/r/images_v2.html.markdown",
+    "website/docs/r/karbon_cluster.html.markdown",
+    "website/docs/r/karbon_cluster_worker_nodepool.html.markdown",
+    "website/docs/r/karbon_private_registry.html.markdown",
+    "website/docs/r/key_management_server_v2.html.markdown",
+    "website/docs/r/lcm_config_v2.html.markdown",
+    "website/docs/r/lcm_perform_inventory_v2.html.markdown",
+    "website/docs/r/lcm_prechecks_v2.html.markdown",
+    "website/docs/r/lcm_upgrade_v2.html.markdown",
+    "website/docs/r/local_domain_v2.html.markdown",
+    "website/docs/r/ndb_authorize_dbserver.html.markdown",
+    "website/docs/r/ndb_clone.html.markdown",
+    "website/docs/r/ndb_clone_refresh.html.markdown",
+    "website/docs/r/ndb_cluster.html.markdown",
+    "website/docs/r/ndb_database.html.markdown",
+    "website/docs/r/ndb_database_restore.html.markdown",
+    "website/docs/r/ndb_database_scale.html.markdown",
+    "website/docs/r/ndb_database_snapshot.html.markdown",
+    "website/docs/r/ndb_dbservervm.html.markdown",
+    "website/docs/r/ndb_dbservervm_register.html.markdown",
+    "website/docs/r/ndb_log_catchups.html.markdown",
+    "website/docs/r/ndb_maintenance_task.html.markdown",
+    "website/docs/r/ndb_maintenance_window.html.markdown",
+    "website/docs/r/ndb_network.html.markdown",
+    "website/docs/r/ndb_profiles.html.markdown",
+    "website/docs/r/ndb_register_database.html.markdown",
+    "website/docs/r/ndb_sla.html.markdown",
+    "website/docs/r/ndb_software_profile_version.html.markdown",
+    "website/docs/r/ndb_stretched_vlans.html.markdown",
+    "website/docs/r/ndb_tag.html.markdown",
+    "website/docs/r/ndb_time_machine_cluster.html.markdown",
+    "website/docs/r/network_function_v2.html.markdown",
+    "website/docs/r/network_security_policy_export_v2.html.markdown",
+    "website/docs/r/network_security_policy_import_v2.html.markdown",
+    "website/docs/r/network_security_policy_v2.html.markdown",
+    "website/docs/r/network_security_rule.html.markdown",
+    "website/docs/r/ngt_insert_iso_v2.html.markdown",
+    "website/docs/r/ngt_installation_v2.html.markdown",
+    "website/docs/r/ngt_upgrade_v2.html.markdown",
+    "website/docs/r/object_store_certificate_v2.html.markdown",
+    "website/docs/r/object_store_v2.html.markdown",
+    "website/docs/r/ova_download_v2.html.markdown",
+    "website/docs/r/ova_v2.html.markdown",
+    "website/docs/r/ova_vm_deploy_v2.html.markdown",
+    "website/docs/r/password_change_request_v2.html.markdown",
+    "website/docs/r/pbr.html.markdown",
+    "website/docs/r/pbrs_v2.html.markdown",
+    "website/docs/r/pc_backup_target_v2.html.markdown",
+    "website/docs/r/pc_deploy_v2.html.markdown",
+    "website/docs/r/pc_registration_v2.html.markdown",
+    "website/docs/r/pc_restore_source_v2.html.markdown",
+    "website/docs/r/pc_restore_v2.html.markdown",
+    "website/docs/r/pc_unregistration_v2.html.markdown",
+    "website/docs/r/project.markdown",
+    "website/docs/r/project_v2.html.markdown",
+    "website/docs/r/promote_protected_resource_v2.html.markdown",
+    "website/docs/r/protection_policy_v2.html.markdown",
+    "website/docs/r/protection_rule.markdown",
+    "website/docs/r/recovery_plan.markdown",
+    "website/docs/r/recovery_point_replicate_v2.html.markdown",
+    "website/docs/r/recovery_point_restore_v2.html.markdown",
+    "website/docs/r/recovery_points_v2.html.markdown",
+    "website/docs/r/registered_domain_v2.html.markdown",
+    "website/docs/r/resource_group_v2.html.markdown",
+    "website/docs/r/restore_protected_resource_v2.html.markdown",
+    "website/docs/r/role.html.markdown",
+    "website/docs/r/role_membership_v2.html.markdown",
+    "website/docs/r/roles_v2.html.markdown",
+    "website/docs/r/routes_v2.html.markdown",
+    "website/docs/r/saml_idps_v2.html.markdown",
+    "website/docs/r/self_service_app_custom_action.html.markdown",
+    "website/docs/r/self_service_app_patch.html.markdown",
+    "website/docs/r/self_service_app_provision.html.markdown",
+    "website/docs/r/self_service_app_recovery_point.html.markdown",
+    "website/docs/r/self_service_app_restore.html.markdown",
+    "website/docs/r/service_group.html.markdown",
+    "website/docs/r/service_groups_v2.html.markdown",
+    "website/docs/r/snmp_config_v2.html.markdown",
+    "website/docs/r/snmp_trap_v2.html.markdown",
+    "website/docs/r/snmp_user_v2.html.markdown",
+    "website/docs/r/ssl_certificate_v2.html.markdown",
+    "website/docs/r/static_routes.html.markdown",
+    "website/docs/r/storage_containers_v2.html.markdown",
+    "website/docs/r/storage_policy_v2.html.markdown",
+    "website/docs/r/subnet.html.markdown",
+    "website/docs/r/subnet_v2.html.markdown",
+    "website/docs/r/template_guest_os_actions_v2.html.markdown",
+    "website/docs/r/template_placement_policy_v2.html.markdown",
+    "website/docs/r/templates_v2.html.markdown",
+    "website/docs/r/tenant_domain_allocation_v2.html.markdown",
+    "website/docs/r/tenant_membership_v2.html.markdown",
+    "website/docs/r/tenant_v2.html.markdown",
+    "website/docs/r/user.html.markdown",
+    "website/docs/r/user_groups.html.markdown",
+    "website/docs/r/user_groups_v2.html.markdown",
+    "website/docs/r/user_key_revoke_v2.html.markdown",
+    "website/docs/r/user_key_v2.html.markdown",
+    "website/docs/r/users_v2.html.markdown",
+    "website/docs/r/virtual_machine.html.markdown",
+    "website/docs/r/virtual_machine_clone_v2.html.markdown",
+    "website/docs/r/virtual_machine_gc_update_v2.html.markdown",
+    "website/docs/r/virtual_machine_network_device_assign_ip_v2.html.markdown",
+    "website/docs/r/virtual_machine_network_device_migrate_v2.html.markdown",
+    "website/docs/r/virtual_machine_v2.html.markdown",
+    "website/docs/r/virtual_switch_v2.html.markdown",
+    "website/docs/r/vm_anti_affinity_policy_v2.html.markdown",
+    "website/docs/r/vm_cdroms_insert_eject_v2.html.markdown",
+    "website/docs/r/vm_guest_customization_profile_v2.html.markdown",
+    "website/docs/r/vm_host_affinity_policy_v2.html.markdown",
+    "website/docs/r/vm_revert_v2.html.markdown",
+    "website/docs/r/vm_shutdown_action_v2.html.markdown",
+    "website/docs/r/vm_startup_policy_v2.html.markdown",
+    "website/docs/r/volume_group_disk_v2.html.markdown",
+    "website/docs/r/volume_group_iscsi_client_v2.html.markdown",
+    "website/docs/r/volume_group_v2.html.markdown",
+    "website/docs/r/volume_group_vm_v2.markdown",
+    "website/docs/r/vpc.html.markdown",
+    "website/docs/r/vpc_v2.html.markdown",
+    "website/docs/r/vpc_virtual_switch_mapping_v2.html.markdown"
+  ],
+  "examples": [
+    "examples/ad_group_category_mapping_v2/main.tf",
+    "examples/ad_group_category_mapping_v2/variables.tf",
+    "examples/address_group_v2/main.tf",
+    "examples/address_group_v2/variables.tf",
+    "examples/associate_category_to_volume_group_v2/main.tf",
+    "examples/associate_category_to_volume_group_v2/variables.tf",
+    "examples/authorization_policies_v2/main.tf",
+    "examples/authorization_policies_v2/variables.tf",
+    "examples/categories/main.tf",
+    "examples/categories/variables.tf",
+    "examples/categories_v2/main.tf",
+    "examples/categories_v2/variables.tf",
+    "examples/cluster_add_node_v2/main.tf",
+    "examples/cluster_add_node_v2/variables.tf",
+    "examples/cluster_category_associations_v2/main.tf",
+    "examples/cluster_category_associations_v2/variables.tf",
+    "examples/cluster_profiles_v2/main.tf",
+    "examples/cluster_profiles_v2/variables.tf",
+    "examples/clusters_v2/main.tf",
+    "examples/clusters_v2/variables.tf",
+    "examples/deploy_templates_v2/main.tf",
+    "examples/deploy_templates_v2/variables.tf",
+    "examples/directory_server_config_v2/main.tf",
+    "examples/directory_server_config_v2/variables.tf",
+    "examples/directory_services_v2/main.tf",
+    "examples/directory_services_v2/variables.tf",
+    "examples/discover_unconfigured_nodes_v2/main.tf",
+    "examples/discover_unconfigured_nodes_v2/variables.tf",
+    "examples/entity_group_v2/main.tf",
+    "examples/entity_group_v2/variables.tf",
+    "examples/external_subnets/main.tf",
+    "examples/external_subnets/variables.tf",
+    "examples/floating_ip/main.tf",
+    "examples/floating_ip/variables.tf",
+    "examples/floating_ip_v2/main.tf",
+    "examples/floating_ip_v2/variables.tf",
+    "examples/foundation/file_management/main.tf",
+    "examples/foundation/hashicorp_vault_and_foundation_imaging/main.tf",
+    "examples/foundation/image_bare_metal_nodes/main.tf",
+    "examples/foundation/image_nutanix_imaged_node/main.tf",
+    "examples/foundation/install.nutanix.com/config.json",
+    "examples/foundation/install.nutanix.com/main.tf",
+    "examples/foundation/ipmi_config/main.tf",
+    "examples/foundation/node_discovery_and_network_details/main.tf",
+    "examples/foundationCentral/api_keys/main.tf",
+    "examples/foundationCentral/imaged_clusters/main.tf",
+    "examples/foundationCentral/imaged_nodes/main.tf",
+    "examples/hosts_v2/main.tf",
+    "examples/hosts_v2/variables.tf",
+    "examples/iam_entity_v2/main.tf",
+    "examples/iam_entity_v2/variables.tf",
+    "examples/image_placement_policy_v2/main.tf",
+    "examples/image_placement_policy_v2/variables.tf",
+    "examples/image_rate_limit_policy_v2/main.tf",
+    "examples/image_rate_limit_policy_v2/variables.tf",
+    "examples/images_v2/main.tf",
+    "examples/images_v2/variables.tf",
+    "examples/key_management_server_v2/main.tf",
+    "examples/key_management_server_v2/variables.tf",
+    "examples/lcm_config_v2/main.tf",
+    "examples/lcm_config_v2/variables.tf",
+    "examples/lcm_entities_v2/main.tf",
+    "examples/lcm_entities_v2/variables.tf",
+    "examples/lcm_upgrade_v2/main.tf",
+    "examples/lcm_upgrade_v2/variables.tf",
+    "examples/nc2/nc2-fvn_nat-nonat-vms/main.tf",
+    "examples/nc2/nc2-fvn_nat-nonat-vms/set-env.sh",
+    "examples/nc2/nc2-fvn_nat-nonat-vms/variables.tf",
+    "examples/nc2/nc2-fvn_nat-vms-simple/main.tf",
+    "examples/nc2/nc2-fvn_nat-vms-simple/set-env.sh",
+    "examples/nc2/nc2-fvn_nat-vms-simple/variables.tf",
+    "examples/nc2/nc2-fvn_nat-vpcs/main.tf",
+    "examples/nc2/nc2-fvn_nat-vpcs/set-env.sh",
+    "examples/nc2/nc2-fvn_nat-vpcs/variables.tf",
+    "examples/nc2/nc2-fvn_nonat-only/main.tf",
+    "examples/nc2/nc2-fvn_nonat-only/set-env.sh",
+    "examples/nc2/nc2-fvn_nonat-only/variables.tf",
+    "examples/nc2/nc2-fvn_nonat-vpcs/main.tf",
+    "examples/nc2/nc2-fvn_nonat-vpcs/set-env.sh",
+    "examples/nc2/nc2-fvn_nonat-vpcs/variables.tf",
+    "examples/nc2/nc2-os-images/main.tf",
+    "examples/nc2/nc2-os-images/set-env.sh",
+    "examples/nc2/nc2-os-images/variables.tf",
+    "examples/ndb/clone/main.tf",
+    "examples/ndb/clone/variables.tf",
+    "examples/ndb/clone_refresh/main.tf",
+    "examples/ndb/clone_refresh/variables.tf",
+    "examples/ndb/cluster/main.tf",
+    "examples/ndb/cluster/variables.tf",
+    "examples/ndb/database_instance/main.tf",
+    "examples/ndb/database_instance/variables.tf",
+    "examples/ndb/database_register/main.tf",
+    "examples/ndb/database_register/variables.tf",
+    "examples/ndb/database_restore/main.tf",
+    "examples/ndb/database_restore/variables.tf",
+    "examples/ndb/database_scale/main.tf",
+    "examples/ndb/database_scale/variables.tf",
+    "examples/ndb/database_snapshot/main.tf",
+    "examples/ndb/database_snapshot/variables.tf",
+    "examples/ndb/dbservervm_register/main.tf",
+    "examples/ndb/dbservervm_register/variables.tf",
+    "examples/ndb/linked_databases/main.tf",
+    "examples/ndb/linked_databases/variables.tf",
+    "examples/ndb/log_catchups/main.tf",
+    "examples/ndb/log_catchups/variables.tf",
+    "examples/ndb/maintenance_window/main.tf",
+    "examples/ndb/maintenance_window/variables.tf",
+    "examples/ndb/network/main.tf",
+    "examples/ndb/network/variables.tf",
+    "examples/ndb/profiles/main.tf",
+    "examples/ndb/profiles/variables.tf",
+    "examples/ndb/sla/main.tf",
+    "examples/ndb/sla/variables.tf",
+    "examples/ndb/tags/main.tf",
+    "examples/ndb/tags/variables.tf",
+    "examples/ndb/time_machine_clusters/main.tf",
+    "examples/ndb/time_machine_clusters/variables.tf",
+    "examples/network_function_v2/main.tf",
+    "examples/network_function_v2/outputs.tf",
+    "examples/network_function_v2/variables.tf",
+    "examples/network_security_policies_v2/main.tf",
+    "examples/network_security_policies_v2/variables.tf",
+    "examples/network_security_policy_export_v2/main.tf",
+    "examples/network_security_policy_export_v2/variables.tf",
+    "examples/network_security_policy_import_v2/main.tf",
+    "examples/network_security_policy_import_v2/variables.tf",
+    "examples/ngt_configuration_v2/main.tf",
+    "examples/ngt_configuration_v2/variables.tf",
+    "examples/ngt_insert_iso_v2/main.tf",
+    "examples/ngt_insert_iso_v2/variables.tf",
+    "examples/ngt_installations_v2/main.tf",
+    "examples/ngt_installations_v2/variables.tf",
+    "examples/ngt_upgrade_v2/main.tf",
+    "examples/ngt_upgrade_v2/variables.tf",
+    "examples/nutanix_central/nutanix_central_admin/nutanix_central_admin_infra_management/main.tf",
+    "examples/nutanix_central/nutanix_central_admin/nutanix_central_admin_infra_management/variables.tf",
+    "examples/nutanix_central/nutanix_central_admin/nutanix_central_domain_registration/main.tf",
+    "examples/nutanix_central/nutanix_central_admin/nutanix_central_domain_registration/variables.tf",
+    "examples/nutanix_central/nutanix_central_admin/nutanix_central_iam/main.tf",
+    "examples/nutanix_central/nutanix_central_admin/nutanix_central_iam/variables.tf",
+    "examples/nutanix_central/service_provider_tenant_admin/tenant_admin_infra_management/main.tf",
+    "examples/nutanix_central/service_provider_tenant_admin/tenant_admin_infra_management/variables.tf",
+    "examples/nutanix_central/service_provider_tenant_admin/tenant_membership_v2/main.tf",
+    "examples/nutanix_central/service_provider_tenant_admin/tenant_membership_v2/variables.tf",
+    "examples/nutanix_central/service_provider_tenant_management/main.tf",
+    "examples/nutanix_central/service_provider_tenant_management/variables.tf",
+    "examples/nutanix_certificate_v2/main.tf",
+    "examples/nutanix_certificate_v2/variables.tf",
+    "examples/nutanix_ova_download_v2/main.tf",
+    "examples/nutanix_ova_download_v2/variables.tf",
+    "examples/nutanix_ova_v2/main.tf",
+    "examples/nutanix_ova_v2/variables.tf",
+    "examples/nutanix_ova_vm_deploy_v2/main.tf",
+    "examples/nutanix_ova_vm_deploy_v2/variables.tf",
+    "examples/nutanix_vm_guest_customization_profile_v2/main.tf",
+    "examples/nutanix_vm_guest_customization_profile_v2/variables.tf",
+    "examples/nutanix_vm_startup_policy_v2/main.tf",
+    "examples/nutanix_vm_startup_policy_v2/variables.tf",
+    "examples/object_store_v2/main.tf",
+    "examples/object_store_v2/variables.tf",
+    "examples/operations_v2/main.tf",
+    "examples/operations_v2/variables.tf",
+    "examples/overlay_subnets/main.tf",
+    "examples/overlay_subnets/variables.tf",
+    "examples/passwordmanagerv2/main.tf",
+    "examples/passwordmanagerv2/variables.tf",
+    "examples/pbr/main.tf",
+    "examples/pbr/variables.tf",
+    "examples/pbr_v2/main.tf",
+    "examples/pbr_v2/variables.tf",
+    "examples/pc_backup_target_v2/main.tf",
+    "examples/pc_backup_target_v2/variables.tf",
+    "examples/pc_deploy_v2/main.tf",
+    "examples/pc_deploy_v2/variables.tf",
+    "examples/pc_registration_v2/main.tf",
+    "examples/pc_registration_v2/variables.tf",
+    "examples/pc_restore_point_v2/main.tf",
+    "examples/pc_restore_point_v2/variables.tf",
+    "examples/pc_restore_source_v2/main.tf",
+    "examples/pc_restore_source_v2/variables.tf",
+    "examples/pc_restore_v2/main.tf",
+    "examples/pc_restore_v2/variables.tf",
+    "examples/pc_unregistration_v2/main.tf",
+    "examples/pc_unregistration_v2/variables.tf",
+    "examples/pc_v2/main.tf",
+    "examples/pc_v2/variables.tf",
+    "examples/projects/main.tf",
+    "examples/projects/variables.tf",
+    "examples/projects_v2/main.tf",
+    "examples/projects_v2/variables.tf",
+    "examples/promote_protected_resource_v2/main.tf",
+    "examples/promote_protected_resource_v2/variables.tf",
+    "examples/protected_resource_v2/main.tf",
+    "examples/protected_resource_v2/variables.tf",
+    "examples/protection_policy_v2/main.tf",
+    "examples/protection_policy_v2/variables.tf",
+    "examples/protection_rule/main.tf",
+    "examples/protection_rule/variables.tf",
+    "examples/recovery_plan/main.tf",
+    "examples/recovery_plan/variables.tf",
+    "examples/recovery_point_replicat_v2/main.tf",
+    "examples/recovery_point_replicat_v2/variables.tf",
+    "examples/recovery_point_restore_v2/main.tf",
+    "examples/recovery_point_restore_v2/variables.tf",
+    "examples/recovery_point_v2/main.tf",
+    "examples/recovery_point_v2/variables.tf",
+    "examples/restorable_pcs_v2/main.tf",
+    "examples/restorable_pcs_v2/variables.tf",
+    "examples/restore_protected_resource_v2/main.tf",
+    "examples/restore_protected_resource_v2/variables.tf",
+    "examples/role/main.tf",
+    "examples/role/outputs.tf",
+    "examples/role/variables.tf",
+    "examples/role/versions.tf",
+    "examples/role_membership_v2/main.tf",
+    "examples/role_membership_v2/variables.tf",
+    "examples/roles_v2/main.tf",
+    "examples/roles_v2/variables.tf",
+    "examples/route_tables_v2/main.tf",
+    "examples/route_tables_v2/variables.tf",
+    "examples/routes_v2/main.tf",
+    "examples/routes_v2/variables.tf",
+    "examples/saml_idp_v2/main.tf",
+    "examples/saml_idp_v2/variables.tf",
+    "examples/security_rules/main.tf",
+    "examples/security_rules/variables.tf",
+    "examples/selfservice/app_provision/main.tf",
+    "examples/selfservice/app_provision/variables.tf",
+    "examples/selfservice/custom_action/main.tf",
+    "examples/selfservice/custom_action/variables.tf",
+    "examples/selfservice/patch_action/main.tf",
+    "examples/selfservice/patch_action/variables.tf",
+    "examples/selfservice/recovery_point/main.tf",
+    "examples/selfservice/recovery_point/variables.tf",
+    "examples/selfservice/restore/main.tf",
+    "examples/selfservice/restore/variables.tf",
+    "examples/service_group_v2/main.tf",
+    "examples/service_group_v2/variables.tf",
+    "examples/snmp_config_v2/main.tf",
+    "examples/snmp_config_v2/variables.tf",
+    "examples/snmp_trap_v2/main.tf",
+    "examples/snmp_trap_v2/variables.tf",
+    "examples/snmp_user_v2/main.tf",
+    "examples/snmp_user_v2/variables.tf",
+    "examples/ssl_certificate_v2/main.tf",
+    "examples/ssl_certificate_v2/variables.tf",
+    "examples/static_routes/main.tf",
+    "examples/static_routes/variables.tf",
+    "examples/stigs_v2/main.tf",
+    "examples/stigs_v2/variables.tf",
+    "examples/storage_containers_stats_info_v2/main.tf",
+    "examples/storage_containers_stats_info_v2/variables.tf",
+    "examples/storage_containers_v2/main.tf",
+    "examples/storage_containers_v2/variables.tf",
+    "examples/storage_policies_v2/main.tf",
+    "examples/storage_policies_v2/variables.tf",
+    "examples/subnets/main.tf",
+    "examples/subnets/variables.tf",
+    "examples/subnets_v2/main.tf",
+    "examples/subnets_v2/variables.tf",
+    "examples/subnets_with_client_side_filters/main.tf",
+    "examples/subnets_with_client_side_filters/variables.tf",
+    "examples/template_guest_os_actions_v2/main.tf",
+    "examples/template_guest_os_actions_v2/variables.tf",
+    "examples/template_placement_policy_v2/main.tf",
+    "examples/template_placement_policy_v2/variables.tf",
+    "examples/template_v2/main.tf",
+    "examples/template_v2/variables.tf",
+    "examples/unconfigured_node_networks_v2/main.tf",
+    "examples/unconfigured_node_networks_v2/variables.tf",
+    "examples/user_groups/main.tf",
+    "examples/user_groups/variables.tf",
+    "examples/user_groups_v2/main.tf",
+    "examples/user_groups_v2/variables.tf",
+    "examples/user_keys_v2/main.tf",
+    "examples/user_keys_v2/variables.tf",
+    "examples/users_v2/main.tf",
+    "examples/users_v2/variables.tf",
+    "examples/virtual_machine/main.tf",
+    "examples/virtual_machine_clone_v2/main.tf",
+    "examples/virtual_machine_clone_v2/variables.tf",
+    "examples/virtual_machine_gc_update_v2/main.tf",
+    "examples/virtual_machine_gc_update_v2/variables.tf",
+    "examples/virtual_machine_v2/main.tf",
+    "examples/virtual_machine_v2/variables.tf",
+    "examples/virtual_machine_with_dynamic_disk_list/main.tf",
+    "examples/virtual_machine_with_dynamic_disk_list/variables.tf",
+    "examples/virtual_machine_with_ngt_install/main.tf",
+    "examples/virtual_machine_with_ngt_install/variables.tf",
+    "examples/virtual_switch_v2/main.tf",
+    "examples/virtual_switch_v2/variables.tf",
+    "examples/vm_anti_affinity_policy_v2/main.tf",
+    "examples/vm_anti_affinity_policy_v2/variables.tf",
+    "examples/vm_cdrom_insert_eject_v2/main.tf",
+    "examples/vm_cdrom_insert_eject_v2/variables.tf",
+    "examples/vm_host_affinity_policy_v2/main.tf",
+    "examples/vm_host_affinity_policy_v2/variables.tf",
+    "examples/vm_network_device_assign_ip_v2/main.tf",
+    "examples/vm_network_device_assign_ip_v2/variables.tf",
+    "examples/vm_network_device_migrate_v2/main.tf",
+    "examples/vm_network_device_migrate_v2/variables.tf",
+    "examples/vm_recovery_point_info_v2/main.tf",
+    "examples/vm_recovery_point_info_v2/variables.tf",
+    "examples/vm_revert_v2/main.tf",
+    "examples/vm_revert_v2/variables.tf",
+    "examples/vm_shutdown_action_v2/main.tf",
+    "examples/vm_shutdown_action_v2/variables.tf",
+    "examples/volume_group_attach_vm_v2/main.tf",
+    "examples/volume_group_attach_vm_v2/variables.tf",
+    "examples/volume_group_disk_v2/main.tf",
+    "examples/volume_group_disk_v2/variables.tf",
+    "examples/volume_group_iscsi_client_v2/main.tf",
+    "examples/volume_group_iscsi_client_v2/variables.tf",
+    "examples/volume_group_v2/main.tf",
+    "examples/volume_group_v2/variables.tf",
+    "examples/volume_iscsi_clients_v2/main.tf",
+    "examples/volume_iscsi_clients_v2/variables.tf",
+    "examples/vpc/main.tf",
+    "examples/vpc_v2/main.tf",
+    "examples/vpc_v2/variables.tf",
+    "examples/vpc_virtual_switch_mappings_v2/main.tf",
+    "examples/vpc_virtual_switch_mappings_v2/variables.tf"
+  ],
+  "key": "nutanix",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/nutanix/nutanix/2.5.1/docs",
+  "published_at": "2026-11-12T22:09:38Z",
+  "registry": "https://registry.terraform.io/v1/providers/nutanix/nutanix/2.5.1",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/access_control_policies.html.markdown",
+      "slug": "access_control_policies",
+      "subcategory": "",
+      "title": "access_control_policies"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/access_control_policy.html.markdown",
+      "slug": "access_control_policy",
+      "subcategory": "",
+      "title": "access_control_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/address_group.html.markdown",
+      "slug": "address_group",
+      "subcategory": "",
+      "title": "address_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/address_groups.html.markdown",
+      "slug": "address_groups",
+      "subcategory": "",
+      "title": "address_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/address_groups_v2.html.markdown",
+      "slug": "address_groups_v2",
+      "subcategory": "",
+      "title": "address_groups_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/address_group_v2.html.markdown",
+      "slug": "address_group_v2",
+      "subcategory": "",
+      "title": "address_group_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ad_group_category_mappings_v2.html.markdown",
+      "slug": "ad_group_category_mappings_v2",
+      "subcategory": "",
+      "title": "ad_group_category_mappings_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ad_group_category_mapping_v2.html.markdown",
+      "slug": "ad_group_category_mapping_v2",
+      "subcategory": "",
+      "title": "ad_group_category_mapping_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/authorization_policies_v2.html.markdown",
+      "slug": "authorization_policies_v2",
+      "subcategory": "",
+      "title": "authorization_policies_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/authorization_policy_v2.html.markdown",
+      "slug": "authorization_policy_v2",
+      "subcategory": "",
+      "title": "authorization_policy_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/blueprint_runtime_editables.html.markdown",
+      "slug": "blueprint_runtime_editables",
+      "subcategory": "",
+      "title": "blueprint_runtime_editables"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/categories_v2.html.markdown",
+      "slug": "categories_v2",
+      "subcategory": "",
+      "title": "categories_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/category_key.html.markdown",
+      "slug": "category_key",
+      "subcategory": "",
+      "title": "category_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/category_v2.html.markdown",
+      "slug": "category_v2",
+      "subcategory": "",
+      "title": "category_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/cluster.html.markdown",
+      "slug": "cluster",
+      "subcategory": "",
+      "title": "cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/cluster_profiles_v2.html.markdown",
+      "slug": "cluster_profiles_v2",
+      "subcategory": "",
+      "title": "cluster_profiles_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/cluster_profile_v2.html.markdown",
+      "slug": "cluster_profile_v2",
+      "subcategory": "",
+      "title": "cluster_profile_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/clusters.html.markdown",
+      "slug": "clusters",
+      "subcategory": "",
+      "title": "clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/clusters_v2.html.markdown",
+      "slug": "clusters_v2",
+      "subcategory": "",
+      "title": "clusters_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/cluster_v2.html.markdown",
+      "slug": "cluster_v2",
+      "subcategory": "",
+      "title": "cluster_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/directory_server_configs_v2.html.markdown",
+      "slug": "directory_server_configs_v2",
+      "subcategory": "",
+      "title": "directory_server_configs_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/directory_server_config_v2.html.markdown",
+      "slug": "directory_server_config_v2",
+      "subcategory": "",
+      "title": "directory_server_config_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/directory_services_v2.html.markdown",
+      "slug": "directory_services_v2",
+      "subcategory": "",
+      "title": "directory_services_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/directory_service_users_search_v2.html.markdown",
+      "slug": "directory_service_users_search_v2",
+      "subcategory": "",
+      "title": "directory_service_users_search_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/directory_service_v2.html.markdown",
+      "slug": "directory_service_v2",
+      "subcategory": "",
+      "title": "directory_service_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/domains_v2.html.markdown",
+      "slug": "domains_v2",
+      "subcategory": "",
+      "title": "domains_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/effective_image_rate_limit_policies_v2.html.markdown",
+      "slug": "effective_image_rate_limit_policies_v2",
+      "subcategory": "",
+      "title": "effective_image_rate_limit_policies_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/entity_groups_v2.html.markdown",
+      "slug": "entity_groups_v2",
+      "subcategory": "",
+      "title": "entity_groups_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/entity_group_v2.html.markdown",
+      "slug": "entity_group_v2",
+      "subcategory": "",
+      "title": "entity_group_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/floating_ip.html.markdown",
+      "slug": "floating_ip",
+      "subcategory": "",
+      "title": "floating_ip"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/floating_ips.html.markdown",
+      "slug": "floating_ips",
+      "subcategory": "",
+      "title": "floating_ips"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/floating_ips_v2.html.markdown",
+      "slug": "floating_ips_v2",
+      "subcategory": "",
+      "title": "floating_ips_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/floating_ip_v2.html.markdown",
+      "slug": "floating_ip_v2",
+      "subcategory": "",
+      "title": "floating_ip_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/foundation_central_get_api_key.html.markdown",
+      "slug": "foundation_central_get_api_key",
+      "subcategory": "",
+      "title": "foundation_central_get_api_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/foundation_central_imaged_cluster_details.html.markdown",
+      "slug": "foundation_central_imaged_cluster_details",
+      "subcategory": "",
+      "title": "foundation_central_imaged_cluster_details"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/foundation_central_imaged_node_details.html.markdown",
+      "slug": "foundation_central_imaged_node_details",
+      "subcategory": "",
+      "title": "foundation_central_imaged_node_details"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/foundation_central_list_all_api_keys.html.markdown",
+      "slug": "foundation_central_list_all_api_keys",
+      "subcategory": "",
+      "title": "foundation_central_list_all_api_keys"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/foundation_central_list_all_imaged_clusters.html.markdown",
+      "slug": "foundation_central_list_all_imaged_clusters",
+      "subcategory": "",
+      "title": "foundation_central_list_all_imaged_clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/foundation_central_list_all_imaged_nodes.html.markdown",
+      "slug": "foundation_central_list_all_imaged_nodes",
+      "subcategory": "",
+      "title": "foundation_central_list_all_imaged_nodes"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/foundation_discover_nodes.html.markdown",
+      "slug": "foundation_discover_nodes",
+      "subcategory": "",
+      "title": "foundation_discover_nodes"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/foundation_hypervisor_isos.html.markdown",
+      "slug": "foundation_hypervisor_isos",
+      "subcategory": "",
+      "title": "foundation_hypervisor_isos"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/foundation_node_network_details.html.markdown",
+      "slug": "foundation_node_network_details",
+      "subcategory": "",
+      "title": "foundation_node_network_details"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/foundation_nos_packages.html.markdown",
+      "slug": "foundation_nos_packages",
+      "subcategory": "",
+      "title": "foundation_nos_packages"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/host.html.markdown",
+      "slug": "host",
+      "subcategory": "",
+      "title": "host"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/hosts.html.markdown",
+      "slug": "hosts",
+      "subcategory": "",
+      "title": "hosts"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/hosts_v2.html.markdown",
+      "slug": "hosts_v2",
+      "subcategory": "",
+      "title": "hosts_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/host_v2.html.markdown",
+      "slug": "host_v2",
+      "subcategory": "",
+      "title": "host_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/iam_entities_v2.html.markdown",
+      "slug": "iam_entities_v2",
+      "subcategory": "",
+      "title": "iam_entities_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/iam_entity_v2.html.markdown",
+      "slug": "iam_entity_v2",
+      "subcategory": "",
+      "title": "iam_entity_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/image.html.markdown",
+      "slug": "image",
+      "subcategory": "",
+      "title": "image"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/image_placement_policies_v2.html.markdown",
+      "slug": "image_placement_policies_v2",
+      "subcategory": "",
+      "title": "image_placement_policies_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/image_placement_policy_v2.html.markdown",
+      "slug": "image_placement_policy_v2",
+      "subcategory": "",
+      "title": "image_placement_policy_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/image_rate_limit_policies_v2.html.markdown",
+      "slug": "image_rate_limit_policies_v2",
+      "subcategory": "",
+      "title": "image_rate_limit_policies_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/image_rate_limit_policy_v2.html.markdown",
+      "slug": "image_rate_limit_policy_v2",
+      "subcategory": "",
+      "title": "image_rate_limit_policy_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/images_v2.html.markdown",
+      "slug": "images_v2",
+      "subcategory": "",
+      "title": "images_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/image_v2.html.markdown",
+      "slug": "image_v2",
+      "subcategory": "",
+      "title": "image_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/karbon_cluster.html.markdown",
+      "slug": "karbon_cluster",
+      "subcategory": "",
+      "title": "karbon_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/karbon_cluster_kubeconfig.html.markdown",
+      "slug": "karbon_cluster_kubeconfig",
+      "subcategory": "",
+      "title": "karbon_cluster_kubeconfig"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/karbon_clusters.html.markdown",
+      "slug": "karbon_clusters",
+      "subcategory": "",
+      "title": "karbon_clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/karbon_cluster_ssh.html.markdown",
+      "slug": "karbon_cluster_ssh",
+      "subcategory": "",
+      "title": "karbon_cluster_ssh"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/karbon_private_registries.html.markdown",
+      "slug": "karbon_private_registries",
+      "subcategory": "",
+      "title": "karbon_private_registries"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/karbon_private_registry.html.markdown",
+      "slug": "karbon_private_registry",
+      "subcategory": "",
+      "title": "karbon_private_registry"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/key_management_servers_v2.html.markdown",
+      "slug": "key_management_servers_v2",
+      "subcategory": "",
+      "title": "key_management_servers_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/key_management_server_v2.html.markdown",
+      "slug": "key_management_server_v2",
+      "subcategory": "",
+      "title": "key_management_server_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lcm_config_v2.html.markdown",
+      "slug": "lcm_config_v2",
+      "subcategory": "",
+      "title": "lcm_config_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lcm_entities_v2.html.markdown",
+      "slug": "lcm_entities_v2",
+      "subcategory": "",
+      "title": "lcm_entities_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lcm_entity_v2.html.markdown",
+      "slug": "lcm_entity_v2",
+      "subcategory": "",
+      "title": "lcm_entity_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lcm_status_v2.html.markdown",
+      "slug": "lcm_status_v2",
+      "subcategory": "",
+      "title": "lcm_status_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/local_domain_v2.html.markdown",
+      "slug": "local_domain_v2",
+      "subcategory": "",
+      "title": "local_domain_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/locations_v2.html.markdown",
+      "slug": "locations_v2",
+      "subcategory": "",
+      "title": "locations_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_clone.html.markdown",
+      "slug": "ndb_clone",
+      "subcategory": "",
+      "title": "ndb_clone"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_clones.html.markdown",
+      "slug": "ndb_clones",
+      "subcategory": "",
+      "title": "ndb_clones"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_cluster.html.markdown",
+      "slug": "ndb_cluster",
+      "subcategory": "",
+      "title": "ndb_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_clusters.html.markdown",
+      "slug": "ndb_clusters",
+      "subcategory": "",
+      "title": "ndb_clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_database.html.markdown",
+      "slug": "ndb_database",
+      "subcategory": "",
+      "title": "ndb_database"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_databases.html.markdown",
+      "slug": "ndb_databases",
+      "subcategory": "",
+      "title": "ndb_databases"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_dbserver.html.markdown",
+      "slug": "ndb_dbserver",
+      "subcategory": "",
+      "title": "ndb_dbserver"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_dbservers.html.markdown",
+      "slug": "ndb_dbservers",
+      "subcategory": "",
+      "title": "ndb_dbservers"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_maintenance_window.html.markdown",
+      "slug": "ndb_maintenance_window",
+      "subcategory": "",
+      "title": "ndb_maintenance_window"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_maintenance_windows.html.markdown",
+      "slug": "ndb_maintenance_windows",
+      "subcategory": "",
+      "title": "ndb_maintenance_windows"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_network.html.markdown",
+      "slug": "ndb_network",
+      "subcategory": "",
+      "title": "ndb_network"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_network_available_ips.html.markdown",
+      "slug": "ndb_network_available_ips",
+      "subcategory": "",
+      "title": "ndb_network_available_ips"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_networks.html.markdown",
+      "slug": "ndb_networks",
+      "subcategory": "",
+      "title": "ndb_networks"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_profile.html.markdown",
+      "slug": "ndb_profile",
+      "subcategory": "",
+      "title": "ndb_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_profiles.html.markdown",
+      "slug": "ndb_profiles",
+      "subcategory": "",
+      "title": "ndb_profiles"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_sla.html.markdown",
+      "slug": "ndb_sla",
+      "subcategory": "",
+      "title": "ndb_sla"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_slas.html.markdown",
+      "slug": "ndb_slas",
+      "subcategory": "",
+      "title": "ndb_slas"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_snapshot.html.markdown",
+      "slug": "ndb_snapshot",
+      "subcategory": "",
+      "title": "ndb_snapshot"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_snapshots.html.markdown",
+      "slug": "ndb_snapshots",
+      "subcategory": "",
+      "title": "ndb_snapshots"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_tag.html.markdown",
+      "slug": "ndb_tag",
+      "subcategory": "",
+      "title": "ndb_tag"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_tags.html.markdown",
+      "slug": "ndb_tags",
+      "subcategory": "",
+      "title": "ndb_tags"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_time_machine.html.markdown",
+      "slug": "ndb_time_machine",
+      "subcategory": "",
+      "title": "ndb_time_machine"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_time_machine_capability.html.markdown",
+      "slug": "ndb_time_machine_capability",
+      "subcategory": "",
+      "title": "ndb_time_machine_capability"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ndb_time_machines.html.markdown",
+      "slug": "ndb_time_machines",
+      "subcategory": "",
+      "title": "ndb_time_machines"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/network_functions_v2.html.markdown",
+      "slug": "network_functions_v2",
+      "subcategory": "",
+      "title": "network_functions_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/network_function_v2.html.markdown",
+      "slug": "network_function_v2",
+      "subcategory": "",
+      "title": "network_function_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/network_security_policies_v2.html.markdown",
+      "slug": "network_security_policies_v2",
+      "subcategory": "",
+      "title": "network_security_policies_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/network_security_policy_v2.html.markdown",
+      "slug": "network_security_policy_v2",
+      "subcategory": "",
+      "title": "network_security_policy_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/network_security_rule.html.markdown",
+      "slug": "network_security_rule",
+      "subcategory": "",
+      "title": "network_security_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ngt_configuration_v2.html.markdown",
+      "slug": "ngt_configuration_v2",
+      "subcategory": "",
+      "title": "ngt_configuration_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/node_schedulable_statuses_v2.html.markdown",
+      "slug": "node_schedulable_statuses_v2",
+      "subcategory": "",
+      "title": "node_schedulable_statuses_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nutanix_network_security_policy_rules_v2.html.markdown",
+      "slug": "nutanix_network_security_policy_rules_v2",
+      "subcategory": "",
+      "title": "nutanix_network_security_policy_rules_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/object_store_certificates_v2.html.markdown",
+      "slug": "object_store_certificates_v2",
+      "subcategory": "",
+      "title": "object_store_certificates_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/object_store_certificate_v2.html.markdown",
+      "slug": "object_store_certificate_v2",
+      "subcategory": "",
+      "title": "object_store_certificate_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/object_stores_v2.html.markdown",
+      "slug": "object_stores_v2",
+      "subcategory": "",
+      "title": "object_stores_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/object_store_v2.html.markdown",
+      "slug": "object_store_v2",
+      "subcategory": "",
+      "title": "object_store_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/operations_v2.html.markdown",
+      "slug": "operations_v2",
+      "subcategory": "",
+      "title": "operations_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/operation_v2.html.markdown",
+      "slug": "operation_v2",
+      "subcategory": "",
+      "title": "operation_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ovas_v2.html.markdown",
+      "slug": "ovas_v2",
+      "subcategory": "",
+      "title": "ovas_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ova_v2.html.markdown",
+      "slug": "ova_v2",
+      "subcategory": "",
+      "title": "ova_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/pbr.html.markdown",
+      "slug": "pbr",
+      "subcategory": "",
+      "title": "pbr"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/pbrs.html.markdown",
+      "slug": "pbrs",
+      "subcategory": "",
+      "title": "pbrs"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/pbrs_v2.html.markdown",
+      "slug": "pbrs_v2",
+      "subcategory": "",
+      "title": "pbrs_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/pbr_v2.html.markdown",
+      "slug": "pbr_v2",
+      "subcategory": "",
+      "title": "pbr_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/pc_backup_targets_v2.html.markdown",
+      "slug": "pc_backup_targets_v2",
+      "subcategory": "",
+      "title": "pc_backup_targets_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/pc_backup_target_v2.html.markdown",
+      "slug": "pc_backup_target_v2",
+      "subcategory": "",
+      "title": "pc_backup_target_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/pc_restore_points_v2.html.markdown",
+      "slug": "pc_restore_points_v2",
+      "subcategory": "",
+      "title": "pc_restore_points_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/pc_restore_point_v2.html.markdown",
+      "slug": "pc_restore_point_v2",
+      "subcategory": "",
+      "title": "pc_restore_point_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/pc_restore_source_v2.html.markdown",
+      "slug": "pc_restore_source_v2",
+      "subcategory": "",
+      "title": "pc_restore_source_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/pcs_v2.html.markdown",
+      "slug": "pcs_v2",
+      "subcategory": "",
+      "title": "pcs_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/pc_v2.html.markdown",
+      "slug": "pc_v2",
+      "subcategory": "",
+      "title": "pc_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/permission.html.markdown",
+      "slug": "permission",
+      "subcategory": "",
+      "title": "permission"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/permissions.html.markdown",
+      "slug": "permissions",
+      "subcategory": "",
+      "title": "permissions"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/project.html.markdown",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/projects.html.markdown",
+      "slug": "projects",
+      "subcategory": "",
+      "title": "projects"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/projects_v2.html.markdown",
+      "slug": "projects_v2",
+      "subcategory": "",
+      "title": "projects_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/project_v2.html.markdown",
+      "slug": "project_v2",
+      "subcategory": "",
+      "title": "project_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/protected_resource_v2.html.markdown",
+      "slug": "protected_resource_v2",
+      "subcategory": "",
+      "title": "protected_resource_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/protection_policies_v2.html.markdown",
+      "slug": "protection_policies_v2",
+      "subcategory": "",
+      "title": "protection_policies_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/protection_policy_v2.html.markdown",
+      "slug": "protection_policy_v2",
+      "subcategory": "",
+      "title": "protection_policy_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/protection_rule.markdown",
+      "slug": "protection_rule",
+      "subcategory": "",
+      "title": "protection_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/protection_rules.markdown",
+      "slug": "protection_rules",
+      "subcategory": "",
+      "title": "protection_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/recovery_plan.markdown",
+      "slug": "recovery_plan",
+      "subcategory": "",
+      "title": "recovery_plan"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/recovery_plans.markdown",
+      "slug": "recovery_plans",
+      "subcategory": "",
+      "title": "recovery_plans"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/recovery_points_v2.html.markdown",
+      "slug": "recovery_points_v2",
+      "subcategory": "",
+      "title": "recovery_points_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/recovery_point_v2.html.markdown",
+      "slug": "recovery_point_v2",
+      "subcategory": "",
+      "title": "recovery_point_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/registered_domains_v2.html.markdown",
+      "slug": "registered_domains_v2",
+      "subcategory": "",
+      "title": "registered_domains_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/registered_domain_v2.html.markdown",
+      "slug": "registered_domain_v2",
+      "subcategory": "",
+      "title": "registered_domain_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/resource_groups_v2.html.markdown",
+      "slug": "resource_groups_v2",
+      "subcategory": "",
+      "title": "resource_groups_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/resource_group_v2.html.markdown",
+      "slug": "resource_group_v2",
+      "subcategory": "",
+      "title": "resource_group_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/restorable_pcs_v2.html.markdown",
+      "slug": "restorable_pcs_v2",
+      "subcategory": "",
+      "title": "restorable_pcs_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/role.html.markdown",
+      "slug": "role",
+      "subcategory": "",
+      "title": "role"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/role_membership_summary_v2.html.markdown",
+      "slug": "role_membership_summary_v2",
+      "subcategory": "",
+      "title": "role_membership_summary_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/role_memberships_v2.html.markdown",
+      "slug": "role_memberships_v2",
+      "subcategory": "",
+      "title": "role_memberships_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/role_membership_v2.html.markdown",
+      "slug": "role_membership_v2",
+      "subcategory": "",
+      "title": "role_membership_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/roles.html.markdown",
+      "slug": "roles",
+      "subcategory": "",
+      "title": "roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/roles_v2.html.markdown",
+      "slug": "roles_v2",
+      "subcategory": "",
+      "title": "roles_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/role_v2.html.markdown",
+      "slug": "role_v2",
+      "subcategory": "",
+      "title": "role_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/routes_v2.html.markdown",
+      "slug": "routes_v2",
+      "subcategory": "",
+      "title": "routes_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/route_tables_v2.html.markdown",
+      "slug": "route_tables_v2",
+      "subcategory": "",
+      "title": "route_tables_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/route_table_v2.html.markdown",
+      "slug": "route_table_v2",
+      "subcategory": "",
+      "title": "route_table_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/route_v2.html.markdown",
+      "slug": "route_v2",
+      "subcategory": "",
+      "title": "route_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/saml_idps_v2.html.markdown",
+      "slug": "saml_idps_v2",
+      "subcategory": "",
+      "title": "saml_idps_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/saml_idp_v2.html.markdown",
+      "slug": "saml_idp_v2",
+      "subcategory": "",
+      "title": "saml_idp_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/self_service_app.html.markdown",
+      "slug": "self_service_app",
+      "subcategory": "",
+      "title": "self_service_app"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/self_service_app_snapshots.html.markdown",
+      "slug": "self_service_app_snapshots",
+      "subcategory": "",
+      "title": "self_service_app_snapshots"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/self_service_snapshot_policy_list.html.markdown",
+      "slug": "self_service_snapshot_policy_list",
+      "subcategory": "",
+      "title": "self_service_snapshot_policy_list"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/service_groups_v2.html.markdown",
+      "slug": "service_groups_v2",
+      "subcategory": "",
+      "title": "service_groups_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/service_group_v2.html.markdown",
+      "slug": "service_group_v2",
+      "subcategory": "",
+      "title": "service_group_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/snmp_config_v2.html.markdown",
+      "slug": "snmp_config_v2",
+      "subcategory": "",
+      "title": "snmp_config_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/snmp_trap_v2.html.markdown",
+      "slug": "snmp_trap_v2",
+      "subcategory": "",
+      "title": "snmp_trap_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/snmp_user_v2.html.markdown",
+      "slug": "snmp_user_v2",
+      "subcategory": "",
+      "title": "snmp_user_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ssl_certificate_v2.html.markdown",
+      "slug": "ssl_certificate_v2",
+      "subcategory": "",
+      "title": "ssl_certificate_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/static_routes.html.markdown",
+      "slug": "static_routes",
+      "subcategory": "",
+      "title": "static_routes"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/stigs_v2.html.markdown",
+      "slug": "stigs_v2",
+      "subcategory": "",
+      "title": "stigs_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/storage_containers_v2.html.markdown",
+      "slug": "storage_containers_v2",
+      "subcategory": "",
+      "title": "storage_containers_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/storage_container_v2.html.markdown",
+      "slug": "storage_container_v2",
+      "subcategory": "",
+      "title": "storage_container_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/storage_policies_v2.html.markdown",
+      "slug": "storage_policies_v2",
+      "subcategory": "",
+      "title": "storage_policies_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/storage_policy_v2.html.markdown",
+      "slug": "storage_policy_v2",
+      "subcategory": "",
+      "title": "storage_policy_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/storage_stats_info_v2.html.markdown",
+      "slug": "storage_stats_info_v2",
+      "subcategory": "",
+      "title": "storage_stats_info_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/subnet.html.markdown",
+      "slug": "subnet",
+      "subcategory": "",
+      "title": "subnet"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/subnets.html.markdown",
+      "slug": "subnets",
+      "subcategory": "",
+      "title": "subnets"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/subnets_v2.html.markdown",
+      "slug": "subnets_v2",
+      "subcategory": "",
+      "title": "subnets_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/subnet_v2.html.markdown",
+      "slug": "subnet_v2",
+      "subcategory": "",
+      "title": "subnet_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/system_user_passwords_v2.html.markdown",
+      "slug": "system_user_passwords_v2",
+      "subcategory": "",
+      "title": "system_user_passwords_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/template_placement_policies_v2.html.markdown",
+      "slug": "template_placement_policies_v2",
+      "subcategory": "",
+      "title": "template_placement_policies_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/template_placement_policy_v2.html.markdown",
+      "slug": "template_placement_policy_v2",
+      "subcategory": "",
+      "title": "template_placement_policy_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/templates_v2.html.markdown",
+      "slug": "templates_v2",
+      "subcategory": "",
+      "title": "templates_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/template_v2.html.markdown",
+      "slug": "template_v2",
+      "subcategory": "",
+      "title": "template_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/tenant_domain_allocations_v2.html.markdown",
+      "slug": "tenant_domain_allocations_v2",
+      "subcategory": "",
+      "title": "tenant_domain_allocations_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/tenant_domain_allocation_v2.html.markdown",
+      "slug": "tenant_domain_allocation_v2",
+      "subcategory": "",
+      "title": "tenant_domain_allocation_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/tenant_memberships_v2.html.markdown",
+      "slug": "tenant_memberships_v2",
+      "subcategory": "",
+      "title": "tenant_memberships_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/tenant_membership_v2.html.markdown",
+      "slug": "tenant_membership_v2",
+      "subcategory": "",
+      "title": "tenant_membership_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/tenants_v2.html.markdown",
+      "slug": "tenants_v2",
+      "subcategory": "",
+      "title": "tenants_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/tenant_v2.html.markdown",
+      "slug": "tenant_v2",
+      "subcategory": "",
+      "title": "tenant_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/user.html.markdown",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/user_group.html.markdown",
+      "slug": "user_group",
+      "subcategory": "",
+      "title": "user_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/user_groups.html.markdown",
+      "slug": "user_groups",
+      "subcategory": "",
+      "title": "user_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/user_groups_v2.html.markdown",
+      "slug": "user_groups_v2",
+      "subcategory": "",
+      "title": "user_groups_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/user_group_v2.html.markdown",
+      "slug": "user_group_v2",
+      "subcategory": "",
+      "title": "user_group_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/user_keys_v2.html.markdown",
+      "slug": "user_keys_v2",
+      "subcategory": "",
+      "title": "user_keys_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/user_key_v2.html.markdown",
+      "slug": "user_key_v2",
+      "subcategory": "",
+      "title": "user_key_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/users.html.markdown",
+      "slug": "users",
+      "subcategory": "",
+      "title": "users"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/users_v2.html.markdown",
+      "slug": "users_v2",
+      "subcategory": "",
+      "title": "users_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/user_v2.html.markdown",
+      "slug": "user_v2",
+      "subcategory": "",
+      "title": "user_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/virtual_machine.html.markdown",
+      "slug": "virtual_machine",
+      "subcategory": "",
+      "title": "virtual_machine"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/virtual_machines_v2.html.markdown",
+      "slug": "virtual_machines_v2",
+      "subcategory": "",
+      "title": "virtual_machines_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/virtual_machine_v2.html.markdown",
+      "slug": "virtual_machine_v2",
+      "subcategory": "",
+      "title": "virtual_machine_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/virtual_switches_v2.html.markdown",
+      "slug": "virtual_switches_v2",
+      "subcategory": "",
+      "title": "virtual_switches_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/virtual_switch_v2.html.markdown",
+      "slug": "virtual_switch_v2",
+      "subcategory": "",
+      "title": "virtual_switch_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_anti_affinity_policies_v2.html.markdown",
+      "slug": "vm_anti_affinity_policies_v2",
+      "subcategory": "",
+      "title": "vm_anti_affinity_policies_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_anti_affinity_policy_v2.html.markdown",
+      "slug": "vm_anti_affinity_policy_v2",
+      "subcategory": "",
+      "title": "vm_anti_affinity_policy_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_guest_customization_profiles_v2.html.markdown",
+      "slug": "vm_guest_customization_profiles_v2",
+      "subcategory": "",
+      "title": "vm_guest_customization_profiles_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_guest_customization_profile_v2.html.markdown",
+      "slug": "vm_guest_customization_profile_v2",
+      "subcategory": "",
+      "title": "vm_guest_customization_profile_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_host_affinity_policies_v2.html.markdown",
+      "slug": "vm_host_affinity_policies_v2",
+      "subcategory": "",
+      "title": "vm_host_affinity_policies_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_host_affinity_policy_v2.html.markdown",
+      "slug": "vm_host_affinity_policy_v2",
+      "subcategory": "",
+      "title": "vm_host_affinity_policy_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_recovery_point_info_v2.html.markdown",
+      "slug": "vm_recovery_point_info_v2",
+      "subcategory": "",
+      "title": "vm_recovery_point_info_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_startup_policies_v2.html.markdown",
+      "slug": "vm_startup_policies_v2",
+      "subcategory": "",
+      "title": "vm_startup_policies_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_startup_policy_dependency_conflict_dependee_vms_v2.html.markdown",
+      "slug": "vm_startup_policy_dependency_conflict_dependee_vms_v2",
+      "subcategory": "",
+      "title": "vm_startup_policy_dependency_conflict_dependee_vms_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_startup_policy_dependency_conflict_dependent_vms_v2.html.markdown",
+      "slug": "vm_startup_policy_dependency_conflict_dependent_vms_v2",
+      "subcategory": "",
+      "title": "vm_startup_policy_dependency_conflict_dependent_vms_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_startup_policy_dependency_conflicts_v2.html.markdown",
+      "slug": "vm_startup_policy_dependency_conflicts_v2",
+      "subcategory": "",
+      "title": "vm_startup_policy_dependency_conflicts_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_startup_policy_dependency_conflict_v2.html.markdown",
+      "slug": "vm_startup_policy_dependency_conflict_v2",
+      "subcategory": "",
+      "title": "vm_startup_policy_dependency_conflict_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_startup_policy_start_condition_conflict_dependee_vms_v2.html.markdown",
+      "slug": "vm_startup_policy_start_condition_conflict_dependee_vms_v2",
+      "subcategory": "",
+      "title": "vm_startup_policy_start_condition_conflict_dependee_vms_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_startup_policy_start_condition_conflict_dependent_vms_v2.html.markdown",
+      "slug": "vm_startup_policy_start_condition_conflict_dependent_vms_v2",
+      "subcategory": "",
+      "title": "vm_startup_policy_start_condition_conflict_dependent_vms_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_startup_policy_start_condition_conflicts_v2.html.markdown",
+      "slug": "vm_startup_policy_start_condition_conflicts_v2",
+      "subcategory": "",
+      "title": "vm_startup_policy_start_condition_conflicts_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_startup_policy_start_condition_conflict_v2.html.markdown",
+      "slug": "vm_startup_policy_start_condition_conflict_v2",
+      "subcategory": "",
+      "title": "vm_startup_policy_start_condition_conflict_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_startup_policy_v2.html.markdown",
+      "slug": "vm_startup_policy_v2",
+      "subcategory": "",
+      "title": "vm_startup_policy_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_startup_policy_vm_compliance_states_v2.html.markdown",
+      "slug": "vm_startup_policy_vm_compliance_states_v2",
+      "subcategory": "",
+      "title": "vm_startup_policy_vm_compliance_states_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/volume_group_disks_v2.html.markdown",
+      "slug": "volume_group_disks_v2",
+      "subcategory": "",
+      "title": "volume_group_disks_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/volume_group_disk_v2.html.markdown",
+      "slug": "volume_group_disk_v2",
+      "subcategory": "",
+      "title": "volume_group_disk_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/volume_groups_v2.html.markdown",
+      "slug": "volume_groups_v2",
+      "subcategory": "",
+      "title": "volume_groups_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/volume_group_v2.html.markdown",
+      "slug": "volume_group_v2",
+      "subcategory": "",
+      "title": "volume_group_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/volume_iscsi_clients_v2.html.markdown",
+      "slug": "volume_iscsi_clients_v2",
+      "subcategory": "",
+      "title": "volume_iscsi_clients_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/volume_iscsi_client_v2.html.markdown",
+      "slug": "volume_iscsi_client_v2",
+      "subcategory": "",
+      "title": "volume_iscsi_client_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vpc.html.markdown",
+      "slug": "vpc",
+      "subcategory": "",
+      "title": "vpc"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vpcs.html.markdown",
+      "slug": "vpcs",
+      "subcategory": "",
+      "title": "vpcs"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vpcs_v2.html.markdown",
+      "slug": "vpcs_v2",
+      "subcategory": "",
+      "title": "vpcs_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vpc_v2.html.markdown",
+      "slug": "vpc_v2",
+      "subcategory": "",
+      "title": "vpc_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vpc_virtual_switch_mappings_v2.html.markdown",
+      "slug": "vpc_virtual_switch_mappings_v2",
+      "subcategory": "",
+      "title": "vpc_virtual_switch_mappings_v2"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/projects_2_0.html.markdown",
+      "slug": "projects_2_0",
+      "subcategory": "",
+      "title": "Terraform: Projects 2.0"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/v1_to_v2_migration_guide.html.markdown",
+      "slug": "v1_to_v2_migration_guide",
+      "subcategory": "",
+      "title": "Migration Guide: V1 to V2 Resources"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/writeonly_credentials.html.markdown",
+      "slug": "writeonly_credentials",
+      "subcategory": "",
+      "title": "WriteOnly Credentials"
+    },
+    {
+      "category": "overview",
+      "path": "website/docs/index.html.markdown",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/access_control_policy.html.markdown",
+      "slug": "access_control_policy",
+      "subcategory": "",
+      "title": "access_control_policy"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/add_domain_v2.html.markdown",
+      "slug": "add_domain_v2",
+      "subcategory": "",
+      "title": "add_domain_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/address_group.html.markdown",
+      "slug": "address_group",
+      "subcategory": "",
+      "title": "address_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/address_group_v2.html.markdown",
+      "slug": "address_group_v2",
+      "subcategory": "",
+      "title": "address_group_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ad_group_category_mapping_v2.html.markdown",
+      "slug": "ad_group_category_mapping_v2",
+      "subcategory": "",
+      "title": "ad_group_category_mapping_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/associate_category_to_volume_group_v2.html.markdown",
+      "slug": "associate_category_to_volume_group_v2",
+      "subcategory": "",
+      "title": "associate_category_to_volume_group_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/authorization_policy_v2.html.markdown",
+      "slug": "authorization_policy_v2",
+      "subcategory": "",
+      "title": "authorization_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/category_key.markdown",
+      "slug": "category_key",
+      "subcategory": "",
+      "title": "category_key"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/category_v2.html.markdown",
+      "slug": "category_v2",
+      "subcategory": "",
+      "title": "category_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/category_value.markdown",
+      "slug": "category_value",
+      "subcategory": "",
+      "title": "category_value"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/cluster_add_node_v2.html.markdown",
+      "slug": "cluster_add_node_v2",
+      "subcategory": "",
+      "title": "cluster_add_node_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/cluster_category_associations_v2.html.markdown",
+      "slug": "cluster_category_associations_v2",
+      "subcategory": "",
+      "title": "cluster_category_associations_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/cluster_profile_v2.html.markdown",
+      "slug": "cluster_profile_v2",
+      "subcategory": "",
+      "title": "cluster_profile_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/clusters_discover_unconfigured_nodes_v2.html.markdown",
+      "slug": "clusters_discover_unconfigured_nodes_v2",
+      "subcategory": "",
+      "title": "clusters_discover_unconfigured_nodes_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/clusters_unconfigured_node_networks_v2.html.markdown",
+      "slug": "clusters_unconfigured_node_networks_v2",
+      "subcategory": "",
+      "title": "clusters_unconfigured_node_networks_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/cluster_v2.html.markdown",
+      "slug": "cluster_v2",
+      "subcategory": "",
+      "title": "cluster_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/deploy_template_v2.html.markdown",
+      "slug": "deploy_template_v2",
+      "subcategory": "",
+      "title": "deploy_template_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/directory_server_config_v2.html.markdown",
+      "slug": "directory_server_config_v2",
+      "subcategory": "",
+      "title": "directory_server_config_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/directory_services_v2.html.markdown",
+      "slug": "directory_services_v2",
+      "subcategory": "",
+      "title": "directory_services_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/entity_group_v2.html.markdown",
+      "slug": "entity_group_v2",
+      "subcategory": "",
+      "title": "entity_group_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/floating_ip.html.markdown",
+      "slug": "floating_ip",
+      "subcategory": "",
+      "title": "floating_ip"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/floating_ip_v2.html.markdown",
+      "slug": "floating_ip_v2",
+      "subcategory": "",
+      "title": "floating_ip_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/foundation_central_api_key.html.markdown",
+      "slug": "foundation_central_api_key",
+      "subcategory": "",
+      "title": "foundation_central_api_key"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/foundation_central_image_cluster.html.markdown",
+      "slug": "foundation_central_image_cluster",
+      "subcategory": "",
+      "title": "foundation_central_image_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/foundation_central_onboard_nodes.html.markdown",
+      "slug": "foundation_central_onboard_nodes",
+      "subcategory": "",
+      "title": "foundation_central_onboard_nodes"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/foundation_image.html.markdown",
+      "slug": "foundation_image",
+      "subcategory": "",
+      "title": "foundation_image"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/foundation_image_nodes.html.markdown",
+      "slug": "foundation_image_nodes",
+      "subcategory": "",
+      "title": "foundation_image_nodes"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/foundation_ipmi_config.html.markdown",
+      "slug": "foundation_ipmi_config",
+      "subcategory": "",
+      "title": "foundation_ipmi_config"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/image.html.markdown",
+      "slug": "image",
+      "subcategory": "",
+      "title": "image"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/image_placement_policy_v2.html.markdown",
+      "slug": "image_placement_policy_v2",
+      "subcategory": "",
+      "title": "image_placement_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/image_rate_limit_policy_v2.html.markdown",
+      "slug": "image_rate_limit_policy_v2",
+      "subcategory": "",
+      "title": "image_rate_limit_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/images_v2.html.markdown",
+      "slug": "images_v2",
+      "subcategory": "",
+      "title": "images_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/karbon_cluster.html.markdown",
+      "slug": "karbon_cluster",
+      "subcategory": "",
+      "title": "karbon_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/karbon_cluster_worker_nodepool.html.markdown",
+      "slug": "karbon_cluster_worker_nodepool",
+      "subcategory": "",
+      "title": "karbon_cluster_worker_nodepool"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/karbon_private_registry.html.markdown",
+      "slug": "karbon_private_registry",
+      "subcategory": "",
+      "title": "karbon_private_registry"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/key_management_server_v2.html.markdown",
+      "slug": "key_management_server_v2",
+      "subcategory": "",
+      "title": "key_management_server_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lcm_config_v2.html.markdown",
+      "slug": "lcm_config_v2",
+      "subcategory": "",
+      "title": "lcm_config_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lcm_perform_inventory_v2.html.markdown",
+      "slug": "lcm_perform_inventory_v2",
+      "subcategory": "",
+      "title": "lcm_perform_inventory_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lcm_prechecks_v2.html.markdown",
+      "slug": "lcm_prechecks_v2",
+      "subcategory": "",
+      "title": "lcm_prechecks_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lcm_upgrade_v2.html.markdown",
+      "slug": "lcm_upgrade_v2",
+      "subcategory": "",
+      "title": "lcm_upgrade_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/local_domain_v2.html.markdown",
+      "slug": "local_domain_v2",
+      "subcategory": "",
+      "title": "local_domain_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_authorize_dbserver.html.markdown",
+      "slug": "ndb_authorize_dbserver",
+      "subcategory": "",
+      "title": "ndb_authorize_dbserver"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_clone.html.markdown",
+      "slug": "ndb_clone",
+      "subcategory": "",
+      "title": "ndb_clone"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_clone_refresh.html.markdown",
+      "slug": "ndb_clone_refresh",
+      "subcategory": "",
+      "title": "ndb_clone_refresh"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_cluster.html.markdown",
+      "slug": "ndb_cluster",
+      "subcategory": "",
+      "title": "ndb_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_database.html.markdown",
+      "slug": "ndb_database",
+      "subcategory": "",
+      "title": "ndb_database"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_database_restore.html.markdown",
+      "slug": "ndb_database_restore",
+      "subcategory": "",
+      "title": "ndb_database_restore"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_database_scale.html.markdown",
+      "slug": "ndb_database_scale",
+      "subcategory": "",
+      "title": "ndb_database_scale"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_database_snapshot.html.markdown",
+      "slug": "ndb_database_snapshot",
+      "subcategory": "",
+      "title": "ndb_database_snapshot"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_dbservervm.html.markdown",
+      "slug": "ndb_dbservervm",
+      "subcategory": "",
+      "title": "ndb_dbservervm"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_dbservervm_register.html.markdown",
+      "slug": "ndb_dbservervm_register",
+      "subcategory": "",
+      "title": "ndb_dbservervm_register"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_log_catchups.html.markdown",
+      "slug": "ndb_log_catchups",
+      "subcategory": "",
+      "title": "ndb_log_catchups"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_maintenance_task.html.markdown",
+      "slug": "ndb_maintenance_task",
+      "subcategory": "",
+      "title": "ndb_maintenance_task"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_maintenance_window.html.markdown",
+      "slug": "ndb_maintenance_window",
+      "subcategory": "",
+      "title": "ndb_maintenance_window"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_network.html.markdown",
+      "slug": "ndb_network",
+      "subcategory": "",
+      "title": "ndb_network"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_profiles.html.markdown",
+      "slug": "ndb_profiles",
+      "subcategory": "",
+      "title": "ndb_profiles"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_register_database.html.markdown",
+      "slug": "ndb_register_database",
+      "subcategory": "",
+      "title": "ndb_register_database"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_sla.html.markdown",
+      "slug": "ndb_sla",
+      "subcategory": "",
+      "title": "ndb_sla"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_software_profile_version.html.markdown",
+      "slug": "ndb_software_profile_version",
+      "subcategory": "",
+      "title": "ndb_software_profile_version"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_stretched_vlans.html.markdown",
+      "slug": "ndb_stretched_vlans",
+      "subcategory": "",
+      "title": "ndb_stretched_vlans"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_tag.html.markdown",
+      "slug": "ndb_tag",
+      "subcategory": "",
+      "title": "ndb_tag"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ndb_time_machine_cluster.html.markdown",
+      "slug": "ndb_time_machine_cluster",
+      "subcategory": "",
+      "title": "ndb_time_machine_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/network_function_v2.html.markdown",
+      "slug": "network_function_v2",
+      "subcategory": "",
+      "title": "network_function_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/network_security_policy_export_v2.html.markdown",
+      "slug": "network_security_policy_export_v2",
+      "subcategory": "",
+      "title": "network_security_policy_export_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/network_security_policy_import_v2.html.markdown",
+      "slug": "network_security_policy_import_v2",
+      "subcategory": "",
+      "title": "network_security_policy_import_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/network_security_policy_v2.html.markdown",
+      "slug": "network_security_policy_v2",
+      "subcategory": "",
+      "title": "network_security_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/network_security_rule.html.markdown",
+      "slug": "network_security_rule",
+      "subcategory": "",
+      "title": "network_security_rule"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ngt_insert_iso_v2.html.markdown",
+      "slug": "ngt_insert_iso_v2",
+      "subcategory": "",
+      "title": "ngt_insert_iso_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ngt_installation_v2.html.markdown",
+      "slug": "ngt_installation_v2",
+      "subcategory": "",
+      "title": "ngt_installation_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ngt_upgrade_v2.html.markdown",
+      "slug": "ngt_upgrade_v2",
+      "subcategory": "",
+      "title": "ngt_upgrade_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/object_store_certificate_v2.html.markdown",
+      "slug": "object_store_certificate_v2",
+      "subcategory": "",
+      "title": "object_store_certificate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/object_store_v2.html.markdown",
+      "slug": "object_store_v2",
+      "subcategory": "",
+      "title": "object_store_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ova_download_v2.html.markdown",
+      "slug": "ova_download_v2",
+      "subcategory": "",
+      "title": "ova_download_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ova_v2.html.markdown",
+      "slug": "ova_v2",
+      "subcategory": "",
+      "title": "ova_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ova_vm_deploy_v2.html.markdown",
+      "slug": "ova_vm_deploy_v2",
+      "subcategory": "",
+      "title": "ova_vm_deploy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/password_change_request_v2.html.markdown",
+      "slug": "password_change_request_v2",
+      "subcategory": "",
+      "title": "password_change_request_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/pbr.html.markdown",
+      "slug": "pbr",
+      "subcategory": "",
+      "title": "pbr"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/pbrs_v2.html.markdown",
+      "slug": "pbrs_v2",
+      "subcategory": "",
+      "title": "pbrs_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/pc_backup_target_v2.html.markdown",
+      "slug": "pc_backup_target_v2",
+      "subcategory": "",
+      "title": "pc_backup_target_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/pc_deploy_v2.html.markdown",
+      "slug": "pc_deploy_v2",
+      "subcategory": "",
+      "title": "pc_deploy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/pc_registration_v2.html.markdown",
+      "slug": "pc_registration_v2",
+      "subcategory": "",
+      "title": "pc_registration_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/pc_restore_source_v2.html.markdown",
+      "slug": "pc_restore_source_v2",
+      "subcategory": "",
+      "title": "pc_restore_source_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/pc_restore_v2.html.markdown",
+      "slug": "pc_restore_v2",
+      "subcategory": "",
+      "title": "pc_restore_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/pc_unregistration_v2.html.markdown",
+      "slug": "pc_unregistration_v2",
+      "subcategory": "",
+      "title": "pc_unregistration_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/project.markdown",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/project_v2.html.markdown",
+      "slug": "project_v2",
+      "subcategory": "",
+      "title": "project_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/promote_protected_resource_v2.html.markdown",
+      "slug": "promote_protected_resource_v2",
+      "subcategory": "",
+      "title": "promote_protected_resource_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/protection_policy_v2.html.markdown",
+      "slug": "protection_policy_v2",
+      "subcategory": "",
+      "title": "protection_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/protection_rule.markdown",
+      "slug": "protection_rule",
+      "subcategory": "",
+      "title": "protection_rule"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/recovery_plan.markdown",
+      "slug": "recovery_plan",
+      "subcategory": "",
+      "title": "recovery_plan"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/recovery_point_replicate_v2.html.markdown",
+      "slug": "recovery_point_replicate_v2",
+      "subcategory": "",
+      "title": "recovery_point_replicate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/recovery_point_restore_v2.html.markdown",
+      "slug": "recovery_point_restore_v2",
+      "subcategory": "",
+      "title": "recovery_point_restore_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/recovery_points_v2.html.markdown",
+      "slug": "recovery_points_v2",
+      "subcategory": "",
+      "title": "recovery_points_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/registered_domain_v2.html.markdown",
+      "slug": "registered_domain_v2",
+      "subcategory": "",
+      "title": "registered_domain_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/resource_group_v2.html.markdown",
+      "slug": "resource_group_v2",
+      "subcategory": "",
+      "title": "resource_group_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/restore_protected_resource_v2.html.markdown",
+      "slug": "restore_protected_resource_v2",
+      "subcategory": "",
+      "title": "restore_protected_resource_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/role.html.markdown",
+      "slug": "role",
+      "subcategory": "",
+      "title": "role"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/role_membership_v2.html.markdown",
+      "slug": "role_membership_v2",
+      "subcategory": "",
+      "title": "role_membership_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/roles_v2.html.markdown",
+      "slug": "roles_v2",
+      "subcategory": "",
+      "title": "roles_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/routes_v2.html.markdown",
+      "slug": "routes_v2",
+      "subcategory": "",
+      "title": "routes_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/saml_idps_v2.html.markdown",
+      "slug": "saml_idps_v2",
+      "subcategory": "",
+      "title": "saml_idps_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/self_service_app_custom_action.html.markdown",
+      "slug": "self_service_app_custom_action",
+      "subcategory": "",
+      "title": "self_service_app_custom_action"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/self_service_app_patch.html.markdown",
+      "slug": "self_service_app_patch",
+      "subcategory": "",
+      "title": "self_service_app_patch"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/self_service_app_provision.html.markdown",
+      "slug": "self_service_app_provision",
+      "subcategory": "",
+      "title": "self_service_app_provision"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/self_service_app_recovery_point.html.markdown",
+      "slug": "self_service_app_recovery_point",
+      "subcategory": "",
+      "title": "self_service_app_recovery_point"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/self_service_app_restore.html.markdown",
+      "slug": "self_service_app_restore",
+      "subcategory": "",
+      "title": "self_service_app_restore"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/service_group.html.markdown",
+      "slug": "service_group",
+      "subcategory": "",
+      "title": "service_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/service_groups_v2.html.markdown",
+      "slug": "service_groups_v2",
+      "subcategory": "",
+      "title": "service_groups_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/snmp_config_v2.html.markdown",
+      "slug": "snmp_config_v2",
+      "subcategory": "",
+      "title": "snmp_config_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/snmp_trap_v2.html.markdown",
+      "slug": "snmp_trap_v2",
+      "subcategory": "",
+      "title": "snmp_trap_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/snmp_user_v2.html.markdown",
+      "slug": "snmp_user_v2",
+      "subcategory": "",
+      "title": "snmp_user_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ssl_certificate_v2.html.markdown",
+      "slug": "ssl_certificate_v2",
+      "subcategory": "",
+      "title": "ssl_certificate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/static_routes.html.markdown",
+      "slug": "static_routes",
+      "subcategory": "",
+      "title": "static_routes"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/storage_containers_v2.html.markdown",
+      "slug": "storage_containers_v2",
+      "subcategory": "",
+      "title": "storage_containers_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/storage_policy_v2.html.markdown",
+      "slug": "storage_policy_v2",
+      "subcategory": "",
+      "title": "storage_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/subnet.html.markdown",
+      "slug": "subnet",
+      "subcategory": "",
+      "title": "subnet"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/subnet_v2.html.markdown",
+      "slug": "subnet_v2",
+      "subcategory": "",
+      "title": "subnet_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/template_guest_os_actions_v2.html.markdown",
+      "slug": "template_guest_os_actions_v2",
+      "subcategory": "",
+      "title": "template_guest_os_actions_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/template_placement_policy_v2.html.markdown",
+      "slug": "template_placement_policy_v2",
+      "subcategory": "",
+      "title": "template_placement_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/templates_v2.html.markdown",
+      "slug": "templates_v2",
+      "subcategory": "",
+      "title": "templates_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/tenant_domain_allocation_v2.html.markdown",
+      "slug": "tenant_domain_allocation_v2",
+      "subcategory": "",
+      "title": "tenant_domain_allocation_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/tenant_membership_v2.html.markdown",
+      "slug": "tenant_membership_v2",
+      "subcategory": "",
+      "title": "tenant_membership_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/tenant_v2.html.markdown",
+      "slug": "tenant_v2",
+      "subcategory": "",
+      "title": "tenant_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/user.html.markdown",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/user_groups.html.markdown",
+      "slug": "user_groups",
+      "subcategory": "",
+      "title": "user_groups"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/user_groups_v2.html.markdown",
+      "slug": "user_groups_v2",
+      "subcategory": "",
+      "title": "user_groups_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/user_key_revoke_v2.html.markdown",
+      "slug": "user_key_revoke_v2",
+      "subcategory": "",
+      "title": "user_key_revoke_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/user_key_v2.html.markdown",
+      "slug": "user_key_v2",
+      "subcategory": "",
+      "title": "user_key_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/users_v2.html.markdown",
+      "slug": "users_v2",
+      "subcategory": "",
+      "title": "users_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/virtual_machine.html.markdown",
+      "slug": "virtual_machine",
+      "subcategory": "",
+      "title": "virtual_machine"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/virtual_machine_clone_v2.html.markdown",
+      "slug": "virtual_machine_clone_v2",
+      "subcategory": "",
+      "title": "virtual_machine_clone_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/virtual_machine_gc_update_v2.html.markdown",
+      "slug": "virtual_machine_gc_update_v2",
+      "subcategory": "",
+      "title": "virtual_machine_gc_update_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/virtual_machine_network_device_assign_ip_v2.html.markdown",
+      "slug": "virtual_machine_network_device_assign_ip_v2",
+      "subcategory": "",
+      "title": "virtual_machine_network_device_assign_ip_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/virtual_machine_network_device_migrate_v2.html.markdown",
+      "slug": "virtual_machine_network_device_migrate_v2",
+      "subcategory": "",
+      "title": "virtual_machine_network_device_migrate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/virtual_machine_v2.html.markdown",
+      "slug": "virtual_machine_v2",
+      "subcategory": "",
+      "title": "virtual_machine_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/virtual_switch_v2.html.markdown",
+      "slug": "virtual_switch_v2",
+      "subcategory": "",
+      "title": "virtual_switch_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vm_anti_affinity_policy_v2.html.markdown",
+      "slug": "vm_anti_affinity_policy_v2",
+      "subcategory": "",
+      "title": "vm_anti_affinity_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vm_cdroms_insert_eject_v2.html.markdown",
+      "slug": "vm_cdroms_insert_eject_v2",
+      "subcategory": "",
+      "title": "vm_cdroms_insert_eject_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vm_guest_customization_profile_v2.html.markdown",
+      "slug": "vm_guest_customization_profile_v2",
+      "subcategory": "",
+      "title": "vm_guest_customization_profile_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vm_host_affinity_policy_v2.html.markdown",
+      "slug": "vm_host_affinity_policy_v2",
+      "subcategory": "",
+      "title": "vm_host_affinity_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vm_revert_v2.html.markdown",
+      "slug": "vm_revert_v2",
+      "subcategory": "",
+      "title": "vm_revert_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vm_shutdown_action_v2.html.markdown",
+      "slug": "vm_shutdown_action_v2",
+      "subcategory": "",
+      "title": "vm_shutdown_action_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vm_startup_policy_v2.html.markdown",
+      "slug": "vm_startup_policy_v2",
+      "subcategory": "",
+      "title": "vm_startup_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/volume_group_disk_v2.html.markdown",
+      "slug": "volume_group_disk_v2",
+      "subcategory": "",
+      "title": "volume_group_disk_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/volume_group_iscsi_client_v2.html.markdown",
+      "slug": "volume_group_iscsi_client_v2",
+      "subcategory": "",
+      "title": "volume_group_iscsi_client_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/volume_group_v2.html.markdown",
+      "slug": "volume_group_v2",
+      "subcategory": "",
+      "title": "volume_group_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/volume_group_vm_v2.markdown",
+      "slug": "volume_group_vm_v2",
+      "subcategory": "",
+      "title": "volume_group_vm_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vpc.html.markdown",
+      "slug": "vpc",
+      "subcategory": "",
+      "title": "vpc"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vpc_v2.html.markdown",
+      "slug": "vpc_v2",
+      "subcategory": "",
+      "title": "vpc_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vpc_virtual_switch_mapping_v2.html.markdown",
+      "slug": "vpc_virtual_switch_mapping_v2",
+      "subcategory": "",
+      "title": "vpc_virtual_switch_mapping_v2"
+    }
+  ],
+  "registry_docs_count": 383,
+  "repo": "nutanix/terraform-provider-nutanix",
+  "revision": "v2.5.1",
+  "sdk": "https://github.com/nutanix/terraform-provider-nutanix",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

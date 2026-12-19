@@ -1,0 +1,299 @@
+{
+  "archive_sha256": "63b4780ce9d547fc5a3a2d2b60554cd59d783709a3f31056db696191d5f740a9",
+  "description": "Terraform provider for Temporal Cloud",
+  "docs": [
+    "docs/data-sources/account_audit_log_sink.md",
+    "docs/data-sources/connectivity_rule.md",
+    "docs/data-sources/namespace.md",
+    "docs/data-sources/namespaces.md",
+    "docs/data-sources/nexus_endpoint.md",
+    "docs/data-sources/nexus_endpoints.md",
+    "docs/data-sources/regions.md",
+    "docs/data-sources/scim_group.md",
+    "docs/data-sources/service_account.md",
+    "docs/data-sources/service_accounts.md",
+    "docs/data-sources/user.md",
+    "docs/data-sources/users.md",
+    "docs/index.md",
+    "docs/resources/account_audit_log_sink.md",
+    "docs/resources/apikey.md",
+    "docs/resources/caller_rate_limit.md",
+    "docs/resources/connectivity_rule.md",
+    "docs/resources/custom_role.md",
+    "docs/resources/group.md",
+    "docs/resources/group_access.md",
+    "docs/resources/group_members.md",
+    "docs/resources/metrics_endpoint.md",
+    "docs/resources/namespace.md",
+    "docs/resources/namespace_export_sink.md",
+    "docs/resources/namespace_search_attribute.md",
+    "docs/resources/namespace_tags.md",
+    "docs/resources/nexus_endpoint.md",
+    "docs/resources/project.md",
+    "docs/resources/service_account.md",
+    "docs/resources/user.md"
+  ],
+  "examples": [
+    "examples/data-sources/temporalcloud_connectivityrule/data-source.tf",
+    "examples/data-sources/temporalcloud_namespace/data-source.tf",
+    "examples/data-sources/temporalcloud_namespaces/data-source.tf",
+    "examples/data-sources/temporalcloud_nexus_endpoint/data-source.tf",
+    "examples/data-sources/temporalcloud_nexus_endpoints/data-source.tf",
+    "examples/data-sources/temporalcloud_regions/data-source.tf",
+    "examples/data-sources/temporalcloud_scim_group/data-source.tf",
+    "examples/data-sources/temporalcloud_service_account/data-source.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/temporalcloud_account_audit_log_sink/resource.tf",
+    "examples/resources/temporalcloud_apikey/output.tf",
+    "examples/resources/temporalcloud_apikey/resource.tf",
+    "examples/resources/temporalcloud_caller_rate_limit/import.sh",
+    "examples/resources/temporalcloud_caller_rate_limit/resource.tf",
+    "examples/resources/temporalcloud_connectivity_rule/resource.tf",
+    "examples/resources/temporalcloud_custom_role/resource.tf",
+    "examples/resources/temporalcloud_group/import.sh",
+    "examples/resources/temporalcloud_group/resource.tf",
+    "examples/resources/temporalcloud_group_access/resource.tf",
+    "examples/resources/temporalcloud_group_members/import.sh",
+    "examples/resources/temporalcloud_group_members/resource.tf",
+    "examples/resources/temporalcloud_metrics_endpoint/import.sh",
+    "examples/resources/temporalcloud_metrics_endpoint/resource.tf",
+    "examples/resources/temporalcloud_namespace/import.sh",
+    "examples/resources/temporalcloud_namespace/resource.tf",
+    "examples/resources/temporalcloud_namespace_search_attribute/import.sh",
+    "examples/resources/temporalcloud_namespace_search_attribute/resource.tf",
+    "examples/resources/temporalcloud_namespace_tags/import.sh",
+    "examples/resources/temporalcloud_namespace_tags/resource.tf",
+    "examples/resources/temporalcloud_nexus_endpoint/import.sh",
+    "examples/resources/temporalcloud_nexus_endpoint/resource.tf",
+    "examples/resources/temporalcloud_project/import.sh",
+    "examples/resources/temporalcloud_project/resource.tf",
+    "examples/resources/temporalcloud_service_account/import.sh",
+    "examples/resources/temporalcloud_service_account/resource.tf",
+    "examples/resources/temporalcloud_user/import.sh",
+    "examples/resources/temporalcloud_user/resource.tf"
+  ],
+  "key": "temporal",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/temporalio/temporalcloud/1.13.0/docs",
+  "published_at": "2026-11-17T18:40:07Z",
+  "registry": "https://registry.terraform.io/v1/providers/temporalio/temporalcloud/1.13.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/account_audit_log_sink.md",
+      "slug": "account_audit_log_sink",
+      "subcategory": "",
+      "title": "account_audit_log_sink"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/connectivity_rule.md",
+      "slug": "connectivity_rule",
+      "subcategory": "",
+      "title": "connectivity_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/namespace.md",
+      "slug": "namespace",
+      "subcategory": "",
+      "title": "namespace"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/namespaces.md",
+      "slug": "namespaces",
+      "subcategory": "",
+      "title": "namespaces"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nexus_endpoint.md",
+      "slug": "nexus_endpoint",
+      "subcategory": "",
+      "title": "nexus_endpoint"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nexus_endpoints.md",
+      "slug": "nexus_endpoints",
+      "subcategory": "",
+      "title": "nexus_endpoints"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/regions.md",
+      "slug": "regions",
+      "subcategory": "",
+      "title": "regions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/scim_group.md",
+      "slug": "scim_group",
+      "subcategory": "",
+      "title": "scim_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service_account.md",
+      "slug": "service_account",
+      "subcategory": "",
+      "title": "service_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service_accounts.md",
+      "slug": "service_accounts",
+      "subcategory": "",
+      "title": "service_accounts"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/user.md",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/users.md",
+      "slug": "users",
+      "subcategory": "",
+      "title": "users"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/account_audit_log_sink.md",
+      "slug": "account_audit_log_sink",
+      "subcategory": "",
+      "title": "account_audit_log_sink"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apikey.md",
+      "slug": "apikey",
+      "subcategory": "",
+      "title": "apikey"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/caller_rate_limit.md",
+      "slug": "caller_rate_limit",
+      "subcategory": "",
+      "title": "caller_rate_limit"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/connectivity_rule.md",
+      "slug": "connectivity_rule",
+      "subcategory": "",
+      "title": "connectivity_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/custom_role.md",
+      "slug": "custom_role",
+      "subcategory": "",
+      "title": "custom_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/group.md",
+      "slug": "group",
+      "subcategory": "",
+      "title": "group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/group_access.md",
+      "slug": "group_access",
+      "subcategory": "",
+      "title": "group_access"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/group_members.md",
+      "slug": "group_members",
+      "subcategory": "",
+      "title": "group_members"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/metrics_endpoint.md",
+      "slug": "metrics_endpoint",
+      "subcategory": "",
+      "title": "metrics_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/namespace.md",
+      "slug": "namespace",
+      "subcategory": "",
+      "title": "namespace"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/namespace_export_sink.md",
+      "slug": "namespace_export_sink",
+      "subcategory": "",
+      "title": "namespace_export_sink"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/namespace_search_attribute.md",
+      "slug": "namespace_search_attribute",
+      "subcategory": "",
+      "title": "namespace_search_attribute"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/namespace_tags.md",
+      "slug": "namespace_tags",
+      "subcategory": "",
+      "title": "namespace_tags"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nexus_endpoint.md",
+      "slug": "nexus_endpoint",
+      "subcategory": "",
+      "title": "nexus_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account.md",
+      "slug": "service_account",
+      "subcategory": "",
+      "title": "service_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user.md",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    }
+  ],
+  "registry_docs_count": 30,
+  "repo": "temporalio/terraform-provider-temporalcloud",
+  "revision": "v1.13.0",
+  "sdk": "https://github.com/temporalio/terraform-provider-temporalcloud",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

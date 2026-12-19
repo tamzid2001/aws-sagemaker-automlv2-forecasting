@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "39504dbb4fbe9cddd8a4768889210e7953c529533a90408635f013faeb7e4cea",
+  "category": "Bare-metal infrastructure",
+  "data_sources": 18,
+  "display_name": "Canonical MAAS",
+  "download_url": "https://github.com/canonical/terraform-provider-maas/releases/download/v2.10.0/terraform-provider-maas_2.10.0_linux_amd64.zip",
+  "downloads": 1204183,
+  "ephemeral_resources": 0,
+  "families": 28,
+  "functions": 0,
+  "key": "maas",
+  "name": "Canonical MAAS",
+  "provider_required": [],
+  "published_at": "2026-09-09T10:48:37Z",
+  "registry": "https://registry.terraform.io/providers/canonical/maas/2.10.0/docs",
+  "repo": "https://github.com/canonical/terraform-provider-maas",
+  "resources": 36,
+  "schema_sha256": "154bdb534c60729e7caf87030dd9dca081667a7ffb98104b39bdf42c9ccec8f5",
+  "source": "canonical/maas",
+  "source_index": {
+    "documentation_paths": 56,
+    "example_paths": 92,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 56,
+    "revision": "v2.10.0",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "maas_tag",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "maas_tag",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "2.10.0"
+}

@@ -1,0 +1,114 @@
+{
+  "description": "Terraform provider for the Fly.io API",
+  "docs": [
+    "docs/data-sources/app.md",
+    "docs/data-sources/cert.md",
+    "docs/data-sources/ip.md",
+    "docs/data-sources/volume.md",
+    "docs/index.md",
+    "docs/resources/app.md",
+    "docs/resources/cert.md",
+    "docs/resources/ip.md",
+    "docs/resources/machine.md",
+    "docs/resources/volume.md"
+  ],
+  "examples": [
+    "examples/data-sources/fly_app/data-source.tf",
+    "examples/main.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/fly_app/import.sh",
+    "examples/resources/fly_app/resource.tf",
+    "examples/resources/fly_cert/import.sh",
+    "examples/resources/fly_cert/resource.tf",
+    "examples/resources/fly_ip/import.sh",
+    "examples/resources/fly_ip/resource.tf",
+    "examples/resources/fly_machine/import.sh",
+    "examples/resources/fly_machine/resource.tf",
+    "examples/resources/fly_volume/import.sh",
+    "examples/resources/fly_volume/resource.tf"
+  ],
+  "key": "fly",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/fly-apps/fly/0.0.23/docs",
+  "published_at": "2023-06-22T19:14:37Z",
+  "registry": "https://registry.terraform.io/v1/providers/fly-apps/fly/0.0.23",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/app.md",
+      "slug": "app",
+      "subcategory": "",
+      "title": "app"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cert.md",
+      "slug": "cert",
+      "subcategory": "",
+      "title": "cert"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ip.md",
+      "slug": "ip",
+      "subcategory": "",
+      "title": "ip"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/volume.md",
+      "slug": "volume",
+      "subcategory": "",
+      "title": "volume"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/app.md",
+      "slug": "app",
+      "subcategory": "",
+      "title": "app"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cert.md",
+      "slug": "cert",
+      "subcategory": "",
+      "title": "cert"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ip.md",
+      "slug": "ip",
+      "subcategory": "",
+      "title": "ip"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/machine.md",
+      "slug": "machine",
+      "subcategory": "",
+      "title": "machine"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/volume.md",
+      "slug": "volume",
+      "subcategory": "",
+      "title": "volume"
+    }
+  ],
+  "registry_docs_count": 10,
+  "repo": "fly-apps/terraform-provider-fly",
+  "revision": "v0.0.23",
+  "sdk": "https://github.com/fly-apps/terraform-provider-fly",
+  "skills": [],
+  "tree_sha": "195a1a6a4a59a393140a7c070c2a909284f25d56",
+  "truncated": false
+}

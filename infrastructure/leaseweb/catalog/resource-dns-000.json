@@ -1,0 +1,1 @@
+{"leaseweb_dns_resource_record_set":{"attributes":{"content":{"required":true,"type":["list","string"]},"domain_name":{"required":true,"type":"string"},"name":{"required":true,"type":"string"},"ttl":{"required":true,"type":"number"},"type":{"required":true,"type":"string"}},"blocks":{}}}

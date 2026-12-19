@@ -1,0 +1,1 @@
+{"proxmox_node_config":{"attributes":{"description":{"computed":true,"type":"string"},"id":{"computed":true,"type":"string"},"node_name":{"required":true,"type":"string"}},"blocks":{}}}

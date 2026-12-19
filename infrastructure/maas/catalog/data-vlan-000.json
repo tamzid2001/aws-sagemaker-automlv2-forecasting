@@ -1,0 +1,1 @@
+{"maas_vlan":{"attributes":{"dhcp_on":{"computed":true,"type":"bool"},"fabric":{"required":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"mtu":{"computed":true,"type":"number"},"name":{"computed":true,"type":"string"},"space":{"computed":true,"type":"string"},"vlan":{"required":true,"type":"string"}},"blocks":{}}}

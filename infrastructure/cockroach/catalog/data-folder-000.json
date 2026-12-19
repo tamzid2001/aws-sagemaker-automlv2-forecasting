@@ -1,0 +1,1 @@
+{"cockroach_folder":{"attributes":{"id":{"optional":true,"type":"string"},"labels":{"computed":true,"type":["map","string"]},"name":{"computed":true,"type":"string"},"parent_id":{"computed":true,"type":"string"},"path":{"optional":true,"type":"string"}},"blocks":{}}}

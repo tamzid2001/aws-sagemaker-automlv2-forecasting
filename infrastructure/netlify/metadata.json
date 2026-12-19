@@ -1,0 +1,67 @@
+{
+  "archive_sha256": "45ddd814bef13852016fb5ed38a5cc65ff8744aeca3384410855abbfd1ab3bf0",
+  "category": "Application hosting",
+  "data_sources": 5,
+  "display_name": "Netlify",
+  "download_url": "https://github.com/netlify/terraform-provider-netlify/releases/download/v0.4.4/terraform-provider-netlify_0.4.4_linux_amd64.zip",
+  "downloads": 131888,
+  "ephemeral_resources": 0,
+  "families": 9,
+  "functions": 0,
+  "key": "netlify",
+  "name": "Netlify",
+  "provider_required": [],
+  "published_at": "2026-06-18T15:31:51Z",
+  "registry": "https://registry.terraform.io/providers/netlify/netlify/0.4.4/docs",
+  "repo": "https://github.com/netlify/terraform-provider-netlify",
+  "resources": 12,
+  "schema_sha256": "b3c44e66e653a4562b3d53459081c06df634bd05b939157e464a29e47fa5f09d",
+  "source": "netlify/netlify",
+  "source_index": {
+    "documentation_paths": 18,
+    "example_paths": 37,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 18,
+    "revision": "v0.4.4",
+    "tree_sha": "96104f1b26d4e4b2f543c0597ed6f9818f9e2781",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [
+          {
+            "severity": "error",
+            "summary": "Invalid Attribute Combination"
+          }
+        ],
+        "kind": "data",
+        "name": "netlify_dns_zone",
+        "valid": false
+      },
+      {
+        "diagnostics": [
+          {
+            "severity": "error",
+            "summary": "Invalid Attribute Combination"
+          }
+        ],
+        "kind": "data",
+        "name": "netlify_site",
+        "valid": false
+      },
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "netlify_team",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "netlify_team",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "0.4.4"
+}

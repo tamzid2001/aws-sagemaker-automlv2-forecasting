@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "8bc15b083be0941caf905deb1ef19bce01e8fe135d203ebd7dd8ff29b3203b68",
+  "category": "Application hosting",
+  "data_sources": 5,
+  "display_name": "Koyeb",
+  "download_url": "https://github.com/koyeb/terraform-provider-koyeb/releases/download/v0.2.0/terraform-provider-koyeb_0.2.0_linux_amd64.zip",
+  "downloads": 33974,
+  "ephemeral_resources": 0,
+  "families": 5,
+  "functions": 0,
+  "key": "koyeb",
+  "name": "Koyeb",
+  "provider_required": [],
+  "published_at": "2026-09-24T07:13:35Z",
+  "registry": "https://registry.terraform.io/providers/koyeb/koyeb/0.2.0/docs",
+  "repo": "https://github.com/koyeb/terraform-provider-koyeb",
+  "resources": 7,
+  "schema_sha256": "6d7863c017ca9b7955131847a2227f510944014516f201d7eeff50ce7768a131",
+  "source": "koyeb/koyeb",
+  "source_index": {
+    "documentation_paths": 13,
+    "example_paths": 14,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 13,
+    "revision": "v0.2.0",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "koyeb_app",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "koyeb_app",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "0.2.0"
+}

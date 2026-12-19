@@ -1,0 +1,1 @@
+{"fly_ip":{"attributes":{"address":{"computed":true,"type":"string"},"app":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"},"region":{"computed":true,"optional":true,"type":"string"},"type":{"required":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"dbaas":{"data":["infomaniak_dbaas","infomaniak_dbaas_constants","infomaniak_dbaas_pack"],"resource":["infomaniak_dbaas","infomaniak_dbaas_backup_schedule"]},"kaas":{"data":["infomaniak_kaas","infomaniak_kaas_instance_pool"],"resource":["infomaniak_kaas","infomaniak_kaas_instance_pool"]},"record":{"resource":["infomaniak_record"]},"zone":{"resource":["infomaniak_zone"]}}

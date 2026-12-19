@@ -1,0 +1,1 @@
+{"supabase_network_bans":{"attributes":{"banned_ipv4_addresses":{"computed":true,"type":["set","string"]},"project_ref":{"required":true,"type":"string"}},"blocks":{}}}

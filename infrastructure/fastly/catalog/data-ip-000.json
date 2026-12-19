@@ -1,0 +1,1 @@
+{"fastly_ip_ranges":{"attributes":{"cidr_blocks":{"computed":true,"type":["list","string"]},"id":{"computed":true,"optional":true,"type":"string"},"ipv6_cidr_blocks":{"computed":true,"type":["list","string"]}},"blocks":{}}}

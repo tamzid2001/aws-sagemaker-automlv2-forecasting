@@ -1,0 +1,1181 @@
+{
+  "description": "Terraform Fastly provider",
+  "docs": [
+    "docs/data-sources/ai_runtime_control_provider_connections.md",
+    "docs/data-sources/ai_runtime_control_providers.md",
+    "docs/data-sources/ai_runtime_control_virtual_keys.md",
+    "docs/data-sources/api_security_discovered_operations.md",
+    "docs/data-sources/api_security_operation_tags.md",
+    "docs/data-sources/api_security_operations.md",
+    "docs/data-sources/audit_log_event_mapping.md",
+    "docs/data-sources/bot_management_bots.md",
+    "docs/data-sources/bot_management_categories.md",
+    "docs/data-sources/bot_management_workspace.md",
+    "docs/data-sources/compute_acls.md",
+    "docs/data-sources/configstores.md",
+    "docs/data-sources/datacenters.md",
+    "docs/data-sources/dictionaries.md",
+    "docs/data-sources/dns_zones.md",
+    "docs/data-sources/domains.md",
+    "docs/data-sources/domains_v1.md",
+    "docs/data-sources/ip_ranges.md",
+    "docs/data-sources/kvstores.md",
+    "docs/data-sources/ngwaf_account_lists.md",
+    "docs/data-sources/ngwaf_account_rules.md",
+    "docs/data-sources/ngwaf_account_signals.md",
+    "docs/data-sources/ngwaf_alert_datadog_integration.md",
+    "docs/data-sources/ngwaf_alert_jira_integration.md",
+    "docs/data-sources/ngwaf_alert_mailing_list_integration.md",
+    "docs/data-sources/ngwaf_alert_microsoft_teams_integration.md",
+    "docs/data-sources/ngwaf_alert_opsgenie_integration.md",
+    "docs/data-sources/ngwaf_alert_pagerduty_integration.md",
+    "docs/data-sources/ngwaf_alert_slack_integration.md",
+    "docs/data-sources/ngwaf_alert_webhook_integration.md",
+    "docs/data-sources/ngwaf_redactions.md",
+    "docs/data-sources/ngwaf_thresholds.md",
+    "docs/data-sources/ngwaf_virtual_patches.md",
+    "docs/data-sources/ngwaf_workspace_lists.md",
+    "docs/data-sources/ngwaf_workspace_rules.md",
+    "docs/data-sources/ngwaf_workspace_signals.md",
+    "docs/data-sources/ngwaf_workspaces.md",
+    "docs/data-sources/package_hash.md",
+    "docs/data-sources/secretstores.md",
+    "docs/data-sources/services.md",
+    "docs/data-sources/staging_ips.md",
+    "docs/data-sources/tls_activation.md",
+    "docs/data-sources/tls_activation_ids.md",
+    "docs/data-sources/tls_certificate.md",
+    "docs/data-sources/tls_certificate_ids.md",
+    "docs/data-sources/tls_configuration.md",
+    "docs/data-sources/tls_configuration_ids.md",
+    "docs/data-sources/tls_domain.md",
+    "docs/data-sources/tls_platform_certificate.md",
+    "docs/data-sources/tls_platform_certificate_ids.md",
+    "docs/data-sources/tls_private_key.md",
+    "docs/data-sources/tls_private_key_ids.md",
+    "docs/data-sources/tls_subscription.md",
+    "docs/data-sources/tls_subscription_ids.md",
+    "docs/data-sources/tsig_keys.md",
+    "docs/data-sources/vcl_snippets.md",
+    "docs/guides/1.0.0.md",
+    "docs/guides/2.0.0.md",
+    "docs/guides/fastly_object_storage.md",
+    "docs/guides/image_optimizer_default_settings.md",
+    "docs/guides/migrating_from_domains_v1_to_domains.md",
+    "docs/guides/product_enablement.md",
+    "docs/guides/sensitive_attributes.md",
+    "docs/guides/state_upgrader_bot_management.md",
+    "docs/guides/versionless_domain_migration.md",
+    "docs/guides/versionless_domain_service_links_with_externally_managed_domains.md",
+    "docs/guides/versionless_domain_with_certainly_subscription.md",
+    "docs/guides/versionless_domain_with_wildcard_tls_subscription.md",
+    "docs/index.md",
+    "docs/resources/ai_runtime_control_provider_connection.md",
+    "docs/resources/ai_runtime_control_virtual_key.md",
+    "docs/resources/ai_runtime_control_virtual_key_failover_policy.md",
+    "docs/resources/alert.md",
+    "docs/resources/api_security_operation.md",
+    "docs/resources/api_security_operation_tag.md",
+    "docs/resources/arguments/package.md",
+    "docs/resources/audit_log_event_mapping.md",
+    "docs/resources/bot_management_bot.md",
+    "docs/resources/bot_management_category.md",
+    "docs/resources/bot_management_workspace.md",
+    "docs/resources/components/footer.md",
+    "docs/resources/compute_acl.md",
+    "docs/resources/compute_acl_entries.md",
+    "docs/resources/configstore.md",
+    "docs/resources/configstore_entries.md",
+    "docs/resources/custom_dashboard.md",
+    "docs/resources/dns_zone.md",
+    "docs/resources/domain.md",
+    "docs/resources/domain_service_link.md",
+    "docs/resources/domain_v1.md",
+    "docs/resources/domain_v1_service_link.md",
+    "docs/resources/integration.md",
+    "docs/resources/kvstore.md",
+    "docs/resources/ngwaf_account_list.md",
+    "docs/resources/ngwaf_account_rule.md",
+    "docs/resources/ngwaf_account_signal.md",
+    "docs/resources/ngwaf_alert_datadog_integration.md",
+    "docs/resources/ngwaf_alert_jira_integration.md",
+    "docs/resources/ngwaf_alert_mailing_list_integration.md",
+    "docs/resources/ngwaf_alert_microsoft_teams_integration.md",
+    "docs/resources/ngwaf_alert_opsgenie_integration.md",
+    "docs/resources/ngwaf_alert_pagerduty_integration.md",
+    "docs/resources/ngwaf_alert_slack_integration.md",
+    "docs/resources/ngwaf_alert_webhook_integration.md",
+    "docs/resources/ngwaf_redaction.md",
+    "docs/resources/ngwaf_thresholds.md",
+    "docs/resources/ngwaf_virtual_patches.md",
+    "docs/resources/ngwaf_workspace.md",
+    "docs/resources/ngwaf_workspace_list.md",
+    "docs/resources/ngwaf_workspace_rule.md",
+    "docs/resources/ngwaf_workspace_signal.md",
+    "docs/resources/object_storage_access_keys.md",
+    "docs/resources/routing_config.md",
+    "docs/resources/routing_config_domain_link.md",
+    "docs/resources/secretstore.md",
+    "docs/resources/service_acl_entries.md",
+    "docs/resources/service_authorization.md",
+    "docs/resources/service_compute.md",
+    "docs/resources/service_dictionary_items.md",
+    "docs/resources/service_dynamic_snippet_content.md",
+    "docs/resources/service_vcl.md",
+    "docs/resources/tls_activation.md",
+    "docs/resources/tls_certificate.md",
+    "docs/resources/tls_mutual_authentication.md",
+    "docs/resources/tls_platform_certificate.md",
+    "docs/resources/tls_private_key.md",
+    "docs/resources/tls_subscription.md",
+    "docs/resources/tls_subscription_validation.md",
+    "docs/resources/tsig_key.md",
+    "docs/resources/user.md"
+  ],
+  "examples": [
+    "examples/data-sources/ai_runtime_control_provider_connections.tf",
+    "examples/data-sources/ai_runtime_control_providers.tf",
+    "examples/data-sources/ai_runtime_control_virtual_keys.tf",
+    "examples/data-sources/api_security_discovered_operations.tf",
+    "examples/data-sources/api_security_operation_tags.tf",
+    "examples/data-sources/api_security_operations.tf",
+    "examples/data-sources/audit_log_event_mapping.tf",
+    "examples/data-sources/bot_management_bots.tf",
+    "examples/data-sources/bot_management_categories.tf",
+    "examples/data-sources/bot_management_workspace.tf",
+    "examples/data-sources/compute_acls.tf",
+    "examples/data-sources/datacenters.tf",
+    "examples/data-sources/dictionaries.tf",
+    "examples/data-sources/dns_zones.tf",
+    "examples/data-sources/fastly_domains.tf",
+    "examples/data-sources/ip_ranges.tf",
+    "examples/data-sources/ngwaf_account_lists.tf",
+    "examples/data-sources/ngwaf_account_rules.tf",
+    "examples/data-sources/ngwaf_account_signals.tf",
+    "examples/data-sources/ngwaf_alert_datadog_integration.tf",
+    "examples/data-sources/ngwaf_alert_jira_integration.tf",
+    "examples/data-sources/ngwaf_alert_mailing_list_integration.tf",
+    "examples/data-sources/ngwaf_alert_microsoft_teams_list_integration.tf",
+    "examples/data-sources/ngwaf_alert_opsgenie_integration.tf",
+    "examples/data-sources/ngwaf_alert_pagerduty_integration.tf",
+    "examples/data-sources/ngwaf_alert_slack_integration.tf",
+    "examples/data-sources/ngwaf_alert_webhook_integration.tf",
+    "examples/data-sources/ngwaf_redactions.tf",
+    "examples/data-sources/ngwaf_thresholds.tf",
+    "examples/data-sources/ngwaf_workspace_lists.tf",
+    "examples/data-sources/ngwaf_workspace_rules.tf",
+    "examples/data-sources/ngwaf_workspace_signals.tf",
+    "examples/data-sources/ngwaf_workspaces.tf",
+    "examples/data-sources/package_hash.tf",
+    "examples/data-sources/services.tf",
+    "examples/data-sources/tls-activation.tf",
+    "examples/data-sources/tls_activation_ids.tf",
+    "examples/data-sources/tls_certificate.tf",
+    "examples/data-sources/tls_certificate_ids.tf",
+    "examples/data-sources/tls_configuration.tf",
+    "examples/data-sources/tls_configuration_ids.tf",
+    "examples/data-sources/tls_domain.tf",
+    "examples/data-sources/tls_platform_certificate.tf",
+    "examples/data-sources/tls_platform_certificate_ids.tf",
+    "examples/data-sources/tls_private_key.tf",
+    "examples/data-sources/tls_private_key_ids.tf",
+    "examples/data-sources/tls_subscription.tf",
+    "examples/data-sources/tls_subscription_ids.tf",
+    "examples/data-sources/tsig_keys.tf",
+    "examples/data-sources/vcl_snippets.tf",
+    "examples/data-sources/virtual_patches.tf",
+    "examples/index-api-key.tf",
+    "examples/index-fastly-service.tf",
+    "examples/resources/ai_runtime_control_provider_connection_aws_iam_usage.tf",
+    "examples/resources/ai_runtime_control_provider_connection_basic_usage.tf",
+    "examples/resources/ai_runtime_control_provider_connection_gcp_iam_usage.tf",
+    "examples/resources/ai_runtime_control_virtual_key_basic_usage.tf",
+    "examples/resources/ai_runtime_control_virtual_key_failover_policy_basic_usage.tf",
+    "examples/resources/ai_runtime_control_virtual_key_firewall_and_limits.tf",
+    "examples/resources/alert_basic_usage.tf",
+    "examples/resources/api_security_operation_basic_usage.tf",
+    "examples/resources/api_security_operation_tag_basic_usage.tf",
+    "examples/resources/api_security_operation_with_tags.tf",
+    "examples/resources/audit_log_event_mapping_basic_usage.tf",
+    "examples/resources/bot_management_bot_basic_usage.tf",
+    "examples/resources/bot_management_category_basic_usage.tf",
+    "examples/resources/bot_management_workspace_basic_usage.tf",
+    "examples/resources/compute_acl_basic_usage.tf",
+    "examples/resources/compute_acl_entries_basic_usage_managed_entries.tf",
+    "examples/resources/compute_acl_entries_basic_usage_with_seeded_values.tf",
+    "examples/resources/configstore_basic_usage.tf",
+    "examples/resources/configstore_entries_basic_usage_managed_entries.tf",
+    "examples/resources/configstore_entries_basic_usage_with_seeded_values.tf",
+    "examples/resources/custom_dashboard_basic_usage.tf",
+    "examples/resources/dns_zone_basic_usage.tf",
+    "examples/resources/domain_basic_usage.tf",
+    "examples/resources/domain_service_link_basic_usage.tf",
+    "examples/resources/integration_basic_usage.tf",
+    "examples/resources/kvstore_basic_usage.tf",
+    "examples/resources/ngwaf_account_list_basic_usage.tf",
+    "examples/resources/ngwaf_account_rule_basic_usage.tf",
+    "examples/resources/ngwaf_account_signal_basic_usage.tf",
+    "examples/resources/ngwaf_alert_datadog_integration_basic_usage.tf",
+    "examples/resources/ngwaf_alert_jira_integration_basic_usage.tf",
+    "examples/resources/ngwaf_alert_mailing_list_integration_basic_usage.tf",
+    "examples/resources/ngwaf_alert_microsoft_teams_integration_basic_usage.tf",
+    "examples/resources/ngwaf_alert_opsgenie_integration_basic_usage.tf",
+    "examples/resources/ngwaf_alert_pagerduty_integration_basic_usage.tf",
+    "examples/resources/ngwaf_alert_slack_integration_basic_usage.tf",
+    "examples/resources/ngwaf_alert_webhook_integration_basic_usage.tf",
+    "examples/resources/ngwaf_redaction_basic_usage.tf",
+    "examples/resources/ngwaf_thesholds_basic_usage.tf",
+    "examples/resources/ngwaf_virtual_patches_basic_usage.tf",
+    "examples/resources/ngwaf_workspace_basic_usage.tf",
+    "examples/resources/ngwaf_workspace_list_basic_usage.tf",
+    "examples/resources/ngwaf_workspace_rule_basic_usage.tf",
+    "examples/resources/ngwaf_workspace_rule_group_conditions.tf",
+    "examples/resources/ngwaf_workspace_rule_multival_conditions.tf",
+    "examples/resources/ngwaf_workspace_rule_rate_limit.tf",
+    "examples/resources/ngwaf_workspace_rule_signal_exclusion.tf",
+    "examples/resources/ngwaf_workspace_rule_templated_signal.tf",
+    "examples/resources/ngwaf_workspace_signal_basic_usage.tf",
+    "examples/resources/routing_config_basic_usage.tf",
+    "examples/resources/routing_config_domain_link_basic_usage.tf",
+    "examples/resources/secretstore_basic_usage.tf",
+    "examples/resources/service_acl_entries_basic_usage.tf",
+    "examples/resources/service_acl_entries_complex_usage.tf",
+    "examples/resources/service_acl_entries_manage_entries.tf",
+    "examples/resources/service_acl_entries_with_service.tf",
+    "examples/resources/service_authorization_basic_usage.tf",
+    "examples/resources/service_compute_basic_usage.tf",
+    "examples/resources/service_dictionary_items_basic_usage.tf",
+    "examples/resources/service_dictionary_items_complex_usage.tf",
+    "examples/resources/service_dictionary_items_functions_usage.tf",
+    "examples/resources/service_dictionary_items_manage_items.tf",
+    "examples/resources/service_dictionary_items_usage_with_service.tf",
+    "examples/resources/service_dynamic_snippet_content_basic_usage.tf",
+    "examples/resources/service_dynamic_snippet_content_manage_snippets.tf",
+    "examples/resources/service_dynamic_snippet_content_multiple.tf",
+    "examples/resources/service_dynamic_snippet_content_with_service.tf",
+    "examples/resources/service_vcl_basic_usage.tf",
+    "examples/resources/service_vcl_usage_with_custom_director.tf",
+    "examples/resources/service_vcl_usage_with_custom_vcl.tf",
+    "examples/resources/service_vcl_usage_with_s3.tf",
+    "examples/resources/tls_activation_basic_usage.tf",
+    "examples/resources/tls_certificate_basic_usage.tf",
+    "examples/resources/tls_mutual_authentication_basic_usage.tf",
+    "examples/resources/tls_mutual_authentication_multiple_activations.tf",
+    "examples/resources/tls_platform_certificate.tf",
+    "examples/resources/tls_private_key_basic_usage.tf",
+    "examples/resources/tls_subscription_basic_usage.tf",
+    "examples/resources/tls_subscription_with_apex_and_wildcard.tf",
+    "examples/resources/tsig_key_basic_usage.tf",
+    "examples/resources/user_basic_usage.tf"
+  ],
+  "key": "fastly",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/fastly/fastly/10.6.0/docs",
+  "published_at": "2026-12-16T17:01:02Z",
+  "registry": "https://registry.terraform.io/v1/providers/fastly/fastly/10.6.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ai_runtime_control_provider_connections.md",
+      "slug": "ai_runtime_control_provider_connections",
+      "subcategory": "",
+      "title": "ai_runtime_control_provider_connections"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ai_runtime_control_providers.md",
+      "slug": "ai_runtime_control_providers",
+      "subcategory": "",
+      "title": "ai_runtime_control_providers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ai_runtime_control_virtual_keys.md",
+      "slug": "ai_runtime_control_virtual_keys",
+      "subcategory": "",
+      "title": "ai_runtime_control_virtual_keys"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/api_security_discovered_operations.md",
+      "slug": "api_security_discovered_operations",
+      "subcategory": "",
+      "title": "api_security_discovered_operations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/api_security_operations.md",
+      "slug": "api_security_operations",
+      "subcategory": "",
+      "title": "api_security_operations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/api_security_operation_tags.md",
+      "slug": "api_security_operation_tags",
+      "subcategory": "",
+      "title": "api_security_operation_tags"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/audit_log_event_mapping.md",
+      "slug": "audit_log_event_mapping",
+      "subcategory": "",
+      "title": "audit_log_event_mapping"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/bot_management_bots.md",
+      "slug": "bot_management_bots",
+      "subcategory": "",
+      "title": "bot_management_bots"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/bot_management_categories.md",
+      "slug": "bot_management_categories",
+      "subcategory": "",
+      "title": "bot_management_categories"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/bot_management_workspace.md",
+      "slug": "bot_management_workspace",
+      "subcategory": "",
+      "title": "bot_management_workspace"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_acls.md",
+      "slug": "compute_acls",
+      "subcategory": "",
+      "title": "compute_acls"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/configstores.md",
+      "slug": "configstores",
+      "subcategory": "",
+      "title": "configstores"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/datacenters.md",
+      "slug": "datacenters",
+      "subcategory": "",
+      "title": "datacenters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dictionaries.md",
+      "slug": "dictionaries",
+      "subcategory": "",
+      "title": "dictionaries"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_zones.md",
+      "slug": "dns_zones",
+      "subcategory": "",
+      "title": "dns_zones"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/domains.md",
+      "slug": "domains",
+      "subcategory": "",
+      "title": "domains"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/domains_v1.md",
+      "slug": "domains_v1",
+      "subcategory": "",
+      "title": "domains_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ip_ranges.md",
+      "slug": "ip_ranges",
+      "subcategory": "",
+      "title": "ip_ranges"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kvstores.md",
+      "slug": "kvstores",
+      "subcategory": "",
+      "title": "kvstores"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_account_lists.md",
+      "slug": "ngwaf_account_lists",
+      "subcategory": "",
+      "title": "ngwaf_account_lists"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_account_rules.md",
+      "slug": "ngwaf_account_rules",
+      "subcategory": "",
+      "title": "ngwaf_account_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_account_signals.md",
+      "slug": "ngwaf_account_signals",
+      "subcategory": "",
+      "title": "ngwaf_account_signals"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_alert_datadog_integration.md",
+      "slug": "ngwaf_alert_datadog_integration",
+      "subcategory": "",
+      "title": "ngwaf_alert_datadog_integration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_alert_jira_integration.md",
+      "slug": "ngwaf_alert_jira_integration",
+      "subcategory": "",
+      "title": "ngwaf_alert_jira_integration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_alert_mailing_list_integration.md",
+      "slug": "ngwaf_alert_mailing_list_integration",
+      "subcategory": "",
+      "title": "ngwaf_alert_mailing_list_integration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_alert_microsoft_teams_integration.md",
+      "slug": "ngwaf_alert_microsoft_teams_integration",
+      "subcategory": "",
+      "title": "ngwaf_alert_microsoft_teams_integration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_alert_opsgenie_integration.md",
+      "slug": "ngwaf_alert_opsgenie_integration",
+      "subcategory": "",
+      "title": "ngwaf_alert_opsgenie_integration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_alert_pagerduty_integration.md",
+      "slug": "ngwaf_alert_pagerduty_integration",
+      "subcategory": "",
+      "title": "ngwaf_alert_pagerduty_integration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_alert_slack_integration.md",
+      "slug": "ngwaf_alert_slack_integration",
+      "subcategory": "",
+      "title": "ngwaf_alert_slack_integration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_alert_webhook_integration.md",
+      "slug": "ngwaf_alert_webhook_integration",
+      "subcategory": "",
+      "title": "ngwaf_alert_webhook_integration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_redactions.md",
+      "slug": "ngwaf_redactions",
+      "subcategory": "",
+      "title": "ngwaf_redactions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_thresholds.md",
+      "slug": "ngwaf_thresholds",
+      "subcategory": "",
+      "title": "ngwaf_thresholds"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_virtual_patches.md",
+      "slug": "ngwaf_virtual_patches",
+      "subcategory": "",
+      "title": "ngwaf_virtual_patches"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_workspace_lists.md",
+      "slug": "ngwaf_workspace_lists",
+      "subcategory": "",
+      "title": "ngwaf_workspace_lists"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_workspace_rules.md",
+      "slug": "ngwaf_workspace_rules",
+      "subcategory": "",
+      "title": "ngwaf_workspace_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_workspaces.md",
+      "slug": "ngwaf_workspaces",
+      "subcategory": "",
+      "title": "ngwaf_workspaces"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ngwaf_workspace_signals.md",
+      "slug": "ngwaf_workspace_signals",
+      "subcategory": "",
+      "title": "ngwaf_workspace_signals"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/package_hash.md",
+      "slug": "package_hash",
+      "subcategory": "",
+      "title": "package_hash"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/secretstores.md",
+      "slug": "secretstores",
+      "subcategory": "",
+      "title": "secretstores"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/services.md",
+      "slug": "services",
+      "subcategory": "",
+      "title": "services"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/staging_ips.md",
+      "slug": "staging_ips",
+      "subcategory": "",
+      "title": "staging_ips"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tls_activation.md",
+      "slug": "tls_activation",
+      "subcategory": "",
+      "title": "tls_activation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tls_activation_ids.md",
+      "slug": "tls_activation_ids",
+      "subcategory": "",
+      "title": "tls_activation_ids"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tls_certificate.md",
+      "slug": "tls_certificate",
+      "subcategory": "",
+      "title": "tls_certificate"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tls_certificate_ids.md",
+      "slug": "tls_certificate_ids",
+      "subcategory": "",
+      "title": "tls_certificate_ids"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tls_configuration.md",
+      "slug": "tls_configuration",
+      "subcategory": "",
+      "title": "tls_configuration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tls_configuration_ids.md",
+      "slug": "tls_configuration_ids",
+      "subcategory": "",
+      "title": "tls_configuration_ids"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tls_domain.md",
+      "slug": "tls_domain",
+      "subcategory": "",
+      "title": "tls_domain"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tls_platform_certificate.md",
+      "slug": "tls_platform_certificate",
+      "subcategory": "",
+      "title": "tls_platform_certificate"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tls_platform_certificate_ids.md",
+      "slug": "tls_platform_certificate_ids",
+      "subcategory": "",
+      "title": "tls_platform_certificate_ids"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tls_private_key.md",
+      "slug": "tls_private_key",
+      "subcategory": "",
+      "title": "tls_private_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tls_private_key_ids.md",
+      "slug": "tls_private_key_ids",
+      "subcategory": "",
+      "title": "tls_private_key_ids"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tls_subscription.md",
+      "slug": "tls_subscription",
+      "subcategory": "",
+      "title": "tls_subscription"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tls_subscription_ids.md",
+      "slug": "tls_subscription_ids",
+      "subcategory": "",
+      "title": "tls_subscription_ids"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tsig_keys.md",
+      "slug": "tsig_keys",
+      "subcategory": "",
+      "title": "tsig_keys"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vcl_snippets.md",
+      "slug": "vcl_snippets",
+      "subcategory": "",
+      "title": "vcl_snippets"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/1.0.0.md",
+      "slug": "1.0.0",
+      "subcategory": "Guides",
+      "title": "Upgrading to version 1"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/2.0.0.md",
+      "slug": "2.0.0",
+      "subcategory": "Guides",
+      "title": "Upgrading to version 2"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/fastly_object_storage.md",
+      "slug": "fastly_object_storage",
+      "subcategory": "Guides",
+      "title": "Managing content in Fastly Object Storage"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/image_optimizer_default_settings.md",
+      "slug": "image_optimizer_default_settings",
+      "subcategory": "Guides",
+      "title": "image_optimizer_default_settings"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migrating_from_domains_v1_to_domains.md",
+      "slug": "migrating_from_domains_v1_to_domains",
+      "subcategory": "Guides",
+      "title": "Migrating from 'domain_v1' resources to 'domain' resources"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/product_enablement.md",
+      "slug": "product_enablement",
+      "subcategory": "Guides",
+      "title": "product_enablement"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/sensitive_attributes.md",
+      "slug": "sensitive_attributes",
+      "subcategory": "Guides",
+      "title": "sensitive_attributes"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/state_upgrader_bot_management.md",
+      "slug": "state_upgrader_bot_management",
+      "subcategory": "Guides",
+      "title": "Bot Management State Upgrade"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/versionless_domain_migration.md",
+      "slug": "versionless_domain_migration",
+      "subcategory": "Guides",
+      "title": "Migrate a Delivery service with a classic domain to a versionless domain"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/versionless_domain_service_links_with_externally_managed_domains.md",
+      "slug": "versionless_domain_service_links_with_externally_managed_domains",
+      "subcategory": "Guides",
+      "title": "Linking versionless domains to a service with externally managed domains"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/versionless_domain_with_certainly_subscription.md",
+      "slug": "versionless_domain_with_certainly_subscription",
+      "subcategory": "Guides",
+      "title": "Delivery service with a versionless domain and TLS subscription using Certainly"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/versionless_domain_with_wildcard_tls_subscription.md",
+      "slug": "versionless_domain_with_wildcard_tls_subscription",
+      "subcategory": "Guides",
+      "title": "Delivery service with a versionless subdomain of a wildcard TLS subscription"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ai_runtime_control_provider_connection.md",
+      "slug": "ai_runtime_control_provider_connection",
+      "subcategory": "",
+      "title": "ai_runtime_control_provider_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ai_runtime_control_virtual_key.md",
+      "slug": "ai_runtime_control_virtual_key",
+      "subcategory": "",
+      "title": "ai_runtime_control_virtual_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ai_runtime_control_virtual_key_failover_policy.md",
+      "slug": "ai_runtime_control_virtual_key_failover_policy",
+      "subcategory": "",
+      "title": "ai_runtime_control_virtual_key_failover_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/alert.md",
+      "slug": "alert",
+      "subcategory": "",
+      "title": "alert"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/api_security_operation.md",
+      "slug": "api_security_operation",
+      "subcategory": "",
+      "title": "api_security_operation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/api_security_operation_tag.md",
+      "slug": "api_security_operation_tag",
+      "subcategory": "",
+      "title": "api_security_operation_tag"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/audit_log_event_mapping.md",
+      "slug": "audit_log_event_mapping",
+      "subcategory": "",
+      "title": "audit_log_event_mapping"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/bot_management_bot.md",
+      "slug": "bot_management_bot",
+      "subcategory": "",
+      "title": "bot_management_bot"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/bot_management_category.md",
+      "slug": "bot_management_category",
+      "subcategory": "",
+      "title": "bot_management_category"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/bot_management_workspace.md",
+      "slug": "bot_management_workspace",
+      "subcategory": "",
+      "title": "bot_management_workspace"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_acl.md",
+      "slug": "compute_acl",
+      "subcategory": "",
+      "title": "compute_acl"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_acl_entries.md",
+      "slug": "compute_acl_entries",
+      "subcategory": "",
+      "title": "compute_acl_entries"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/configstore.md",
+      "slug": "configstore",
+      "subcategory": "",
+      "title": "configstore"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/configstore_entries.md",
+      "slug": "configstore_entries",
+      "subcategory": "",
+      "title": "configstore_entries"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/custom_dashboard.md",
+      "slug": "custom_dashboard",
+      "subcategory": "",
+      "title": "custom_dashboard"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_zone.md",
+      "slug": "dns_zone",
+      "subcategory": "",
+      "title": "dns_zone"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/domain.md",
+      "slug": "domain",
+      "subcategory": "",
+      "title": "domain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/domain_service_link.md",
+      "slug": "domain_service_link",
+      "subcategory": "",
+      "title": "domain_service_link"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/domain_v1.md",
+      "slug": "domain_v1",
+      "subcategory": "",
+      "title": "domain_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/domain_v1_service_link.md",
+      "slug": "domain_v1_service_link",
+      "subcategory": "",
+      "title": "domain_v1_service_link"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration.md",
+      "slug": "integration",
+      "subcategory": "",
+      "title": "integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kvstore.md",
+      "slug": "kvstore",
+      "subcategory": "",
+      "title": "kvstore"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_account_list.md",
+      "slug": "ngwaf_account_list",
+      "subcategory": "",
+      "title": "ngwaf_account_list"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_account_rule.md",
+      "slug": "ngwaf_account_rule",
+      "subcategory": "",
+      "title": "ngwaf_account_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_account_signal.md",
+      "slug": "ngwaf_account_signal",
+      "subcategory": "",
+      "title": "ngwaf_account_signal"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_alert_datadog_integration.md",
+      "slug": "ngwaf_alert_datadog_integration",
+      "subcategory": "",
+      "title": "ngwaf_alert_datadog_integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_alert_jira_integration.md",
+      "slug": "ngwaf_alert_jira_integration",
+      "subcategory": "",
+      "title": "ngwaf_alert_jira_integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_alert_mailing_list_integration.md",
+      "slug": "ngwaf_alert_mailing_list_integration",
+      "subcategory": "",
+      "title": "ngwaf_alert_mailing_list_integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_alert_microsoft_teams_integration.md",
+      "slug": "ngwaf_alert_microsoft_teams_integration",
+      "subcategory": "",
+      "title": "ngwaf_alert_microsoft_teams_integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_alert_opsgenie_integration.md",
+      "slug": "ngwaf_alert_opsgenie_integration",
+      "subcategory": "",
+      "title": "ngwaf_alert_opsgenie_integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_alert_pagerduty_integration.md",
+      "slug": "ngwaf_alert_pagerduty_integration",
+      "subcategory": "",
+      "title": "ngwaf_alert_pagerduty_integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_alert_slack_integration.md",
+      "slug": "ngwaf_alert_slack_integration",
+      "subcategory": "",
+      "title": "ngwaf_alert_slack_integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_alert_webhook_integration.md",
+      "slug": "ngwaf_alert_webhook_integration",
+      "subcategory": "",
+      "title": "ngwaf_alert_webhook_integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_redaction.md",
+      "slug": "ngwaf_redaction",
+      "subcategory": "",
+      "title": "ngwaf_redaction"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_thresholds.md",
+      "slug": "ngwaf_thresholds",
+      "subcategory": "",
+      "title": "ngwaf_thresholds"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_virtual_patches.md",
+      "slug": "ngwaf_virtual_patches",
+      "subcategory": "",
+      "title": "ngwaf_virtual_patches"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_workspace.md",
+      "slug": "ngwaf_workspace",
+      "subcategory": "",
+      "title": "ngwaf_workspace"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_workspace_list.md",
+      "slug": "ngwaf_workspace_list",
+      "subcategory": "",
+      "title": "ngwaf_workspace_list"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_workspace_rule.md",
+      "slug": "ngwaf_workspace_rule",
+      "subcategory": "",
+      "title": "ngwaf_workspace_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ngwaf_workspace_signal.md",
+      "slug": "ngwaf_workspace_signal",
+      "subcategory": "",
+      "title": "ngwaf_workspace_signal"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/object_storage_access_keys.md",
+      "slug": "object_storage_access_keys",
+      "subcategory": "",
+      "title": "object_storage_access_keys"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/routing_config.md",
+      "slug": "routing_config",
+      "subcategory": "",
+      "title": "routing_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/routing_config_domain_link.md",
+      "slug": "routing_config_domain_link",
+      "subcategory": "",
+      "title": "routing_config_domain_link"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/secretstore.md",
+      "slug": "secretstore",
+      "subcategory": "",
+      "title": "secretstore"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_acl_entries.md",
+      "slug": "service_acl_entries",
+      "subcategory": "",
+      "title": "service_acl_entries"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_authorization.md",
+      "slug": "service_authorization",
+      "subcategory": "",
+      "title": "service_authorization"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_compute.md",
+      "slug": "service_compute",
+      "subcategory": "",
+      "title": "service_compute"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_dictionary_items.md",
+      "slug": "service_dictionary_items",
+      "subcategory": "",
+      "title": "service_dictionary_items"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_dynamic_snippet_content.md",
+      "slug": "service_dynamic_snippet_content",
+      "subcategory": "",
+      "title": "service_dynamic_snippet_content"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_vcl.md",
+      "slug": "service_vcl",
+      "subcategory": "",
+      "title": "service_vcl"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tls_activation.md",
+      "slug": "tls_activation",
+      "subcategory": "",
+      "title": "tls_activation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tls_certificate.md",
+      "slug": "tls_certificate",
+      "subcategory": "",
+      "title": "tls_certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tls_mutual_authentication.md",
+      "slug": "tls_mutual_authentication",
+      "subcategory": "",
+      "title": "tls_mutual_authentication"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tls_platform_certificate.md",
+      "slug": "tls_platform_certificate",
+      "subcategory": "",
+      "title": "tls_platform_certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tls_private_key.md",
+      "slug": "tls_private_key",
+      "subcategory": "",
+      "title": "tls_private_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tls_subscription.md",
+      "slug": "tls_subscription",
+      "subcategory": "",
+      "title": "tls_subscription"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tls_subscription_validation.md",
+      "slug": "tls_subscription_validation",
+      "subcategory": "",
+      "title": "tls_subscription_validation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tsig_key.md",
+      "slug": "tsig_key",
+      "subcategory": "",
+      "title": "tsig_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user.md",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    }
+  ],
+  "registry_docs_count": 128,
+  "repo": "fastly/terraform-provider-fastly",
+  "revision": "v10.6.0",
+  "sdk": "https://github.com/fastly/terraform-provider-fastly",
+  "skills": [],
+  "tree_sha": "5996b3b31b8f8daa2b76c5d016c13be5a5f49d21",
+  "truncated": false
+}

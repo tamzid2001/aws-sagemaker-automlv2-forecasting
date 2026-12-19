@@ -1,0 +1,47 @@
+{
+  "archive_sha256": "4d02468b5537c682eb4c58c0a5daa69aeda246293d1493a5118f0059e04b764a",
+  "category": "Cloud network access",
+  "data_sources": 2,
+  "display_name": "ZeroTier",
+  "download_url": "https://github.com/zerotier/terraform-provider-zerotier/releases/download/v1.6.0/terraform-provider-zerotier_1.6.0_linux_amd64.zip",
+  "downloads": 524604,
+  "ephemeral_resources": 0,
+  "families": 5,
+  "functions": 0,
+  "key": "zerotier",
+  "name": "ZeroTier",
+  "provider_required": [
+    "zerotier_central_token"
+  ],
+  "published_at": "2024-08-16T18:06:08Z",
+  "registry": "https://registry.terraform.io/providers/zerotier/zerotier/1.6.0/docs",
+  "repo": "https://github.com/zerotier/terraform-provider-zerotier",
+  "resources": 4,
+  "schema_sha256": "6c494165575c4c792e26bfb178a7d3af08843899e31587daa6fe26edfbc508ce",
+  "source": "zerotier/zerotier",
+  "source_index": {
+    "documentation_paths": 7,
+    "example_paths": 10,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 7,
+    "revision": "v1.6.0",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "zerotier_network",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "zerotier_network",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "1.6.0"
+}

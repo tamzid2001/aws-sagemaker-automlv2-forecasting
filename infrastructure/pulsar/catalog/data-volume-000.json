@@ -1,0 +1,1 @@
+{"streamnative_volume":{"attributes":{"bucket":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"},"organization":{"required":true,"type":"string"},"path":{"computed":true,"type":"string"},"region":{"computed":true,"type":"string"},"role_arn":{"computed":true,"type":"string"}},"blocks":{}}}

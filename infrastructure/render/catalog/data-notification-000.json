@@ -1,0 +1,1 @@
+{"render_notification_setting":{"attributes":{"email_enabled":{"computed":true,"type":"bool"},"notifications_to_send":{"computed":true,"type":"string"},"preview_notifications_enabled":{"computed":true,"type":"bool"},"slack_enabled":{"computed":true,"type":"bool"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"maas_zone":{"attributes":{"description":{"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"}},"blocks":{}}}

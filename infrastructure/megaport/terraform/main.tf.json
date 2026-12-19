@@ -1,0 +1,16 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "megaport": {
+        "source": "megaport/megaport",
+        "version": "1.29.3"
+      }
+    }
+  },
+  "data": {
+    "megaport_location": {
+      "example": {}
+    }
+  }
+}

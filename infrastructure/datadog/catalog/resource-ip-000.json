@@ -1,0 +1,1 @@
+{"datadog_ip_allowlist":{"attributes":{"enabled":{"required":true,"type":"bool"},"id":{"computed":true,"type":"string"}},"blocks":{"entry":{"block":{"attributes":{"cidr_block":{"required":true,"type":"string"},"note":{"optional":true,"type":"string"}},"blocks":{}},"mode":"set"}}}}

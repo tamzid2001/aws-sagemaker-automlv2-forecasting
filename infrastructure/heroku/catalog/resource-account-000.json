@@ -1,0 +1,1 @@
+{"heroku_account_feature":{"attributes":{"description":{"computed":true,"type":"string"},"enabled":{"required":true,"type":"bool"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"},"state":{"computed":true,"type":"string"}},"blocks":{}}}

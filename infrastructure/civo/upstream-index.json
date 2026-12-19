@@ -1,0 +1,454 @@
+{
+  "description": "Terraform Civo provider",
+  "docs": [
+    "docs/data-sources/database.md",
+    "docs/data-sources/database_version.md",
+    "docs/data-sources/disk_image.md",
+    "docs/data-sources/dns_domain_name.md",
+    "docs/data-sources/dns_domain_record.md",
+    "docs/data-sources/firewall.md",
+    "docs/data-sources/instance.md",
+    "docs/data-sources/instances.md",
+    "docs/data-sources/kubernetes_cluster.md",
+    "docs/data-sources/kubernetes_clusters.md",
+    "docs/data-sources/kubernetes_version.md",
+    "docs/data-sources/loadbalancer.md",
+    "docs/data-sources/network.md",
+    "docs/data-sources/object_store.md",
+    "docs/data-sources/object_store_credential.md",
+    "docs/data-sources/region.md",
+    "docs/data-sources/reserved_ip.md",
+    "docs/data-sources/size.md",
+    "docs/data-sources/ssh_key.md",
+    "docs/data-sources/volume.md",
+    "docs/data-sources/vpc_firewall.md",
+    "docs/data-sources/vpc_loadbalancer.md",
+    "docs/data-sources/vpc_network.md",
+    "docs/data-sources/vpc_reserved_ip.md",
+    "docs/data-sources/vpc_subnet.md",
+    "docs/index.md",
+    "docs/resources/database.md",
+    "docs/resources/dns_domain_name.md",
+    "docs/resources/dns_domain_record.md",
+    "docs/resources/firewall.md",
+    "docs/resources/instance.md",
+    "docs/resources/instance_reserved_ip_assignment.md",
+    "docs/resources/kubernetes_cluster.md",
+    "docs/resources/kubernetes_node_pool.md",
+    "docs/resources/network.md",
+    "docs/resources/object_store.md",
+    "docs/resources/object_store_credential.md",
+    "docs/resources/reserved_ip.md",
+    "docs/resources/ssh_key.md",
+    "docs/resources/volume.md",
+    "docs/resources/volume_attachment.md",
+    "docs/resources/vpc_firewall.md",
+    "docs/resources/vpc_network.md",
+    "docs/resources/vpc_reserved_ip.md",
+    "docs/resources/vpc_reserved_ip_assignment.md",
+    "docs/resources/vpc_subnet.md"
+  ],
+  "examples": [
+    "examples/data-sources/civo_database/data-source.tf",
+    "examples/data-sources/civo_database_version/data-source.tf",
+    "examples/data-sources/civo_disk_image/data-source.tf",
+    "examples/data-sources/civo_dns_domain_name/data-source.tf",
+    "examples/data-sources/civo_dns_domain_record/data-source.tf",
+    "examples/data-sources/civo_firewall/data-source.tf",
+    "examples/data-sources/civo_instance/data-source.tf",
+    "examples/data-sources/civo_instances/data-source.tf",
+    "examples/data-sources/civo_kubernetes_cluster/data-source.tf",
+    "examples/data-sources/civo_kubernetes_clusters/data-source.tf",
+    "examples/data-sources/civo_kubernetes_version/data-source.tf",
+    "examples/data-sources/civo_loadbalancer/data-source.tf",
+    "examples/data-sources/civo_network/data-source.tf",
+    "examples/data-sources/civo_object_store/data-source.tf",
+    "examples/data-sources/civo_object_store_credential/data-source.tf",
+    "examples/data-sources/civo_region/data-source.tf",
+    "examples/data-sources/civo_reserved_ip/resource.tf",
+    "examples/data-sources/civo_size/data-source.tf",
+    "examples/data-sources/civo_size/database.tf",
+    "examples/data-sources/civo_size/instance.tf",
+    "examples/data-sources/civo_size/kfaas.tf",
+    "examples/data-sources/civo_size/kubernetes.tf",
+    "examples/data-sources/civo_snapshot/data-source.tf",
+    "examples/data-sources/civo_ssh_key/data-source.tf",
+    "examples/data-sources/civo_template/data-source.tf",
+    "examples/data-sources/civo_volume/data-source.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/civo_database/import.sh",
+    "examples/resources/civo_database/resource.tf",
+    "examples/resources/civo_dns_domain_name/import.sh",
+    "examples/resources/civo_dns_domain_name/resource.tf",
+    "examples/resources/civo_dns_domain_record/import.sh",
+    "examples/resources/civo_dns_domain_record/resource.tf",
+    "examples/resources/civo_firewall/import.sh",
+    "examples/resources/civo_firewall/resource.tf",
+    "examples/resources/civo_firewall_rule/import.sh",
+    "examples/resources/civo_firewall_rule/resource.tf",
+    "examples/resources/civo_instance/import.sh",
+    "examples/resources/civo_instance/resource.tf",
+    "examples/resources/civo_instance_reserved_ip_assignment/resource.tf",
+    "examples/resources/civo_kubernetes_cluster/import.sh",
+    "examples/resources/civo_kubernetes_cluster/resource-taint-labels.tf",
+    "examples/resources/civo_kubernetes_cluster/resource.tf",
+    "examples/resources/civo_kubernetes_node_pool/import.sh",
+    "examples/resources/civo_kubernetes_node_pool/resource-taint-labels.tf",
+    "examples/resources/civo_kubernetes_node_pool/resource.tf",
+    "examples/resources/civo_loadbalancer/import.sh",
+    "examples/resources/civo_loadbalancer/resource.tf",
+    "examples/resources/civo_network/import.sh",
+    "examples/resources/civo_network/resource.tf",
+    "examples/resources/civo_object_store/import.sh",
+    "examples/resources/civo_object_store/resource.tf",
+    "examples/resources/civo_object_store_credential/import.sh",
+    "examples/resources/civo_object_store_credential/resource.tf",
+    "examples/resources/civo_reserved_ip/import.sh",
+    "examples/resources/civo_reserved_ip/resource.tf",
+    "examples/resources/civo_snapshot/import.sh",
+    "examples/resources/civo_snapshot/resource.tf",
+    "examples/resources/civo_ssh_key/import.sh",
+    "examples/resources/civo_ssh_key/resource.tf",
+    "examples/resources/civo_template/import.sh",
+    "examples/resources/civo_template/resource.tf",
+    "examples/resources/civo_volume/import.sh",
+    "examples/resources/civo_volume/resource.tf",
+    "examples/resources/civo_volume_attachment/resource.tf"
+  ],
+  "key": "civo",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/civo/civo/1.5.0/docs",
+  "published_at": "2026-12-09T15:13:50Z",
+  "registry": "https://registry.terraform.io/v1/providers/civo/civo/1.5.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/database.md",
+      "slug": "database",
+      "subcategory": "Civo Database",
+      "title": "database"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/database_version.md",
+      "slug": "database_version",
+      "subcategory": "Civo Database",
+      "title": "database_version"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/disk_image.md",
+      "slug": "disk_image",
+      "subcategory": "Civo Instance",
+      "title": "disk_image"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_domain_name.md",
+      "slug": "dns_domain_name",
+      "subcategory": "Civo Network",
+      "title": "dns_domain_name"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_domain_record.md",
+      "slug": "dns_domain_record",
+      "subcategory": "Civo Network",
+      "title": "dns_domain_record"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/firewall.md",
+      "slug": "firewall",
+      "subcategory": "Civo Network",
+      "title": "firewall"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/instance.md",
+      "slug": "instance",
+      "subcategory": "Civo Instance",
+      "title": "instance"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/instances.md",
+      "slug": "instances",
+      "subcategory": "Civo Instance",
+      "title": "instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_cluster.md",
+      "slug": "kubernetes_cluster",
+      "subcategory": "Civo Kubernetes",
+      "title": "kubernetes_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_clusters.md",
+      "slug": "kubernetes_clusters",
+      "subcategory": "Civo Kubernetes",
+      "title": "kubernetes_clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_version.md",
+      "slug": "kubernetes_version",
+      "subcategory": "Civo Kubernetes",
+      "title": "kubernetes_version"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/loadbalancer.md",
+      "slug": "loadbalancer",
+      "subcategory": "Civo Network",
+      "title": "loadbalancer"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/network.md",
+      "slug": "network",
+      "subcategory": "Civo Network",
+      "title": "network"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/object_store.md",
+      "slug": "object_store",
+      "subcategory": "Civo Object Store",
+      "title": "object_store"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/object_store_credential.md",
+      "slug": "object_store_credential",
+      "subcategory": "Civo Object Store",
+      "title": "object_store_credential"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/region.md",
+      "slug": "region",
+      "subcategory": "Civo Network",
+      "title": "region"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/reserved_ip.md",
+      "slug": "reserved_ip",
+      "subcategory": "Civo Network",
+      "title": "reserved_ip"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/size.md",
+      "slug": "size",
+      "subcategory": "Civo Instance",
+      "title": "size"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ssh_key.md",
+      "slug": "ssh_key",
+      "subcategory": "Civo Instance",
+      "title": "ssh_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/volume.md",
+      "slug": "volume",
+      "subcategory": "Civo Volume",
+      "title": "volume"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_firewall.md",
+      "slug": "vpc_firewall",
+      "subcategory": "Civo Network",
+      "title": "vpc_firewall"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_loadbalancer.md",
+      "slug": "vpc_loadbalancer",
+      "subcategory": "Civo Network",
+      "title": "vpc_loadbalancer"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_network.md",
+      "slug": "vpc_network",
+      "subcategory": "Civo Network",
+      "title": "vpc_network"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_reserved_ip.md",
+      "slug": "vpc_reserved_ip",
+      "subcategory": "Civo Network",
+      "title": "vpc_reserved_ip"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_subnet.md",
+      "slug": "vpc_subnet",
+      "subcategory": "Civo VPC",
+      "title": "vpc_subnet"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/database.md",
+      "slug": "database",
+      "subcategory": "Civo Database",
+      "title": "database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_domain_name.md",
+      "slug": "dns_domain_name",
+      "subcategory": "Civo Network",
+      "title": "dns_domain_name"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_domain_record.md",
+      "slug": "dns_domain_record",
+      "subcategory": "Civo Network",
+      "title": "dns_domain_record"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/firewall.md",
+      "slug": "firewall",
+      "subcategory": "Civo Network",
+      "title": "firewall"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/instance.md",
+      "slug": "instance",
+      "subcategory": "Civo Instance",
+      "title": "instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/instance_reserved_ip_assignment.md",
+      "slug": "instance_reserved_ip_assignment",
+      "subcategory": "Civo Instance",
+      "title": "instance_reserved_ip_assignment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_cluster.md",
+      "slug": "kubernetes_cluster",
+      "subcategory": "Civo Kubernetes",
+      "title": "kubernetes_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_node_pool.md",
+      "slug": "kubernetes_node_pool",
+      "subcategory": "Civo Kubernetes",
+      "title": "kubernetes_node_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network.md",
+      "slug": "network",
+      "subcategory": "Civo Network",
+      "title": "network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/object_store.md",
+      "slug": "object_store",
+      "subcategory": "Civo Object Store",
+      "title": "object_store"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/object_store_credential.md",
+      "slug": "object_store_credential",
+      "subcategory": "Civo Object Store",
+      "title": "object_store_credential"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/reserved_ip.md",
+      "slug": "reserved_ip",
+      "subcategory": "Civo Network",
+      "title": "reserved_ip"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ssh_key.md",
+      "slug": "ssh_key",
+      "subcategory": "Civo Instance",
+      "title": "ssh_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/volume.md",
+      "slug": "volume",
+      "subcategory": "Civo Volume",
+      "title": "volume"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/volume_attachment.md",
+      "slug": "volume_attachment",
+      "subcategory": "Civo Volume",
+      "title": "volume_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_firewall.md",
+      "slug": "vpc_firewall",
+      "subcategory": "Civo Network",
+      "title": "vpc_firewall"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_network.md",
+      "slug": "vpc_network",
+      "subcategory": "Civo Network",
+      "title": "vpc_network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_reserved_ip.md",
+      "slug": "vpc_reserved_ip",
+      "subcategory": "Civo Network",
+      "title": "vpc_reserved_ip"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_reserved_ip_assignment.md",
+      "slug": "vpc_reserved_ip_assignment",
+      "subcategory": "Civo Instance",
+      "title": "vpc_reserved_ip_assignment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_subnet.md",
+      "slug": "vpc_subnet",
+      "subcategory": "Civo VPC",
+      "title": "vpc_subnet"
+    }
+  ],
+  "registry_docs_count": 46,
+  "repo": "civo/terraform-provider-civo",
+  "revision": "v1.5.0",
+  "sdk": "https://github.com/civo/terraform-provider-civo",
+  "skills": [],
+  "tree_sha": "8338ec694fadcee1719d0fc82ad462c5f147cc8f",
+  "truncated": false
+}

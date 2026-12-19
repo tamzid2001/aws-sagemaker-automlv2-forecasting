@@ -1,0 +1,47 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "ucloud": {
+        "source": "ucloud/ucloud",
+        "version": "1.54.0"
+      }
+    }
+  },
+  "provider": {
+    "ucloud": {
+      "project_id": "${var.provider_project_id}",
+      "region": "${var.provider_region}"
+    }
+  },
+  "resource": {
+    "ucloud_vpc": {
+      "example": {
+        "cidr_blocks": "${var.sandbox_cidr_blocks}",
+        "name": "${var.sandbox_name}"
+      }
+    }
+  },
+  "variable": {
+    "provider_project_id": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "provider_region": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_cidr_blocks": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

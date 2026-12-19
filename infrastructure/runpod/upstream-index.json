@@ -1,0 +1,548 @@
+{
+  "description": "",
+  "docs": [
+    "docs/data-sources/billing.md",
+    "docs/data-sources/billing_endpoint.md",
+    "docs/data-sources/billing_network_volume.md",
+    "docs/data-sources/billing_pod.md",
+    "docs/data-sources/catalog_templates.md",
+    "docs/data-sources/cluster.md",
+    "docs/data-sources/cluster_billing.md",
+    "docs/data-sources/cluster_pods.md",
+    "docs/data-sources/clusters.md",
+    "docs/data-sources/cpu_type.md",
+    "docs/data-sources/cpu_types.md",
+    "docs/data-sources/data_center.md",
+    "docs/data-sources/data_centers.md",
+    "docs/data-sources/endpoint_billing.md",
+    "docs/data-sources/endpoint_build.md",
+    "docs/data-sources/endpoint_builds.md",
+    "docs/data-sources/endpoint_releases.md",
+    "docs/data-sources/endpoint_worker_logs.md",
+    "docs/data-sources/endpoint_workers.md",
+    "docs/data-sources/global_volume.md",
+    "docs/data-sources/gpu_type.md",
+    "docs/data-sources/gpu_types.md",
+    "docs/data-sources/machine.md",
+    "docs/data-sources/machines.md",
+    "docs/data-sources/network_volume_billing.md",
+    "docs/data-sources/network_volumes.md",
+    "docs/data-sources/pod.md",
+    "docs/data-sources/pod_billing.md",
+    "docs/data-sources/pod_logs.md",
+    "docs/data-sources/pods.md",
+    "docs/data-sources/registries.md",
+    "docs/data-sources/registry_delegations.md",
+    "docs/data-sources/serverless_billing.md",
+    "docs/data-sources/serverless_endpoints.md",
+    "docs/data-sources/template.md",
+    "docs/data-sources/templates.md",
+    "docs/data-sources/user.md",
+    "docs/guides/account-ssh-keys.md",
+    "docs/guides/agent-setup.md",
+    "docs/guides/billing-report.md",
+    "docs/guides/catalog-discovery.md",
+    "docs/guides/cluster.md",
+    "docs/guides/cpu-pod.md",
+    "docs/guides/global-volume.md",
+    "docs/guides/gpu-pod.md",
+    "docs/guides/legacy.md",
+    "docs/guides/logs.md",
+    "docs/guides/migrating-from-1-x.md",
+    "docs/guides/network-volume.md",
+    "docs/guides/pod-lifecycle.md",
+    "docs/guides/registry.md",
+    "docs/guides/serverless-endpoint-cpu.md",
+    "docs/guides/serverless-endpoint.md",
+    "docs/guides/template.md",
+    "docs/index.md",
+    "docs/resources/account_ssh_keys.md",
+    "docs/resources/cluster.md",
+    "docs/resources/global_volume.md",
+    "docs/resources/machine.md",
+    "docs/resources/network_volume.md",
+    "docs/resources/pod.md",
+    "docs/resources/pod_action.md",
+    "docs/resources/registry.md",
+    "docs/resources/registry_delegation.md",
+    "docs/resources/serverless_endpoint.md",
+    "docs/resources/template.md"
+  ],
+  "examples": [],
+  "key": "runpod",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/runpod/runpod/2.0.0/docs",
+  "published_at": "2026-10-27T19:50:31.823456Z",
+  "registry": "https://registry.terraform.io/v1/providers/runpod/runpod/2.0.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/billing.md",
+      "slug": "billing",
+      "subcategory": "Discovery and reporting",
+      "title": "billing"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/billing_endpoint.md",
+      "slug": "billing_endpoint",
+      "subcategory": "Deprecated",
+      "title": "billing_endpoint"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/billing_network_volume.md",
+      "slug": "billing_network_volume",
+      "subcategory": "Deprecated",
+      "title": "billing_network_volume"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/billing_pod.md",
+      "slug": "billing_pod",
+      "subcategory": "Deprecated",
+      "title": "billing_pod"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/catalog_templates.md",
+      "slug": "catalog_templates",
+      "subcategory": "Discovery and reporting",
+      "title": "catalog_templates"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cluster.md",
+      "slug": "cluster",
+      "subcategory": "Compute",
+      "title": "cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cluster_billing.md",
+      "slug": "cluster_billing",
+      "subcategory": "Discovery and reporting",
+      "title": "cluster_billing"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cluster_pods.md",
+      "slug": "cluster_pods",
+      "subcategory": "Compute",
+      "title": "cluster_pods"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/clusters.md",
+      "slug": "clusters",
+      "subcategory": "Compute",
+      "title": "clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cpu_type.md",
+      "slug": "cpu_type",
+      "subcategory": "Discovery and reporting",
+      "title": "cpu_type"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cpu_types.md",
+      "slug": "cpu_types",
+      "subcategory": "Discovery and reporting",
+      "title": "cpu_types"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/data_center.md",
+      "slug": "data_center",
+      "subcategory": "Discovery and reporting",
+      "title": "data_center"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/data_centers.md",
+      "slug": "data_centers",
+      "subcategory": "Discovery and reporting",
+      "title": "data_centers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/endpoint_billing.md",
+      "slug": "endpoint_billing",
+      "subcategory": "Discovery and reporting",
+      "title": "endpoint_billing"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/endpoint_build.md",
+      "slug": "endpoint_build",
+      "subcategory": "Serverless",
+      "title": "endpoint_build"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/endpoint_builds.md",
+      "slug": "endpoint_builds",
+      "subcategory": "Serverless",
+      "title": "endpoint_builds"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/endpoint_releases.md",
+      "slug": "endpoint_releases",
+      "subcategory": "Serverless",
+      "title": "endpoint_releases"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/endpoint_worker_logs.md",
+      "slug": "endpoint_worker_logs",
+      "subcategory": "Discovery and reporting",
+      "title": "endpoint_worker_logs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/endpoint_workers.md",
+      "slug": "endpoint_workers",
+      "subcategory": "Serverless",
+      "title": "endpoint_workers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/global_volume.md",
+      "slug": "global_volume",
+      "subcategory": "Storage and images",
+      "title": "global_volume"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/gpu_type.md",
+      "slug": "gpu_type",
+      "subcategory": "Discovery and reporting",
+      "title": "gpu_type"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/gpu_types.md",
+      "slug": "gpu_types",
+      "subcategory": "Discovery and reporting",
+      "title": "gpu_types"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/machine.md",
+      "slug": "machine",
+      "subcategory": "Deprecated",
+      "title": "machine"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/machines.md",
+      "slug": "machines",
+      "subcategory": "Deprecated",
+      "title": "machines"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/network_volume_billing.md",
+      "slug": "network_volume_billing",
+      "subcategory": "Discovery and reporting",
+      "title": "network_volume_billing"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/network_volumes.md",
+      "slug": "network_volumes",
+      "subcategory": "Storage and images",
+      "title": "network_volumes"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pod.md",
+      "slug": "pod",
+      "subcategory": "Compute",
+      "title": "pod"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pod_billing.md",
+      "slug": "pod_billing",
+      "subcategory": "Discovery and reporting",
+      "title": "pod_billing"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pod_logs.md",
+      "slug": "pod_logs",
+      "subcategory": "Discovery and reporting",
+      "title": "pod_logs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pods.md",
+      "slug": "pods",
+      "subcategory": "Compute",
+      "title": "pods"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/registries.md",
+      "slug": "registries",
+      "subcategory": "Storage and images",
+      "title": "registries"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/registry_delegations.md",
+      "slug": "registry_delegations",
+      "subcategory": "Storage and images",
+      "title": "registry_delegations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/serverless_billing.md",
+      "slug": "serverless_billing",
+      "subcategory": "Discovery and reporting",
+      "title": "serverless_billing"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/serverless_endpoints.md",
+      "slug": "serverless_endpoints",
+      "subcategory": "Serverless",
+      "title": "serverless_endpoints"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/template.md",
+      "slug": "template",
+      "subcategory": "Storage and images",
+      "title": "template"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/templates.md",
+      "slug": "templates",
+      "subcategory": "Storage and images",
+      "title": "templates"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/user.md",
+      "slug": "user",
+      "subcategory": "Deprecated",
+      "title": "user"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/account-ssh-keys.md",
+      "slug": "account-ssh-keys",
+      "subcategory": "Use-case modules",
+      "title": "Account SSH keys"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/agent-setup.md",
+      "slug": "agent-setup",
+      "subcategory": "",
+      "title": "Using the provider from an AI agent"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/billing-report.md",
+      "slug": "billing-report",
+      "subcategory": "Use-case modules",
+      "title": "Billing report"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/catalog-discovery.md",
+      "slug": "catalog-discovery",
+      "subcategory": "Use-case modules",
+      "title": "Catalog discovery"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/cluster.md",
+      "slug": "cluster",
+      "subcategory": "Use-case modules",
+      "title": "Multi-node cluster"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/cpu-pod.md",
+      "slug": "cpu-pod",
+      "subcategory": "Use-case modules",
+      "title": "CPU pod"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/global-volume.md",
+      "slug": "global-volume",
+      "subcategory": "Use-case modules",
+      "title": "Global volume"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/gpu-pod.md",
+      "slug": "gpu-pod",
+      "subcategory": "Use-case modules",
+      "title": "GPU pod"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/legacy.md",
+      "slug": "legacy",
+      "subcategory": "Use-case modules",
+      "title": "Legacy shims (deprecated)"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/logs.md",
+      "slug": "logs",
+      "subcategory": "Use-case modules",
+      "title": "Logs"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migrating-from-1-x.md",
+      "slug": "migrating-from-1-x",
+      "subcategory": "",
+      "title": "Migrating from 1.x to 2.0.0"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/network-volume.md",
+      "slug": "network-volume",
+      "subcategory": "Use-case modules",
+      "title": "Network volume"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/pod-lifecycle.md",
+      "slug": "pod-lifecycle",
+      "subcategory": "Use-case modules",
+      "title": "Pod lifecycle"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/registry.md",
+      "slug": "registry",
+      "subcategory": "Use-case modules",
+      "title": "Registry credentials and ECR delegation"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/serverless-endpoint.md",
+      "slug": "serverless-endpoint",
+      "subcategory": "Use-case modules",
+      "title": "Serverless endpoint (GPU)"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/serverless-endpoint-cpu.md",
+      "slug": "serverless-endpoint-cpu",
+      "subcategory": "Use-case modules",
+      "title": "Serverless endpoint (CPU)"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/template.md",
+      "slug": "template",
+      "subcategory": "Use-case modules",
+      "title": "Template"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/account_ssh_keys.md",
+      "slug": "account_ssh_keys",
+      "subcategory": "Account",
+      "title": "account_ssh_keys"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cluster.md",
+      "slug": "cluster",
+      "subcategory": "Compute",
+      "title": "cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/global_volume.md",
+      "slug": "global_volume",
+      "subcategory": "Storage and images",
+      "title": "global_volume"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/machine.md",
+      "slug": "machine",
+      "subcategory": "Deprecated",
+      "title": "machine"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_volume.md",
+      "slug": "network_volume",
+      "subcategory": "Storage and images",
+      "title": "network_volume"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pod.md",
+      "slug": "pod",
+      "subcategory": "Compute",
+      "title": "pod"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pod_action.md",
+      "slug": "pod_action",
+      "subcategory": "Compute",
+      "title": "pod_action"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/registry.md",
+      "slug": "registry",
+      "subcategory": "Storage and images",
+      "title": "registry"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/registry_delegation.md",
+      "slug": "registry_delegation",
+      "subcategory": "Storage and images",
+      "title": "registry_delegation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/serverless_endpoint.md",
+      "slug": "serverless_endpoint",
+      "subcategory": "Serverless",
+      "title": "serverless_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/template.md",
+      "slug": "template",
+      "subcategory": "Storage and images",
+      "title": "template"
+    }
+  ],
+  "registry_docs_count": 66,
+  "repo": "runpod/terraform-provider-runpod",
+  "revision": "v2.0.0",
+  "sdk": "https://github.com/runpod/terraform-provider-runpod",
+  "skills": [],
+  "tree_sha": "1b31519314e48fb452e21d458bebb96aa301194f",
+  "truncated": false
+}

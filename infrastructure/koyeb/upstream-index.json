@@ -1,0 +1,140 @@
+{
+  "archive_sha256": "b0222b4002670ef59b01c5f54ffe3a037480d6319ee03be442e46c4cdf3e5758",
+  "description": "Terraform Koyeb provider",
+  "docs": [
+    "docs/data-sources/app.md",
+    "docs/data-sources/domain.md",
+    "docs/data-sources/secret.md",
+    "docs/data-sources/service.md",
+    "docs/data-sources/service_pool.md",
+    "docs/index.md",
+    "docs/resources/app.md",
+    "docs/resources/domain.md",
+    "docs/resources/secret.md",
+    "docs/resources/service.md",
+    "docs/resources/service_pool.md",
+    "docs/resources/service_pool_claim.md",
+    "docs/resources/volume.md"
+  ],
+  "examples": [
+    "examples/data-sources/koyeb_app/data-source.tf",
+    "examples/data-sources/koyeb_domain/data-source.tf",
+    "examples/data-sources/koyeb_secret/data-source.tf",
+    "examples/data-sources/koyeb_service/data-source.tf",
+    "examples/data-sources/koyeb_service_pool/data-source.tf",
+    "examples/provider/output.tf",
+    "examples/provider/provider.tf",
+    "examples/provider/variables.tf",
+    "examples/resources/koyeb_app/resource.tf",
+    "examples/resources/koyeb_domain/resource.tf",
+    "examples/resources/koyeb_secret/resource.tf",
+    "examples/resources/koyeb_service/resource.tf",
+    "examples/resources/koyeb_service_pool/resource.tf",
+    "examples/resources/koyeb_service_pool_claim/resource.tf"
+  ],
+  "key": "koyeb",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/koyeb/koyeb/0.2.0/docs",
+  "published_at": "2026-09-24T07:13:35Z",
+  "registry": "https://registry.terraform.io/v1/providers/koyeb/koyeb/0.2.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/app.md",
+      "slug": "app",
+      "subcategory": "",
+      "title": "app"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/domain.md",
+      "slug": "domain",
+      "subcategory": "",
+      "title": "domain"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/secret.md",
+      "slug": "secret",
+      "subcategory": "",
+      "title": "secret"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service.md",
+      "slug": "service",
+      "subcategory": "",
+      "title": "service"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service_pool.md",
+      "slug": "service_pool",
+      "subcategory": "",
+      "title": "service_pool"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/app.md",
+      "slug": "app",
+      "subcategory": "",
+      "title": "app"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/domain.md",
+      "slug": "domain",
+      "subcategory": "",
+      "title": "domain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/secret.md",
+      "slug": "secret",
+      "subcategory": "",
+      "title": "secret"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service.md",
+      "slug": "service",
+      "subcategory": "",
+      "title": "service"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_pool.md",
+      "slug": "service_pool",
+      "subcategory": "",
+      "title": "service_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_pool_claim.md",
+      "slug": "service_pool_claim",
+      "subcategory": "",
+      "title": "service_pool_claim"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/volume.md",
+      "slug": "volume",
+      "subcategory": "",
+      "title": "volume"
+    }
+  ],
+  "registry_docs_count": 13,
+  "repo": "koyeb/terraform-provider-koyeb",
+  "revision": "v0.2.0",
+  "sdk": "https://github.com/koyeb/terraform-provider-koyeb",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

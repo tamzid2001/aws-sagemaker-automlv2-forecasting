@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "9c7e091e949bdb49f2930b896a1d0685276201b0dc9fccb573bf96d8fb58ed51",
+  "category": "Regional IaaS",
+  "data_sources": 28,
+  "display_name": "Exoscale",
+  "download_url": "https://github.com/exoscale/terraform-provider-exoscale/releases/download/v0.79.1/terraform-provider-exoscale_0.79.1_linux_amd64.zip",
+  "downloads": 5912604,
+  "ephemeral_resources": 0,
+  "families": 20,
+  "functions": 0,
+  "key": "exoscale",
+  "name": "Exoscale",
+  "provider_required": [],
+  "published_at": "2026-12-18T12:45:40.417033Z",
+  "registry": "https://registry.terraform.io/providers/exoscale/exoscale/0.79.1/docs",
+  "repo": "https://github.com/exoscale/terraform-provider-exoscale",
+  "resources": 49,
+  "schema_sha256": "ce363107138e947bef4d5c09fbff33db772cb8acb8c64fb0d06a631d261267d4",
+  "source": "exoscale/exoscale",
+  "source_index": {
+    "documentation_paths": 89,
+    "example_paths": 105,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 89,
+    "revision": "v0.79.1",
+    "tree_sha": "82cfd891290c9882c8cffdd6bcbdf0ac21667101",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "exoscale_vpc",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "exoscale_vpc",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "0.79.1"
+}

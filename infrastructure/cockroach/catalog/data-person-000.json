@@ -1,0 +1,1 @@
+{"cockroach_person_user":{"attributes":{"email":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"rediscloud_payment_method":{"attributes":{"card_type":{"computed":true,"optional":true,"type":"string"},"exclude_expired":{"optional":true,"type":"bool"},"id":{"computed":true,"type":"string"},"last_four_numbers":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

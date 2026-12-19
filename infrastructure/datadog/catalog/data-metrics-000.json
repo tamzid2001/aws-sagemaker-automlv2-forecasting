@@ -1,0 +1,1 @@
+{"datadog_metrics":{"attributes":{"id":{"computed":true,"type":"string"},"metrics":{"computed":true,"type":["list","string"]},"query":{"required":true,"type":"string"}},"blocks":{}}}

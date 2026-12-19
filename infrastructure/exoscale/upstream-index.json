@@ -1,0 +1,838 @@
+{
+  "description": "",
+  "docs": [
+    "docs/data-sources/anti_affinity_group.md",
+    "docs/data-sources/block_storage_volume.md",
+    "docs/data-sources/block_storage_volume_snapshot.md",
+    "docs/data-sources/compute_instance.md",
+    "docs/data-sources/compute_instance_list.md",
+    "docs/data-sources/database_uri.md",
+    "docs/data-sources/domain.md",
+    "docs/data-sources/domain_record.md",
+    "docs/data-sources/elastic_ip.md",
+    "docs/data-sources/iam_api_key.md",
+    "docs/data-sources/iam_org_policy.md",
+    "docs/data-sources/iam_role.md",
+    "docs/data-sources/instance_pool.md",
+    "docs/data-sources/instance_pool_list.md",
+    "docs/data-sources/kms_key_store.md",
+    "docs/data-sources/nlb.md",
+    "docs/data-sources/nlb_service_list.md",
+    "docs/data-sources/private_network.md",
+    "docs/data-sources/security_group.md",
+    "docs/data-sources/sks_cluster.md",
+    "docs/data-sources/sks_cluster_list.md",
+    "docs/data-sources/sks_nodepool.md",
+    "docs/data-sources/sks_nodepool_list.md",
+    "docs/data-sources/sos_bucket_policy.md",
+    "docs/data-sources/template.md",
+    "docs/data-sources/vpc.md",
+    "docs/data-sources/vpc_subnet.md",
+    "docs/data-sources/zones.md",
+    "docs/guides/migration-of-compute.md",
+    "docs/guides/migration-of-dbaas-from-v0_67_x-to-v0_68_x.md",
+    "docs/guides/migration-of-domain-from-v0_70_x-to-v0_71_x.md",
+    "docs/guides/migration-of-elastic-ip-from-v0_74_x-to-v0_75_x.md",
+    "docs/guides/migration-of-iam-access-key-from-v0_75_x-to-v0_76_x.md",
+    "docs/guides/migration-of-instance-pool-from-v0_75_x-to-v0_76_x.md",
+    "docs/guides/migration-of-security-group-rule-from-v0_78_x-to-v0_79_x.md",
+    "docs/guides/migration-of-security-group-rules.md",
+    "docs/guides/migration-of-sks-list-datasources-from-v0_72_x-to-v0_73_x.md",
+    "docs/guides/migration-of-sks-nodepool-from-v0_72_x-to-v0_73_x.md",
+    "docs/guides/migration-of-ssh-keypair.md",
+    "docs/index.md",
+    "docs/resources/ai_api_key.md",
+    "docs/resources/ai_deployment.md",
+    "docs/resources/ai_model.md",
+    "docs/resources/anti_affinity_group.md",
+    "docs/resources/block_storage_volume.md",
+    "docs/resources/block_storage_volume_snapshot.md",
+    "docs/resources/compute_instance.md",
+    "docs/resources/database.md",
+    "docs/resources/dbaas.md",
+    "docs/resources/dbaas_clickhouse_user.md",
+    "docs/resources/dbaas_external_endpoint_datadog.md",
+    "docs/resources/dbaas_external_endpoint_elasticsearch.md",
+    "docs/resources/dbaas_external_endpoint_opensearch.md",
+    "docs/resources/dbaas_external_endpoint_prometheus.md",
+    "docs/resources/dbaas_external_endpoint_rsyslog.md",
+    "docs/resources/dbaas_external_integration.md",
+    "docs/resources/dbaas_kafka_schema_registry_acl.md",
+    "docs/resources/dbaas_kafka_topic_acl.md",
+    "docs/resources/dbaas_kafka_user.md",
+    "docs/resources/dbaas_mysql_database.md",
+    "docs/resources/dbaas_mysql_user.md",
+    "docs/resources/dbaas_opensearch_user.md",
+    "docs/resources/dbaas_pg_connection_pool.md",
+    "docs/resources/dbaas_pg_database.md",
+    "docs/resources/dbaas_pg_user.md",
+    "docs/resources/dbaas_valkey_user.md",
+    "docs/resources/domain.md",
+    "docs/resources/domain_record.md",
+    "docs/resources/elastic_ip.md",
+    "docs/resources/iam_api_key.md",
+    "docs/resources/iam_org_policy.md",
+    "docs/resources/iam_role.md",
+    "docs/resources/instance_pool.md",
+    "docs/resources/kms_key.md",
+    "docs/resources/kms_key_store.md",
+    "docs/resources/nlb.md",
+    "docs/resources/nlb_service.md",
+    "docs/resources/private_network.md",
+    "docs/resources/security_group.md",
+    "docs/resources/security_group_rule.md",
+    "docs/resources/sks_cluster.md",
+    "docs/resources/sks_kubeconfig.md",
+    "docs/resources/sks_nodepool.md",
+    "docs/resources/sos_bucket_policy.md",
+    "docs/resources/ssh_key.md",
+    "docs/resources/template.md",
+    "docs/resources/vpc.md",
+    "docs/resources/vpc_route.md",
+    "docs/resources/vpc_subnet.md"
+  ],
+  "examples": [
+    "examples/.common/ssh.tf",
+    "examples/ai/main.tf",
+    "examples/ai/providers.tf",
+    "examples/data-sources/exoscale_anti_affinity_group/data-source.tf",
+    "examples/data-sources/exoscale_compute_instance/data-source.tf",
+    "examples/data-sources/exoscale_compute_instance_list/data-source.tf",
+    "examples/data-sources/exoscale_domain/data-source.tf",
+    "examples/data-sources/exoscale_domain_record/data-source.tf",
+    "examples/data-sources/exoscale_elastic_ip/data-source.tf",
+    "examples/data-sources/exoscale_instance_pool/data-source.tf",
+    "examples/data-sources/exoscale_instance_pool_list/data-source.tf",
+    "examples/data-sources/exoscale_kms_key_store/data-source.tf",
+    "examples/data-sources/exoscale_nlb/data-source.tf",
+    "examples/data-sources/exoscale_private_network/data-source.tf",
+    "examples/data-sources/exoscale_security_group/data-source.tf",
+    "examples/data-sources/exoscale_template/data-source.tf",
+    "examples/data-sources/exoscale_vpc/data-source.tf",
+    "examples/data-sources/exoscale_vpc/providers.tf",
+    "examples/database/main.tf",
+    "examples/database/providers.tf",
+    "examples/dbaas/main.tf",
+    "examples/dbaas/pg-connection-pool/main.tf",
+    "examples/dbaas/providers.tf",
+    "examples/dbaas/variables.tf",
+    "examples/dns/main.tf",
+    "examples/dns/providers.tf",
+    "examples/elastic-ip/main.tf",
+    "examples/elastic-ip/providers.tf",
+    "examples/elastic-ip/ssh.tf",
+    "examples/iam-bucket-access/main.tf",
+    "examples/iam-bucket-access/providers.tf",
+    "examples/iam-dbaas-instance/main.tf",
+    "examples/iam-dbaas-instance/providers.tf",
+    "examples/iam-priv-instance/main.tf",
+    "examples/iam-priv-instance/providers.tf",
+    "examples/import-resources/main.tf",
+    "examples/import-resources/providers.tf",
+    "examples/instance-pool/main.tf",
+    "examples/instance-pool/providers.tf",
+    "examples/instance-pool/ssh.tf",
+    "examples/ipv6/main.tf",
+    "examples/ipv6/providers.tf",
+    "examples/ipv6/ssh.tf",
+    "examples/kms-external-key-store/main.tf",
+    "examples/kms-external-key-store/providers.tf",
+    "examples/managed-private-network/cloud-config.yaml",
+    "examples/managed-private-network/main.tf",
+    "examples/managed-private-network/providers.tf",
+    "examples/managed-private-network/ssh.tf",
+    "examples/multipart-cloud-init/main.tf",
+    "examples/multipart-cloud-init/providers.tf",
+    "examples/multipart-cloud-init/ssh.tf",
+    "examples/nlb/cloud-config.yaml",
+    "examples/nlb/main.tf",
+    "examples/nlb/providers.tf",
+    "examples/nlb/ssh.tf",
+    "examples/resources/exoscale_ai_api_key/import.sh",
+    "examples/resources/exoscale_ai_api_key/resource.tf",
+    "examples/resources/exoscale_ai_deployment/import.sh",
+    "examples/resources/exoscale_ai_deployment/resource.tf",
+    "examples/resources/exoscale_ai_model/import.sh",
+    "examples/resources/exoscale_ai_model/resource.tf",
+    "examples/resources/exoscale_anti_affinity_group/import.sh",
+    "examples/resources/exoscale_anti_affinity_group/resource.tf",
+    "examples/resources/exoscale_compute_instance/import.sh",
+    "examples/resources/exoscale_compute_instance/providers.tf",
+    "examples/resources/exoscale_compute_instance/resource.tf",
+    "examples/resources/exoscale_database/import.sh",
+    "examples/resources/exoscale_database/resource.tf",
+    "examples/resources/exoscale_dbaas_kafka_schema_registry_acl/import.sh",
+    "examples/resources/exoscale_dbaas_kafka_schema_registry_acl/resource.tf",
+    "examples/resources/exoscale_dbaas_kafka_topic_acl/import.sh",
+    "examples/resources/exoscale_dbaas_kafka_topic_acl/resource.tf",
+    "examples/resources/exoscale_domain_record/import.sh",
+    "examples/resources/exoscale_domain_record/resource.tf",
+    "examples/resources/exoscale_instance_pool/import.sh",
+    "examples/resources/exoscale_instance_pool/resource.tf",
+    "examples/resources/exoscale_nlb_service/import.sh",
+    "examples/resources/exoscale_nlb_service/resource.tf",
+    "examples/resources/exoscale_security_group_rule/import.sh",
+    "examples/resources/exoscale_security_group_rule/resource.tf",
+    "examples/resources/exoscale_sks_cluster/import.sh",
+    "examples/resources/exoscale_sks_cluster/resource.tf",
+    "examples/resources/exoscale_ssh_key/import.sh",
+    "examples/resources/exoscale_template/import.sh",
+    "examples/resources/exoscale_template/resource.tf",
+    "examples/resources/exoscale_vpc/import.sh",
+    "examples/resources/exoscale_vpc/import_route.sh",
+    "examples/resources/exoscale_vpc/import_subnet.sh",
+    "examples/resources/exoscale_vpc/providers.tf",
+    "examples/resources/exoscale_vpc/resource.tf",
+    "examples/sks-with-private-network/main.tf",
+    "examples/sks-with-private-network/providers.tf",
+    "examples/sks-with-private-network/variables.tf",
+    "examples/sks/main.tf",
+    "examples/sks/providers.tf",
+    "examples/sos-backend/providers.tf",
+    "examples/sos-bucket-policy/main.tf",
+    "examples/sos-bucket-policy/providers.tf",
+    "examples/sos/main.tf",
+    "examples/sos/providers.tf",
+    "examples/ssh-keys/main.tf",
+    "examples/ssh-keys/providers.tf",
+    "examples/zones/main.tf",
+    "examples/zones/providers.tf"
+  ],
+  "key": "exoscale",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/exoscale/exoscale/0.79.1/docs",
+  "published_at": "2026-12-18T12:45:40.417033Z",
+  "registry": "https://registry.terraform.io/v1/providers/exoscale/exoscale/0.79.1",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/anti_affinity_group.md",
+      "slug": "anti_affinity_group",
+      "subcategory": "",
+      "title": "anti_affinity_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/block_storage_volume.md",
+      "slug": "block_storage_volume",
+      "subcategory": "",
+      "title": "block_storage_volume"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/block_storage_volume_snapshot.md",
+      "slug": "block_storage_volume_snapshot",
+      "subcategory": "",
+      "title": "block_storage_volume_snapshot"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_instance.md",
+      "slug": "compute_instance",
+      "subcategory": "",
+      "title": "compute_instance"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_instance_list.md",
+      "slug": "compute_instance_list",
+      "subcategory": "",
+      "title": "compute_instance_list"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/database_uri.md",
+      "slug": "database_uri",
+      "subcategory": "",
+      "title": "database_uri"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/domain.md",
+      "slug": "domain",
+      "subcategory": "",
+      "title": "domain"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/domain_record.md",
+      "slug": "domain_record",
+      "subcategory": "",
+      "title": "domain_record"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/elastic_ip.md",
+      "slug": "elastic_ip",
+      "subcategory": "",
+      "title": "elastic_ip"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_api_key.md",
+      "slug": "iam_api_key",
+      "subcategory": "",
+      "title": "iam_api_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_org_policy.md",
+      "slug": "iam_org_policy",
+      "subcategory": "",
+      "title": "iam_org_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_role.md",
+      "slug": "iam_role",
+      "subcategory": "",
+      "title": "iam_role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/instance_pool.md",
+      "slug": "instance_pool",
+      "subcategory": "",
+      "title": "instance_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/instance_pool_list.md",
+      "slug": "instance_pool_list",
+      "subcategory": "",
+      "title": "instance_pool_list"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kms_key_store.md",
+      "slug": "kms_key_store",
+      "subcategory": "",
+      "title": "kms_key_store"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nlb.md",
+      "slug": "nlb",
+      "subcategory": "",
+      "title": "nlb"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nlb_service_list.md",
+      "slug": "nlb_service_list",
+      "subcategory": "",
+      "title": "nlb_service_list"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/private_network.md",
+      "slug": "private_network",
+      "subcategory": "",
+      "title": "private_network"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/security_group.md",
+      "slug": "security_group",
+      "subcategory": "",
+      "title": "security_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sks_cluster.md",
+      "slug": "sks_cluster",
+      "subcategory": "",
+      "title": "sks_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sks_cluster_list.md",
+      "slug": "sks_cluster_list",
+      "subcategory": "",
+      "title": "sks_cluster_list"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sks_nodepool.md",
+      "slug": "sks_nodepool",
+      "subcategory": "",
+      "title": "sks_nodepool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sks_nodepool_list.md",
+      "slug": "sks_nodepool_list",
+      "subcategory": "",
+      "title": "sks_nodepool_list"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sos_bucket_policy.md",
+      "slug": "sos_bucket_policy",
+      "subcategory": "",
+      "title": "sos_bucket_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/template.md",
+      "slug": "template",
+      "subcategory": "",
+      "title": "template"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc.md",
+      "slug": "vpc",
+      "subcategory": "",
+      "title": "vpc"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_subnet.md",
+      "slug": "vpc_subnet",
+      "subcategory": "",
+      "title": "vpc_subnet"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/zones.md",
+      "slug": "zones",
+      "subcategory": "",
+      "title": "zones"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-of-compute.md",
+      "slug": "migration-of-compute",
+      "subcategory": "",
+      "title": "compute migration Guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-of-dbaas-from-v0_67_x-to-v0_68_x.md",
+      "slug": "migration-of-dbaas-from-v0_67_x-to-v0_68_x",
+      "subcategory": "",
+      "title": "dbaas migration guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-of-domain-from-v0_70_x-to-v0_71_x.md",
+      "slug": "migration-of-domain-from-v0_70_x-to-v0_71_x",
+      "subcategory": "",
+      "title": "domain migration guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-of-elastic-ip-from-v0_74_x-to-v0_75_x.md",
+      "slug": "migration-of-elastic-ip-from-v0_74_x-to-v0_75_x",
+      "subcategory": "",
+      "title": "elastic_ip migration guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-of-iam-access-key-from-v0_75_x-to-v0_76_x.md",
+      "slug": "migration-of-iam-access-key-from-v0_75_x-to-v0_76_x",
+      "subcategory": "",
+      "title": "iam_access_key migration guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-of-instance-pool-from-v0_75_x-to-v0_76_x.md",
+      "slug": "migration-of-instance-pool-from-v0_75_x-to-v0_76_x",
+      "subcategory": "",
+      "title": "instance_pool migration guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-of-security-group-rule-from-v0_78_x-to-v0_79_x.md",
+      "slug": "migration-of-security-group-rule-from-v0_78_x-to-v0_79_x",
+      "subcategory": "",
+      "title": "security_group_rule migration guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-of-security-group-rules.md",
+      "slug": "migration-of-security-group-rules",
+      "subcategory": "",
+      "title": "security_group_rules migration Guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-of-sks-list-datasources-from-v0_72_x-to-v0_73_x.md",
+      "slug": "migration-of-sks-list-datasources-from-v0_72_x-to-v0_73_x",
+      "subcategory": "",
+      "title": "sks list data sources migration guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-of-sks-nodepool-from-v0_72_x-to-v0_73_x.md",
+      "slug": "migration-of-sks-nodepool-from-v0_72_x-to-v0_73_x",
+      "subcategory": "",
+      "title": "sks_nodepool migration guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-of-ssh-keypair.md",
+      "slug": "migration-of-ssh-keypair",
+      "subcategory": "",
+      "title": "ssh_keypair migration Guide"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ai_api_key.md",
+      "slug": "ai_api_key",
+      "subcategory": "",
+      "title": "ai_api_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ai_deployment.md",
+      "slug": "ai_deployment",
+      "subcategory": "",
+      "title": "ai_deployment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ai_model.md",
+      "slug": "ai_model",
+      "subcategory": "",
+      "title": "ai_model"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/anti_affinity_group.md",
+      "slug": "anti_affinity_group",
+      "subcategory": "",
+      "title": "anti_affinity_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/block_storage_volume.md",
+      "slug": "block_storage_volume",
+      "subcategory": "",
+      "title": "block_storage_volume"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/block_storage_volume_snapshot.md",
+      "slug": "block_storage_volume_snapshot",
+      "subcategory": "",
+      "title": "block_storage_volume_snapshot"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_instance.md",
+      "slug": "compute_instance",
+      "subcategory": "",
+      "title": "compute_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/database.md",
+      "slug": "database",
+      "subcategory": "",
+      "title": "database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas.md",
+      "slug": "dbaas",
+      "subcategory": "",
+      "title": "dbaas"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_clickhouse_user.md",
+      "slug": "dbaas_clickhouse_user",
+      "subcategory": "",
+      "title": "dbaas_clickhouse_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_external_endpoint_datadog.md",
+      "slug": "dbaas_external_endpoint_datadog",
+      "subcategory": "",
+      "title": "dbaas_external_endpoint_datadog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_external_endpoint_elasticsearch.md",
+      "slug": "dbaas_external_endpoint_elasticsearch",
+      "subcategory": "",
+      "title": "dbaas_external_endpoint_elasticsearch"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_external_endpoint_opensearch.md",
+      "slug": "dbaas_external_endpoint_opensearch",
+      "subcategory": "",
+      "title": "dbaas_external_endpoint_opensearch"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_external_endpoint_prometheus.md",
+      "slug": "dbaas_external_endpoint_prometheus",
+      "subcategory": "",
+      "title": "dbaas_external_endpoint_prometheus"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_external_endpoint_rsyslog.md",
+      "slug": "dbaas_external_endpoint_rsyslog",
+      "subcategory": "",
+      "title": "dbaas_external_endpoint_rsyslog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_external_integration.md",
+      "slug": "dbaas_external_integration",
+      "subcategory": "",
+      "title": "dbaas_external_integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_kafka_schema_registry_acl.md",
+      "slug": "dbaas_kafka_schema_registry_acl",
+      "subcategory": "",
+      "title": "dbaas_kafka_schema_registry_acl"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_kafka_topic_acl.md",
+      "slug": "dbaas_kafka_topic_acl",
+      "subcategory": "",
+      "title": "dbaas_kafka_topic_acl"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_kafka_user.md",
+      "slug": "dbaas_kafka_user",
+      "subcategory": "",
+      "title": "dbaas_kafka_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_mysql_database.md",
+      "slug": "dbaas_mysql_database",
+      "subcategory": "",
+      "title": "dbaas_mysql_database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_mysql_user.md",
+      "slug": "dbaas_mysql_user",
+      "subcategory": "",
+      "title": "dbaas_mysql_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_opensearch_user.md",
+      "slug": "dbaas_opensearch_user",
+      "subcategory": "",
+      "title": "dbaas_opensearch_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_pg_connection_pool.md",
+      "slug": "dbaas_pg_connection_pool",
+      "subcategory": "",
+      "title": "dbaas_pg_connection_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_pg_database.md",
+      "slug": "dbaas_pg_database",
+      "subcategory": "",
+      "title": "dbaas_pg_database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_pg_user.md",
+      "slug": "dbaas_pg_user",
+      "subcategory": "",
+      "title": "dbaas_pg_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_valkey_user.md",
+      "slug": "dbaas_valkey_user",
+      "subcategory": "",
+      "title": "dbaas_valkey_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/domain.md",
+      "slug": "domain",
+      "subcategory": "",
+      "title": "domain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/domain_record.md",
+      "slug": "domain_record",
+      "subcategory": "",
+      "title": "domain_record"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/elastic_ip.md",
+      "slug": "elastic_ip",
+      "subcategory": "",
+      "title": "elastic_ip"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_api_key.md",
+      "slug": "iam_api_key",
+      "subcategory": "",
+      "title": "iam_api_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_org_policy.md",
+      "slug": "iam_org_policy",
+      "subcategory": "",
+      "title": "iam_org_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_role.md",
+      "slug": "iam_role",
+      "subcategory": "",
+      "title": "iam_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/instance_pool.md",
+      "slug": "instance_pool",
+      "subcategory": "",
+      "title": "instance_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_key.md",
+      "slug": "kms_key",
+      "subcategory": "",
+      "title": "kms_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_key_store.md",
+      "slug": "kms_key_store",
+      "subcategory": "",
+      "title": "kms_key_store"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nlb.md",
+      "slug": "nlb",
+      "subcategory": "",
+      "title": "nlb"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nlb_service.md",
+      "slug": "nlb_service",
+      "subcategory": "",
+      "title": "nlb_service"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/private_network.md",
+      "slug": "private_network",
+      "subcategory": "",
+      "title": "private_network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_group.md",
+      "slug": "security_group",
+      "subcategory": "",
+      "title": "security_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_group_rule.md",
+      "slug": "security_group_rule",
+      "subcategory": "",
+      "title": "security_group_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sks_cluster.md",
+      "slug": "sks_cluster",
+      "subcategory": "",
+      "title": "sks_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sks_kubeconfig.md",
+      "slug": "sks_kubeconfig",
+      "subcategory": "",
+      "title": "sks_kubeconfig"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sks_nodepool.md",
+      "slug": "sks_nodepool",
+      "subcategory": "",
+      "title": "sks_nodepool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sos_bucket_policy.md",
+      "slug": "sos_bucket_policy",
+      "subcategory": "",
+      "title": "sos_bucket_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ssh_key.md",
+      "slug": "ssh_key",
+      "subcategory": "",
+      "title": "ssh_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/template.md",
+      "slug": "template",
+      "subcategory": "",
+      "title": "template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc.md",
+      "slug": "vpc",
+      "subcategory": "",
+      "title": "vpc"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_route.md",
+      "slug": "vpc_route",
+      "subcategory": "",
+      "title": "vpc_route"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_subnet.md",
+      "slug": "vpc_subnet",
+      "subcategory": "",
+      "title": "vpc_subnet"
+    }
+  ],
+  "registry_docs_count": 89,
+  "repo": "exoscale/terraform-provider-exoscale",
+  "revision": "v0.79.1",
+  "sdk": "https://github.com/exoscale/terraform-provider-exoscale",
+  "skills": [],
+  "tree_sha": "82cfd891290c9882c8cffdd6bcbdf0ac21667101",
+  "truncated": false
+}

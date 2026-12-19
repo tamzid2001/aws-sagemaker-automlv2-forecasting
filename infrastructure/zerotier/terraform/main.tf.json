@@ -1,0 +1,35 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "zerotier": {
+        "source": "zerotier/zerotier",
+        "version": "1.6.0"
+      }
+    }
+  },
+  "provider": {
+    "zerotier": {
+      "zerotier_central_token": "${var.provider_zerotier_central_token}"
+    }
+  },
+  "resource": {
+    "zerotier_network": {
+      "example": {
+        "name": "${var.sandbox_name}"
+      }
+    }
+  },
+  "variable": {
+    "provider_zerotier_central_token": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

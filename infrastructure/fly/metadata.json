@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "a82abfd4795eebd27972ef2a7a56318ff406e1ed3fce2bcd95c64aa96e070333",
+  "category": "Application hosting",
+  "data_sources": 4,
+  "display_name": "Fly.io",
+  "download_url": "https://github.com/fly-apps/terraform-provider-fly/releases/download/v0.0.23/terraform-provider-fly_0.0.23_linux_amd64.zip",
+  "downloads": 158977,
+  "ephemeral_resources": 0,
+  "families": 5,
+  "functions": 0,
+  "key": "fly",
+  "name": "Fly.io",
+  "provider_required": [],
+  "published_at": "2023-06-22T19:14:37Z",
+  "registry": "https://registry.terraform.io/providers/fly-apps/fly/0.0.23/docs",
+  "repo": "https://github.com/fly-apps/terraform-provider-fly",
+  "resources": 5,
+  "schema_sha256": "15f48cffb521df8010bf51b9ca77ca87f93182cd5b68473c9cb95343a7a72942",
+  "source": "fly-apps/fly",
+  "source_index": {
+    "documentation_paths": 10,
+    "example_paths": 13,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 10,
+    "revision": "v0.0.23",
+    "tree_sha": "195a1a6a4a59a393140a7c070c2a909284f25d56",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "fly_app",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "fly_app",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "0.0.23"
+}

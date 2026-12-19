@@ -1,0 +1,1 @@
+{"confluent_environments":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"ids":{"computed":true,"type":["list","string"]}},"blocks":{}}}

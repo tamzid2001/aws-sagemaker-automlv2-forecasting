@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "1cb7975e7dd4184c3334778a3211d35d4b7ba1618fdeab584e118200bfe8eea4",
+  "category": "Interconnection",
+  "data_sources": 12,
+  "display_name": "Megaport",
+  "download_url": "https://github.com/megaport/terraform-provider-megaport/releases/download/v1.29.3/terraform-provider-megaport_1.29.3_linux_amd64.zip",
+  "downloads": 3958138,
+  "ephemeral_resources": 0,
+  "families": 18,
+  "functions": 0,
+  "key": "megaport",
+  "name": "Megaport",
+  "provider_required": [],
+  "published_at": "2026-12-10T19:06:25Z",
+  "registry": "https://registry.terraform.io/providers/megaport/megaport/1.29.3/docs",
+  "repo": "https://github.com/megaport/terraform-provider-megaport",
+  "resources": 14,
+  "schema_sha256": "be2b65e96f7508f12545633d327b07e0ad8c24efb54e4ac88fdb0fa416aae81c",
+  "source": "megaport/megaport",
+  "source_index": {
+    "documentation_paths": 42,
+    "example_paths": 74,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 42,
+    "revision": "v1.29.3",
+    "tree_sha": "a975a9bc628cc6ecbff9bafee7ac1ae02e033f7c",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "megaport_location",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "megaport_location",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "1.29.3"
+}

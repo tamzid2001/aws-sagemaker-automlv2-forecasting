@@ -1,0 +1,25 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "civo": {
+        "source": "civo/civo",
+        "version": "1.5.0"
+      }
+    }
+  },
+  "resource": {
+    "civo_network": {
+      "example": {
+        "label": "${var.sandbox_label}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_label": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"ctyun_zones":{"attributes":{"region_id":{"computed":true,"optional":true,"type":"string"},"zones":{"computed":true,"type":["list","string"]}},"blocks":{}}}

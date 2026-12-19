@@ -1,0 +1,1 @@
+{"fastly_staging_ips":{"attributes":{"domains":{"computed":true,"type":["set",["object",{"name":"string","staging_ip":"string"}]]},"id":{"computed":true,"optional":true,"type":"string"},"service_id":{"required":true,"type":"string"},"service_version":{"required":true,"type":"number"}},"blocks":{}}}

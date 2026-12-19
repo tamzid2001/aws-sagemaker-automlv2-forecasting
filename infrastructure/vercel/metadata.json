@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "ecd33b80a5679b23222d720cab967e2f110fc939fd890f1ba0681062606f52e7",
+  "category": "Application hosting",
+  "data_sources": 55,
+  "display_name": "Vercel",
+  "download_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.33.3/terraform-provider-vercel_5.33.3_linux_amd64.zip",
+  "downloads": 13001271,
+  "ephemeral_resources": 0,
+  "families": 41,
+  "functions": 0,
+  "key": "vercel",
+  "name": "Vercel",
+  "provider_required": [],
+  "published_at": "2026-12-18T10:52:58Z",
+  "registry": "https://registry.terraform.io/providers/vercel/vercel/5.33.3/docs",
+  "repo": "https://github.com/vercel/terraform-provider-vercel",
+  "resources": 83,
+  "schema_sha256": "4ea7db2f9199d43f8dfbc2a427422538c3064d8f1ec4c9f22331a41e150f8053",
+  "source": "vercel/vercel",
+  "source_index": {
+    "documentation_paths": 141,
+    "example_paths": 213,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 141,
+    "revision": "v5.33.3",
+    "tree_sha": "9970b698f333652acda7dc7962e2e5ddd7d3a8db",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "vercel_network",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "vercel_network",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "5.33.3"
+}

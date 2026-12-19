@@ -1,0 +1,1 @@
+{"powerstore_qos_policy":{"attributes":{"description":{"computed":true,"optional":true,"type":"string"},"file_io_limit_rule_id":{"optional":true,"type":"string"},"id":{"computed":true,"type":"string"},"io_limit_rule_id":{"optional":true,"type":"string"},"name":{"required":true,"type":"string"},"type":{"required":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"grafana_users":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"users":{"computed":true,"type":["set",["object",{"email":"string","id":"number","is_admin":"bool","login":"string","name":"string"}]]}},"blocks":{}}}

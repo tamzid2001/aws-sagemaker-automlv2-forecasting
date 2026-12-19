@@ -1,0 +1,243 @@
+{
+  "description": "",
+  "docs": [
+    "docs/data-sources/collection.md",
+    "docs/data-sources/collections.md",
+    "docs/data-sources/index.md",
+    "docs/data-sources/indexes.md",
+    "docs/data-sources/invite.md",
+    "docs/data-sources/invites.md",
+    "docs/data-sources/project.md",
+    "docs/data-sources/projects.md",
+    "docs/data-sources/role_binding.md",
+    "docs/data-sources/role_bindings.md",
+    "docs/data-sources/service_account.md",
+    "docs/data-sources/service_accounts.md",
+    "docs/data-sources/user.md",
+    "docs/data-sources/users.md",
+    "docs/guides/version-5-upgrade.md",
+    "docs/index.md",
+    "docs/resources/api_key.md",
+    "docs/resources/collection.md",
+    "docs/resources/index.md",
+    "docs/resources/invite.md",
+    "docs/resources/project.md",
+    "docs/resources/role_binding.md",
+    "docs/resources/service_account.md",
+    "docs/resources/user.md"
+  ],
+  "examples": [
+    "examples/complete-example/main.tf",
+    "examples/data-sources/pinecone_collection/data-source.tf",
+    "examples/data-sources/pinecone_collections/data-source.tf",
+    "examples/data-sources/pinecone_index/data-source.tf",
+    "examples/data-sources/pinecone_indexes/data-source.tf",
+    "examples/data-sources/pinecone_invite/data-source.tf",
+    "examples/data-sources/pinecone_invites/data-source.tf",
+    "examples/data-sources/pinecone_project/data-source.tf",
+    "examples/data-sources/pinecone_projects/data-source.tf",
+    "examples/data-sources/pinecone_role_binding/data-source.tf",
+    "examples/data-sources/pinecone_role_bindings/data-source.tf",
+    "examples/data-sources/pinecone_service_account/data-source.tf",
+    "examples/data-sources/pinecone_service_accounts/data-source.tf",
+    "examples/data-sources/pinecone_user/data-source.tf",
+    "examples/data-sources/pinecone_users/data-source.tf",
+    "examples/provider/admin_provider.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/pinecone_api_key/resource.tf",
+    "examples/resources/pinecone_collection/resource.tf",
+    "examples/resources/pinecone_index/import.sh",
+    "examples/resources/pinecone_index/resource.tf",
+    "examples/resources/pinecone_invite/import.sh",
+    "examples/resources/pinecone_invite/resource.tf",
+    "examples/resources/pinecone_project/resource.tf",
+    "examples/resources/pinecone_role_binding/import.sh",
+    "examples/resources/pinecone_role_binding/resource.tf",
+    "examples/resources/pinecone_service_account/import.sh",
+    "examples/resources/pinecone_service_account/resource.tf",
+    "examples/resources/pinecone_user/import.sh",
+    "examples/resources/pinecone_user/resource.tf"
+  ],
+  "key": "pinecone",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/pinecone-io/pinecone/5.1.1/docs",
+  "published_at": "2026-10-23T20:54:49.403476Z",
+  "registry": "https://registry.terraform.io/v1/providers/pinecone-io/pinecone/5.1.1",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/collection.md",
+      "slug": "collection",
+      "subcategory": "",
+      "title": "collection"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/collections.md",
+      "slug": "collections",
+      "subcategory": "",
+      "title": "collections"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "index"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/indexes.md",
+      "slug": "indexes",
+      "subcategory": "",
+      "title": "indexes"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/invite.md",
+      "slug": "invite",
+      "subcategory": "",
+      "title": "invite"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/invites.md",
+      "slug": "invites",
+      "subcategory": "",
+      "title": "invites"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/projects.md",
+      "slug": "projects",
+      "subcategory": "",
+      "title": "projects"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/role_binding.md",
+      "slug": "role_binding",
+      "subcategory": "",
+      "title": "role_binding"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/role_bindings.md",
+      "slug": "role_bindings",
+      "subcategory": "",
+      "title": "role_bindings"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service_account.md",
+      "slug": "service_account",
+      "subcategory": "",
+      "title": "service_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service_accounts.md",
+      "slug": "service_accounts",
+      "subcategory": "",
+      "title": "service_accounts"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/user.md",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/users.md",
+      "slug": "users",
+      "subcategory": "",
+      "title": "users"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/version-5-upgrade.md",
+      "slug": "version-5-upgrade",
+      "subcategory": "Upgrade guides",
+      "title": "Upgrading to version 5.0.0"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/api_key.md",
+      "slug": "api_key",
+      "subcategory": "",
+      "title": "api_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/collection.md",
+      "slug": "collection",
+      "subcategory": "",
+      "title": "collection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "index"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/invite.md",
+      "slug": "invite",
+      "subcategory": "",
+      "title": "invite"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/role_binding.md",
+      "slug": "role_binding",
+      "subcategory": "",
+      "title": "role_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account.md",
+      "slug": "service_account",
+      "subcategory": "",
+      "title": "service_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user.md",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    }
+  ],
+  "registry_docs_count": 24,
+  "repo": "pinecone-io/terraform-provider-pinecone",
+  "revision": "v5.1.1",
+  "sdk": "https://github.com/pinecone-io/terraform-provider-pinecone",
+  "skills": [],
+  "tree_sha": "b38af8cd014ad36d67b429550425325ccce95e56",
+  "truncated": false
+}

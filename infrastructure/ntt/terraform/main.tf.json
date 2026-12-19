@@ -1,0 +1,16 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "ecl": {
+        "source": "nttcom/ecl",
+        "version": "2.15.0"
+      }
+    }
+  },
+  "data": {
+    "ecl_dns_zone_v2": {
+      "example": {}
+    }
+  }
+}

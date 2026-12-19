@@ -1,0 +1,16 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "openstack": {
+        "source": "terraform-provider-openstack/openstack",
+        "version": "3.6.0"
+      }
+    }
+  },
+  "data": {
+    "openstack_fw_rule_v2": {
+      "example": {}
+    }
+  }
+}

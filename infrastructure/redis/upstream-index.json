@@ -1,0 +1,568 @@
+{
+  "archive_sha256": "a98625abd4f5b3ebe075d1e9474a5653693b59ea9d687f1c3d06a2007864562b",
+  "description": "Terraform Redis Cloud Provider: Deploy, update, and manage Redis Cloud databases as code through HashiCorp Terraform",
+  "docs": [
+    "docs/data-sources/rediscloud_acl_role.md",
+    "docs/data-sources/rediscloud_acl_rule.md",
+    "docs/data-sources/rediscloud_acl_user.md",
+    "docs/data-sources/rediscloud_active_active_private_link.md",
+    "docs/data-sources/rediscloud_active_active_private_link_endpoint_script.md",
+    "docs/data-sources/rediscloud_active_active_private_service_connect.md",
+    "docs/data-sources/rediscloud_active_active_private_service_connect_endpoints.md",
+    "docs/data-sources/rediscloud_active_active_subscription.md",
+    "docs/data-sources/rediscloud_active_active_subscription_database.md",
+    "docs/data-sources/rediscloud_active_active_subscription_regions.md",
+    "docs/data-sources/rediscloud_active_active_transit_gateway.md",
+    "docs/data-sources/rediscloud_active_active_transit_gateway_invitations.md",
+    "docs/data-sources/rediscloud_cloud_account.md",
+    "docs/data-sources/rediscloud_data_persistence.md",
+    "docs/data-sources/rediscloud_database.md",
+    "docs/data-sources/rediscloud_database_modules.md",
+    "docs/data-sources/rediscloud_essentials_database.md",
+    "docs/data-sources/rediscloud_essentials_plan.md",
+    "docs/data-sources/rediscloud_essentials_subscription.md",
+    "docs/data-sources/rediscloud_payment_method.md",
+    "docs/data-sources/rediscloud_private_link.md",
+    "docs/data-sources/rediscloud_private_link_endpoint_script.md",
+    "docs/data-sources/rediscloud_private_service_connect.md",
+    "docs/data-sources/rediscloud_private_service_connect_endpoints.md",
+    "docs/data-sources/rediscloud_regions.md",
+    "docs/data-sources/rediscloud_subscription.md",
+    "docs/data-sources/rediscloud_subscription_peerings.md",
+    "docs/data-sources/rediscloud_subscriptions.md",
+    "docs/data-sources/rediscloud_transit_gateway.md",
+    "docs/data-sources/rediscloud_transit_gateway_invitations.md",
+    "docs/design/01_RED-222503_aa_local_throughput.md",
+    "docs/design/downstream-provider-releases.md",
+    "docs/guides/cmk-guide.md",
+    "docs/guides/iris.md",
+    "docs/guides/migration-guide-v1.0.0.md",
+    "docs/guides/migration-guide-v2.0.0.md",
+    "docs/index.md",
+    "docs/resources/rediscloud_acl_role.md",
+    "docs/resources/rediscloud_acl_rule.md",
+    "docs/resources/rediscloud_acl_user.md",
+    "docs/resources/rediscloud_active_active_private_link.md",
+    "docs/resources/rediscloud_active_active_private_service_connect.md",
+    "docs/resources/rediscloud_active_active_private_service_connect_endpoint.md",
+    "docs/resources/rediscloud_active_active_private_service_connect_endpoint_accepter.md",
+    "docs/resources/rediscloud_active_active_subscription.md",
+    "docs/resources/rediscloud_active_active_subscription_database.md",
+    "docs/resources/rediscloud_active_active_subscription_peering.md",
+    "docs/resources/rediscloud_active_active_subscription_regions.md",
+    "docs/resources/rediscloud_active_active_transit_gateway_attachment.md",
+    "docs/resources/rediscloud_active_active_transit_gateway_invitation_acceptor.md",
+    "docs/resources/rediscloud_active_active_transit_gateway_route.md",
+    "docs/resources/rediscloud_agent_memory.md",
+    "docs/resources/rediscloud_agent_memory_api_key.md",
+    "docs/resources/rediscloud_cloud_account.md",
+    "docs/resources/rediscloud_essentials_database.md",
+    "docs/resources/rediscloud_essentials_subscription.md",
+    "docs/resources/rediscloud_iris_agent_memory.md",
+    "docs/resources/rediscloud_iris_agent_memory_type.md",
+    "docs/resources/rediscloud_iris_identity_api_key.md",
+    "docs/resources/rediscloud_private_link.md",
+    "docs/resources/rediscloud_private_service_connect.md",
+    "docs/resources/rediscloud_private_service_connect_endpoint.md",
+    "docs/resources/rediscloud_private_service_connect_endpoint_accepter.md",
+    "docs/resources/rediscloud_subscription.md",
+    "docs/resources/rediscloud_subscription_database.md",
+    "docs/resources/rediscloud_subscription_peering.md",
+    "docs/resources/rediscloud_transit_gateway_attachment.md",
+    "docs/resources/rediscloud_transit_gateway_invitation_acceptor.md",
+    "docs/resources/rediscloud_transit_gateway_route.md"
+  ],
+  "examples": [
+    "examples/resources/rediscloud_iris_agent_memory/import.sh",
+    "examples/resources/rediscloud_iris_agent_memory/resource.tf",
+    "examples/resources/rediscloud_iris_agent_memory_type/import.sh",
+    "examples/resources/rediscloud_iris_agent_memory_type/resource.tf",
+    "examples/resources/rediscloud_iris_identity_api_key/resource.tf"
+  ],
+  "key": "redis",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/redislabs/rediscloud/2.21.0/docs",
+  "published_at": "2026-12-14T18:56:07Z",
+  "registry": "https://registry.terraform.io/v1/providers/redislabs/rediscloud/2.21.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_acl_role.md",
+      "slug": "rediscloud_acl_role",
+      "subcategory": "",
+      "title": "rediscloud_acl_role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_acl_rule.md",
+      "slug": "rediscloud_acl_rule",
+      "subcategory": "",
+      "title": "rediscloud_acl_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_acl_user.md",
+      "slug": "rediscloud_acl_user",
+      "subcategory": "",
+      "title": "rediscloud_acl_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_active_active_private_link.md",
+      "slug": "rediscloud_active_active_private_link",
+      "subcategory": "",
+      "title": "rediscloud_active_active_private_link"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_active_active_private_link_endpoint_script.md",
+      "slug": "rediscloud_active_active_private_link_endpoint_script",
+      "subcategory": "",
+      "title": "rediscloud_active_active_private_link_endpoint_script"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_active_active_private_service_connect.md",
+      "slug": "rediscloud_active_active_private_service_connect",
+      "subcategory": "",
+      "title": "rediscloud_active_active_private_service_connect"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_active_active_private_service_connect_endpoints.md",
+      "slug": "rediscloud_active_active_private_service_connect_endpoints",
+      "subcategory": "",
+      "title": "rediscloud_active_active_private_service_connect_endpoints"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_active_active_subscription.md",
+      "slug": "rediscloud_active_active_subscription",
+      "subcategory": "",
+      "title": "rediscloud_active_active_subscription"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_active_active_subscription_database.md",
+      "slug": "rediscloud_active_active_subscription_database",
+      "subcategory": "",
+      "title": "rediscloud_active_active_subscription_database"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_active_active_subscription_regions.md",
+      "slug": "rediscloud_active_active_subscription_regions",
+      "subcategory": "",
+      "title": "rediscloud_active_active_subscription_regions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_active_active_transit_gateway.md",
+      "slug": "rediscloud_active_active_transit_gateway",
+      "subcategory": "",
+      "title": "rediscloud_active_active_transit_gateway"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_active_active_transit_gateway_invitations.md",
+      "slug": "rediscloud_active_active_transit_gateway_invitations",
+      "subcategory": "",
+      "title": "rediscloud_active_active_transit_gateway_invitations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_cloud_account.md",
+      "slug": "rediscloud_cloud_account",
+      "subcategory": "",
+      "title": "rediscloud_cloud_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_database.md",
+      "slug": "rediscloud_database",
+      "subcategory": "",
+      "title": "rediscloud_database"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_database_modules.md",
+      "slug": "rediscloud_database_modules",
+      "subcategory": "",
+      "title": "rediscloud_database_modules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_data_persistence.md",
+      "slug": "rediscloud_data_persistence",
+      "subcategory": "",
+      "title": "rediscloud_data_persistence"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_essentials_database.md",
+      "slug": "rediscloud_essentials_database",
+      "subcategory": "",
+      "title": "rediscloud_essentials_database"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_essentials_plan.md",
+      "slug": "rediscloud_essentials_plan",
+      "subcategory": "",
+      "title": "rediscloud_essentials_plan"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_essentials_subscription.md",
+      "slug": "rediscloud_essentials_subscription",
+      "subcategory": "",
+      "title": "rediscloud_essentials_subscription"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_payment_method.md",
+      "slug": "rediscloud_payment_method",
+      "subcategory": "",
+      "title": "rediscloud_payment_method"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_private_link.md",
+      "slug": "rediscloud_private_link",
+      "subcategory": "",
+      "title": "rediscloud_private_link"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_private_link_endpoint_script.md",
+      "slug": "rediscloud_private_link_endpoint_script",
+      "subcategory": "",
+      "title": "rediscloud_private_link_endpoint_script"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_private_service_connect.md",
+      "slug": "rediscloud_private_service_connect",
+      "subcategory": "",
+      "title": "rediscloud_private_service_connect"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_private_service_connect_endpoints.md",
+      "slug": "rediscloud_private_service_connect_endpoints",
+      "subcategory": "",
+      "title": "rediscloud_private_service_connect_endpoints"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_regions.md",
+      "slug": "rediscloud_regions",
+      "subcategory": "",
+      "title": "rediscloud_regions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_subscription.md",
+      "slug": "rediscloud_subscription",
+      "subcategory": "",
+      "title": "rediscloud_subscription"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_subscription_peerings.md",
+      "slug": "rediscloud_subscription_peerings",
+      "subcategory": "",
+      "title": "rediscloud_subscription_peerings"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_subscriptions.md",
+      "slug": "rediscloud_subscriptions",
+      "subcategory": "",
+      "title": "rediscloud_subscriptions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_transit_gateway.md",
+      "slug": "rediscloud_transit_gateway",
+      "subcategory": "",
+      "title": "rediscloud_transit_gateway"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rediscloud_transit_gateway_invitations.md",
+      "slug": "rediscloud_transit_gateway_invitations",
+      "subcategory": "",
+      "title": "rediscloud_transit_gateway_invitations"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/cmk-guide.md",
+      "slug": "cmk-guide",
+      "subcategory": "",
+      "title": "Guide to using Customer Managed Keys (CMKs)"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/iris.md",
+      "slug": "iris",
+      "subcategory": "",
+      "title": "Direct Iris control planes"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-guide-v1.0.0.md",
+      "slug": "migration-guide-v1.0.0",
+      "subcategory": "",
+      "title": "Migrating to version v1.X.X"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-guide-v2.0.0.md",
+      "slug": "migration-guide-v2.0.0",
+      "subcategory": "",
+      "title": "Migrating to version v2.X.X"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_acl_role.md",
+      "slug": "rediscloud_acl_role",
+      "subcategory": "",
+      "title": "rediscloud_acl_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_acl_rule.md",
+      "slug": "rediscloud_acl_rule",
+      "subcategory": "",
+      "title": "rediscloud_acl_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_acl_user.md",
+      "slug": "rediscloud_acl_user",
+      "subcategory": "",
+      "title": "rediscloud_acl_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_active_active_private_link.md",
+      "slug": "rediscloud_active_active_private_link",
+      "subcategory": "",
+      "title": "rediscloud_active_active_private_link"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_active_active_private_service_connect.md",
+      "slug": "rediscloud_active_active_private_service_connect",
+      "subcategory": "",
+      "title": "rediscloud_active_active_private_service_connect"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_active_active_private_service_connect_endpoint.md",
+      "slug": "rediscloud_active_active_private_service_connect_endpoint",
+      "subcategory": "",
+      "title": "rediscloud_active_active_private_service_connect_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_active_active_private_service_connect_endpoint_accepter.md",
+      "slug": "rediscloud_active_active_private_service_connect_endpoint_accepter",
+      "subcategory": "",
+      "title": "rediscloud_active_active_private_service_connect_endpoint_accepter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_active_active_subscription.md",
+      "slug": "rediscloud_active_active_subscription",
+      "subcategory": "",
+      "title": "rediscloud_active_active_subscription"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_active_active_subscription_database.md",
+      "slug": "rediscloud_active_active_subscription_database",
+      "subcategory": "",
+      "title": "rediscloud_active_active_subscription_database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_active_active_subscription_peering.md",
+      "slug": "rediscloud_active_active_subscription_peering",
+      "subcategory": "",
+      "title": "rediscloud_active_active_subscription_peering"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_active_active_subscription_regions.md",
+      "slug": "rediscloud_active_active_subscription_regions",
+      "subcategory": "",
+      "title": "rediscloud_active_active_subscription_regions"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_active_active_transit_gateway_attachment.md",
+      "slug": "rediscloud_active_active_transit_gateway_attachment",
+      "subcategory": "",
+      "title": "rediscloud_active_active_transit_gateway_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_active_active_transit_gateway_invitation_acceptor.md",
+      "slug": "rediscloud_active_active_transit_gateway_invitation_acceptor",
+      "subcategory": "",
+      "title": "rediscloud_active_active_transit_gateway_invitation_acceptor"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_active_active_transit_gateway_route.md",
+      "slug": "rediscloud_active_active_transit_gateway_route",
+      "subcategory": "",
+      "title": "rediscloud_active_active_transit_gateway_route"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_agent_memory.md",
+      "slug": "rediscloud_agent_memory",
+      "subcategory": "",
+      "title": "rediscloud_agent_memory"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_agent_memory_api_key.md",
+      "slug": "rediscloud_agent_memory_api_key",
+      "subcategory": "",
+      "title": "rediscloud_agent_memory_api_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_cloud_account.md",
+      "slug": "rediscloud_cloud_account",
+      "subcategory": "",
+      "title": "rediscloud_cloud_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_essentials_database.md",
+      "slug": "rediscloud_essentials_database",
+      "subcategory": "",
+      "title": "rediscloud_essentials_database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_essentials_subscription.md",
+      "slug": "rediscloud_essentials_subscription",
+      "subcategory": "",
+      "title": "rediscloud_essentials_subscription"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_iris_agent_memory.md",
+      "slug": "rediscloud_iris_agent_memory",
+      "subcategory": "",
+      "title": "rediscloud_iris_agent_memory"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_iris_agent_memory_type.md",
+      "slug": "rediscloud_iris_agent_memory_type",
+      "subcategory": "",
+      "title": "rediscloud_iris_agent_memory_type"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_iris_identity_api_key.md",
+      "slug": "rediscloud_iris_identity_api_key",
+      "subcategory": "",
+      "title": "rediscloud_iris_identity_api_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_private_link.md",
+      "slug": "rediscloud_private_link",
+      "subcategory": "",
+      "title": "rediscloud_private_link"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_private_service_connect.md",
+      "slug": "rediscloud_private_service_connect",
+      "subcategory": "",
+      "title": "rediscloud_private_service_connect"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_private_service_connect_endpoint.md",
+      "slug": "rediscloud_private_service_connect_endpoint",
+      "subcategory": "",
+      "title": "rediscloud_private_service_connect_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_private_service_connect_endpoint_accepter.md",
+      "slug": "rediscloud_private_service_connect_endpoint_accepter",
+      "subcategory": "",
+      "title": "rediscloud_private_service_connect_endpoint_accepter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_subscription.md",
+      "slug": "rediscloud_subscription",
+      "subcategory": "",
+      "title": "rediscloud_subscription"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_subscription_database.md",
+      "slug": "rediscloud_subscription_database",
+      "subcategory": "",
+      "title": "rediscloud_subscription_database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_subscription_peering.md",
+      "slug": "rediscloud_subscription_peering",
+      "subcategory": "",
+      "title": "rediscloud_subscription_peering"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_transit_gateway_attachment.md",
+      "slug": "rediscloud_transit_gateway_attachment",
+      "subcategory": "",
+      "title": "rediscloud_transit_gateway_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_transit_gateway_invitation_acceptor.md",
+      "slug": "rediscloud_transit_gateway_invitation_acceptor",
+      "subcategory": "",
+      "title": "rediscloud_transit_gateway_invitation_acceptor"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rediscloud_transit_gateway_route.md",
+      "slug": "rediscloud_transit_gateway_route",
+      "subcategory": "",
+      "title": "rediscloud_transit_gateway_route"
+    }
+  ],
+  "registry_docs_count": 67,
+  "repo": "RedisLabs/terraform-provider-rediscloud",
+  "revision": "v2.21.0",
+  "sdk": "https://github.com/RedisLabs/terraform-provider-rediscloud",
+  "skills": [
+    ".agents/skills/migrate-to-plugin-framework/SKILL.md",
+    ".agents/skills/write-terraform-unit-tests/SKILL.md"
+  ],
+  "tree_sha": null,
+  "truncated": false
+}

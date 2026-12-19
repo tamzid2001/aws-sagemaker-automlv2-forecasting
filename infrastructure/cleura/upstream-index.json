@@ -1,0 +1,163 @@
+{
+  "archive_sha256": "ccc387b51ef502ee9dc73ae3bec09bd8b5efaf7445246c0ced50b931adb6f9bb",
+  "description": "",
+  "docs": [
+    "docs/data-sources/gardener_shoot_oidc_kubeconfig.md",
+    "docs/data-sources/openstack_project.md",
+    "docs/data-sources/openstack_user.md",
+    "docs/data-sources/project.md",
+    "docs/guides/authentication.md",
+    "docs/guides/getting-started.md",
+    "docs/guides/openstack-identity.md",
+    "docs/index.md",
+    "docs/resources/gardener_authentication_configuration.md",
+    "docs/resources/gardener_shoot.md",
+    "docs/resources/gardener_shoot_kubeconfig.md",
+    "docs/resources/openstack_project.md",
+    "docs/resources/openstack_role_assignment.md",
+    "docs/resources/openstack_user.md",
+    "docs/resources/openstack_volume_recovery_service.md"
+  ],
+  "examples": [
+    "examples/data-sources/cleura_gardener_shoot_oidc_kubeconfig/data-source.tf",
+    "examples/data-sources/cleura_openstack_project/data-source.tf",
+    "examples/data-sources/cleura_openstack_user/data-source.tf",
+    "examples/data-sources/cleura_project/data-source.tf",
+    "examples/project-and-cluster/main.tf",
+    "examples/provider-install-verification/main.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/cleura_gardener_authentication_configuration/import.sh",
+    "examples/resources/cleura_gardener_authentication_configuration/resource.tf",
+    "examples/resources/cleura_gardener_shoot/import.sh",
+    "examples/resources/cleura_gardener_shoot/resource.tf",
+    "examples/resources/cleura_gardener_shoot_kubeconfig/resource.tf",
+    "examples/resources/cleura_openstack_project/import.sh",
+    "examples/resources/cleura_openstack_project/resource.tf",
+    "examples/resources/cleura_openstack_role_assignment/import.sh",
+    "examples/resources/cleura_openstack_role_assignment/resource.tf",
+    "examples/resources/cleura_openstack_user/import.sh",
+    "examples/resources/cleura_openstack_user/resource.tf",
+    "examples/resources/cleura_openstack_volume_recovery_service/import.sh",
+    "examples/resources/cleura_openstack_volume_recovery_service/resource.tf",
+    "examples/sto-com/main.tf"
+  ],
+  "key": "cleura",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/cleura/cleura/0.4.1/docs",
+  "published_at": "2026-12-04T08:26:36.246926Z",
+  "registry": "https://registry.terraform.io/v1/providers/cleura/cleura/0.4.1",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/gardener_shoot_oidc_kubeconfig.md",
+      "slug": "gardener_shoot_oidc_kubeconfig",
+      "subcategory": "Gardener",
+      "title": "gardener_shoot_oidc_kubeconfig"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/openstack_project.md",
+      "slug": "openstack_project",
+      "subcategory": "OpenStack",
+      "title": "openstack_project"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/openstack_user.md",
+      "slug": "openstack_user",
+      "subcategory": "OpenStack",
+      "title": "openstack_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project.md",
+      "slug": "project",
+      "subcategory": "OpenStack",
+      "title": "project"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/authentication.md",
+      "slug": "authentication",
+      "subcategory": "Guides",
+      "title": "Authentication and CI"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/getting-started.md",
+      "slug": "getting-started",
+      "subcategory": "Guides",
+      "title": "Getting Started"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/openstack-identity.md",
+      "slug": "openstack-identity",
+      "subcategory": "Guides",
+      "title": "OpenStack projects, users and domains"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/gardener_authentication_configuration.md",
+      "slug": "gardener_authentication_configuration",
+      "subcategory": "Gardener",
+      "title": "gardener_authentication_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/gardener_shoot.md",
+      "slug": "gardener_shoot",
+      "subcategory": "Gardener",
+      "title": "gardener_shoot"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/gardener_shoot_kubeconfig.md",
+      "slug": "gardener_shoot_kubeconfig",
+      "subcategory": "Gardener",
+      "title": "gardener_shoot_kubeconfig"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/openstack_project.md",
+      "slug": "openstack_project",
+      "subcategory": "OpenStack",
+      "title": "openstack_project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/openstack_role_assignment.md",
+      "slug": "openstack_role_assignment",
+      "subcategory": "OpenStack",
+      "title": "openstack_role_assignment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/openstack_user.md",
+      "slug": "openstack_user",
+      "subcategory": "OpenStack",
+      "title": "openstack_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/openstack_volume_recovery_service.md",
+      "slug": "openstack_volume_recovery_service",
+      "subcategory": "OpenStack",
+      "title": "openstack_volume_recovery_service"
+    }
+  ],
+  "registry_docs_count": 15,
+  "repo": "cleura/terraform-provider-cleura",
+  "revision": "v0.4.1",
+  "sdk": "https://github.com/cleura/terraform-provider-cleura",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

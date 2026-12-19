@@ -1,0 +1,1 @@
+{"runpod_registries":{"attributes":{"registries":{"computed":true,"nested":{"attributes":{"id":{"computed":true,"type":"string"},"name":{"computed":true,"type":"string"},"username":{"computed":true,"deprecated":true,"type":"string"}},"blocks":{},"mode":"list"}}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"maas_tag":{"attributes":{"comment":{"optional":true,"type":"string"},"definition":{"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"kernel_opts":{"optional":true,"type":"string"},"machines":{"optional":true,"type":["set","string"]},"name":{"required":true,"type":"string"}},"blocks":{}}}

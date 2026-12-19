@@ -1,0 +1,1 @@
+{"render_metrics_stream":{"attributes":{"metrics_provider":{"required":true,"type":"string"},"token":{"required":true,"sensitive":true,"type":"string"},"url":{"required":true,"type":"string"}},"blocks":{}}}

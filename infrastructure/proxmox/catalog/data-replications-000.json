@@ -1,0 +1,1 @@
+{"proxmox_replications":{"attributes":{"replications":{"computed":true,"type":["list",["object",{"comment":"string","disable":"bool","guest":"number","id":"string","jobnum":"number","rate":"number","remove_job":"string","schedule":"string","source":"string","target":"string","type":"string"}]]}},"blocks":{}}}

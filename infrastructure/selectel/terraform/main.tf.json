@@ -1,0 +1,59 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "selectel": {
+        "source": "selectel/selectel",
+        "version": "9.11.0"
+      }
+    }
+  },
+  "provider": {
+    "selectel": {
+      "auth_region": "${var.provider_auth_region}",
+      "auth_url": "${var.provider_auth_url}",
+      "domain_name": "${var.provider_domain_name}",
+      "password": "${var.provider_password}",
+      "username": "${var.provider_username}"
+    }
+  },
+  "data": {
+    "selectel_dedicated_os_v1": {
+      "example": {
+        "project_id": "${var.sandbox_project_id}"
+      }
+    }
+  },
+  "variable": {
+    "provider_auth_region": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "provider_auth_url": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "provider_domain_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "provider_password": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "provider_username": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_project_id": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

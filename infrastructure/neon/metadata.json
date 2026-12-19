@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "136ad6984a8823f36f4cac32d7e46a567a06dc08d097d086e8c8849914007cb4",
+  "category": "Managed Postgres",
+  "data_sources": 5,
+  "display_name": "Neon",
+  "download_url": "https://github.com/kislerdm/terraform-provider-neon/releases/download/v0.18.0/terraform-provider-neon_0.18.0_linux_amd64.zip",
+  "downloads": 2489346,
+  "ephemeral_resources": 0,
+  "families": 10,
+  "functions": 0,
+  "key": "neon",
+  "name": "Neon",
+  "provider_required": [],
+  "published_at": "2026-09-11T23:27:05Z",
+  "registry": "https://registry.terraform.io/providers/kislerdm/neon/0.18.0/docs",
+  "repo": "https://github.com/kislerdm/terraform-provider-neon",
+  "resources": 12,
+  "schema_sha256": "e5f30f85bea232ebabd635bc5bd77b80ddfb8a0f679da0e6e38e7d5dc2fbe5b0",
+  "source": "kislerdm/neon",
+  "source_index": {
+    "documentation_paths": 19,
+    "example_paths": 14,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 19,
+    "revision": "v0.18.0",
+    "tree_sha": "9df0b432cab0f0ef8752d68477256ebb5df09e2f",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "neon_project",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "neon_project",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "0.18.0"
+}

@@ -1,0 +1,1 @@
+{"rancher2_setting":{"attributes":{"annotations":{"computed":true,"optional":true,"type":["map","string"]},"id":{"computed":true,"optional":true,"type":"string"},"labels":{"computed":true,"optional":true,"type":["map","string"]},"name":{"required":true,"type":"string"},"value":{"required":true,"type":"string"}},"blocks":{}}}

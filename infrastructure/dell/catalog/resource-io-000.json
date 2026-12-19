@@ -1,0 +1,1 @@
+{"powerstore_io_limit_rule":{"attributes":{"burst_percentage":{"computed":true,"optional":true,"type":"number"},"id":{"computed":true,"type":"string"},"max_bw":{"computed":true,"optional":true,"type":"number"},"max_iops":{"computed":true,"optional":true,"type":"number"},"name":{"required":true,"type":"string"},"type":{"required":true,"type":"string"}},"blocks":{}}}

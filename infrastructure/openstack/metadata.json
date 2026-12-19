@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "31eb3dbacc001274d6e83bb4a28759cee0ff44391b804a3b0b994e8856eff32d",
+  "category": "Private cloud software",
+  "data_sources": 69,
+  "display_name": "OpenStack",
+  "download_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.6.0/terraform-provider-openstack_3.6.0_linux_amd64.zip",
+  "downloads": 137736771,
+  "ephemeral_resources": 0,
+  "families": 19,
+  "functions": 0,
+  "key": "openstack",
+  "name": "OpenStack",
+  "provider_required": [],
+  "published_at": "2026-12-15T14:07:12Z",
+  "registry": "https://registry.terraform.io/providers/terraform-provider-openstack/openstack/3.6.0/docs",
+  "repo": "https://github.com/terraform-provider-openstack/terraform-provider-openstack",
+  "resources": 112,
+  "schema_sha256": "9896cd7d3f8f45b172e849cca4e66d676be0becb34ac2554049c1ddd7c5f83f2",
+  "source": "terraform-provider-openstack/openstack",
+  "source_index": {
+    "documentation_paths": 184,
+    "example_paths": 11,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 184,
+    "revision": "v3.6.0",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "openstack_fw_rule_v2",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "openstack_fw_rule_v2",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "3.6.0"
+}

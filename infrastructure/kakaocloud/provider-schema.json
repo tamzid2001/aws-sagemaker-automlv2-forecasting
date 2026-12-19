@@ -1,0 +1,1 @@
+{"attributes":{"application_credential_id":{"optional":true,"sensitive":true,"type":"string"},"application_credential_secret":{"optional":true,"sensitive":true,"type":"string"},"endpoint_overrides":{"optional":true,"type":["map","string"]},"region":{"optional":true,"type":"string"},"service_realm":{"optional":true,"type":"string"}},"blocks":{}}

@@ -1,0 +1,31 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "mongodbatlas": {
+        "source": "mongodb/mongodbatlas",
+        "version": "2.23.0"
+      }
+    }
+  },
+  "resource": {
+    "mongodbatlas_project": {
+      "example": {
+        "name": "${var.sandbox_name}",
+        "org_id": "${var.sandbox_org_id}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_org_id": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

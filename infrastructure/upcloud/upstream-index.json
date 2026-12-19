@@ -1,0 +1,663 @@
+{
+  "description": "Terraform provider for UpCloud",
+  "docs": [
+    "docs/data-sources/hosts.md",
+    "docs/data-sources/ip_addresses.md",
+    "docs/data-sources/kubernetes_cluster.md",
+    "docs/data-sources/kubernetes_kubeconfig.md",
+    "docs/data-sources/load_balancer_dns_challenge_domain.md",
+    "docs/data-sources/managed_database_mysql_sessions.md",
+    "docs/data-sources/managed_database_opensearch_indices.md",
+    "docs/data-sources/managed_database_postgresql_sessions.md",
+    "docs/data-sources/managed_database_valkey_sessions.md",
+    "docs/data-sources/managed_object_storage_policies.md",
+    "docs/data-sources/managed_object_storage_regions.md",
+    "docs/data-sources/networks.md",
+    "docs/data-sources/server.md",
+    "docs/data-sources/storage.md",
+    "docs/data-sources/tags.md",
+    "docs/data-sources/zone.md",
+    "docs/data-sources/zones.md",
+    "docs/ephemeral-resources/kubernetes_cluster.md",
+    "docs/ephemeral-resources/kubernetes_kubeconfig.md",
+    "docs/guides/examples-github-com.md",
+    "docs/guides/objsto-as-s3-state-backend.md",
+    "docs/guides/tutorials-upcloud-com.md",
+    "docs/index.md",
+    "docs/resources/file_storage.md",
+    "docs/resources/file_storage_share.md",
+    "docs/resources/file_storage_share_acl.md",
+    "docs/resources/firewall_rules.md",
+    "docs/resources/firewall_ruleset.md",
+    "docs/resources/floating_ip_address.md",
+    "docs/resources/gateway.md",
+    "docs/resources/gateway_connection.md",
+    "docs/resources/gateway_connection_tunnel.md",
+    "docs/resources/kubernetes_cluster.md",
+    "docs/resources/kubernetes_cluster_authentication.md",
+    "docs/resources/kubernetes_node_group.md",
+    "docs/resources/loadbalancer.md",
+    "docs/resources/loadbalancer_backend.md",
+    "docs/resources/loadbalancer_backend_tls_config.md",
+    "docs/resources/loadbalancer_dynamic_backend_member.md",
+    "docs/resources/loadbalancer_dynamic_certificate_bundle.md",
+    "docs/resources/loadbalancer_frontend.md",
+    "docs/resources/loadbalancer_frontend_rule.md",
+    "docs/resources/loadbalancer_frontend_tls_config.md",
+    "docs/resources/loadbalancer_manual_certificate_bundle.md",
+    "docs/resources/loadbalancer_resolver.md",
+    "docs/resources/loadbalancer_static_backend_member.md",
+    "docs/resources/managed_database_connection_pool.md",
+    "docs/resources/managed_database_logical_database.md",
+    "docs/resources/managed_database_mysql.md",
+    "docs/resources/managed_database_opensearch.md",
+    "docs/resources/managed_database_postgresql.md",
+    "docs/resources/managed_database_user.md",
+    "docs/resources/managed_database_valkey.md",
+    "docs/resources/managed_object_storage.md",
+    "docs/resources/managed_object_storage_bucket.md",
+    "docs/resources/managed_object_storage_custom_domain.md",
+    "docs/resources/managed_object_storage_policy.md",
+    "docs/resources/managed_object_storage_static_site.md",
+    "docs/resources/managed_object_storage_user.md",
+    "docs/resources/managed_object_storage_user_access_key.md",
+    "docs/resources/managed_object_storage_user_policy.md",
+    "docs/resources/network.md",
+    "docs/resources/network_peering.md",
+    "docs/resources/router.md",
+    "docs/resources/server.md",
+    "docs/resources/server_group.md",
+    "docs/resources/server_private_firewall_ruleset.md",
+    "docs/resources/storage.md",
+    "docs/resources/storage_backup.md",
+    "docs/resources/storage_template.md",
+    "docs/resources/tag.md"
+  ],
+  "examples": [
+    "examples/data-sources/upcloud_hosts/data-source.tf",
+    "examples/data-sources/upcloud_ip_addresses/data-source.tf",
+    "examples/data-sources/upcloud_kubernetes_cluster/data-source.tf",
+    "examples/data-sources/upcloud_kubernetes_kubeconfig/data-source.tf",
+    "examples/data-sources/upcloud_load_balancer_dns_challenge_domain/data-source.tf",
+    "examples/data-sources/upcloud_managed_database_mysql_sessions/data-source.tf",
+    "examples/data-sources/upcloud_managed_database_opensearch_indices/data-source.tf",
+    "examples/data-sources/upcloud_managed_database_postgresql_sessions/data-source.tf",
+    "examples/data-sources/upcloud_managed_database_valkey_sessions/data-source.tf",
+    "examples/data-sources/upcloud_managed_object_storage_policies/data-source.tf",
+    "examples/data-sources/upcloud_managed_object_storage_regions/data-source.tf",
+    "examples/data-sources/upcloud_networks/data-source.tf",
+    "examples/data-sources/upcloud_server/data-source.tf",
+    "examples/data-sources/upcloud_storage/data-source.tf",
+    "examples/ephemeral-resources/upcloud_kubernetes_cluster/ephemeral-resource.tf",
+    "examples/ephemeral-resources/upcloud_kubernetes_kubeconfig/ephemeral-resource.tf",
+    "examples/provider/provider.tf",
+    "examples/provider/provider_env.tf",
+    "examples/pull-through-cache/main.tf",
+    "examples/pull-through-cache/outputs.tf",
+    "examples/pull-through-cache/user_data.sh",
+    "examples/pull-through-cache/variables.tf",
+    "examples/resources/upcloud_file_storage/resource.tf",
+    "examples/resources/upcloud_firewall_rules/import.sh",
+    "examples/resources/upcloud_firewall_rules/resource.tf",
+    "examples/resources/upcloud_firewall_ruleset/resource.tf",
+    "examples/resources/upcloud_floating_ip_address/import.sh",
+    "examples/resources/upcloud_floating_ip_address/resource.tf",
+    "examples/resources/upcloud_gateway/resource.tf",
+    "examples/resources/upcloud_gateway_connection/resource.tf",
+    "examples/resources/upcloud_gateway_connection_tunnel/resource.tf",
+    "examples/resources/upcloud_kubernetes_cluster/resource.tf",
+    "examples/resources/upcloud_kubernetes_cluster_authentication/resource.tf",
+    "examples/resources/upcloud_kubernetes_node_group/resource.tf",
+    "examples/resources/upcloud_loadbalancer/resource.tf",
+    "examples/resources/upcloud_loadbalancer_backend/resource.tf",
+    "examples/resources/upcloud_loadbalancer_dynamic_backend_member/resource.tf",
+    "examples/resources/upcloud_loadbalancer_dynamic_certificate_bundle/resource.tf",
+    "examples/resources/upcloud_loadbalancer_frontend/resource.tf",
+    "examples/resources/upcloud_loadbalancer_frontend_rule/resource.tf",
+    "examples/resources/upcloud_loadbalancer_frontend_tls_config/resource.tf",
+    "examples/resources/upcloud_loadbalancer_manual_certificate_bundle/resource.tf",
+    "examples/resources/upcloud_loadbalancer_resolver/resource.tf",
+    "examples/resources/upcloud_loadbalancer_static_backend_member/resource.tf",
+    "examples/resources/upcloud_managed_database_connection_pool/resource.tf",
+    "examples/resources/upcloud_managed_database_logical_database/resource.tf",
+    "examples/resources/upcloud_managed_database_mysql/resource.tf",
+    "examples/resources/upcloud_managed_database_opensearch/resource.tf",
+    "examples/resources/upcloud_managed_database_postgresql/resource.tf",
+    "examples/resources/upcloud_managed_database_user/resource.tf",
+    "examples/resources/upcloud_managed_database_valkey/resource.tf",
+    "examples/resources/upcloud_managed_object_storage/resource.tf",
+    "examples/resources/upcloud_managed_object_storage_bucket/resource.tf",
+    "examples/resources/upcloud_managed_object_storage_custom_domain/resource.tf",
+    "examples/resources/upcloud_managed_object_storage_policy/resource.tf",
+    "examples/resources/upcloud_managed_object_storage_static_site/resource.tf",
+    "examples/resources/upcloud_managed_object_storage_user/resource.tf",
+    "examples/resources/upcloud_managed_object_storage_user_access_key/resource.tf",
+    "examples/resources/upcloud_managed_object_storage_user_policy/resource.tf",
+    "examples/resources/upcloud_network/import.sh",
+    "examples/resources/upcloud_network/resource.tf",
+    "examples/resources/upcloud_network_peering/resource.tf",
+    "examples/resources/upcloud_router/import.sh",
+    "examples/resources/upcloud_router/resource.tf",
+    "examples/resources/upcloud_server/import.sh",
+    "examples/resources/upcloud_server/resource.tf",
+    "examples/resources/upcloud_server_group/import.sh",
+    "examples/resources/upcloud_server_group/resource.tf",
+    "examples/resources/upcloud_server_private_firewall_ruleset/import.sh",
+    "examples/resources/upcloud_server_private_firewall_ruleset/resource.tf",
+    "examples/resources/upcloud_storage/import.sh",
+    "examples/resources/upcloud_storage/resource.tf",
+    "examples/resources/upcloud_storage_backup/resource.tf",
+    "examples/resources/upcloud_storage_template/resource.tf"
+  ],
+  "key": "upcloud",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/upcloudltd/upcloud/5.50.1/docs",
+  "published_at": "2026-12-07T09:51:25Z",
+  "registry": "https://registry.terraform.io/v1/providers/upcloudltd/upcloud/5.50.1",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/hosts.md",
+      "slug": "hosts",
+      "subcategory": "Cloud",
+      "title": "hosts"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ip_addresses.md",
+      "slug": "ip_addresses",
+      "subcategory": "Network",
+      "title": "ip_addresses"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_cluster.md",
+      "slug": "kubernetes_cluster",
+      "subcategory": "Kubernetes",
+      "title": "kubernetes_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_kubeconfig.md",
+      "slug": "kubernetes_kubeconfig",
+      "subcategory": "Kubernetes",
+      "title": "kubernetes_kubeconfig"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/load_balancer_dns_challenge_domain.md",
+      "slug": "load_balancer_dns_challenge_domain",
+      "subcategory": "Load Balancer",
+      "title": "load_balancer_dns_challenge_domain"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/managed_database_mysql_sessions.md",
+      "slug": "managed_database_mysql_sessions",
+      "subcategory": "Databases",
+      "title": "managed_database_mysql_sessions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/managed_database_opensearch_indices.md",
+      "slug": "managed_database_opensearch_indices",
+      "subcategory": "Databases",
+      "title": "managed_database_opensearch_indices"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/managed_database_postgresql_sessions.md",
+      "slug": "managed_database_postgresql_sessions",
+      "subcategory": "Databases",
+      "title": "managed_database_postgresql_sessions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/managed_database_valkey_sessions.md",
+      "slug": "managed_database_valkey_sessions",
+      "subcategory": "Databases",
+      "title": "managed_database_valkey_sessions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/managed_object_storage_policies.md",
+      "slug": "managed_object_storage_policies",
+      "subcategory": "Object Storage",
+      "title": "managed_object_storage_policies"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/managed_object_storage_regions.md",
+      "slug": "managed_object_storage_regions",
+      "subcategory": "Object Storage",
+      "title": "managed_object_storage_regions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networks.md",
+      "slug": "networks",
+      "subcategory": "Network",
+      "title": "networks"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/server.md",
+      "slug": "server",
+      "subcategory": "Servers",
+      "title": "server"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/storage.md",
+      "slug": "storage",
+      "subcategory": "Storage",
+      "title": "storage"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tags.md",
+      "slug": "tags",
+      "subcategory": "Cloud",
+      "title": "tags"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/zone.md",
+      "slug": "zone",
+      "subcategory": "Cloud",
+      "title": "zone"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/zones.md",
+      "slug": "zones",
+      "subcategory": "Cloud",
+      "title": "zones"
+    },
+    {
+      "category": "ephemeral-resources",
+      "path": "docs/ephemeral-resources/kubernetes_cluster.md",
+      "slug": "kubernetes_cluster",
+      "subcategory": "Kubernetes",
+      "title": "kubernetes_cluster"
+    },
+    {
+      "category": "ephemeral-resources",
+      "path": "docs/ephemeral-resources/kubernetes_kubeconfig.md",
+      "slug": "kubernetes_kubeconfig",
+      "subcategory": "Kubernetes",
+      "title": "kubernetes_kubeconfig"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/examples-github-com.md",
+      "slug": "examples-github-com",
+      "subcategory": "",
+      "title": "Examples (github.com)"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/objsto-as-s3-state-backend.md",
+      "slug": "objsto-as-s3-state-backend",
+      "subcategory": "",
+      "title": "Managed Object Storage as S3 State Backend"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/tutorials-upcloud-com.md",
+      "slug": "tutorials-upcloud-com",
+      "subcategory": "",
+      "title": "Tutorials (upcloud.com)"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/file_storage.md",
+      "slug": "file_storage",
+      "subcategory": "File Storage",
+      "title": "file_storage"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/file_storage_share.md",
+      "slug": "file_storage_share",
+      "subcategory": "File Storage",
+      "title": "file_storage_share"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/file_storage_share_acl.md",
+      "slug": "file_storage_share_acl",
+      "subcategory": "File Storage",
+      "title": "file_storage_share_acl"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/firewall_rules.md",
+      "slug": "firewall_rules",
+      "subcategory": "Servers",
+      "title": "firewall_rules"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/firewall_ruleset.md",
+      "slug": "firewall_ruleset",
+      "subcategory": "Servers",
+      "title": "firewall_ruleset"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/floating_ip_address.md",
+      "slug": "floating_ip_address",
+      "subcategory": "Network",
+      "title": "floating_ip_address"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/gateway.md",
+      "slug": "gateway",
+      "subcategory": "Network",
+      "title": "gateway"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/gateway_connection.md",
+      "slug": "gateway_connection",
+      "subcategory": "Network",
+      "title": "gateway_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/gateway_connection_tunnel.md",
+      "slug": "gateway_connection_tunnel",
+      "subcategory": "Network",
+      "title": "gateway_connection_tunnel"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_cluster.md",
+      "slug": "kubernetes_cluster",
+      "subcategory": "Kubernetes",
+      "title": "kubernetes_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_cluster_authentication.md",
+      "slug": "kubernetes_cluster_authentication",
+      "subcategory": "Kubernetes",
+      "title": "kubernetes_cluster_authentication"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_node_group.md",
+      "slug": "kubernetes_node_group",
+      "subcategory": "Kubernetes",
+      "title": "kubernetes_node_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/loadbalancer.md",
+      "slug": "loadbalancer",
+      "subcategory": "Load Balancer",
+      "title": "loadbalancer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/loadbalancer_backend.md",
+      "slug": "loadbalancer_backend",
+      "subcategory": "Load Balancer",
+      "title": "loadbalancer_backend"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/loadbalancer_backend_tls_config.md",
+      "slug": "loadbalancer_backend_tls_config",
+      "subcategory": "Load Balancer",
+      "title": "loadbalancer_backend_tls_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/loadbalancer_dynamic_backend_member.md",
+      "slug": "loadbalancer_dynamic_backend_member",
+      "subcategory": "Load Balancer",
+      "title": "loadbalancer_dynamic_backend_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/loadbalancer_dynamic_certificate_bundle.md",
+      "slug": "loadbalancer_dynamic_certificate_bundle",
+      "subcategory": "Load Balancer",
+      "title": "loadbalancer_dynamic_certificate_bundle"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/loadbalancer_frontend.md",
+      "slug": "loadbalancer_frontend",
+      "subcategory": "Load Balancer",
+      "title": "loadbalancer_frontend"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/loadbalancer_frontend_rule.md",
+      "slug": "loadbalancer_frontend_rule",
+      "subcategory": "Load Balancer",
+      "title": "loadbalancer_frontend_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/loadbalancer_frontend_tls_config.md",
+      "slug": "loadbalancer_frontend_tls_config",
+      "subcategory": "Load Balancer",
+      "title": "loadbalancer_frontend_tls_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/loadbalancer_manual_certificate_bundle.md",
+      "slug": "loadbalancer_manual_certificate_bundle",
+      "subcategory": "Load Balancer",
+      "title": "loadbalancer_manual_certificate_bundle"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/loadbalancer_resolver.md",
+      "slug": "loadbalancer_resolver",
+      "subcategory": "Load Balancer",
+      "title": "loadbalancer_resolver"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/loadbalancer_static_backend_member.md",
+      "slug": "loadbalancer_static_backend_member",
+      "subcategory": "Load Balancer",
+      "title": "loadbalancer_static_backend_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/managed_database_connection_pool.md",
+      "slug": "managed_database_connection_pool",
+      "subcategory": "Databases",
+      "title": "managed_database_connection_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/managed_database_logical_database.md",
+      "slug": "managed_database_logical_database",
+      "subcategory": "Databases",
+      "title": "managed_database_logical_database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/managed_database_mysql.md",
+      "slug": "managed_database_mysql",
+      "subcategory": "Databases",
+      "title": "managed_database_mysql"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/managed_database_opensearch.md",
+      "slug": "managed_database_opensearch",
+      "subcategory": "Databases",
+      "title": "managed_database_opensearch"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/managed_database_postgresql.md",
+      "slug": "managed_database_postgresql",
+      "subcategory": "Databases",
+      "title": "managed_database_postgresql"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/managed_database_user.md",
+      "slug": "managed_database_user",
+      "subcategory": "Databases",
+      "title": "managed_database_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/managed_database_valkey.md",
+      "slug": "managed_database_valkey",
+      "subcategory": "Databases",
+      "title": "managed_database_valkey"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/managed_object_storage.md",
+      "slug": "managed_object_storage",
+      "subcategory": "Object Storage",
+      "title": "managed_object_storage"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/managed_object_storage_bucket.md",
+      "slug": "managed_object_storage_bucket",
+      "subcategory": "Object Storage",
+      "title": "managed_object_storage_bucket"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/managed_object_storage_custom_domain.md",
+      "slug": "managed_object_storage_custom_domain",
+      "subcategory": "Object Storage",
+      "title": "managed_object_storage_custom_domain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/managed_object_storage_policy.md",
+      "slug": "managed_object_storage_policy",
+      "subcategory": "Object Storage",
+      "title": "managed_object_storage_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/managed_object_storage_static_site.md",
+      "slug": "managed_object_storage_static_site",
+      "subcategory": "Object Storage",
+      "title": "managed_object_storage_static_site"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/managed_object_storage_user.md",
+      "slug": "managed_object_storage_user",
+      "subcategory": "Object Storage",
+      "title": "managed_object_storage_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/managed_object_storage_user_access_key.md",
+      "slug": "managed_object_storage_user_access_key",
+      "subcategory": "Object Storage",
+      "title": "managed_object_storage_user_access_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/managed_object_storage_user_policy.md",
+      "slug": "managed_object_storage_user_policy",
+      "subcategory": "Object Storage",
+      "title": "managed_object_storage_user_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network.md",
+      "slug": "network",
+      "subcategory": "Network",
+      "title": "network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_peering.md",
+      "slug": "network_peering",
+      "subcategory": "Network",
+      "title": "network_peering"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/router.md",
+      "slug": "router",
+      "subcategory": "Network",
+      "title": "router"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server.md",
+      "slug": "server",
+      "subcategory": "Servers",
+      "title": "server"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server_group.md",
+      "slug": "server_group",
+      "subcategory": "Servers",
+      "title": "server_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server_private_firewall_ruleset.md",
+      "slug": "server_private_firewall_ruleset",
+      "subcategory": "Servers",
+      "title": "server_private_firewall_ruleset"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage.md",
+      "slug": "storage",
+      "subcategory": "Storage",
+      "title": "storage"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_backup.md",
+      "slug": "storage_backup",
+      "subcategory": "Storage",
+      "title": "storage_backup"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_template.md",
+      "slug": "storage_template",
+      "subcategory": "Storage",
+      "title": "storage_template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tag.md",
+      "slug": "tag",
+      "subcategory": "Cloud",
+      "title": "tag"
+    }
+  ],
+  "registry_docs_count": 71,
+  "repo": "UpCloudLtd/terraform-provider-upcloud",
+  "revision": "v5.50.1",
+  "sdk": "https://github.com/UpCloudLtd/terraform-provider-upcloud",
+  "skills": [],
+  "tree_sha": "60861a8c16477742a6001526e098409b63ecd910",
+  "truncated": false
+}

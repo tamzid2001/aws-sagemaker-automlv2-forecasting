@@ -1,0 +1,1 @@
+{"cherryservers_project":{"attributes":{"bgp":{"computed":true,"nested":{"attributes":{"enabled":{"computed":true,"type":"bool"},"local_asn":{"computed":true,"type":"number"}},"blocks":{},"mode":"single"}},"id":{"required":true,"type":"number"},"name":{"computed":true,"type":"string"}},"blocks":{}}}

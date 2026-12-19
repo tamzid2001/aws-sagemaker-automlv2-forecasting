@@ -1,0 +1,1 @@
+{"account":{"data":["b2_account_info"]},"application":{"data":["b2_application_key"],"resource":["b2_application_key"]},"bucket":{"data":["b2_bucket","b2_bucket_file","b2_bucket_file_signed_url","b2_bucket_files","b2_bucket_notification_rules"],"resource":["b2_bucket","b2_bucket_file_version","b2_bucket_notification_rules"]}}

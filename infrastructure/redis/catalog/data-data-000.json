@@ -1,0 +1,1 @@
+{"rediscloud_data_persistence":{"attributes":{"id":{"computed":true,"type":"string"}},"blocks":{"data_persistence":{"block":{"attributes":{"description":{"computed":true,"type":"string"},"name":{"computed":true,"type":"string"}},"blocks":{}},"mode":"set"}}}}

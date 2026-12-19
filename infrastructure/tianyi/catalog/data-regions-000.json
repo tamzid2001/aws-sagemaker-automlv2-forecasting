@@ -1,0 +1,1 @@
+{"ctyun_regions":{"attributes":{"name":{"optional":true,"type":"string"},"regions":{"computed":true,"nested":{"attributes":{"id":{"computed":true,"type":"string"},"name":{"computed":true,"type":"string"},"type":{"computed":true,"type":"string"},"zones":{"computed":true,"type":["set","string"]}},"blocks":{},"mode":"list"}}},"blocks":{}}}

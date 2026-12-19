@@ -1,0 +1,1 @@
+{"ocm_group_membership":{"attributes":{"cluster":{"required":true,"type":"string"},"group":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"},"user":{"required":true,"type":"string"}},"blocks":{}}}

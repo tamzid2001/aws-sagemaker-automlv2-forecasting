@@ -1,0 +1,517 @@
+{
+  "archive_sha256": "f439cbe78a95ff90a75ab14903be2bea65e4ace3a2cabcecfb87ea67b58c0f7e",
+  "description": "Kubernetes controller exposing Twingate objects as CRDs. Enables GitOps-driven access policy and network configuration.",
+  "docs": [
+    "docs/data-sources/connector.md",
+    "docs/data-sources/connectors.md",
+    "docs/data-sources/dns_filtering_profile.md",
+    "docs/data-sources/gateway.md",
+    "docs/data-sources/group.md",
+    "docs/data-sources/groups.md",
+    "docs/data-sources/remote_network.md",
+    "docs/data-sources/remote_networks.md",
+    "docs/data-sources/resource.md",
+    "docs/data-sources/resources.md",
+    "docs/data-sources/security_policies.md",
+    "docs/data-sources/security_policy.md",
+    "docs/data-sources/service_accounts.md",
+    "docs/data-sources/ssh_certificate_authority.md",
+    "docs/data-sources/sync_to_s3.md",
+    "docs/data-sources/user.md",
+    "docs/data-sources/users.md",
+    "docs/data-sources/x509_certificate_authority.md",
+    "docs/ephemeral-resources/connector_tokens.md",
+    "docs/guides/aws-deployment-guide.md",
+    "docs/guides/aws-gateway-ssh-self-signed-guide.md",
+    "docs/guides/do-gateway-https-self-signed-guide.md",
+    "docs/guides/do-gateway-ssh-self-signed-guide.md",
+    "docs/guides/gce-gateway-https-self-signed-guide.md",
+    "docs/guides/gce-gateway-ssh-self-signed-guide.md",
+    "docs/guides/gce-gateway-ssh-vault-guide.md",
+    "docs/guides/gke-helm-provider-deployment-guide.md",
+    "docs/guides/migration-v1-to-v2-guide.md",
+    "docs/guides/migration-v2-to-v3-guide.md",
+    "docs/guides/migration-v3-to-v4-guide.md",
+    "docs/guides/migration-v4-to-v5-guide.md",
+    "docs/index.md",
+    "docs/resources/connector.md",
+    "docs/resources/connector_tokens.md",
+    "docs/resources/dns_filtering_profile.md",
+    "docs/resources/gateway.md",
+    "docs/resources/group.md",
+    "docs/resources/kubernetes_resource.md",
+    "docs/resources/remote_network.md",
+    "docs/resources/resource.md",
+    "docs/resources/resource_access.md",
+    "docs/resources/service_account.md",
+    "docs/resources/service_account_key.md",
+    "docs/resources/ssh_certificate_authority.md",
+    "docs/resources/ssh_resource.md",
+    "docs/resources/user.md",
+    "docs/resources/web_app_resource.md",
+    "docs/resources/x509_certificate_authority.md"
+  ],
+  "examples": [
+    "examples/ami/ami.tf",
+    "examples/aws-gateway-ssh-self-signed/connector.tf",
+    "examples/aws-gateway-ssh-self-signed/gateway.tf",
+    "examples/aws-gateway-ssh-self-signed/network.tf",
+    "examples/aws-gateway-ssh-self-signed/providers.tf",
+    "examples/aws-gateway-ssh-self-signed/scripts/connector-startup.sh",
+    "examples/aws-gateway-ssh-self-signed/scripts/gateway-startup.sh",
+    "examples/aws-gateway-ssh-self-signed/scripts/ssh-server-startup.sh",
+    "examples/aws-gateway-ssh-self-signed/ssh-server.tf",
+    "examples/aws-gateway-ssh-self-signed/twingate.tf",
+    "examples/aws-gateway-ssh-self-signed/variables.tf",
+    "examples/data-sources/twingate_connector/data-source.tf",
+    "examples/data-sources/twingate_connectors/data-source.tf",
+    "examples/data-sources/twingate_dns_filtering_profile/data-source.tf",
+    "examples/data-sources/twingate_gateway/data-source.tf",
+    "examples/data-sources/twingate_group/data-source.tf",
+    "examples/data-sources/twingate_groups/data-source.tf",
+    "examples/data-sources/twingate_remote_network/data-source.tf",
+    "examples/data-sources/twingate_remote_networks/data-source.tf",
+    "examples/data-sources/twingate_resource/data-source.tf",
+    "examples/data-sources/twingate_resources/data-source.tf",
+    "examples/data-sources/twingate_security_policies/data-source.tf",
+    "examples/data-sources/twingate_security_policy/data-source.tf",
+    "examples/data-sources/twingate_service_accounts/data-source.tf",
+    "examples/data-sources/twingate_ssh_certificate_authority/data-source.tf",
+    "examples/data-sources/twingate_sync_to_s3/data-source.tf",
+    "examples/data-sources/twingate_user/data-source.tf",
+    "examples/data-sources/twingate_users/data-source.tf",
+    "examples/data-sources/twingate_x509_certificate_authority/data-source.tf",
+    "examples/do-gateway-https-self-signed/connector.tf",
+    "examples/do-gateway-https-self-signed/gateway.tf",
+    "examples/do-gateway-https-self-signed/httpbin.tf",
+    "examples/do-gateway-https-self-signed/network.tf",
+    "examples/do-gateway-https-self-signed/providers.tf",
+    "examples/do-gateway-https-self-signed/scripts/connector-startup.sh",
+    "examples/do-gateway-https-self-signed/scripts/gateway-startup.sh",
+    "examples/do-gateway-https-self-signed/twingate.tf",
+    "examples/do-gateway-https-self-signed/variables.tf",
+    "examples/do-gateway-ssh-self-signed/connector.tf",
+    "examples/do-gateway-ssh-self-signed/gateway.tf",
+    "examples/do-gateway-ssh-self-signed/network.tf",
+    "examples/do-gateway-ssh-self-signed/providers.tf",
+    "examples/do-gateway-ssh-self-signed/scripts/connector-startup.sh",
+    "examples/do-gateway-ssh-self-signed/scripts/gateway-startup.sh",
+    "examples/do-gateway-ssh-self-signed/scripts/ssh-server-startup.sh",
+    "examples/do-gateway-ssh-self-signed/ssh-server.tf",
+    "examples/do-gateway-ssh-self-signed/twingate.tf",
+    "examples/do-gateway-ssh-self-signed/variables.tf",
+    "examples/ephemeral-resources/twingate_connector_tokens/resource.tf",
+    "examples/gce-gateway-https-self-signed/connector.tf",
+    "examples/gce-gateway-https-self-signed/gateway.tf",
+    "examples/gce-gateway-https-self-signed/httpbin.tf",
+    "examples/gce-gateway-https-self-signed/network.tf",
+    "examples/gce-gateway-https-self-signed/providers.tf",
+    "examples/gce-gateway-https-self-signed/scripts/connector-startup.sh",
+    "examples/gce-gateway-https-self-signed/scripts/gateway-startup.sh",
+    "examples/gce-gateway-https-self-signed/scripts/httpbin-startup.sh",
+    "examples/gce-gateway-https-self-signed/twingate.tf",
+    "examples/gce-gateway-https-self-signed/variables.tf",
+    "examples/gce-gateway-ssh-self-signed/connector.tf",
+    "examples/gce-gateway-ssh-self-signed/gateway.tf",
+    "examples/gce-gateway-ssh-self-signed/network.tf",
+    "examples/gce-gateway-ssh-self-signed/providers.tf",
+    "examples/gce-gateway-ssh-self-signed/scripts/connector-startup.sh",
+    "examples/gce-gateway-ssh-self-signed/scripts/gateway-startup.sh",
+    "examples/gce-gateway-ssh-self-signed/scripts/ssh-server-startup.sh",
+    "examples/gce-gateway-ssh-self-signed/ssh-server.tf",
+    "examples/gce-gateway-ssh-self-signed/twingate.tf",
+    "examples/gce-gateway-ssh-self-signed/variables.tf",
+    "examples/gce-gateway-ssh-vault/connector.tf",
+    "examples/gce-gateway-ssh-vault/data.tf",
+    "examples/gce-gateway-ssh-vault/gateway.tf",
+    "examples/gce-gateway-ssh-vault/providers.tf",
+    "examples/gce-gateway-ssh-vault/scripts/connector-startup.sh",
+    "examples/gce-gateway-ssh-vault/scripts/gateway-startup.sh",
+    "examples/gce-gateway-ssh-vault/scripts/ssh-server-startup.sh",
+    "examples/gce-gateway-ssh-vault/ssh-server.tf",
+    "examples/gce-gateway-ssh-vault/twingate.tf",
+    "examples/gce-gateway-ssh-vault/variables.tf",
+    "examples/gce-gateway-ssh-vault/vault.tf",
+    "examples/gce-gateway-ssh-vault/vault/network.tf",
+    "examples/gce-gateway-ssh-vault/vault/outputs.tf",
+    "examples/gce-gateway-ssh-vault/vault/providers.tf",
+    "examples/gce-gateway-ssh-vault/vault/scripts/vault-startup.sh",
+    "examples/gce-gateway-ssh-vault/vault/variables.tf",
+    "examples/gce-gateway-ssh-vault/vault/vault.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/twingate_connector/import.sh",
+    "examples/resources/twingate_connector/resource.tf",
+    "examples/resources/twingate_connector_tokens/resource.tf",
+    "examples/resources/twingate_dns_filtering_profile/import.sh",
+    "examples/resources/twingate_dns_filtering_profile/resource.tf",
+    "examples/resources/twingate_gateway/resource.tf",
+    "examples/resources/twingate_group/import.sh",
+    "examples/resources/twingate_group/resource.tf",
+    "examples/resources/twingate_kubernetes_resource/resource.tf",
+    "examples/resources/twingate_remote_network/import.sh",
+    "examples/resources/twingate_remote_network/resource.tf",
+    "examples/resources/twingate_resource/import.sh",
+    "examples/resources/twingate_resource/resource.tf",
+    "examples/resources/twingate_resource_access/import.sh",
+    "examples/resources/twingate_resource_access/resource.tf",
+    "examples/resources/twingate_service_account/resource.tf",
+    "examples/resources/twingate_service_account_key/resource.tf",
+    "examples/resources/twingate_ssh_certificate_authority/resource.tf",
+    "examples/resources/twingate_ssh_resource/resource.tf",
+    "examples/resources/twingate_user/import.sh",
+    "examples/resources/twingate_user/resource.tf",
+    "examples/resources/twingate_web_app_resource/resource.tf",
+    "examples/resources/twingate_x509_certificate_authority/resource.tf",
+    "examples/tenant/tenant_setup.tf"
+  ],
+  "key": "twingate",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/twingate/twingate/5.3.1/docs",
+  "published_at": "2026-12-14T22:22:00Z",
+  "registry": "https://registry.terraform.io/v1/providers/twingate/twingate/5.3.1",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/connector.md",
+      "slug": "connector",
+      "subcategory": "",
+      "title": "connector"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/connectors.md",
+      "slug": "connectors",
+      "subcategory": "",
+      "title": "connectors"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_filtering_profile.md",
+      "slug": "dns_filtering_profile",
+      "subcategory": "",
+      "title": "dns_filtering_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/gateway.md",
+      "slug": "gateway",
+      "subcategory": "",
+      "title": "gateway"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/group.md",
+      "slug": "group",
+      "subcategory": "",
+      "title": "group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/groups.md",
+      "slug": "groups",
+      "subcategory": "",
+      "title": "groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/remote_network.md",
+      "slug": "remote_network",
+      "subcategory": "",
+      "title": "remote_network"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/remote_networks.md",
+      "slug": "remote_networks",
+      "subcategory": "",
+      "title": "remote_networks"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/resource.md",
+      "slug": "resource",
+      "subcategory": "",
+      "title": "resource"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/resources.md",
+      "slug": "resources",
+      "subcategory": "",
+      "title": "resources"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/security_policies.md",
+      "slug": "security_policies",
+      "subcategory": "",
+      "title": "security_policies"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/security_policy.md",
+      "slug": "security_policy",
+      "subcategory": "",
+      "title": "security_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service_accounts.md",
+      "slug": "service_accounts",
+      "subcategory": "",
+      "title": "service_accounts"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ssh_certificate_authority.md",
+      "slug": "ssh_certificate_authority",
+      "subcategory": "",
+      "title": "ssh_certificate_authority"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sync_to_s3.md",
+      "slug": "sync_to_s3",
+      "subcategory": "",
+      "title": "sync_to_s3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/user.md",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/users.md",
+      "slug": "users",
+      "subcategory": "",
+      "title": "users"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/x509_certificate_authority.md",
+      "slug": "x509_certificate_authority",
+      "subcategory": "",
+      "title": "x509_certificate_authority"
+    },
+    {
+      "category": "ephemeral-resources",
+      "path": "docs/ephemeral-resources/connector_tokens.md",
+      "slug": "connector_tokens",
+      "subcategory": "",
+      "title": "connector_tokens"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/aws-deployment-guide.md",
+      "slug": "aws-deployment-guide",
+      "subcategory": "aws",
+      "title": "AWS EC2 Deployment Guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/aws-gateway-ssh-self-signed-guide.md",
+      "slug": "aws-gateway-ssh-self-signed-guide",
+      "subcategory": "aws",
+      "title": "AWS SSH Gateway with local SSH CA"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/do-gateway-https-self-signed-guide.md",
+      "slug": "do-gateway-https-self-signed-guide",
+      "subcategory": "digitalocean",
+      "title": "Gateway for HTTPS on DigitalOcean with Self-Signed CA"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/do-gateway-ssh-self-signed-guide.md",
+      "slug": "do-gateway-ssh-self-signed-guide",
+      "subcategory": "digitalocean",
+      "title": "DigitalOcean SSH Gateway with local SSH CA"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/gce-gateway-https-self-signed-guide.md",
+      "slug": "gce-gateway-https-self-signed-guide",
+      "subcategory": "gcp",
+      "title": "Gateway for HTTPS on GCE with Self-Signed CA"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/gce-gateway-ssh-self-signed-guide.md",
+      "slug": "gce-gateway-ssh-self-signed-guide",
+      "subcategory": "gcp",
+      "title": "Gateway for SSH on GCE with Local SSH CA"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/gce-gateway-ssh-vault-guide.md",
+      "slug": "gce-gateway-ssh-vault-guide",
+      "subcategory": "gcp",
+      "title": "Gateway for SSH on GCE with Vault SSH CA"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/gke-helm-provider-deployment-guide.md",
+      "slug": "gke-helm-provider-deployment-guide",
+      "subcategory": "gcp",
+      "title": "GKE Helm Provider Deployment Guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-v1-to-v2-guide.md",
+      "slug": "migration-v1-to-v2-guide",
+      "subcategory": "migration",
+      "title": "v1 to v2 Migration Guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-v2-to-v3-guide.md",
+      "slug": "migration-v2-to-v3-guide",
+      "subcategory": "migration",
+      "title": "v2 to v3 Migration Guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-v3-to-v4-guide.md",
+      "slug": "migration-v3-to-v4-guide",
+      "subcategory": "migration",
+      "title": "v3 to v4 Migration Guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-v4-to-v5-guide.md",
+      "slug": "migration-v4-to-v5-guide",
+      "subcategory": "migration",
+      "title": "v4 to v5 Migration Guide"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/connector.md",
+      "slug": "connector",
+      "subcategory": "",
+      "title": "connector"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/connector_tokens.md",
+      "slug": "connector_tokens",
+      "subcategory": "",
+      "title": "connector_tokens"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_filtering_profile.md",
+      "slug": "dns_filtering_profile",
+      "subcategory": "",
+      "title": "dns_filtering_profile"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/gateway.md",
+      "slug": "gateway",
+      "subcategory": "",
+      "title": "gateway"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/group.md",
+      "slug": "group",
+      "subcategory": "",
+      "title": "group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_resource.md",
+      "slug": "kubernetes_resource",
+      "subcategory": "",
+      "title": "kubernetes_resource"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/remote_network.md",
+      "slug": "remote_network",
+      "subcategory": "",
+      "title": "remote_network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/resource.md",
+      "slug": "resource",
+      "subcategory": "",
+      "title": "resource"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/resource_access.md",
+      "slug": "resource_access",
+      "subcategory": "",
+      "title": "resource_access"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account.md",
+      "slug": "service_account",
+      "subcategory": "",
+      "title": "service_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account_key.md",
+      "slug": "service_account_key",
+      "subcategory": "",
+      "title": "service_account_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ssh_certificate_authority.md",
+      "slug": "ssh_certificate_authority",
+      "subcategory": "",
+      "title": "ssh_certificate_authority"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ssh_resource.md",
+      "slug": "ssh_resource",
+      "subcategory": "",
+      "title": "ssh_resource"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user.md",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/web_app_resource.md",
+      "slug": "web_app_resource",
+      "subcategory": "",
+      "title": "web_app_resource"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/x509_certificate_authority.md",
+      "slug": "x509_certificate_authority",
+      "subcategory": "",
+      "title": "x509_certificate_authority"
+    }
+  ],
+  "registry_docs_count": 48,
+  "repo": "Twingate/terraform-provider-twingate",
+  "revision": "v5.3.1",
+  "sdk": "https://github.com/Twingate/terraform-provider-twingate",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

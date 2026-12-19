@@ -1,0 +1,1 @@
+{"fastly_compute_acls":{"attributes":{"acls":{"computed":true,"type":["set",["object",{"id":"string","name":"string"}]]},"id":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

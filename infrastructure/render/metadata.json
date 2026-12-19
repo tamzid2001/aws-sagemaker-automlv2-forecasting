@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "40a23a62f80273ae5aed293b5ac00858ac4a1867d06c1fd64887999c535cdcd1",
+  "category": "Application hosting",
+  "data_sources": 17,
+  "display_name": "Render",
+  "download_url": "https://github.com/render-oss/terraform-provider-render/releases/download/v1.9.2/terraform-provider-render_1.9.2_linux_amd64.zip",
+  "downloads": 767545,
+  "ephemeral_resources": 0,
+  "families": 16,
+  "functions": 0,
+  "key": "render",
+  "name": "Render",
+  "provider_required": [],
+  "published_at": "2026-12-07T21:52:51Z",
+  "registry": "https://registry.terraform.io/providers/render-oss/render/1.9.2/docs",
+  "repo": "https://github.com/render-oss/terraform-provider-render",
+  "resources": 17,
+  "schema_sha256": "21d6365ada56630dede7739987fc0559dbcb446603299b1edb489547425696cd",
+  "source": "render-oss/render",
+  "source_index": {
+    "documentation_paths": 36,
+    "example_paths": 25,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 35,
+    "revision": "v1.9.2",
+    "tree_sha": "49d7c48f05108ce6adc213e08370b561ba6a193e",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "render_project",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "render_project",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "1.9.2"
+}

@@ -1,0 +1,1 @@
+{"vercel_alias":{"attributes":{"alias":{"required":true,"type":"string"},"deployment_id":{"computed":true,"type":"string"},"id":{"computed":true,"type":"string"},"team_id":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

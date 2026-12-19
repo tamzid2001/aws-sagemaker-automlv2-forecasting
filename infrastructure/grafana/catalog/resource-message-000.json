@@ -1,0 +1,1 @@
+{"grafana_message_template":{"attributes":{"disable_provenance":{"computed":true,"optional":true,"type":"bool"},"id":{"computed":true,"type":"string"},"name":{"required":true,"type":"string"},"org_id":{"computed":true,"optional":true,"type":"string"},"template":{"required":true,"type":"string"}},"blocks":{},"deprecated":true}}

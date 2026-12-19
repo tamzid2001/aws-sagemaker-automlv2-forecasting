@@ -1,0 +1,1 @@
+{"packetfabric_activitylogs":{"attributes":{"activity_logs":{"computed":true,"type":["list",["object",{"category":"string","event":"string","level":"number","log_level_name":"string","log_uuid":"string","message":"string","time_created":"string","user":"string"}]]},"id":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

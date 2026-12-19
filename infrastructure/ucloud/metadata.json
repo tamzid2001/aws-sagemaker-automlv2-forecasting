@@ -1,0 +1,48 @@
+{
+  "archive_sha256": "0a517c984dba992f8572a1f6bfd3942a06dc06ebd0befe3117eb540507fd8cac",
+  "category": "Regional IaaS",
+  "data_sources": 44,
+  "display_name": "UCloud",
+  "download_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.54.0/terraform-provider-ucloud_1.54.0_linux_amd64.zip",
+  "downloads": 3296991,
+  "ephemeral_resources": 0,
+  "families": 38,
+  "functions": 0,
+  "key": "ucloud",
+  "name": "UCloud",
+  "provider_required": [
+    "project_id",
+    "region"
+  ],
+  "published_at": "2026-12-18T04:18:45Z",
+  "registry": "https://registry.terraform.io/providers/ucloud/ucloud/1.54.0/docs",
+  "repo": "https://github.com/ucloud/terraform-provider-ucloud",
+  "resources": 61,
+  "schema_sha256": "c015173a3a3da57e4b4f70796cad71594c5ef3465a7fb5fedb7d6954dc4023a7",
+  "source": "ucloud/ucloud",
+  "source_index": {
+    "documentation_paths": 110,
+    "example_paths": 88,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 106,
+    "revision": "v1.54.0",
+    "tree_sha": "4fddb3a773a1837a4dce24eb79fb54fb77ceb785",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "ucloud_vpc",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "ucloud_vpc",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "1.54.0"
+}

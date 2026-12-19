@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "357e54c50d280f064cdccc92953d997130aa27314c7b8a6094a702654069603c",
+  "category": "Edge and CDN",
+  "data_sources": 56,
+  "display_name": "Fastly",
+  "download_url": "https://github.com/fastly/terraform-provider-fastly/releases/download/v10.6.0/terraform-provider-fastly_10.6.0_linux_amd64.zip",
+  "downloads": 26161639,
+  "ephemeral_resources": 0,
+  "families": 31,
+  "functions": 0,
+  "key": "fastly",
+  "name": "Fastly",
+  "provider_required": [],
+  "published_at": "2026-12-16T17:01:02Z",
+  "registry": "https://registry.terraform.io/providers/fastly/fastly/10.6.0/docs",
+  "repo": "https://github.com/fastly/terraform-provider-fastly",
+  "resources": 59,
+  "schema_sha256": "743b122be5207537dd4f1407a8d1d823f95408665a5bfd0aa039cde7d4be050c",
+  "source": "fastly/fastly",
+  "source_index": {
+    "documentation_paths": 130,
+    "example_paths": 134,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 128,
+    "revision": "v10.6.0",
+    "tree_sha": "5996b3b31b8f8daa2b76c5d016c13be5a5f49d21",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "fastly_bot_management_workspace",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "fastly_bot_management_workspace",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "10.6.0"
+}

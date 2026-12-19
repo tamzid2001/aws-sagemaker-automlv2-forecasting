@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "9a04561ac972b035f98cf5a895043bd3c645a2beffac54b76993028edfbf46a4",
+  "category": "GPU cloud",
+  "data_sources": 22,
+  "display_name": "Crusoe Cloud",
+  "download_url": "https://github.com/crusoecloud/terraform-provider-crusoe/releases/download/v1.9.2/terraform-provider-crusoe_1.9.2_linux_amd64.zip",
+  "downloads": 463025,
+  "ephemeral_resources": 0,
+  "families": 12,
+  "functions": 0,
+  "key": "crusoe",
+  "name": "Crusoe Cloud",
+  "provider_required": [],
+  "published_at": "2026-12-11T20:16:29Z",
+  "registry": "https://registry.terraform.io/providers/crusoecloud/crusoe/1.9.2/docs",
+  "repo": "https://github.com/crusoecloud/terraform-provider-crusoe",
+  "resources": 20,
+  "schema_sha256": "910fa0cbace1e60a147141fcb1cf6e2f9556e9f8ec81bf22fe01485e879854d5",
+  "source": "crusoecloud/crusoe",
+  "source_index": {
+    "documentation_paths": 44,
+    "example_paths": 94,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 44,
+    "revision": "v1.9.2",
+    "tree_sha": "494ba4121fd4459f86aea8ff1721d261e65127a8",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "crusoe_vpc_network",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "crusoe_vpc_network",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "1.9.2"
+}

@@ -1,0 +1,1505 @@
+{
+  "archive_sha256": "ad5335dde93778f86fb41b32d5a0477048c21d3a18a1444a0461529641a83a8f",
+  "description": "Terraform OpenStack provider",
+  "docs": [
+    "docs/data-sources/blockstorage_availability_zones_v3.md",
+    "docs/data-sources/blockstorage_quotaset_v3.md",
+    "docs/data-sources/blockstorage_snapshot_v3.md",
+    "docs/data-sources/blockstorage_volume_type_v3.md",
+    "docs/data-sources/blockstorage_volume_v3.md",
+    "docs/data-sources/compute_aggregate_v2.md",
+    "docs/data-sources/compute_availability_zones_v2.md",
+    "docs/data-sources/compute_flavor_v2.md",
+    "docs/data-sources/compute_hypervisor_v2.md",
+    "docs/data-sources/compute_instance_v2.md",
+    "docs/data-sources/compute_keypair_v2.md",
+    "docs/data-sources/compute_limits_v2.md",
+    "docs/data-sources/compute_quotaset_v2.md",
+    "docs/data-sources/compute_servergroup_v2.md",
+    "docs/data-sources/containerinfra_cluster_v1.md",
+    "docs/data-sources/containerinfra_clustertemplate_v1.md",
+    "docs/data-sources/containerinfra_nodegroup_v1.md",
+    "docs/data-sources/dns_zone_share_v2.md",
+    "docs/data-sources/dns_zone_v2.md",
+    "docs/data-sources/fw_group_v2.md",
+    "docs/data-sources/fw_policy_v2.md",
+    "docs/data-sources/fw_rule_v2.md",
+    "docs/data-sources/identity_auth_scope_v3.md",
+    "docs/data-sources/identity_endpoint_v3.md",
+    "docs/data-sources/identity_group_v3.md",
+    "docs/data-sources/identity_mapping_v3.md",
+    "docs/data-sources/identity_project_ids_v3.md",
+    "docs/data-sources/identity_project_v3.md",
+    "docs/data-sources/identity_role_v3.md",
+    "docs/data-sources/identity_service_v3.md",
+    "docs/data-sources/identity_user_v3.md",
+    "docs/data-sources/images_image_ids_v2.md",
+    "docs/data-sources/images_image_v2.md",
+    "docs/data-sources/keymanager_container_v1.md",
+    "docs/data-sources/keymanager_secret_v1.md",
+    "docs/data-sources/lb_flavor_v2.md",
+    "docs/data-sources/lb_flavorprofile_v2.md",
+    "docs/data-sources/lb_listener_v2.md",
+    "docs/data-sources/lb_loadbalancer_v2.md",
+    "docs/data-sources/lb_member_v2.md",
+    "docs/data-sources/lb_monitor_v2.md",
+    "docs/data-sources/lb_pool_v2.md",
+    "docs/data-sources/loadbalancer_flavor_v2.md",
+    "docs/data-sources/networking_addressscope_v2.md",
+    "docs/data-sources/networking_agent_v2.md",
+    "docs/data-sources/networking_bgp_peer_v2.md",
+    "docs/data-sources/networking_bgp_speaker_v2.md",
+    "docs/data-sources/networking_floatingip_v2.md",
+    "docs/data-sources/networking_network_v2.md",
+    "docs/data-sources/networking_port_ids_v2.md",
+    "docs/data-sources/networking_port_v2.md",
+    "docs/data-sources/networking_qos_bandwidth_limit_rule_v2.md",
+    "docs/data-sources/networking_qos_dscp_marking_rule_v2.md",
+    "docs/data-sources/networking_qos_minimum_bandwidth_rule_v2.md",
+    "docs/data-sources/networking_qos_policy_v2.md",
+    "docs/data-sources/networking_quota_v2.md",
+    "docs/data-sources/networking_router_v2.md",
+    "docs/data-sources/networking_secgroup_v2.md",
+    "docs/data-sources/networking_segment_v2.md",
+    "docs/data-sources/networking_subnet_ids_v2.md",
+    "docs/data-sources/networking_subnet_v2.md",
+    "docs/data-sources/networking_subnetpool_v2.md",
+    "docs/data-sources/networking_trunk_v2.md",
+    "docs/data-sources/sharedfilesystem_availability_zones_v2.md",
+    "docs/data-sources/sharedfilesystem_share_v2.md",
+    "docs/data-sources/sharedfilesystem_sharenetwork_v2.md",
+    "docs/data-sources/sharedfilesystem_snapshot_v2.md",
+    "docs/data-sources/workflow_cron_trigger_v2.md",
+    "docs/data-sources/workflow_workflow_v2.md",
+    "docs/guides/upgrade-guide-version-2.md",
+    "docs/guides/upgrade-guide-version-3.md",
+    "docs/index.md",
+    "docs/resources/bgpvpn_network_associate_v2.md",
+    "docs/resources/bgpvpn_port_associate_v2.md",
+    "docs/resources/bgpvpn_router_associate_v2.md",
+    "docs/resources/bgpvpn_v2.md",
+    "docs/resources/blockstorage_qos_association_v3.md",
+    "docs/resources/blockstorage_qos_v3.md",
+    "docs/resources/blockstorage_quotaset_v3.md",
+    "docs/resources/blockstorage_volume_attach_v3.md",
+    "docs/resources/blockstorage_volume_type_access_v3.md",
+    "docs/resources/blockstorage_volume_type_v3.md",
+    "docs/resources/blockstorage_volume_v3.md",
+    "docs/resources/compute_aggregate_v2.md",
+    "docs/resources/compute_flavor_access_v2.md",
+    "docs/resources/compute_flavor_v2.md",
+    "docs/resources/compute_instance_v2.md",
+    "docs/resources/compute_interface_attach_v2.md",
+    "docs/resources/compute_keypair_v2.md",
+    "docs/resources/compute_quotaset_v2.md",
+    "docs/resources/compute_servergroup_v2.md",
+    "docs/resources/compute_volume_attach_v2.md",
+    "docs/resources/containerinfra_cluster_v1.md",
+    "docs/resources/containerinfra_clustertemplate_v1.md",
+    "docs/resources/containerinfra_nodegroup_v1.md",
+    "docs/resources/db_configuration_v1.md",
+    "docs/resources/db_database_v1.md",
+    "docs/resources/db_instance_v1.md",
+    "docs/resources/db_user_v1.md",
+    "docs/resources/dns_quota_v2.md",
+    "docs/resources/dns_recordset_v2.md",
+    "docs/resources/dns_transfer_accept_v2.md",
+    "docs/resources/dns_transfer_request_v2.md",
+    "docs/resources/dns_zone_share_v2.md",
+    "docs/resources/dns_zone_v2.md",
+    "docs/resources/fw_group_v2.md",
+    "docs/resources/fw_policy_v2.md",
+    "docs/resources/fw_rule_v2.md",
+    "docs/resources/identity_application_credential_v3.md",
+    "docs/resources/identity_ec2_credential_v3.md",
+    "docs/resources/identity_endpoint_v3.md",
+    "docs/resources/identity_group_v3.md",
+    "docs/resources/identity_inherit_role_assignment_v3.md",
+    "docs/resources/identity_limit_v3.md",
+    "docs/resources/identity_mapping_v3.md",
+    "docs/resources/identity_project_v3.md",
+    "docs/resources/identity_registered_limit_v3.md",
+    "docs/resources/identity_role_assignment_v3.md",
+    "docs/resources/identity_role_v3.md",
+    "docs/resources/identity_service_v3.md",
+    "docs/resources/identity_user_membership_v3.md",
+    "docs/resources/identity_user_v3.md",
+    "docs/resources/images_image_access_accept_v2.md",
+    "docs/resources/images_image_access_v2.md",
+    "docs/resources/images_image_v2.md",
+    "docs/resources/keymanager_container_v1.md",
+    "docs/resources/keymanager_order_v1.md",
+    "docs/resources/keymanager_secret_v1.md",
+    "docs/resources/lb_flavor_v2.md",
+    "docs/resources/lb_flavorprofile_v2.md",
+    "docs/resources/lb_l7policy_v2.md",
+    "docs/resources/lb_l7rule_v2.md",
+    "docs/resources/lb_listener_v2.md",
+    "docs/resources/lb_loadbalancer_v2.md",
+    "docs/resources/lb_member_v2.md",
+    "docs/resources/lb_members_v2.md",
+    "docs/resources/lb_monitor_v2.md",
+    "docs/resources/lb_pool_v2.md",
+    "docs/resources/lb_quota_v2.md",
+    "docs/resources/networking_address_group_v2.md",
+    "docs/resources/networking_addressscope_v2.md",
+    "docs/resources/networking_bgp_peer_v2.md",
+    "docs/resources/networking_bgp_speaker_v2.md",
+    "docs/resources/networking_floatingip_associate_v2.md",
+    "docs/resources/networking_floatingip_v2.md",
+    "docs/resources/networking_network_v2.md",
+    "docs/resources/networking_port_secgroup_associate_v2.md",
+    "docs/resources/networking_port_v2.md",
+    "docs/resources/networking_portforwarding_v2.md",
+    "docs/resources/networking_qos_bandwidth_limit_rule_v2.md",
+    "docs/resources/networking_qos_dscp_marking_rule_v2.md",
+    "docs/resources/networking_qos_minimum_bandwidth_rule_v2.md",
+    "docs/resources/networking_qos_policy_v2.md",
+    "docs/resources/networking_quota_v2.md",
+    "docs/resources/networking_rbac_policy_v2.md",
+    "docs/resources/networking_router_interface_v2.md",
+    "docs/resources/networking_router_route_v2.md",
+    "docs/resources/networking_router_routes_v2.md",
+    "docs/resources/networking_router_v2.md",
+    "docs/resources/networking_secgroup_rule_v2.md",
+    "docs/resources/networking_secgroup_v2.md",
+    "docs/resources/networking_segment_v2.md",
+    "docs/resources/networking_subnet_route_v2.md",
+    "docs/resources/networking_subnet_v2.md",
+    "docs/resources/networking_subnetpool_v2.md",
+    "docs/resources/networking_trunk_v2.md",
+    "docs/resources/objectstorage_account_v1.md",
+    "docs/resources/objectstorage_container_v1.md",
+    "docs/resources/objectstorage_object_v1.md",
+    "docs/resources/objectstorage_tempurl_v1.md",
+    "docs/resources/orchestration_stack_v1.md",
+    "docs/resources/sharedfilesystem_securityservice_v2.md",
+    "docs/resources/sharedfilesystem_share_access_v2.md",
+    "docs/resources/sharedfilesystem_share_v2.md",
+    "docs/resources/sharedfilesystem_sharenetwork_v2.md",
+    "docs/resources/sharedfilesystem_sharetype_access_v2.md",
+    "docs/resources/sharedfilesystem_sharetype_v2.md",
+    "docs/resources/taas_tap_mirror_v2.md",
+    "docs/resources/vpnaas_endpoint_group_v2.md",
+    "docs/resources/vpnaas_ike_policy_v2.md",
+    "docs/resources/vpnaas_ipsec_policy_v2.md",
+    "docs/resources/vpnaas_service_v2.md",
+    "docs/resources/vpnaas_site_connection_v2.md",
+    "docs/resources/workflow_cron_trigger_v2.md"
+  ],
+  "examples": [
+    "examples/app-with-networking/datasources.tf",
+    "examples/app-with-networking/main.tf",
+    "examples/app-with-networking/outputs.tf",
+    "examples/app-with-networking/variables.tf",
+    "examples/attach-format-mount-volume/main.tf",
+    "examples/attach-format-mount-volume/outputs.tf",
+    "examples/attach-format-mount-volume/variables.tf",
+    "examples/attach-format-mount-volume/volumes.tf",
+    "examples/multiple-vm-with-floating-ip/main.tf",
+    "examples/multiple-vm-with-floating-ip/outputs.tf",
+    "examples/multiple-vm-with-floating-ip/variables.tf"
+  ],
+  "key": "openstack",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/terraform-provider-openstack/openstack/3.6.0/docs",
+  "published_at": "2026-12-15T14:07:12Z",
+  "registry": "https://registry.terraform.io/v1/providers/terraform-provider-openstack/openstack/3.6.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/blockstorage_availability_zones_v3.md",
+      "slug": "blockstorage_availability_zones_v3",
+      "subcategory": "Block Storage / Cinder",
+      "title": "blockstorage_availability_zones_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/blockstorage_quotaset_v3.md",
+      "slug": "blockstorage_quotaset_v3",
+      "subcategory": "Block Storage / Cinder",
+      "title": "blockstorage_quotaset_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/blockstorage_snapshot_v3.md",
+      "slug": "blockstorage_snapshot_v3",
+      "subcategory": "Block Storage / Cinder",
+      "title": "blockstorage_snapshot_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/blockstorage_volume_type_v3.md",
+      "slug": "blockstorage_volume_type_v3",
+      "subcategory": "Block Storage / Cinder",
+      "title": "blockstorage_volume_type_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/blockstorage_volume_v3.md",
+      "slug": "blockstorage_volume_v3",
+      "subcategory": "Block Storage / Cinder",
+      "title": "blockstorage_volume_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_aggregate_v2.md",
+      "slug": "compute_aggregate_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_aggregate_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_availability_zones_v2.md",
+      "slug": "compute_availability_zones_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_availability_zones_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_flavor_v2.md",
+      "slug": "compute_flavor_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_flavor_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_hypervisor_v2.md",
+      "slug": "compute_hypervisor_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_hypervisor_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_instance_v2.md",
+      "slug": "compute_instance_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_instance_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_keypair_v2.md",
+      "slug": "compute_keypair_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_keypair_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_limits_v2.md",
+      "slug": "compute_limits_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_limits_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_quotaset_v2.md",
+      "slug": "compute_quotaset_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_quotaset_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_servergroup_v2.md",
+      "slug": "compute_servergroup_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_servergroup_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/containerinfra_clustertemplate_v1.md",
+      "slug": "containerinfra_clustertemplate_v1",
+      "subcategory": "Container Infra / Magnum",
+      "title": "containerinfra_clustertemplate_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/containerinfra_cluster_v1.md",
+      "slug": "containerinfra_cluster_v1",
+      "subcategory": "Container Infra / Magnum",
+      "title": "containerinfra_cluster_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/containerinfra_nodegroup_v1.md",
+      "slug": "containerinfra_nodegroup_v1",
+      "subcategory": "Container Infra / Magnum",
+      "title": "containerinfra_nodegroup_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_zone_share_v2.md",
+      "slug": "dns_zone_share_v2",
+      "subcategory": "DNS / Designate",
+      "title": "dns_zone_share_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_zone_v2.md",
+      "slug": "dns_zone_v2",
+      "subcategory": "DNS / Designate",
+      "title": "dns_zone_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fw_group_v2.md",
+      "slug": "fw_group_v2",
+      "subcategory": "FWaaS / Neutron",
+      "title": "fw_group_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fw_policy_v2.md",
+      "slug": "fw_policy_v2",
+      "subcategory": "FWaaS / Neutron",
+      "title": "fw_policy_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fw_rule_v2.md",
+      "slug": "fw_rule_v2",
+      "subcategory": "FWaaS / Neutron",
+      "title": "fw_rule_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/identity_auth_scope_v3.md",
+      "slug": "identity_auth_scope_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_auth_scope_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/identity_endpoint_v3.md",
+      "slug": "identity_endpoint_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_endpoint_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/identity_group_v3.md",
+      "slug": "identity_group_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_group_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/identity_mapping_v3.md",
+      "slug": "identity_mapping_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_mapping_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/identity_project_ids_v3.md",
+      "slug": "identity_project_ids_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_project_ids_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/identity_project_v3.md",
+      "slug": "identity_project_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_project_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/identity_role_v3.md",
+      "slug": "identity_role_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_role_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/identity_service_v3.md",
+      "slug": "identity_service_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_service_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/identity_user_v3.md",
+      "slug": "identity_user_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_user_v3"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/images_image_ids_v2.md",
+      "slug": "images_image_ids_v2",
+      "subcategory": "Images / Glance",
+      "title": "images_image_ids_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/images_image_v2.md",
+      "slug": "images_image_v2",
+      "subcategory": "Images / Glance",
+      "title": "images_image_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/keymanager_container_v1.md",
+      "slug": "keymanager_container_v1",
+      "subcategory": "Key Manager / Barbican",
+      "title": "keymanager_container_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/keymanager_secret_v1.md",
+      "slug": "keymanager_secret_v1",
+      "subcategory": "Key Manager / Barbican",
+      "title": "keymanager_secret_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/lb_flavorprofile_v2.md",
+      "slug": "lb_flavorprofile_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_flavorprofile_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/lb_flavor_v2.md",
+      "slug": "lb_flavor_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_flavor_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/lb_listener_v2.md",
+      "slug": "lb_listener_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_listener_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/lb_loadbalancer_v2.md",
+      "slug": "lb_loadbalancer_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_loadbalancer_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/lb_member_v2.md",
+      "slug": "lb_member_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_member_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/lb_monitor_v2.md",
+      "slug": "lb_monitor_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_monitor_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/lb_pool_v2.md",
+      "slug": "lb_pool_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_pool_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/loadbalancer_flavor_v2.md",
+      "slug": "loadbalancer_flavor_v2",
+      "subcategory": "Deprecated",
+      "title": "loadbalancer_flavor_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_addressscope_v2.md",
+      "slug": "networking_addressscope_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_addressscope_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_agent_v2.md",
+      "slug": "networking_agent_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_agent_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_bgp_peer_v2.md",
+      "slug": "networking_bgp_peer_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_bgp_peer_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_bgp_speaker_v2.md",
+      "slug": "networking_bgp_speaker_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_bgp_speaker_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_floatingip_v2.md",
+      "slug": "networking_floatingip_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_floatingip_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_network_v2.md",
+      "slug": "networking_network_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_network_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_port_ids_v2.md",
+      "slug": "networking_port_ids_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_port_ids_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_port_v2.md",
+      "slug": "networking_port_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_port_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_qos_bandwidth_limit_rule_v2.md",
+      "slug": "networking_qos_bandwidth_limit_rule_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_qos_bandwidth_limit_rule_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_qos_dscp_marking_rule_v2.md",
+      "slug": "networking_qos_dscp_marking_rule_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_qos_dscp_marking_rule_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_qos_minimum_bandwidth_rule_v2.md",
+      "slug": "networking_qos_minimum_bandwidth_rule_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_qos_minimum_bandwidth_rule_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_qos_policy_v2.md",
+      "slug": "networking_qos_policy_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_qos_policy_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_quota_v2.md",
+      "slug": "networking_quota_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_quota_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_router_v2.md",
+      "slug": "networking_router_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_router_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_secgroup_v2.md",
+      "slug": "networking_secgroup_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_secgroup_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_segment_v2.md",
+      "slug": "networking_segment_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_segment_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_subnet_ids_v2.md",
+      "slug": "networking_subnet_ids_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_subnet_ids_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_subnetpool_v2.md",
+      "slug": "networking_subnetpool_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_subnetpool_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_subnet_v2.md",
+      "slug": "networking_subnet_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_subnet_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networking_trunk_v2.md",
+      "slug": "networking_trunk_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_trunk_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sharedfilesystem_availability_zones_v2.md",
+      "slug": "sharedfilesystem_availability_zones_v2",
+      "subcategory": "Shared Filesystem / Manila",
+      "title": "sharedfilesystem_availability_zones_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sharedfilesystem_sharenetwork_v2.md",
+      "slug": "sharedfilesystem_sharenetwork_v2",
+      "subcategory": "Shared Filesystem / Manila",
+      "title": "sharedfilesystem_sharenetwork_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sharedfilesystem_share_v2.md",
+      "slug": "sharedfilesystem_share_v2",
+      "subcategory": "Shared Filesystem / Manila",
+      "title": "sharedfilesystem_share_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sharedfilesystem_snapshot_v2.md",
+      "slug": "sharedfilesystem_snapshot_v2",
+      "subcategory": "Shared Filesystem / Manila",
+      "title": "sharedfilesystem_snapshot_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/workflow_cron_trigger_v2.md",
+      "slug": "workflow_cron_trigger_v2",
+      "subcategory": "Workflow / Mistral",
+      "title": "workflow_cron_trigger_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/workflow_workflow_v2.md",
+      "slug": "workflow_workflow_v2",
+      "subcategory": "Workflow / Mistral",
+      "title": "workflow_workflow_v2"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/upgrade-guide-version-2.md",
+      "slug": "upgrade-guide-version-2",
+      "subcategory": "",
+      "title": "Terraform Openstack Provider Version 2 Upgrade Guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/upgrade-guide-version-3.md",
+      "slug": "upgrade-guide-version-3",
+      "subcategory": "",
+      "title": "Terraform Openstack Provider Version 3.0 Upgrade Guide"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/bgpvpn_network_associate_v2.md",
+      "slug": "bgpvpn_network_associate_v2",
+      "subcategory": "BGP VPN / Neutron",
+      "title": "bgpvpn_network_associate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/bgpvpn_port_associate_v2.md",
+      "slug": "bgpvpn_port_associate_v2",
+      "subcategory": "BGP VPN / Neutron",
+      "title": "bgpvpn_port_associate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/bgpvpn_router_associate_v2.md",
+      "slug": "bgpvpn_router_associate_v2",
+      "subcategory": "BGP VPN / Neutron",
+      "title": "bgpvpn_router_associate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/bgpvpn_v2.md",
+      "slug": "bgpvpn_v2",
+      "subcategory": "BGP VPN / Neutron",
+      "title": "bgpvpn_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/blockstorage_qos_association_v3.md",
+      "slug": "blockstorage_qos_association_v3",
+      "subcategory": "Block Storage / Cinder",
+      "title": "blockstorage_qos_association_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/blockstorage_qos_v3.md",
+      "slug": "blockstorage_qos_v3",
+      "subcategory": "Block Storage / Cinder",
+      "title": "blockstorage_qos_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/blockstorage_quotaset_v3.md",
+      "slug": "blockstorage_quotaset_v3",
+      "subcategory": "Block Storage / Cinder",
+      "title": "blockstorage_quotaset_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/blockstorage_volume_attach_v3.md",
+      "slug": "blockstorage_volume_attach_v3",
+      "subcategory": "Block Storage / Cinder",
+      "title": "blockstorage_volume_attach_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/blockstorage_volume_type_access_v3.md",
+      "slug": "blockstorage_volume_type_access_v3",
+      "subcategory": "Block Storage / Cinder",
+      "title": "blockstorage_volume_type_access_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/blockstorage_volume_type_v3.md",
+      "slug": "blockstorage_volume_type_v3",
+      "subcategory": "Block Storage / Cinder",
+      "title": "blockstorage_volume_type_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/blockstorage_volume_v3.md",
+      "slug": "blockstorage_volume_v3",
+      "subcategory": "Block Storage / Cinder",
+      "title": "blockstorage_volume_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_aggregate_v2.md",
+      "slug": "compute_aggregate_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_aggregate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_flavor_access_v2.md",
+      "slug": "compute_flavor_access_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_flavor_access_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_flavor_v2.md",
+      "slug": "compute_flavor_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_flavor_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_instance_v2.md",
+      "slug": "compute_instance_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_instance_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_interface_attach_v2.md",
+      "slug": "compute_interface_attach_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_interface_attach_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_keypair_v2.md",
+      "slug": "compute_keypair_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_keypair_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_quotaset_v2.md",
+      "slug": "compute_quotaset_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_quotaset_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_servergroup_v2.md",
+      "slug": "compute_servergroup_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_servergroup_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_volume_attach_v2.md",
+      "slug": "compute_volume_attach_v2",
+      "subcategory": "Compute / Nova",
+      "title": "compute_volume_attach_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/containerinfra_clustertemplate_v1.md",
+      "slug": "containerinfra_clustertemplate_v1",
+      "subcategory": "Container Infra / Magnum",
+      "title": "containerinfra_clustertemplate_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/containerinfra_cluster_v1.md",
+      "slug": "containerinfra_cluster_v1",
+      "subcategory": "Container Infra / Magnum",
+      "title": "containerinfra_cluster_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/containerinfra_nodegroup_v1.md",
+      "slug": "containerinfra_nodegroup_v1",
+      "subcategory": "Container Infra / Magnum",
+      "title": "containerinfra_nodegroup_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/db_configuration_v1.md",
+      "slug": "db_configuration_v1",
+      "subcategory": "Databases / Trove",
+      "title": "db_configuration_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/db_database_v1.md",
+      "slug": "db_database_v1",
+      "subcategory": "Databases / Trove",
+      "title": "db_database_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/db_instance_v1.md",
+      "slug": "db_instance_v1",
+      "subcategory": "Databases / Trove",
+      "title": "db_instance_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/db_user_v1.md",
+      "slug": "db_user_v1",
+      "subcategory": "Databases / Trove",
+      "title": "db_user_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_quota_v2.md",
+      "slug": "dns_quota_v2",
+      "subcategory": "DNS / Designate",
+      "title": "dns_quota_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_recordset_v2.md",
+      "slug": "dns_recordset_v2",
+      "subcategory": "DNS / Designate",
+      "title": "dns_recordset_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_transfer_accept_v2.md",
+      "slug": "dns_transfer_accept_v2",
+      "subcategory": "DNS / Designate",
+      "title": "dns_transfer_accept_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_transfer_request_v2.md",
+      "slug": "dns_transfer_request_v2",
+      "subcategory": "DNS / Designate",
+      "title": "dns_transfer_request_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_zone_share_v2.md",
+      "slug": "dns_zone_share_v2",
+      "subcategory": "DNS / Designate",
+      "title": "dns_zone_share_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_zone_v2.md",
+      "slug": "dns_zone_v2",
+      "subcategory": "DNS / Designate",
+      "title": "dns_zone_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fw_group_v2.md",
+      "slug": "fw_group_v2",
+      "subcategory": "FWaaS / Neutron",
+      "title": "fw_group_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fw_policy_v2.md",
+      "slug": "fw_policy_v2",
+      "subcategory": "FWaaS / Neutron",
+      "title": "fw_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fw_rule_v2.md",
+      "slug": "fw_rule_v2",
+      "subcategory": "FWaaS / Neutron",
+      "title": "fw_rule_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_application_credential_v3.md",
+      "slug": "identity_application_credential_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_application_credential_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_ec2_credential_v3.md",
+      "slug": "identity_ec2_credential_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_ec2_credential_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_endpoint_v3.md",
+      "slug": "identity_endpoint_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_endpoint_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_group_v3.md",
+      "slug": "identity_group_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_group_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_inherit_role_assignment_v3.md",
+      "slug": "identity_inherit_role_assignment_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_inherit_role_assignment_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_limit_v3.md",
+      "slug": "identity_limit_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_limit_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_mapping_v3.md",
+      "slug": "identity_mapping_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_mapping_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_project_v3.md",
+      "slug": "identity_project_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_project_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_registered_limit_v3.md",
+      "slug": "identity_registered_limit_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_registered_limit_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_role_assignment_v3.md",
+      "slug": "identity_role_assignment_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_role_assignment_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_role_v3.md",
+      "slug": "identity_role_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_role_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_service_v3.md",
+      "slug": "identity_service_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_service_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_user_membership_v3.md",
+      "slug": "identity_user_membership_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_user_membership_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/identity_user_v3.md",
+      "slug": "identity_user_v3",
+      "subcategory": "Identity / Keystone",
+      "title": "identity_user_v3"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/images_image_access_accept_v2.md",
+      "slug": "images_image_access_accept_v2",
+      "subcategory": "Images / Glance",
+      "title": "images_image_access_accept_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/images_image_access_v2.md",
+      "slug": "images_image_access_v2",
+      "subcategory": "Images / Glance",
+      "title": "images_image_access_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/images_image_v2.md",
+      "slug": "images_image_v2",
+      "subcategory": "Images / Glance",
+      "title": "images_image_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/keymanager_container_v1.md",
+      "slug": "keymanager_container_v1",
+      "subcategory": "Key Manager / Barbican",
+      "title": "keymanager_container_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/keymanager_order_v1.md",
+      "slug": "keymanager_order_v1",
+      "subcategory": "Key Manager / Barbican",
+      "title": "keymanager_order_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/keymanager_secret_v1.md",
+      "slug": "keymanager_secret_v1",
+      "subcategory": "Key Manager / Barbican",
+      "title": "keymanager_secret_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_flavorprofile_v2.md",
+      "slug": "lb_flavorprofile_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_flavorprofile_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_flavor_v2.md",
+      "slug": "lb_flavor_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_flavor_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_l7policy_v2.md",
+      "slug": "lb_l7policy_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_l7policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_l7rule_v2.md",
+      "slug": "lb_l7rule_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_l7rule_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_listener_v2.md",
+      "slug": "lb_listener_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_listener_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_loadbalancer_v2.md",
+      "slug": "lb_loadbalancer_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_loadbalancer_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_members_v2.md",
+      "slug": "lb_members_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_members_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_member_v2.md",
+      "slug": "lb_member_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_member_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_monitor_v2.md",
+      "slug": "lb_monitor_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_monitor_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_pool_v2.md",
+      "slug": "lb_pool_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_pool_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_quota_v2.md",
+      "slug": "lb_quota_v2",
+      "subcategory": "Load Balancing as a Service / Octavia",
+      "title": "lb_quota_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_address_group_v2.md",
+      "slug": "networking_address_group_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_address_group_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_addressscope_v2.md",
+      "slug": "networking_addressscope_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_addressscope_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_bgp_peer_v2.md",
+      "slug": "networking_bgp_peer_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_bgp_peer_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_bgp_speaker_v2.md",
+      "slug": "networking_bgp_speaker_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_bgp_speaker_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_floatingip_associate_v2.md",
+      "slug": "networking_floatingip_associate_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_floatingip_associate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_floatingip_v2.md",
+      "slug": "networking_floatingip_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_floatingip_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_network_v2.md",
+      "slug": "networking_network_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_network_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_portforwarding_v2.md",
+      "slug": "networking_portforwarding_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_portforwarding_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_port_secgroup_associate_v2.md",
+      "slug": "networking_port_secgroup_associate_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_port_secgroup_associate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_port_v2.md",
+      "slug": "networking_port_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_port_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_qos_bandwidth_limit_rule_v2.md",
+      "slug": "networking_qos_bandwidth_limit_rule_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_qos_bandwidth_limit_rule_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_qos_dscp_marking_rule_v2.md",
+      "slug": "networking_qos_dscp_marking_rule_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_qos_dscp_marking_rule_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_qos_minimum_bandwidth_rule_v2.md",
+      "slug": "networking_qos_minimum_bandwidth_rule_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_qos_minimum_bandwidth_rule_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_qos_policy_v2.md",
+      "slug": "networking_qos_policy_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_qos_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_quota_v2.md",
+      "slug": "networking_quota_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_quota_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_rbac_policy_v2.md",
+      "slug": "networking_rbac_policy_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_rbac_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_router_interface_v2.md",
+      "slug": "networking_router_interface_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_router_interface_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_router_routes_v2.md",
+      "slug": "networking_router_routes_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_router_routes_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_router_route_v2.md",
+      "slug": "networking_router_route_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_router_route_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_router_v2.md",
+      "slug": "networking_router_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_router_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_secgroup_rule_v2.md",
+      "slug": "networking_secgroup_rule_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_secgroup_rule_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_secgroup_v2.md",
+      "slug": "networking_secgroup_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_secgroup_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_segment_v2.md",
+      "slug": "networking_segment_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_segment_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_subnetpool_v2.md",
+      "slug": "networking_subnetpool_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_subnetpool_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_subnet_route_v2.md",
+      "slug": "networking_subnet_route_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_subnet_route_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_subnet_v2.md",
+      "slug": "networking_subnet_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_subnet_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networking_trunk_v2.md",
+      "slug": "networking_trunk_v2",
+      "subcategory": "Networking / Neutron",
+      "title": "networking_trunk_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/objectstorage_account_v1.md",
+      "slug": "objectstorage_account_v1",
+      "subcategory": "Object Storage / Swift",
+      "title": "objectstorage_account_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/objectstorage_container_v1.md",
+      "slug": "objectstorage_container_v1",
+      "subcategory": "Object Storage / Swift",
+      "title": "objectstorage_container_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/objectstorage_object_v1.md",
+      "slug": "objectstorage_object_v1",
+      "subcategory": "Object Storage / Swift",
+      "title": "objectstorage_object_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/objectstorage_tempurl_v1.md",
+      "slug": "objectstorage_tempurl_v1",
+      "subcategory": "Object Storage / Swift",
+      "title": "objectstorage_tempurl_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/orchestration_stack_v1.md",
+      "slug": "orchestration_stack_v1",
+      "subcategory": "Orchestration / Heat",
+      "title": "orchestration_stack_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sharedfilesystem_securityservice_v2.md",
+      "slug": "sharedfilesystem_securityservice_v2",
+      "subcategory": "Shared Filesystem / Manila",
+      "title": "sharedfilesystem_securityservice_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sharedfilesystem_share_access_v2.md",
+      "slug": "sharedfilesystem_share_access_v2",
+      "subcategory": "Shared Filesystem / Manila",
+      "title": "sharedfilesystem_share_access_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sharedfilesystem_sharenetwork_v2.md",
+      "slug": "sharedfilesystem_sharenetwork_v2",
+      "subcategory": "Shared Filesystem / Manila",
+      "title": "sharedfilesystem_sharenetwork_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sharedfilesystem_sharetype_access_v2.md",
+      "slug": "sharedfilesystem_sharetype_access_v2",
+      "subcategory": "Shared Filesystem / Manila",
+      "title": "sharedfilesystem_sharetype_access_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sharedfilesystem_sharetype_v2.md",
+      "slug": "sharedfilesystem_sharetype_v2",
+      "subcategory": "Shared Filesystem / Manila",
+      "title": "sharedfilesystem_sharetype_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sharedfilesystem_share_v2.md",
+      "slug": "sharedfilesystem_share_v2",
+      "subcategory": "Shared Filesystem / Manila",
+      "title": "sharedfilesystem_share_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/taas_tap_mirror_v2.md",
+      "slug": "taas_tap_mirror_v2",
+      "subcategory": "TaaS / Neutron",
+      "title": "taas_tap_mirror_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpnaas_endpoint_group_v2.md",
+      "slug": "vpnaas_endpoint_group_v2",
+      "subcategory": "VPNaaS / Neutron",
+      "title": "vpnaas_endpoint_group_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpnaas_ike_policy_v2.md",
+      "slug": "vpnaas_ike_policy_v2",
+      "subcategory": "VPNaaS / Neutron",
+      "title": "vpnaas_ike_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpnaas_ipsec_policy_v2.md",
+      "slug": "vpnaas_ipsec_policy_v2",
+      "subcategory": "VPNaaS / Neutron",
+      "title": "vpnaas_ipsec_policy_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpnaas_service_v2.md",
+      "slug": "vpnaas_service_v2",
+      "subcategory": "VPNaaS / Neutron",
+      "title": "vpnaas_service_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpnaas_site_connection_v2.md",
+      "slug": "vpnaas_site_connection_v2",
+      "subcategory": "VPNaaS / Neutron",
+      "title": "vpnaas_site_connection_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/workflow_cron_trigger_v2.md",
+      "slug": "workflow_cron_trigger_v2",
+      "subcategory": "Workflow / Mistral",
+      "title": "workflow_cron_trigger_v2"
+    }
+  ],
+  "registry_docs_count": 184,
+  "repo": "terraform-provider-openstack/terraform-provider-openstack",
+  "revision": "v3.6.0",
+  "sdk": "https://github.com/terraform-provider-openstack/terraform-provider-openstack",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

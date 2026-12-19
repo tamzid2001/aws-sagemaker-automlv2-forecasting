@@ -1,0 +1,1 @@
+{"datadog_openapi_api":{"attributes":{"id":{"computed":true,"type":"string"},"spec":{"required":true,"type":"string"}},"blocks":{},"deprecated":true}}

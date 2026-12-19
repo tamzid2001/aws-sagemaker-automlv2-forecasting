@@ -1,0 +1,1 @@
+{"maas_devices":{"attributes":{"devices":{"computed":true,"type":["set",["object",{"hostname":"string","system_id":"string"}]]},"id":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

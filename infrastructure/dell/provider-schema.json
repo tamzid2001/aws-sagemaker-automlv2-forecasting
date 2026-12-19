@@ -1,0 +1,1 @@
+{"attributes":{"endpoint":{"optional":true,"type":"string"},"insecure":{"optional":true,"type":"bool"},"password":{"optional":true,"sensitive":true,"type":"string"},"timeout":{"optional":true,"type":"number"},"username":{"optional":true,"type":"string"}},"blocks":{}}

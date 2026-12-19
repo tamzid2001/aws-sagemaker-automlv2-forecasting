@@ -1,0 +1,1 @@
+{"datadog_domain_allowlist":{"attributes":{"domains":{"required":true,"type":["list","string"]},"enabled":{"required":true,"type":"bool"},"id":{"computed":true,"type":"string"}},"blocks":{}}}

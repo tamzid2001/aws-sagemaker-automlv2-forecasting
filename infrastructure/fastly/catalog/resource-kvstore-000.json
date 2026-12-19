@@ -1,0 +1,1 @@
+{"fastly_kvstore":{"attributes":{"force_destroy":{"optional":true,"type":"bool"},"id":{"computed":true,"optional":true,"type":"string"},"location":{"optional":true,"type":"string"},"name":{"required":true,"type":"string"}},"blocks":{}}}

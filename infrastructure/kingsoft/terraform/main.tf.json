@@ -1,0 +1,16 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "ksyun": {
+        "source": "kingsoftcloud/ksyun",
+        "version": "1.27.5"
+      }
+    }
+  },
+  "resource": {
+    "ksyun_vpc": {
+      "example": {}
+    }
+  }
+}

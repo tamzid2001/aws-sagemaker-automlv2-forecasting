@@ -1,0 +1,471 @@
+{
+  "description": "Terraform provider for CockroachDB Cloud",
+  "docs": [
+    "docs/data-sources/backups.md",
+    "docs/data-sources/blackout_windows.md",
+    "docs/data-sources/cluster.md",
+    "docs/data-sources/cluster_cert.md",
+    "docs/data-sources/connection_string.md",
+    "docs/data-sources/folder.md",
+    "docs/data-sources/organization.md",
+    "docs/data-sources/person_user.md",
+    "docs/data-sources/restores.md",
+    "docs/guides/cockroach-continuum-migration.md",
+    "docs/guides/rotating-client-ca-certs.md",
+    "docs/guides/updating-backup-retention.md",
+    "docs/index.md",
+    "docs/resources/allow_list.md",
+    "docs/resources/api_key.md",
+    "docs/resources/blackout_window.md",
+    "docs/resources/client_ca_cert.md",
+    "docs/resources/cluster.md",
+    "docs/resources/cluster_runtime_scanning.md",
+    "docs/resources/cmek.md",
+    "docs/resources/database.md",
+    "docs/resources/egress_private_endpoint.md",
+    "docs/resources/egress_private_endpoint_domain_names.md",
+    "docs/resources/egress_rule.md",
+    "docs/resources/egress_traffic_policy.md",
+    "docs/resources/finalize_version_upgrade.md",
+    "docs/resources/folder.md",
+    "docs/resources/jwt_issuer.md",
+    "docs/resources/log_export_config.md",
+    "docs/resources/maintenance_window.md",
+    "docs/resources/metric_export_cloudwatch_config.md",
+    "docs/resources/metric_export_datadog_config.md",
+    "docs/resources/metric_export_otlp_config.md",
+    "docs/resources/metric_export_prometheus_config.md",
+    "docs/resources/physical_replication_stream.md",
+    "docs/resources/private_endpoint_connection.md",
+    "docs/resources/private_endpoint_services.md",
+    "docs/resources/private_endpoint_trusted_owner.md",
+    "docs/resources/restore.md",
+    "docs/resources/service_account.md",
+    "docs/resources/service_account_allow_list_entry.md",
+    "docs/resources/sql_user.md",
+    "docs/resources/user_role_grant.md",
+    "docs/resources/user_role_grants.md",
+    "docs/resources/version_deferral.md"
+  ],
+  "examples": [
+    "examples/data-sources/cockroach_backups/data-source.tf",
+    "examples/data-sources/cockroach_blackout_windows/data-source.tf",
+    "examples/data-sources/cockroach_cluster/data-source.tf",
+    "examples/data-sources/cockroach_cluster_cert/data-source.tf",
+    "examples/data-sources/cockroach_connection_string/data-source.tf",
+    "examples/data-sources/cockroach_folder/data-source.tf",
+    "examples/data-sources/cockroach_organization/data-source.tf",
+    "examples/data-sources/cockroach_person_user/data-source.tf",
+    "examples/data-sources/cockroach_restores/data-source.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/cockroach_allow_list/import.sh",
+    "examples/resources/cockroach_allow_list/resource.tf",
+    "examples/resources/cockroach_api_key/import.sh",
+    "examples/resources/cockroach_api_key/resource.tf",
+    "examples/resources/cockroach_blackout_window/import.sh",
+    "examples/resources/cockroach_blackout_window/resource.tf",
+    "examples/resources/cockroach_client_ca_cert/import.sh",
+    "examples/resources/cockroach_client_ca_cert/resource.tf",
+    "examples/resources/cockroach_cluster/import.sh",
+    "examples/resources/cockroach_cluster/resource.tf",
+    "examples/resources/cockroach_cluster_runtime_scanning/import.sh",
+    "examples/resources/cockroach_cluster_runtime_scanning/resource.tf",
+    "examples/resources/cockroach_cmek/import.sh",
+    "examples/resources/cockroach_cmek/resource.tf",
+    "examples/resources/cockroach_database/import.sh",
+    "examples/resources/cockroach_database/resource.tf",
+    "examples/resources/cockroach_egress_private_endpoint/import.sh",
+    "examples/resources/cockroach_egress_private_endpoint/resource.tf",
+    "examples/resources/cockroach_egress_private_endpoint_domain_names/import.sh",
+    "examples/resources/cockroach_egress_private_endpoint_domain_names/resource.tf",
+    "examples/resources/cockroach_egress_rule/import.sh",
+    "examples/resources/cockroach_egress_rule/resource.tf",
+    "examples/resources/cockroach_egress_traffic_policy/import.sh",
+    "examples/resources/cockroach_egress_traffic_policy/resource.tf",
+    "examples/resources/cockroach_finalize_version_upgrade/resource.tf",
+    "examples/resources/cockroach_folder/import.sh",
+    "examples/resources/cockroach_folder/resource.tf",
+    "examples/resources/cockroach_jwt_issuer/import.sh",
+    "examples/resources/cockroach_jwt_issuer/resource.tf",
+    "examples/resources/cockroach_log_export_config/import.sh",
+    "examples/resources/cockroach_log_export_config/otlp/resource.tf",
+    "examples/resources/cockroach_log_export_config/resource.tf",
+    "examples/resources/cockroach_maintenance_window/import.sh",
+    "examples/resources/cockroach_maintenance_window/resource.tf",
+    "examples/resources/cockroach_metric_export_cloudwatch_config/import.sh",
+    "examples/resources/cockroach_metric_export_cloudwatch_config/resource.tf",
+    "examples/resources/cockroach_metric_export_datadog_config/import.sh",
+    "examples/resources/cockroach_metric_export_datadog_config/resource.tf",
+    "examples/resources/cockroach_metric_export_otlp_config/import.sh",
+    "examples/resources/cockroach_metric_export_otlp_config/resource.tf",
+    "examples/resources/cockroach_metric_export_prometheus_config/import.sh",
+    "examples/resources/cockroach_metric_export_prometheus_config/resource.tf",
+    "examples/resources/cockroach_physical_replication_stream/import.sh",
+    "examples/resources/cockroach_physical_replication_stream/resource.tf",
+    "examples/resources/cockroach_private_endpoint_connection/import.sh",
+    "examples/resources/cockroach_private_endpoint_connection/resource.tf",
+    "examples/resources/cockroach_private_endpoint_services/import.sh",
+    "examples/resources/cockroach_private_endpoint_services/resource.tf",
+    "examples/resources/cockroach_private_endpoint_trusted_owner/import.sh",
+    "examples/resources/cockroach_private_endpoint_trusted_owner/resource.tf",
+    "examples/resources/cockroach_restore/resource.tf",
+    "examples/resources/cockroach_service_account/import.sh",
+    "examples/resources/cockroach_service_account/resource.tf",
+    "examples/resources/cockroach_service_account_allow_list_entry/import.sh",
+    "examples/resources/cockroach_service_account_allow_list_entry/resource.tf",
+    "examples/resources/cockroach_sql_user/import.sh",
+    "examples/resources/cockroach_sql_user/resource.tf",
+    "examples/resources/cockroach_user_role_grant/import.sh",
+    "examples/resources/cockroach_user_role_grant/resource.tf",
+    "examples/resources/cockroach_user_role_grants/import.sh",
+    "examples/resources/cockroach_user_role_grants/resource.tf",
+    "examples/resources/cockroach_version_deferral/import.sh",
+    "examples/resources/cockroach_version_deferral/resource.tf",
+    "examples/workflows/aws_privatelink/main.tf",
+    "examples/workflows/cockroach_advanced_cluster/main.tf",
+    "examples/workflows/cockroach_advanced_customer_account/main.tf",
+    "examples/workflows/cockroach_basic_cluster/main.tf",
+    "examples/workflows/cockroach_client_ca_cert/main.tf",
+    "examples/workflows/cockroach_cmek/aws/main.tf",
+    "examples/workflows/cockroach_cmek/gcp/main.tf",
+    "examples/workflows/cockroach_continuum_cluster/main.tf",
+    "examples/workflows/cockroach_folder/main.tf",
+    "examples/workflows/cockroach_log_export_config/aws_cockroach_log_export_config/main.tf",
+    "examples/workflows/cockroach_log_export_config/gcp_cockroach_log_export_config/main.tf",
+    "examples/workflows/cockroach_metric_export/aws/main.tf",
+    "examples/workflows/cockroach_metric_export/gcp/main.tf",
+    "examples/workflows/cockroach_physical_replication_stream/main.tf",
+    "examples/workflows/cockroach_restore/main.tf",
+    "examples/workflows/cockroach_standard_cluster/main.tf",
+    "examples/workflows/cockroach_user_role_grants/main.tf"
+  ],
+  "key": "cockroach",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/cockroachdb/cockroach/1.27.0/docs",
+  "published_at": "2026-12-18T16:49:30Z",
+  "registry": "https://registry.terraform.io/v1/providers/cockroachdb/cockroach/1.27.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/backups.md",
+      "slug": "backups",
+      "subcategory": "",
+      "title": "backups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/blackout_windows.md",
+      "slug": "blackout_windows",
+      "subcategory": "",
+      "title": "blackout_windows"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cluster.md",
+      "slug": "cluster",
+      "subcategory": "",
+      "title": "cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cluster_cert.md",
+      "slug": "cluster_cert",
+      "subcategory": "",
+      "title": "cluster_cert"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/connection_string.md",
+      "slug": "connection_string",
+      "subcategory": "",
+      "title": "connection_string"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/folder.md",
+      "slug": "folder",
+      "subcategory": "",
+      "title": "folder"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization.md",
+      "slug": "organization",
+      "subcategory": "",
+      "title": "organization"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/person_user.md",
+      "slug": "person_user",
+      "subcategory": "",
+      "title": "person_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/restores.md",
+      "slug": "restores",
+      "subcategory": "",
+      "title": "restores"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/cockroach-continuum-migration.md",
+      "slug": "cockroach-continuum-migration",
+      "subcategory": "",
+      "title": "cockroach-continuum-migration"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/rotating-client-ca-certs.md",
+      "slug": "rotating-client-ca-certs",
+      "subcategory": "",
+      "title": "rotating-client-ca-certs"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/updating-backup-retention.md",
+      "slug": "updating-backup-retention",
+      "subcategory": "",
+      "title": "updating-backup-retention"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/allow_list.md",
+      "slug": "allow_list",
+      "subcategory": "",
+      "title": "allow_list"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/api_key.md",
+      "slug": "api_key",
+      "subcategory": "",
+      "title": "api_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/blackout_window.md",
+      "slug": "blackout_window",
+      "subcategory": "",
+      "title": "blackout_window"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/client_ca_cert.md",
+      "slug": "client_ca_cert",
+      "subcategory": "",
+      "title": "client_ca_cert"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cluster.md",
+      "slug": "cluster",
+      "subcategory": "",
+      "title": "cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cluster_runtime_scanning.md",
+      "slug": "cluster_runtime_scanning",
+      "subcategory": "",
+      "title": "cluster_runtime_scanning"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cmek.md",
+      "slug": "cmek",
+      "subcategory": "",
+      "title": "cmek"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/database.md",
+      "slug": "database",
+      "subcategory": "",
+      "title": "database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/egress_private_endpoint.md",
+      "slug": "egress_private_endpoint",
+      "subcategory": "",
+      "title": "egress_private_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/egress_private_endpoint_domain_names.md",
+      "slug": "egress_private_endpoint_domain_names",
+      "subcategory": "",
+      "title": "egress_private_endpoint_domain_names"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/egress_rule.md",
+      "slug": "egress_rule",
+      "subcategory": "",
+      "title": "egress_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/egress_traffic_policy.md",
+      "slug": "egress_traffic_policy",
+      "subcategory": "",
+      "title": "egress_traffic_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/finalize_version_upgrade.md",
+      "slug": "finalize_version_upgrade",
+      "subcategory": "",
+      "title": "finalize_version_upgrade"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/folder.md",
+      "slug": "folder",
+      "subcategory": "",
+      "title": "folder"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/jwt_issuer.md",
+      "slug": "jwt_issuer",
+      "subcategory": "",
+      "title": "jwt_issuer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/log_export_config.md",
+      "slug": "log_export_config",
+      "subcategory": "",
+      "title": "log_export_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/maintenance_window.md",
+      "slug": "maintenance_window",
+      "subcategory": "",
+      "title": "maintenance_window"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/metric_export_cloudwatch_config.md",
+      "slug": "metric_export_cloudwatch_config",
+      "subcategory": "",
+      "title": "metric_export_cloudwatch_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/metric_export_datadog_config.md",
+      "slug": "metric_export_datadog_config",
+      "subcategory": "",
+      "title": "metric_export_datadog_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/metric_export_otlp_config.md",
+      "slug": "metric_export_otlp_config",
+      "subcategory": "",
+      "title": "metric_export_otlp_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/metric_export_prometheus_config.md",
+      "slug": "metric_export_prometheus_config",
+      "subcategory": "",
+      "title": "metric_export_prometheus_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/physical_replication_stream.md",
+      "slug": "physical_replication_stream",
+      "subcategory": "",
+      "title": "physical_replication_stream"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/private_endpoint_connection.md",
+      "slug": "private_endpoint_connection",
+      "subcategory": "",
+      "title": "private_endpoint_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/private_endpoint_services.md",
+      "slug": "private_endpoint_services",
+      "subcategory": "",
+      "title": "private_endpoint_services"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/private_endpoint_trusted_owner.md",
+      "slug": "private_endpoint_trusted_owner",
+      "subcategory": "",
+      "title": "private_endpoint_trusted_owner"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/restore.md",
+      "slug": "restore",
+      "subcategory": "",
+      "title": "restore"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account.md",
+      "slug": "service_account",
+      "subcategory": "",
+      "title": "service_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account_allow_list_entry.md",
+      "slug": "service_account_allow_list_entry",
+      "subcategory": "",
+      "title": "service_account_allow_list_entry"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sql_user.md",
+      "slug": "sql_user",
+      "subcategory": "",
+      "title": "sql_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user_role_grant.md",
+      "slug": "user_role_grant",
+      "subcategory": "",
+      "title": "user_role_grant"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user_role_grants.md",
+      "slug": "user_role_grants",
+      "subcategory": "",
+      "title": "user_role_grants"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/version_deferral.md",
+      "slug": "version_deferral",
+      "subcategory": "",
+      "title": "version_deferral"
+    }
+  ],
+  "registry_docs_count": 45,
+  "repo": "cockroachdb/terraform-provider-cockroach",
+  "revision": "v1.27.0",
+  "sdk": "https://github.com/cockroachdb/terraform-provider-cockroach",
+  "skills": [],
+  "tree_sha": "10da799299ccd9df6d7cbe1ddd55b0f522d19571",
+  "truncated": false
+}

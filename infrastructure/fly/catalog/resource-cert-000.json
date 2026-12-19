@@ -1,0 +1,1 @@
+{"fly_cert":{"attributes":{"app":{"required":true,"type":"string"},"check":{"computed":true,"type":"bool"},"dnsvalidationhostname":{"computed":true,"type":"string"},"dnsvalidationinstructions":{"computed":true,"type":"string"},"dnsvalidationtarget":{"computed":true,"type":"string"},"hostname":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"}},"blocks":{}}}

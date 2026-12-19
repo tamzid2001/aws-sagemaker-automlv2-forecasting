@@ -1,0 +1,1 @@
+{"pinecone_project":{"attributes":{"created_at":{"computed":true,"type":"string"},"force_encryption_with_cmek":{"computed":true,"type":"bool"},"id":{"required":true,"type":"string"},"max_pods":{"computed":true,"type":"number"},"name":{"computed":true,"type":"string"},"organization_id":{"computed":true,"type":"string"}},"blocks":{}}}

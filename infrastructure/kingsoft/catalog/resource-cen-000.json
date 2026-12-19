@@ -1,0 +1,1 @@
+{"ksyun_cen":{"attributes":{"cen_id":{"computed":true,"type":"string"},"cen_name":{"computed":true,"optional":true,"type":"string"},"create_time":{"computed":true,"type":"string"},"description":{"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

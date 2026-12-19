@@ -1,0 +1,1 @@
+{"attributes":{"accept_purchase_terms":{"optional":true,"type":"bool"},"access_key":{"optional":true,"type":"string"},"environment":{"optional":true,"type":"string"},"managed_account_uid":{"optional":true,"type":"string"},"secret_key":{"optional":true,"sensitive":true,"type":"string"},"wait_time":{"optional":true,"type":"number"}},"blocks":{}}

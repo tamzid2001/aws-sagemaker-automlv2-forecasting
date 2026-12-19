@@ -1,0 +1,47 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "ybm": {
+        "source": "yugabyte/ybm",
+        "version": "1.0.38"
+      }
+    }
+  },
+  "provider": {
+    "ybm": {
+      "auth_token": "${var.provider_auth_token}",
+      "host": "${var.provider_host}"
+    }
+  },
+  "resource": {
+    "ybm_vpc": {
+      "example": {
+        "cloud": "${var.sandbox_cloud}",
+        "name": "${var.sandbox_name}"
+      }
+    }
+  },
+  "variable": {
+    "provider_auth_token": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "provider_host": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_cloud": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

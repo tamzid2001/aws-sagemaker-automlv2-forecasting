@@ -1,0 +1,1 @@
+{"attributes":{"apikey":{"optional":true,"type":"string"},"baseurl":{"optional":true,"type":"string"},"enable_faster_instance_destroy":{"optional":true,"type":"bool"}},"blocks":{}}

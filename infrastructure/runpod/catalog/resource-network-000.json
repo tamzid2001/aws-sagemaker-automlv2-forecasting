@@ -1,0 +1,1 @@
+{"runpod_network_volume":{"attributes":{"data_center":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"},"name":{"required":true,"type":"string"},"size":{"required":true,"type":"number"},"type":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

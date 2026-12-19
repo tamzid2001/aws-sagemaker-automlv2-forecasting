@@ -1,0 +1,1 @@
+{"attributes":{"api_endpoint":{"optional":true,"type":"string"},"profile":{"optional":true,"type":"string"},"project":{"optional":true,"type":"string"}},"blocks":{}}

@@ -1,0 +1,1362 @@
+{
+  "description": "Terraform Vercel Provider",
+  "docs": [
+    "docs/data-sources/access_group.md",
+    "docs/data-sources/access_group_project.md",
+    "docs/data-sources/alias.md",
+    "docs/data-sources/attack_challenge_mode.md",
+    "docs/data-sources/blob_object.md",
+    "docs/data-sources/blob_project_connections.md",
+    "docs/data-sources/blob_store.md",
+    "docs/data-sources/blob_store_secrets.md",
+    "docs/data-sources/blob_stores.md",
+    "docs/data-sources/bulk_redirects.md",
+    "docs/data-sources/connect_application.md",
+    "docs/data-sources/custom_environment.md",
+    "docs/data-sources/deployment.md",
+    "docs/data-sources/domain.md",
+    "docs/data-sources/domain_config.md",
+    "docs/data-sources/dsync_groups.md",
+    "docs/data-sources/edge_config.md",
+    "docs/data-sources/edge_config_item.md",
+    "docs/data-sources/edge_config_schema.md",
+    "docs/data-sources/edge_config_token.md",
+    "docs/data-sources/endpoint_verification.md",
+    "docs/data-sources/feature_flag.md",
+    "docs/data-sources/feature_flag_sdk_key.md",
+    "docs/data-sources/feature_flag_segment.md",
+    "docs/data-sources/file.md",
+    "docs/data-sources/global_config.md",
+    "docs/data-sources/global_config_item.md",
+    "docs/data-sources/global_config_schema.md",
+    "docs/data-sources/global_config_token.md",
+    "docs/data-sources/kms_issuer.md",
+    "docs/data-sources/log_drain.md",
+    "docs/data-sources/marketplace_installation.md",
+    "docs/data-sources/marketplace_integration.md",
+    "docs/data-sources/marketplace_product.md",
+    "docs/data-sources/marketplace_resource.md",
+    "docs/data-sources/microfrontend_group.md",
+    "docs/data-sources/microfrontend_group_membership.md",
+    "docs/data-sources/network.md",
+    "docs/data-sources/perimeter.md",
+    "docs/data-sources/prebuilt_project.md",
+    "docs/data-sources/project.md",
+    "docs/data-sources/project_deployment_retention.md",
+    "docs/data-sources/project_directory.md",
+    "docs/data-sources/project_members.md",
+    "docs/data-sources/project_protection_inventory.md",
+    "docs/data-sources/project_rolling_release.md",
+    "docs/data-sources/project_routes.md",
+    "docs/data-sources/project_static_ips.md",
+    "docs/data-sources/projects.md",
+    "docs/data-sources/shareable_link.md",
+    "docs/data-sources/shared_environment_variable.md",
+    "docs/data-sources/team_config.md",
+    "docs/data-sources/team_member.md",
+    "docs/data-sources/trace_drain.md",
+    "docs/data-sources/vcr_repository.md",
+    "docs/guides/adopt-existing-projects.md",
+    "docs/index.md",
+    "docs/list-resources/project.md",
+    "docs/resources/access_group.md",
+    "docs/resources/access_group_member.md",
+    "docs/resources/access_group_project.md",
+    "docs/resources/ai_gateway_api_key.md",
+    "docs/resources/alert_rule.md",
+    "docs/resources/alert_rule_slack_notification.md",
+    "docs/resources/alert_rule_webhook_notification.md",
+    "docs/resources/alias.md",
+    "docs/resources/attack_challenge_mode.md",
+    "docs/resources/audit_log_drain.md",
+    "docs/resources/blob_object.md",
+    "docs/resources/blob_project_connection.md",
+    "docs/resources/blob_store.md",
+    "docs/resources/bulk_redirects.md",
+    "docs/resources/custom_alert_rule.md",
+    "docs/resources/custom_certificate.md",
+    "docs/resources/custom_environment.md",
+    "docs/resources/custom_monitor.md",
+    "docs/resources/deployment.md",
+    "docs/resources/deployment_protection_exception.md",
+    "docs/resources/dns_record.md",
+    "docs/resources/domain.md",
+    "docs/resources/edge_config.md",
+    "docs/resources/edge_config_item.md",
+    "docs/resources/edge_config_schema.md",
+    "docs/resources/edge_config_token.md",
+    "docs/resources/feature_flag_config.md",
+    "docs/resources/feature_flag_connection.md",
+    "docs/resources/feature_flag_definition.md",
+    "docs/resources/feature_flag_sdk_key.md",
+    "docs/resources/feature_flag_segment.md",
+    "docs/resources/firewall_bypass.md",
+    "docs/resources/firewall_config.md",
+    "docs/resources/global_config.md",
+    "docs/resources/global_config_item.md",
+    "docs/resources/global_config_schema.md",
+    "docs/resources/global_config_token.md",
+    "docs/resources/integration_project_access.md",
+    "docs/resources/kms_issuer.md",
+    "docs/resources/kms_project_grant.md",
+    "docs/resources/kms_signing_key.md",
+    "docs/resources/log_drain.md",
+    "docs/resources/marketplace_installation.md",
+    "docs/resources/marketplace_resource_connection.md",
+    "docs/resources/microfrontend_group.md",
+    "docs/resources/microfrontend_group_membership.md",
+    "docs/resources/monitor.md",
+    "docs/resources/monitor_slack_notification.md",
+    "docs/resources/monitor_webhook_notification.md",
+    "docs/resources/network.md",
+    "docs/resources/oauth_app.md",
+    "docs/resources/oauth_app_client_secret.md",
+    "docs/resources/oidc_federation_policy.md",
+    "docs/resources/organization_team.md",
+    "docs/resources/perimeter.md",
+    "docs/resources/project.md",
+    "docs/resources/project_crons.md",
+    "docs/resources/project_deployment_check.md",
+    "docs/resources/project_deployment_protection.md",
+    "docs/resources/project_deployment_retention.md",
+    "docs/resources/project_domain.md",
+    "docs/resources/project_environment_variable.md",
+    "docs/resources/project_environment_variables.md",
+    "docs/resources/project_members.md",
+    "docs/resources/project_passport.md",
+    "docs/resources/project_protection_bypass.md",
+    "docs/resources/project_rolling_release.md",
+    "docs/resources/project_route.md",
+    "docs/resources/project_speed_insights.md",
+    "docs/resources/project_static_ips.md",
+    "docs/resources/project_tracing.md",
+    "docs/resources/project_trusted_sources.md",
+    "docs/resources/project_web_analytics.md",
+    "docs/resources/shareable_link.md",
+    "docs/resources/shared_environment_variable.md",
+    "docs/resources/shared_environment_variable_project_link.md",
+    "docs/resources/team_config.md",
+    "docs/resources/team_member.md",
+    "docs/resources/trace_drain.md",
+    "docs/resources/user_token.md",
+    "docs/resources/vcr_repository.md",
+    "docs/resources/vcr_repository_permission.md",
+    "docs/resources/webhook.md"
+  ],
+  "examples": [
+    "examples/data-sources/vercel_access_group/data-source.tf",
+    "examples/data-sources/vercel_access_group_project/data-source.tf",
+    "examples/data-sources/vercel_attack_challenge_mode/data-source.tf",
+    "examples/data-sources/vercel_blob_object/data-source.tf",
+    "examples/data-sources/vercel_blob_project_connections/data-source.tf",
+    "examples/data-sources/vercel_blob_store/data-source.tf",
+    "examples/data-sources/vercel_blob_store_secrets/data-source.tf",
+    "examples/data-sources/vercel_blob_stores/data-source.tf",
+    "examples/data-sources/vercel_bulk_redirects/data-source.tf",
+    "examples/data-sources/vercel_connect_application/data-source.tf",
+    "examples/data-sources/vercel_custom_environment/data-source.tf",
+    "examples/data-sources/vercel_deployment/data-source.tf",
+    "examples/data-sources/vercel_dns_record/data-source.tf",
+    "examples/data-sources/vercel_domain/data-source.tf",
+    "examples/data-sources/vercel_domain_config/data-source.tf",
+    "examples/data-sources/vercel_dsync_groups/data-source.tf",
+    "examples/data-sources/vercel_edge_config/data-source.tf",
+    "examples/data-sources/vercel_edge_config_item/data-source.tf",
+    "examples/data-sources/vercel_edge_config_schema/data-source.tf",
+    "examples/data-sources/vercel_edge_config_token/data-source.tf",
+    "examples/data-sources/vercel_endpoint_verification/data-source.tf",
+    "examples/data-sources/vercel_feature_flag/data-source.tf",
+    "examples/data-sources/vercel_feature_flag_sdk_key/data-source.tf",
+    "examples/data-sources/vercel_feature_flag_segment/data-source.tf",
+    "examples/data-sources/vercel_file/data-source.tf",
+    "examples/data-sources/vercel_global_config/data-source.tf",
+    "examples/data-sources/vercel_global_config_item/data-source.tf",
+    "examples/data-sources/vercel_global_config_schema/data-source.tf",
+    "examples/data-sources/vercel_global_config_token/data-source.tf",
+    "examples/data-sources/vercel_kms_issuer/data-source.tf",
+    "examples/data-sources/vercel_log_drain/data-source.tf",
+    "examples/data-sources/vercel_marketplace_installation/data-source.tf",
+    "examples/data-sources/vercel_marketplace_integration/data-source.tf",
+    "examples/data-sources/vercel_marketplace_product/data-source.tf",
+    "examples/data-sources/vercel_marketplace_resource/data-source.tf",
+    "examples/data-sources/vercel_microfrontend_group/data-source.tf",
+    "examples/data-sources/vercel_microfrontend_group_membership/data-source.tf",
+    "examples/data-sources/vercel_perimeter/data-source.tf",
+    "examples/data-sources/vercel_prebuilt_project/data-source.tf",
+    "examples/data-sources/vercel_project/data-source.tf",
+    "examples/data-sources/vercel_project_directory/data-source.tf",
+    "examples/data-sources/vercel_project_members/data-source.tf",
+    "examples/data-sources/vercel_project_protection_inventory/approved-access.tf",
+    "examples/data-sources/vercel_project_protection_inventory/data-source.tf",
+    "examples/data-sources/vercel_project_rolling_release/data-source.tf",
+    "examples/data-sources/vercel_project_routes/data-source.tf",
+    "examples/data-sources/vercel_project_static_ips/data-source.tf",
+    "examples/data-sources/vercel_projects/data-source.tf",
+    "examples/data-sources/vercel_shareable_link/data-source.tf",
+    "examples/data-sources/vercel_shared_environment_variable/data-source.tf",
+    "examples/data-sources/vercel_team_config/data-source.tf",
+    "examples/data-sources/vercel_team_member/data-source.tf",
+    "examples/data-sources/vercel_trace_drain/data-source.tf",
+    "examples/data-sources/vercel_vcr_repository/data-source.tf",
+    "examples/list-resources/vercel_project/list-resource.tfquery.hcl",
+    "examples/provider/oidc.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/vercel_access_group/import.sh",
+    "examples/resources/vercel_access_group/resource.tf",
+    "examples/resources/vercel_access_group_member/import.sh",
+    "examples/resources/vercel_access_group_member/resource.tf",
+    "examples/resources/vercel_access_group_project/import.sh",
+    "examples/resources/vercel_access_group_project/resource.tf",
+    "examples/resources/vercel_ai_gateway_api_key/import.sh",
+    "examples/resources/vercel_ai_gateway_api_key/resource.tf",
+    "examples/resources/vercel_alert_rule/import.sh",
+    "examples/resources/vercel_alert_rule/resource.tf",
+    "examples/resources/vercel_alert_rule_slack_notification/import.sh",
+    "examples/resources/vercel_alert_rule_slack_notification/resource.tf",
+    "examples/resources/vercel_alert_rule_webhook_notification/import.sh",
+    "examples/resources/vercel_alert_rule_webhook_notification/resource.tf",
+    "examples/resources/vercel_attack_challenge_mode/import.sh",
+    "examples/resources/vercel_attack_challenge_mode/resource.tf",
+    "examples/resources/vercel_audit_log_drain/import.sh",
+    "examples/resources/vercel_audit_log_drain/resource.tf",
+    "examples/resources/vercel_blob_object/resource.tf",
+    "examples/resources/vercel_blob_project_connection/import.sh",
+    "examples/resources/vercel_blob_project_connection/resource.tf",
+    "examples/resources/vercel_blob_store/import.sh",
+    "examples/resources/vercel_blob_store/resource.tf",
+    "examples/resources/vercel_bulk_redirects/import.sh",
+    "examples/resources/vercel_bulk_redirects/resource.tf",
+    "examples/resources/vercel_custom_alert_rule/import.sh",
+    "examples/resources/vercel_custom_alert_rule/resource.tf",
+    "examples/resources/vercel_custom_certificate/resource.tf",
+    "examples/resources/vercel_custom_environment/import.sh",
+    "examples/resources/vercel_custom_environment/resource.tf",
+    "examples/resources/vercel_custom_monitor/import.sh",
+    "examples/resources/vercel_custom_monitor/resource.tf",
+    "examples/resources/vercel_deployment/resource.tf",
+    "examples/resources/vercel_deployment_protection_exception/import.sh",
+    "examples/resources/vercel_deployment_protection_exception/resource.tf",
+    "examples/resources/vercel_dns_record/import.sh",
+    "examples/resources/vercel_dns_record/resource.tf",
+    "examples/resources/vercel_domain/import.sh",
+    "examples/resources/vercel_domain/resource.tf",
+    "examples/resources/vercel_edge_config/import.sh",
+    "examples/resources/vercel_edge_config/resource.tf",
+    "examples/resources/vercel_edge_config_item/import.sh",
+    "examples/resources/vercel_edge_config_item/resource.tf",
+    "examples/resources/vercel_edge_config_schema/import.sh",
+    "examples/resources/vercel_edge_config_schema/resource.tf",
+    "examples/resources/vercel_edge_config_token/import.sh",
+    "examples/resources/vercel_edge_config_token/resource.tf",
+    "examples/resources/vercel_feature_flag_config/resource.tf",
+    "examples/resources/vercel_feature_flag_connection/import.sh",
+    "examples/resources/vercel_feature_flag_connection/resource.tf",
+    "examples/resources/vercel_feature_flag_definition/resource.tf",
+    "examples/resources/vercel_feature_flag_sdk_key/import.sh",
+    "examples/resources/vercel_feature_flag_sdk_key/resource.tf",
+    "examples/resources/vercel_feature_flag_segment/import.sh",
+    "examples/resources/vercel_feature_flag_segment/resource.tf",
+    "examples/resources/vercel_firewall_bypass/import.sh",
+    "examples/resources/vercel_firewall_bypass/resource.tf",
+    "examples/resources/vercel_firewall_config/import.sh",
+    "examples/resources/vercel_firewall_config/resource.tf",
+    "examples/resources/vercel_global_config/import.sh",
+    "examples/resources/vercel_global_config/resource.tf",
+    "examples/resources/vercel_global_config_item/import.sh",
+    "examples/resources/vercel_global_config_item/resource.tf",
+    "examples/resources/vercel_global_config_schema/import.sh",
+    "examples/resources/vercel_global_config_schema/resource.tf",
+    "examples/resources/vercel_global_config_token/import.sh",
+    "examples/resources/vercel_global_config_token/resource.tf",
+    "examples/resources/vercel_kms_issuer/import.sh",
+    "examples/resources/vercel_kms_issuer/resource.tf",
+    "examples/resources/vercel_kms_project_grant/import.sh",
+    "examples/resources/vercel_kms_project_grant/resource.tf",
+    "examples/resources/vercel_kms_signing_key/import.sh",
+    "examples/resources/vercel_kms_signing_key/resource.tf",
+    "examples/resources/vercel_log_drain/import.sh",
+    "examples/resources/vercel_log_drain/resource.tf",
+    "examples/resources/vercel_marketplace_installation/import.sh",
+    "examples/resources/vercel_marketplace_installation/resource.tf",
+    "examples/resources/vercel_marketplace_resource_connection/import.sh",
+    "examples/resources/vercel_marketplace_resource_connection/resource.tf",
+    "examples/resources/vercel_microfrontend_group/import.sh",
+    "examples/resources/vercel_microfrontend_group/resource.tf",
+    "examples/resources/vercel_microfrontend_group_membership/import.sh",
+    "examples/resources/vercel_microfrontend_group_membership/resource.tf",
+    "examples/resources/vercel_monitor/import.sh",
+    "examples/resources/vercel_monitor/resource.tf",
+    "examples/resources/vercel_monitor_slack_notification/import.sh",
+    "examples/resources/vercel_monitor_slack_notification/resource.tf",
+    "examples/resources/vercel_monitor_webhook_notification/import.sh",
+    "examples/resources/vercel_monitor_webhook_notification/resource.tf",
+    "examples/resources/vercel_oauth_app/import.sh",
+    "examples/resources/vercel_oauth_app/resource.tf",
+    "examples/resources/vercel_oauth_app_client_secret/resource.tf",
+    "examples/resources/vercel_oidc_federation_policy/import.sh",
+    "examples/resources/vercel_oidc_federation_policy/resource.tf",
+    "examples/resources/vercel_organization_team/import.sh",
+    "examples/resources/vercel_organization_team/resource.tf",
+    "examples/resources/vercel_perimeter/import.sh",
+    "examples/resources/vercel_perimeter/resource.tf",
+    "examples/resources/vercel_project/import-by-identity.tf",
+    "examples/resources/vercel_project/import.sh",
+    "examples/resources/vercel_project/resource.tf",
+    "examples/resources/vercel_project_crons/import.sh",
+    "examples/resources/vercel_project_crons/resource.tf",
+    "examples/resources/vercel_project_deployment_check/import.sh",
+    "examples/resources/vercel_project_deployment_check/integration.tf",
+    "examples/resources/vercel_project_deployment_check/native_flag_definitions.tf",
+    "examples/resources/vercel_project_deployment_check/native_mfe_config.tf",
+    "examples/resources/vercel_project_deployment_check/resource.tf",
+    "examples/resources/vercel_project_deployment_check/vercel_ci.tf",
+    "examples/resources/vercel_project_deployment_protection/import.sh",
+    "examples/resources/vercel_project_deployment_protection/password.tf",
+    "examples/resources/vercel_project_deployment_protection/resource.tf",
+    "examples/resources/vercel_project_deployment_retention/import.sh",
+    "examples/resources/vercel_project_deployment_retention/resource.tf",
+    "examples/resources/vercel_project_domain/import.sh",
+    "examples/resources/vercel_project_domain/resource.tf",
+    "examples/resources/vercel_project_environment_variable/import.sh",
+    "examples/resources/vercel_project_environment_variable/resource.tf",
+    "examples/resources/vercel_project_environment_variables/resource.tf",
+    "examples/resources/vercel_project_members/resource.tf",
+    "examples/resources/vercel_project_passport/import.sh",
+    "examples/resources/vercel_project_passport/resource.tf",
+    "examples/resources/vercel_project_protection_bypass/import.sh",
+    "examples/resources/vercel_project_protection_bypass/resource.tf",
+    "examples/resources/vercel_project_rolling_release/resource.tf",
+    "examples/resources/vercel_project_route/import.sh",
+    "examples/resources/vercel_project_route/resource.tf",
+    "examples/resources/vercel_project_speed_insights/import.sh",
+    "examples/resources/vercel_project_speed_insights/resource.tf",
+    "examples/resources/vercel_project_static_ips/import.sh",
+    "examples/resources/vercel_project_static_ips/resource.tf",
+    "examples/resources/vercel_project_tracing/import.sh",
+    "examples/resources/vercel_project_tracing/resource.tf",
+    "examples/resources/vercel_project_trusted_sources/import.sh",
+    "examples/resources/vercel_project_trusted_sources/resource.tf",
+    "examples/resources/vercel_project_web_analytics/import.sh",
+    "examples/resources/vercel_project_web_analytics/resource.tf",
+    "examples/resources/vercel_shareable_link/import.sh",
+    "examples/resources/vercel_shareable_link/resource.tf",
+    "examples/resources/vercel_shared_environment_variable/import.sh",
+    "examples/resources/vercel_shared_environment_variable/resource.tf",
+    "examples/resources/vercel_shared_environment_variable_project_link/resource.tf",
+    "examples/resources/vercel_team_config/import.sh",
+    "examples/resources/vercel_team_config/resource.tf",
+    "examples/resources/vercel_team_member/import.sh",
+    "examples/resources/vercel_team_member/resource.tf",
+    "examples/resources/vercel_trace_drain/import.sh",
+    "examples/resources/vercel_trace_drain/resource.tf",
+    "examples/resources/vercel_user_token/import.sh",
+    "examples/resources/vercel_user_token/resource.tf",
+    "examples/resources/vercel_vcr_repository/import.sh",
+    "examples/resources/vercel_vcr_repository/resource.tf",
+    "examples/resources/vercel_vcr_repository_permission/import.sh",
+    "examples/resources/vercel_vcr_repository_permission/resource.tf",
+    "examples/resources/vercel_webhook/import.sh",
+    "examples/resources/vercel_webhook/resource.tf"
+  ],
+  "key": "vercel",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/vercel/vercel/5.33.3/docs",
+  "published_at": "2026-12-18T10:52:58Z",
+  "registry": "https://registry.terraform.io/v1/providers/vercel/vercel/5.33.3",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/access_group.md",
+      "slug": "access_group",
+      "subcategory": "",
+      "title": "access_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/access_group_project.md",
+      "slug": "access_group_project",
+      "subcategory": "",
+      "title": "access_group_project"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/alias.md",
+      "slug": "alias",
+      "subcategory": "",
+      "title": "alias"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/attack_challenge_mode.md",
+      "slug": "attack_challenge_mode",
+      "subcategory": "",
+      "title": "attack_challenge_mode"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/blob_object.md",
+      "slug": "blob_object",
+      "subcategory": "",
+      "title": "blob_object"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/blob_project_connections.md",
+      "slug": "blob_project_connections",
+      "subcategory": "",
+      "title": "blob_project_connections"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/blob_store.md",
+      "slug": "blob_store",
+      "subcategory": "",
+      "title": "blob_store"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/blob_stores.md",
+      "slug": "blob_stores",
+      "subcategory": "",
+      "title": "blob_stores"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/blob_store_secrets.md",
+      "slug": "blob_store_secrets",
+      "subcategory": "",
+      "title": "blob_store_secrets"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/bulk_redirects.md",
+      "slug": "bulk_redirects",
+      "subcategory": "",
+      "title": "bulk_redirects"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/connect_application.md",
+      "slug": "connect_application",
+      "subcategory": "",
+      "title": "connect_application"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/custom_environment.md",
+      "slug": "custom_environment",
+      "subcategory": "",
+      "title": "custom_environment"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/deployment.md",
+      "slug": "deployment",
+      "subcategory": "",
+      "title": "deployment"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/domain.md",
+      "slug": "domain",
+      "subcategory": "",
+      "title": "domain"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/domain_config.md",
+      "slug": "domain_config",
+      "subcategory": "",
+      "title": "domain_config"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dsync_groups.md",
+      "slug": "dsync_groups",
+      "subcategory": "",
+      "title": "dsync_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/edge_config.md",
+      "slug": "edge_config",
+      "subcategory": "",
+      "title": "edge_config"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/edge_config_item.md",
+      "slug": "edge_config_item",
+      "subcategory": "",
+      "title": "edge_config_item"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/edge_config_schema.md",
+      "slug": "edge_config_schema",
+      "subcategory": "",
+      "title": "edge_config_schema"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/edge_config_token.md",
+      "slug": "edge_config_token",
+      "subcategory": "",
+      "title": "edge_config_token"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/endpoint_verification.md",
+      "slug": "endpoint_verification",
+      "subcategory": "",
+      "title": "endpoint_verification"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/feature_flag.md",
+      "slug": "feature_flag",
+      "subcategory": "",
+      "title": "feature_flag"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/feature_flag_sdk_key.md",
+      "slug": "feature_flag_sdk_key",
+      "subcategory": "",
+      "title": "feature_flag_sdk_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/feature_flag_segment.md",
+      "slug": "feature_flag_segment",
+      "subcategory": "",
+      "title": "feature_flag_segment"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/file.md",
+      "slug": "file",
+      "subcategory": "",
+      "title": "file"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/global_config.md",
+      "slug": "global_config",
+      "subcategory": "",
+      "title": "global_config"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/global_config_item.md",
+      "slug": "global_config_item",
+      "subcategory": "",
+      "title": "global_config_item"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/global_config_schema.md",
+      "slug": "global_config_schema",
+      "subcategory": "",
+      "title": "global_config_schema"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/global_config_token.md",
+      "slug": "global_config_token",
+      "subcategory": "",
+      "title": "global_config_token"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kms_issuer.md",
+      "slug": "kms_issuer",
+      "subcategory": "",
+      "title": "kms_issuer"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/log_drain.md",
+      "slug": "log_drain",
+      "subcategory": "",
+      "title": "log_drain"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/marketplace_installation.md",
+      "slug": "marketplace_installation",
+      "subcategory": "",
+      "title": "marketplace_installation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/marketplace_integration.md",
+      "slug": "marketplace_integration",
+      "subcategory": "",
+      "title": "marketplace_integration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/marketplace_product.md",
+      "slug": "marketplace_product",
+      "subcategory": "",
+      "title": "marketplace_product"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/marketplace_resource.md",
+      "slug": "marketplace_resource",
+      "subcategory": "",
+      "title": "marketplace_resource"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/microfrontend_group.md",
+      "slug": "microfrontend_group",
+      "subcategory": "",
+      "title": "microfrontend_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/microfrontend_group_membership.md",
+      "slug": "microfrontend_group_membership",
+      "subcategory": "",
+      "title": "microfrontend_group_membership"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/network.md",
+      "slug": "network",
+      "subcategory": "",
+      "title": "network"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/perimeter.md",
+      "slug": "perimeter",
+      "subcategory": "",
+      "title": "perimeter"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/prebuilt_project.md",
+      "slug": "prebuilt_project",
+      "subcategory": "",
+      "title": "prebuilt_project"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_deployment_retention.md",
+      "slug": "project_deployment_retention",
+      "subcategory": "",
+      "title": "project_deployment_retention"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_directory.md",
+      "slug": "project_directory",
+      "subcategory": "",
+      "title": "project_directory"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_members.md",
+      "slug": "project_members",
+      "subcategory": "",
+      "title": "project_members"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_protection_inventory.md",
+      "slug": "project_protection_inventory",
+      "subcategory": "",
+      "title": "project_protection_inventory"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_rolling_release.md",
+      "slug": "project_rolling_release",
+      "subcategory": "",
+      "title": "project_rolling_release"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_routes.md",
+      "slug": "project_routes",
+      "subcategory": "",
+      "title": "project_routes"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/projects.md",
+      "slug": "projects",
+      "subcategory": "",
+      "title": "projects"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_static_ips.md",
+      "slug": "project_static_ips",
+      "subcategory": "",
+      "title": "project_static_ips"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/shareable_link.md",
+      "slug": "shareable_link",
+      "subcategory": "",
+      "title": "shareable_link"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/shared_environment_variable.md",
+      "slug": "shared_environment_variable",
+      "subcategory": "",
+      "title": "shared_environment_variable"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/team_config.md",
+      "slug": "team_config",
+      "subcategory": "",
+      "title": "team_config"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/team_member.md",
+      "slug": "team_member",
+      "subcategory": "",
+      "title": "team_member"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/trace_drain.md",
+      "slug": "trace_drain",
+      "subcategory": "",
+      "title": "trace_drain"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vcr_repository.md",
+      "slug": "vcr_repository",
+      "subcategory": "",
+      "title": "vcr_repository"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/adopt-existing-projects.md",
+      "slug": "adopt-existing-projects",
+      "subcategory": "",
+      "title": "Adopt existing Vercel projects"
+    },
+    {
+      "category": "list-resources",
+      "path": "docs/list-resources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/access_group.md",
+      "slug": "access_group",
+      "subcategory": "",
+      "title": "access_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/access_group_member.md",
+      "slug": "access_group_member",
+      "subcategory": "",
+      "title": "access_group_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/access_group_project.md",
+      "slug": "access_group_project",
+      "subcategory": "",
+      "title": "access_group_project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ai_gateway_api_key.md",
+      "slug": "ai_gateway_api_key",
+      "subcategory": "",
+      "title": "ai_gateway_api_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/alert_rule.md",
+      "slug": "alert_rule",
+      "subcategory": "",
+      "title": "alert_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/alert_rule_slack_notification.md",
+      "slug": "alert_rule_slack_notification",
+      "subcategory": "",
+      "title": "alert_rule_slack_notification"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/alert_rule_webhook_notification.md",
+      "slug": "alert_rule_webhook_notification",
+      "subcategory": "",
+      "title": "alert_rule_webhook_notification"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/alias.md",
+      "slug": "alias",
+      "subcategory": "",
+      "title": "alias"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/attack_challenge_mode.md",
+      "slug": "attack_challenge_mode",
+      "subcategory": "",
+      "title": "attack_challenge_mode"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/audit_log_drain.md",
+      "slug": "audit_log_drain",
+      "subcategory": "",
+      "title": "audit_log_drain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/blob_object.md",
+      "slug": "blob_object",
+      "subcategory": "",
+      "title": "blob_object"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/blob_project_connection.md",
+      "slug": "blob_project_connection",
+      "subcategory": "",
+      "title": "blob_project_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/blob_store.md",
+      "slug": "blob_store",
+      "subcategory": "",
+      "title": "blob_store"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/bulk_redirects.md",
+      "slug": "bulk_redirects",
+      "subcategory": "",
+      "title": "bulk_redirects"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/custom_alert_rule.md",
+      "slug": "custom_alert_rule",
+      "subcategory": "",
+      "title": "custom_alert_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/custom_certificate.md",
+      "slug": "custom_certificate",
+      "subcategory": "",
+      "title": "custom_certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/custom_environment.md",
+      "slug": "custom_environment",
+      "subcategory": "",
+      "title": "custom_environment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/custom_monitor.md",
+      "slug": "custom_monitor",
+      "subcategory": "",
+      "title": "custom_monitor"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/deployment.md",
+      "slug": "deployment",
+      "subcategory": "",
+      "title": "deployment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/deployment_protection_exception.md",
+      "slug": "deployment_protection_exception",
+      "subcategory": "",
+      "title": "deployment_protection_exception"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_record.md",
+      "slug": "dns_record",
+      "subcategory": "",
+      "title": "dns_record"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/domain.md",
+      "slug": "domain",
+      "subcategory": "",
+      "title": "domain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/edge_config.md",
+      "slug": "edge_config",
+      "subcategory": "",
+      "title": "edge_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/edge_config_item.md",
+      "slug": "edge_config_item",
+      "subcategory": "",
+      "title": "edge_config_item"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/edge_config_schema.md",
+      "slug": "edge_config_schema",
+      "subcategory": "",
+      "title": "edge_config_schema"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/edge_config_token.md",
+      "slug": "edge_config_token",
+      "subcategory": "",
+      "title": "edge_config_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/feature_flag_config.md",
+      "slug": "feature_flag_config",
+      "subcategory": "",
+      "title": "feature_flag_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/feature_flag_connection.md",
+      "slug": "feature_flag_connection",
+      "subcategory": "",
+      "title": "feature_flag_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/feature_flag_definition.md",
+      "slug": "feature_flag_definition",
+      "subcategory": "",
+      "title": "feature_flag_definition"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/feature_flag_sdk_key.md",
+      "slug": "feature_flag_sdk_key",
+      "subcategory": "",
+      "title": "feature_flag_sdk_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/feature_flag_segment.md",
+      "slug": "feature_flag_segment",
+      "subcategory": "",
+      "title": "feature_flag_segment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/firewall_bypass.md",
+      "slug": "firewall_bypass",
+      "subcategory": "",
+      "title": "firewall_bypass"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/firewall_config.md",
+      "slug": "firewall_config",
+      "subcategory": "",
+      "title": "firewall_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/global_config.md",
+      "slug": "global_config",
+      "subcategory": "",
+      "title": "global_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/global_config_item.md",
+      "slug": "global_config_item",
+      "subcategory": "",
+      "title": "global_config_item"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/global_config_schema.md",
+      "slug": "global_config_schema",
+      "subcategory": "",
+      "title": "global_config_schema"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/global_config_token.md",
+      "slug": "global_config_token",
+      "subcategory": "",
+      "title": "global_config_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_project_access.md",
+      "slug": "integration_project_access",
+      "subcategory": "",
+      "title": "integration_project_access"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_issuer.md",
+      "slug": "kms_issuer",
+      "subcategory": "",
+      "title": "kms_issuer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_project_grant.md",
+      "slug": "kms_project_grant",
+      "subcategory": "",
+      "title": "kms_project_grant"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_signing_key.md",
+      "slug": "kms_signing_key",
+      "subcategory": "",
+      "title": "kms_signing_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/log_drain.md",
+      "slug": "log_drain",
+      "subcategory": "",
+      "title": "log_drain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/marketplace_installation.md",
+      "slug": "marketplace_installation",
+      "subcategory": "",
+      "title": "marketplace_installation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/marketplace_resource_connection.md",
+      "slug": "marketplace_resource_connection",
+      "subcategory": "",
+      "title": "marketplace_resource_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/microfrontend_group.md",
+      "slug": "microfrontend_group",
+      "subcategory": "",
+      "title": "microfrontend_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/microfrontend_group_membership.md",
+      "slug": "microfrontend_group_membership",
+      "subcategory": "",
+      "title": "microfrontend_group_membership"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/monitor.md",
+      "slug": "monitor",
+      "subcategory": "",
+      "title": "monitor"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/monitor_slack_notification.md",
+      "slug": "monitor_slack_notification",
+      "subcategory": "",
+      "title": "monitor_slack_notification"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/monitor_webhook_notification.md",
+      "slug": "monitor_webhook_notification",
+      "subcategory": "",
+      "title": "monitor_webhook_notification"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network.md",
+      "slug": "network",
+      "subcategory": "",
+      "title": "network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oauth_app.md",
+      "slug": "oauth_app",
+      "subcategory": "",
+      "title": "oauth_app"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oauth_app_client_secret.md",
+      "slug": "oauth_app_client_secret",
+      "subcategory": "",
+      "title": "oauth_app_client_secret"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oidc_federation_policy.md",
+      "slug": "oidc_federation_policy",
+      "subcategory": "",
+      "title": "oidc_federation_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organization_team.md",
+      "slug": "organization_team",
+      "subcategory": "",
+      "title": "organization_team"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/perimeter.md",
+      "slug": "perimeter",
+      "subcategory": "",
+      "title": "perimeter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_crons.md",
+      "slug": "project_crons",
+      "subcategory": "",
+      "title": "project_crons"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_deployment_check.md",
+      "slug": "project_deployment_check",
+      "subcategory": "",
+      "title": "project_deployment_check"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_deployment_protection.md",
+      "slug": "project_deployment_protection",
+      "subcategory": "",
+      "title": "project_deployment_protection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_deployment_retention.md",
+      "slug": "project_deployment_retention",
+      "subcategory": "",
+      "title": "project_deployment_retention"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_domain.md",
+      "slug": "project_domain",
+      "subcategory": "",
+      "title": "project_domain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_environment_variable.md",
+      "slug": "project_environment_variable",
+      "subcategory": "",
+      "title": "project_environment_variable"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_environment_variables.md",
+      "slug": "project_environment_variables",
+      "subcategory": "",
+      "title": "project_environment_variables"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_members.md",
+      "slug": "project_members",
+      "subcategory": "",
+      "title": "project_members"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_passport.md",
+      "slug": "project_passport",
+      "subcategory": "",
+      "title": "project_passport"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_protection_bypass.md",
+      "slug": "project_protection_bypass",
+      "subcategory": "",
+      "title": "project_protection_bypass"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_rolling_release.md",
+      "slug": "project_rolling_release",
+      "subcategory": "",
+      "title": "project_rolling_release"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_route.md",
+      "slug": "project_route",
+      "subcategory": "",
+      "title": "project_route"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_speed_insights.md",
+      "slug": "project_speed_insights",
+      "subcategory": "",
+      "title": "project_speed_insights"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_static_ips.md",
+      "slug": "project_static_ips",
+      "subcategory": "",
+      "title": "project_static_ips"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_tracing.md",
+      "slug": "project_tracing",
+      "subcategory": "",
+      "title": "project_tracing"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_trusted_sources.md",
+      "slug": "project_trusted_sources",
+      "subcategory": "",
+      "title": "project_trusted_sources"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_web_analytics.md",
+      "slug": "project_web_analytics",
+      "subcategory": "",
+      "title": "project_web_analytics"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/shareable_link.md",
+      "slug": "shareable_link",
+      "subcategory": "",
+      "title": "shareable_link"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/shared_environment_variable.md",
+      "slug": "shared_environment_variable",
+      "subcategory": "",
+      "title": "shared_environment_variable"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/shared_environment_variable_project_link.md",
+      "slug": "shared_environment_variable_project_link",
+      "subcategory": "",
+      "title": "shared_environment_variable_project_link"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/team_config.md",
+      "slug": "team_config",
+      "subcategory": "",
+      "title": "team_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/team_member.md",
+      "slug": "team_member",
+      "subcategory": "",
+      "title": "team_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/trace_drain.md",
+      "slug": "trace_drain",
+      "subcategory": "",
+      "title": "trace_drain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user_token.md",
+      "slug": "user_token",
+      "subcategory": "",
+      "title": "user_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vcr_repository.md",
+      "slug": "vcr_repository",
+      "subcategory": "",
+      "title": "vcr_repository"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vcr_repository_permission.md",
+      "slug": "vcr_repository_permission",
+      "subcategory": "",
+      "title": "vcr_repository_permission"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/webhook.md",
+      "slug": "webhook",
+      "subcategory": "",
+      "title": "webhook"
+    }
+  ],
+  "registry_docs_count": 141,
+  "repo": "vercel/terraform-provider-vercel",
+  "revision": "v5.33.3",
+  "sdk": "https://github.com/vercel/terraform-provider-vercel",
+  "skills": [],
+  "tree_sha": "9970b698f333652acda7dc7962e2e5ddd7d3a8db",
+  "truncated": false
+}

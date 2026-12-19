@@ -1,0 +1,1 @@
+{"fastly_dictionaries":{"attributes":{"dictionaries":{"computed":true,"type":["set",["object",{"id":"string","name":"string","write_only":"bool"}]]},"id":{"computed":true,"optional":true,"type":"string"},"service_id":{"required":true,"type":"string"},"service_version":{"required":true,"type":"number"}},"blocks":{}}}

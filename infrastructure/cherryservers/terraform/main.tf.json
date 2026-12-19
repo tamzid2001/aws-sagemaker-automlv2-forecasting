@@ -1,0 +1,31 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "cherryservers": {
+        "source": "cherryservers/cherryservers",
+        "version": "1.6.1"
+      }
+    }
+  },
+  "resource": {
+    "cherryservers_project": {
+      "example": {
+        "name": "${var.sandbox_name}",
+        "team_id": "${var.sandbox_team_id}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_team_id": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

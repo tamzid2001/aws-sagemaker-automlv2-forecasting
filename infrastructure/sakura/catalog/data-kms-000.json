@@ -1,0 +1,1 @@
+{"sakuracloud_kms":{"attributes":{"description":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"key_origin":{"computed":true,"type":"string"},"name":{"computed":true,"optional":true,"type":"string"},"resource_id":{"optional":true,"type":"string"},"tags":{"computed":true,"type":["set","string"]}},"blocks":{}}}

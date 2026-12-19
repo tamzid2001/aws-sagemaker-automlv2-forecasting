@@ -1,0 +1,1 @@
+{"confluent_user":{"attributes":{"api_version":{"computed":true,"type":"string"},"email":{"computed":true,"optional":true,"type":"string"},"full_name":{"computed":true,"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"kind":{"computed":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,16 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "ocm": {
+        "source": "rh-mobb/ocm",
+        "version": "0.1.11"
+      }
+    }
+  },
+  "data": {
+    "ocm_versions": {
+      "example": {}
+    }
+  }
+}

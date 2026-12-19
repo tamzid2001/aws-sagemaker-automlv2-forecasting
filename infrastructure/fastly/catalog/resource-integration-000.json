@@ -1,0 +1,1 @@
+{"fastly_integration":{"attributes":{"config":{"required":true,"sensitive":true,"type":["map","string"]},"description":{"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"},"type":{"required":true,"type":"string"}},"blocks":{}}}

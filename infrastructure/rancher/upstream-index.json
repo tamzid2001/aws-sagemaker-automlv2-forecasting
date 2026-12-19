@@ -1,0 +1,634 @@
+{
+  "archive_sha256": "bb19d80ac1ba5c4287140c2e20293d16d1d3e9ca3a9c72e047eaefc004b909b8",
+  "description": "Terraform Rancher2 provider",
+  "docs": [
+    "docs/compatibility-matrix.md",
+    "docs/data-sources/catalog_v2.md",
+    "docs/data-sources/certificate.md",
+    "docs/data-sources/cloud_credential.md",
+    "docs/data-sources/cluster.md",
+    "docs/data-sources/cluster_driver.md",
+    "docs/data-sources/cluster_role_template_binding.md",
+    "docs/data-sources/cluster_template.md",
+    "docs/data-sources/cluster_v2.md",
+    "docs/data-sources/config_map_v2.md",
+    "docs/data-sources/etcd_backup.md",
+    "docs/data-sources/global_role.md",
+    "docs/data-sources/global_role_binding.md",
+    "docs/data-sources/namespace.md",
+    "docs/data-sources/node_driver.md",
+    "docs/data-sources/node_pool.md",
+    "docs/data-sources/node_template.md",
+    "docs/data-sources/principal.md",
+    "docs/data-sources/project.md",
+    "docs/data-sources/project_role_template_binding.md",
+    "docs/data-sources/rancher2_pod_security_admission_configuration_template.md",
+    "docs/data-sources/registry.md",
+    "docs/data-sources/role_template.md",
+    "docs/data-sources/secret.md",
+    "docs/data-sources/secret_v2.md",
+    "docs/data-sources/setting.md",
+    "docs/data-sources/storage_class_v2.md",
+    "docs/data-sources/user.md",
+    "docs/development-process.md",
+    "docs/development/ReleaseProcess/MainBranchReleases.md",
+    "docs/guides/apps_marketplace.md",
+    "docs/index.md",
+    "docs/resources/app_v2.md",
+    "docs/resources/auth_config_activedirectory.md",
+    "docs/resources/auth_config_adfs.md",
+    "docs/resources/auth_config_azuread.md",
+    "docs/resources/auth_config_freeipa.md",
+    "docs/resources/auth_config_generic_oidc.md",
+    "docs/resources/auth_config_github.md",
+    "docs/resources/auth_config_keycloak.md",
+    "docs/resources/auth_config_okta.md",
+    "docs/resources/auth_config_openldap.md",
+    "docs/resources/auth_config_ping.md",
+    "docs/resources/bootstrap.md",
+    "docs/resources/catalog_v2.md",
+    "docs/resources/certificate.md",
+    "docs/resources/cloud_credential.md",
+    "docs/resources/cluster.md",
+    "docs/resources/cluster_driver.md",
+    "docs/resources/cluster_role_template_binding.md",
+    "docs/resources/cluster_sync.md",
+    "docs/resources/cluster_template.md",
+    "docs/resources/cluster_v2.md",
+    "docs/resources/config_map_v2.md",
+    "docs/resources/custom_user_token.md",
+    "docs/resources/etcd_backup.md",
+    "docs/resources/feature.md",
+    "docs/resources/global_role.md",
+    "docs/resources/global_role_binding.md",
+    "docs/resources/machine_config_v2.md",
+    "docs/resources/namespace.md",
+    "docs/resources/node_driver.md",
+    "docs/resources/node_pool.md",
+    "docs/resources/node_template.md",
+    "docs/resources/oidc_client.md",
+    "docs/resources/project.md",
+    "docs/resources/project_role_template_binding.md",
+    "docs/resources/rancher2_pod_security_admission_configuration_template.md",
+    "docs/resources/registry.md",
+    "docs/resources/role_template.md",
+    "docs/resources/secret.md",
+    "docs/resources/secret_v2.md",
+    "docs/resources/setting.md",
+    "docs/resources/storage_class_v2.md",
+    "docs/resources/token.md",
+    "docs/resources/user.md",
+    "docs/test-process.md"
+  ],
+  "examples": [
+    "examples/use-cases/backend_s3/backend.tf",
+    "examples/use-cases/backend_s3/main.tf",
+    "examples/use-cases/backend_s3/variables.tf",
+    "examples/use-cases/backend_s3/versions.tf",
+    "examples/use-cases/one/main.tf",
+    "examples/use-cases/one/modules/tls/main.tf",
+    "examples/use-cases/one/modules/tls/outputs.tf",
+    "examples/use-cases/one/modules/tls/variables.tf",
+    "examples/use-cases/one/modules/tls/versions.tf",
+    "examples/use-cases/one/outputs.tf",
+    "examples/use-cases/one/variables.tf",
+    "examples/use-cases/one/versions.tf",
+    "examples/use-cases/production/main.tf",
+    "examples/use-cases/production/outputs.tf",
+    "examples/use-cases/production/variables.tf",
+    "examples/use-cases/production/versions.tf",
+    "examples/use-cases/three/main.tf",
+    "examples/use-cases/three/modules/tls/main.tf",
+    "examples/use-cases/three/modules/tls/outputs.tf",
+    "examples/use-cases/three/modules/tls/variables.tf",
+    "examples/use-cases/three/modules/tls/versions.tf",
+    "examples/use-cases/three/outputs.tf",
+    "examples/use-cases/three/variables.tf",
+    "examples/use-cases/three/versions.tf"
+  ],
+  "key": "rancher",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/rancher/rancher2/15.3.0/docs",
+  "published_at": "2026-11-12T20:26:49Z",
+  "registry": "https://registry.terraform.io/v1/providers/rancher/rancher2/15.3.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/catalog_v2.md",
+      "slug": "catalog_v2",
+      "subcategory": "",
+      "title": "catalog_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/certificate.md",
+      "slug": "certificate",
+      "subcategory": "",
+      "title": "certificate"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloud_credential.md",
+      "slug": "cloud_credential",
+      "subcategory": "",
+      "title": "cloud_credential"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cluster.md",
+      "slug": "cluster",
+      "subcategory": "",
+      "title": "cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cluster_driver.md",
+      "slug": "cluster_driver",
+      "subcategory": "",
+      "title": "cluster_driver"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cluster_role_template_binding.md",
+      "slug": "cluster_role_template_binding",
+      "subcategory": "",
+      "title": "cluster_role_template_binding"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cluster_template.md",
+      "slug": "cluster_template",
+      "subcategory": "",
+      "title": "cluster_template"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cluster_v2.md",
+      "slug": "cluster_v2",
+      "subcategory": "",
+      "title": "cluster_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/config_map_v2.md",
+      "slug": "config_map_v2",
+      "subcategory": "",
+      "title": "config_map_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/etcd_backup.md",
+      "slug": "etcd_backup",
+      "subcategory": "",
+      "title": "etcd_backup"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/global_role.md",
+      "slug": "global_role",
+      "subcategory": "",
+      "title": "global_role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/global_role_binding.md",
+      "slug": "global_role_binding",
+      "subcategory": "",
+      "title": "global_role_binding"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/namespace.md",
+      "slug": "namespace",
+      "subcategory": "",
+      "title": "namespace"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/node_driver.md",
+      "slug": "node_driver",
+      "subcategory": "",
+      "title": "node_driver"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/node_pool.md",
+      "slug": "node_pool",
+      "subcategory": "",
+      "title": "node_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/node_template.md",
+      "slug": "node_template",
+      "subcategory": "",
+      "title": "node_template"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/principal.md",
+      "slug": "principal",
+      "subcategory": "",
+      "title": "principal"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_role_template_binding.md",
+      "slug": "project_role_template_binding",
+      "subcategory": "",
+      "title": "project_role_template_binding"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rancher2_pod_security_admission_configuration_template.md",
+      "slug": "rancher2_pod_security_admission_configuration_template",
+      "subcategory": "",
+      "title": "rancher2_pod_security_admission_configuration_template"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/registry.md",
+      "slug": "registry",
+      "subcategory": "",
+      "title": "registry"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/role_template.md",
+      "slug": "role_template",
+      "subcategory": "",
+      "title": "role_template"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/secret.md",
+      "slug": "secret",
+      "subcategory": "",
+      "title": "secret"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/secret_v2.md",
+      "slug": "secret_v2",
+      "subcategory": "",
+      "title": "secret_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/setting.md",
+      "slug": "setting",
+      "subcategory": "",
+      "title": "setting"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/storage_class_v2.md",
+      "slug": "storage_class_v2",
+      "subcategory": "",
+      "title": "storage_class_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/user.md",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/apps_marketplace.md",
+      "slug": "apps_marketplace",
+      "subcategory": "",
+      "title": "Apps & Marketplace"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/app_v2.md",
+      "slug": "app_v2",
+      "subcategory": "",
+      "title": "app_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/auth_config_activedirectory.md",
+      "slug": "auth_config_activedirectory",
+      "subcategory": "",
+      "title": "auth_config_activedirectory"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/auth_config_adfs.md",
+      "slug": "auth_config_adfs",
+      "subcategory": "",
+      "title": "auth_config_adfs"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/auth_config_azuread.md",
+      "slug": "auth_config_azuread",
+      "subcategory": "",
+      "title": "auth_config_azuread"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/auth_config_freeipa.md",
+      "slug": "auth_config_freeipa",
+      "subcategory": "",
+      "title": "auth_config_freeipa"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/auth_config_generic_oidc.md",
+      "slug": "auth_config_generic_oidc",
+      "subcategory": "",
+      "title": "auth_config_generic_oidc"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/auth_config_github.md",
+      "slug": "auth_config_github",
+      "subcategory": "",
+      "title": "auth_config_github"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/auth_config_keycloak.md",
+      "slug": "auth_config_keycloak",
+      "subcategory": "",
+      "title": "auth_config_keycloak"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/auth_config_okta.md",
+      "slug": "auth_config_okta",
+      "subcategory": "",
+      "title": "auth_config_okta"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/auth_config_openldap.md",
+      "slug": "auth_config_openldap",
+      "subcategory": "",
+      "title": "auth_config_openldap"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/auth_config_ping.md",
+      "slug": "auth_config_ping",
+      "subcategory": "",
+      "title": "auth_config_ping"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/bootstrap.md",
+      "slug": "bootstrap",
+      "subcategory": "",
+      "title": "bootstrap"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/catalog_v2.md",
+      "slug": "catalog_v2",
+      "subcategory": "",
+      "title": "catalog_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/certificate.md",
+      "slug": "certificate",
+      "subcategory": "",
+      "title": "certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_credential.md",
+      "slug": "cloud_credential",
+      "subcategory": "",
+      "title": "cloud_credential"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cluster.md",
+      "slug": "cluster",
+      "subcategory": "",
+      "title": "cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cluster_driver.md",
+      "slug": "cluster_driver",
+      "subcategory": "",
+      "title": "cluster_driver"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cluster_role_template_binding.md",
+      "slug": "cluster_role_template_binding",
+      "subcategory": "",
+      "title": "cluster_role_template_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cluster_sync.md",
+      "slug": "cluster_sync",
+      "subcategory": "",
+      "title": "cluster_sync"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cluster_template.md",
+      "slug": "cluster_template",
+      "subcategory": "",
+      "title": "cluster_template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cluster_v2.md",
+      "slug": "cluster_v2",
+      "subcategory": "",
+      "title": "cluster_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/config_map_v2.md",
+      "slug": "config_map_v2",
+      "subcategory": "",
+      "title": "config_map_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/custom_user_token.md",
+      "slug": "custom_user_token",
+      "subcategory": "",
+      "title": "custom_user_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/etcd_backup.md",
+      "slug": "etcd_backup",
+      "subcategory": "",
+      "title": "etcd_backup"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/feature.md",
+      "slug": "feature",
+      "subcategory": "",
+      "title": "feature"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/global_role.md",
+      "slug": "global_role",
+      "subcategory": "",
+      "title": "global_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/global_role_binding.md",
+      "slug": "global_role_binding",
+      "subcategory": "",
+      "title": "global_role_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/machine_config_v2.md",
+      "slug": "machine_config_v2",
+      "subcategory": "",
+      "title": "machine_config_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/namespace.md",
+      "slug": "namespace",
+      "subcategory": "",
+      "title": "namespace"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/node_driver.md",
+      "slug": "node_driver",
+      "subcategory": "",
+      "title": "node_driver"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/node_pool.md",
+      "slug": "node_pool",
+      "subcategory": "",
+      "title": "node_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/node_template.md",
+      "slug": "node_template",
+      "subcategory": "",
+      "title": "node_template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oidc_client.md",
+      "slug": "oidc_client",
+      "subcategory": "",
+      "title": "oidc_client"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_role_template_binding.md",
+      "slug": "project_role_template_binding",
+      "subcategory": "",
+      "title": "project_role_template_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rancher2_pod_security_admission_configuration_template.md",
+      "slug": "rancher2_pod_security_admission_configuration_template",
+      "subcategory": "",
+      "title": "rancher2_pod_security_admission_configuration_template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/registry.md",
+      "slug": "registry",
+      "subcategory": "",
+      "title": "registry"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/role_template.md",
+      "slug": "role_template",
+      "subcategory": "",
+      "title": "role_template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/secret.md",
+      "slug": "secret",
+      "subcategory": "",
+      "title": "secret"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/secret_v2.md",
+      "slug": "secret_v2",
+      "subcategory": "",
+      "title": "secret_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/setting.md",
+      "slug": "setting",
+      "subcategory": "",
+      "title": "setting"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_class_v2.md",
+      "slug": "storage_class_v2",
+      "subcategory": "",
+      "title": "storage_class_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/token.md",
+      "slug": "token",
+      "subcategory": "",
+      "title": "token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user.md",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    }
+  ],
+  "registry_docs_count": 73,
+  "repo": "rancher/terraform-provider-rancher2",
+  "revision": "v15.3.0",
+  "sdk": "https://github.com/rancher/terraform-provider-rancher2",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

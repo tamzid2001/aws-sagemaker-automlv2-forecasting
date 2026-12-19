@@ -1,0 +1,34 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "timescale": {
+        "source": "timescale/timescale",
+        "version": "2.17.0"
+      }
+    }
+  },
+  "provider": {
+    "timescale": {
+      "project_id": "${var.provider_project_id}",
+      "access_token": "${var.provider_access_token}"
+    }
+  },
+  "data": {
+    "timescale_vpcs": {
+      "example": {}
+    }
+  },
+  "variable": {
+    "provider_project_id": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "provider_access_token": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

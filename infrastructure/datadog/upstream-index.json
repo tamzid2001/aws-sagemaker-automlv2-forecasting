@@ -1,0 +1,2952 @@
+{
+  "archive_sha256": "71786cfc2adf302007b1f8a8a937804203a9e02820e2d1c4384fa557544312cf",
+  "description": "Terraform Datadog provider",
+  "docs": [
+    "docs/dashboard_widget_field_rules.md",
+    "docs/data-sources/action_connection.md",
+    "docs/data-sources/api_key.md",
+    "docs/data-sources/apm_retention_filters_order.md",
+    "docs/data-sources/app_builder_app.md",
+    "docs/data-sources/aws_cur_config.md",
+    "docs/data-sources/azure_uc_config.md",
+    "docs/data-sources/cloud_workload_security_agent_rules.md",
+    "docs/data-sources/cost_budget.md",
+    "docs/data-sources/cost_custom_forecast.md",
+    "docs/data-sources/csm_threats_agent_rules.md",
+    "docs/data-sources/csm_threats_policies.md",
+    "docs/data-sources/current_user.md",
+    "docs/data-sources/custom_allocation_rule.md",
+    "docs/data-sources/dashboard.md",
+    "docs/data-sources/dashboard_list.md",
+    "docs/data-sources/datastore.md",
+    "docs/data-sources/datastore_item.md",
+    "docs/data-sources/fleet_schedule.md",
+    "docs/data-sources/fleet_schedules.md",
+    "docs/data-sources/gcp_uc_config.md",
+    "docs/data-sources/hosts.md",
+    "docs/data-sources/incident_notification_rule.md",
+    "docs/data-sources/incident_notification_template.md",
+    "docs/data-sources/incident_type.md",
+    "docs/data-sources/integration_aws_account.md",
+    "docs/data-sources/integration_aws_available_logs_services.md",
+    "docs/data-sources/integration_aws_available_namespaces.md",
+    "docs/data-sources/integration_aws_external_id.md",
+    "docs/data-sources/integration_aws_iam_permissions.md",
+    "docs/data-sources/integration_aws_iam_permissions_resource_collection.md",
+    "docs/data-sources/integration_aws_iam_permissions_standard.md",
+    "docs/data-sources/integration_aws_logs_services.md",
+    "docs/data-sources/integration_aws_namespace_rules.md",
+    "docs/data-sources/integration_slack_channels.md",
+    "docs/data-sources/ip_ranges.md",
+    "docs/data-sources/logs_archives_order.md",
+    "docs/data-sources/logs_indexes.md",
+    "docs/data-sources/logs_indexes_order.md",
+    "docs/data-sources/logs_pipelines.md",
+    "docs/data-sources/logs_pipelines_order.md",
+    "docs/data-sources/metric_active_tags_and_aggregations.md",
+    "docs/data-sources/metric_metadata.md",
+    "docs/data-sources/metric_tags.md",
+    "docs/data-sources/metrics.md",
+    "docs/data-sources/monitor.md",
+    "docs/data-sources/monitor_config_policies.md",
+    "docs/data-sources/monitors.md",
+    "docs/data-sources/oidc_identity_mapping.md",
+    "docs/data-sources/oidc_identity_mappings.md",
+    "docs/data-sources/oidc_intake_mapping.md",
+    "docs/data-sources/oidc_intake_mappings.md",
+    "docs/data-sources/oidc_provider.md",
+    "docs/data-sources/oidc_providers.md",
+    "docs/data-sources/org_group_memberships.md",
+    "docs/data-sources/org_group_policies.md",
+    "docs/data-sources/org_group_policy_overrides.md",
+    "docs/data-sources/org_groups.md",
+    "docs/data-sources/organization_settings.md",
+    "docs/data-sources/permissions.md",
+    "docs/data-sources/powerpack.md",
+    "docs/data-sources/reference_table.md",
+    "docs/data-sources/reference_table_rows.md",
+    "docs/data-sources/role.md",
+    "docs/data-sources/role_permissions.md",
+    "docs/data-sources/role_users.md",
+    "docs/data-sources/roles.md",
+    "docs/data-sources/rum_application.md",
+    "docs/data-sources/rum_retention_filters.md",
+    "docs/data-sources/security_monitoring_critical_asset.md",
+    "docs/data-sources/security_monitoring_critical_assets.md",
+    "docs/data-sources/security_monitoring_filters.md",
+    "docs/data-sources/security_monitoring_rules.md",
+    "docs/data-sources/security_monitoring_suppressions.md",
+    "docs/data-sources/sensitive_data_scanner_group_order.md",
+    "docs/data-sources/sensitive_data_scanner_standard_pattern.md",
+    "docs/data-sources/service_account.md",
+    "docs/data-sources/service_level_objective.md",
+    "docs/data-sources/service_level_objectives.md",
+    "docs/data-sources/software_catalog.md",
+    "docs/data-sources/status_page.md",
+    "docs/data-sources/status_page_component.md",
+    "docs/data-sources/status_page_components.md",
+    "docs/data-sources/status_page_degradation_template.md",
+    "docs/data-sources/status_page_degradation_templates.md",
+    "docs/data-sources/status_page_maintenance_template.md",
+    "docs/data-sources/status_page_maintenance_templates.md",
+    "docs/data-sources/status_pages.md",
+    "docs/data-sources/synthetics_global_variable.md",
+    "docs/data-sources/synthetics_locations.md",
+    "docs/data-sources/synthetics_test.md",
+    "docs/data-sources/tag_pipeline_ruleset.md",
+    "docs/data-sources/team.md",
+    "docs/data-sources/team_hierarchy_links.md",
+    "docs/data-sources/team_memberships.md",
+    "docs/data-sources/team_notification_rule.md",
+    "docs/data-sources/team_notification_rules.md",
+    "docs/data-sources/teams.md",
+    "docs/data-sources/user.md",
+    "docs/data-sources/users.md",
+    "docs/data-sources/workflow_automation.md",
+    "docs/guides/dashboard_resource_names.md",
+    "docs/guides/dynamic_provider_credentials.md",
+    "docs/guides/monitors.md",
+    "docs/guides/powerpack_v2_migration.md",
+    "docs/guides/v4-upgrade-guide.md",
+    "docs/index.md",
+    "docs/resources/action_connection.md",
+    "docs/resources/action_execution_policy.md",
+    "docs/resources/agentless_scanning_aws_scan_options.md",
+    "docs/resources/agentless_scanning_azure_scan_options.md",
+    "docs/resources/agentless_scanning_gcp_scan_options.md",
+    "docs/resources/ai_gateway_budget.md",
+    "docs/resources/ai_gateway_data_capture_override.md",
+    "docs/resources/ai_gateway_governance.md",
+    "docs/resources/ai_gateway_model_group.md",
+    "docs/resources/ai_gateway_policy.md",
+    "docs/resources/ai_gateway_provider.md",
+    "docs/resources/ai_gateway_rate_limit.md",
+    "docs/resources/ai_gateway_routing_rule.md",
+    "docs/resources/api_key.md",
+    "docs/resources/apm_retention_filter.md",
+    "docs/resources/apm_retention_filter_order.md",
+    "docs/resources/app_builder_app.md",
+    "docs/resources/app_key_registration.md",
+    "docs/resources/application_key.md",
+    "docs/resources/appsec_waf_custom_rule.md",
+    "docs/resources/appsec_waf_exclusion_filter.md",
+    "docs/resources/authn_mapping.md",
+    "docs/resources/aws_cur_config.md",
+    "docs/resources/aws_wif_identity_mapping.md",
+    "docs/resources/aws_wif_intake_mapping.md",
+    "docs/resources/azure_uc_config.md",
+    "docs/resources/child_organization.md",
+    "docs/resources/cloud_configuration_rule.md",
+    "docs/resources/cloud_inventory_sync_config.md",
+    "docs/resources/cloud_workload_security_agent_rule.md",
+    "docs/resources/compliance_custom_framework.md",
+    "docs/resources/compliance_resource_evaluation_filter.md",
+    "docs/resources/cost_budget.md",
+    "docs/resources/cost_custom_forecast.md",
+    "docs/resources/csm_threats_agent_rule.md",
+    "docs/resources/csm_threats_policy.md",
+    "docs/resources/custom_allocation_rule.md",
+    "docs/resources/custom_allocation_rules.md",
+    "docs/resources/dashboard.md",
+    "docs/resources/dashboard_json.md",
+    "docs/resources/dashboard_list.md",
+    "docs/resources/dashboard_v2.md",
+    "docs/resources/dataset.md",
+    "docs/resources/datastore.md",
+    "docs/resources/datastore_item.md",
+    "docs/resources/deployment_gate.md",
+    "docs/resources/derived_metric.md",
+    "docs/resources/domain_allowlist.md",
+    "docs/resources/downtime.md",
+    "docs/resources/downtime_schedule.md",
+    "docs/resources/fleet_schedule.md",
+    "docs/resources/gcp_uc_config.md",
+    "docs/resources/github_oidc_identity_mapping.md",
+    "docs/resources/github_oidc_intake_mapping.md",
+    "docs/resources/governance_control.md",
+    "docs/resources/hcp_terraform_identity_mapping.md",
+    "docs/resources/historical_metrics_configuration.md",
+    "docs/resources/incident_notification_rule.md",
+    "docs/resources/incident_notification_template.md",
+    "docs/resources/incident_postmortem_template.md",
+    "docs/resources/incident_type.md",
+    "docs/resources/incident_user_defined_field.md",
+    "docs/resources/incident_user_defined_role.md",
+    "docs/resources/integration_anthropic_usage_and_costs_account.md",
+    "docs/resources/integration_aws_account.md",
+    "docs/resources/integration_aws_account_ccm_config.md",
+    "docs/resources/integration_aws_event_bridge.md",
+    "docs/resources/integration_aws_external_id.md",
+    "docs/resources/integration_azure.md",
+    "docs/resources/integration_azure_openai_account.md",
+    "docs/resources/integration_chatgpt_enterprise_account.md",
+    "docs/resources/integration_claude_compliance_account.md",
+    "docs/resources/integration_cloudflare_account.md",
+    "docs/resources/integration_confluent_account.md",
+    "docs/resources/integration_confluent_resource.md",
+    "docs/resources/integration_coreweave_cloud_account.md",
+    "docs/resources/integration_databricks_account.md",
+    "docs/resources/integration_elastic_cloud_account.md",
+    "docs/resources/integration_fastly_account.md",
+    "docs/resources/integration_fastly_service.md",
+    "docs/resources/integration_gcp.md",
+    "docs/resources/integration_gcp_sts.md",
+    "docs/resources/integration_github_costs_account.md",
+    "docs/resources/integration_ms_teams_tenant_based_handle.md",
+    "docs/resources/integration_ms_teams_workflows_webhook_handle.md",
+    "docs/resources/integration_nebius_cloud_account.md",
+    "docs/resources/integration_openai_audit_logs_account.md",
+    "docs/resources/integration_openai_codex_account.md",
+    "docs/resources/integration_openai_model_inference_account.md",
+    "docs/resources/integration_openai_usage_and_costs_account.md",
+    "docs/resources/integration_opsgenie_service_object.md",
+    "docs/resources/integration_pagerduty.md",
+    "docs/resources/integration_pagerduty_service_object.md",
+    "docs/resources/integration_slack_channel.md",
+    "docs/resources/integration_snowflake_account.md",
+    "docs/resources/integration_temporal_cloud_openmetrics_account.md",
+    "docs/resources/integration_twilio_account.md",
+    "docs/resources/ip_allowlist.md",
+    "docs/resources/logs_archive.md",
+    "docs/resources/logs_archive_order.md",
+    "docs/resources/logs_custom_destination.md",
+    "docs/resources/logs_custom_pipeline.md",
+    "docs/resources/logs_index.md",
+    "docs/resources/logs_index_order.md",
+    "docs/resources/logs_integration_pipeline.md",
+    "docs/resources/logs_metric.md",
+    "docs/resources/logs_pipeline_order.md",
+    "docs/resources/logs_restriction_query.md",
+    "docs/resources/metric_metadata.md",
+    "docs/resources/metric_tag_configuration.md",
+    "docs/resources/monitor.md",
+    "docs/resources/monitor_config_policy.md",
+    "docs/resources/monitor_json.md",
+    "docs/resources/monitor_notification_rule.md",
+    "docs/resources/observability_pipeline.md",
+    "docs/resources/oidc_identity_mapping.md",
+    "docs/resources/oidc_intake_mapping.md",
+    "docs/resources/oidc_provider.md",
+    "docs/resources/on_call_escalation_policy.md",
+    "docs/resources/on_call_schedule.md",
+    "docs/resources/on_call_team_routing_rules.md",
+    "docs/resources/on_call_user_notification_channel.md",
+    "docs/resources/on_call_user_notification_rule.md",
+    "docs/resources/openapi_api.md",
+    "docs/resources/org_connection.md",
+    "docs/resources/org_group.md",
+    "docs/resources/org_group_membership.md",
+    "docs/resources/org_group_policy.md",
+    "docs/resources/org_group_policy_override.md",
+    "docs/resources/organization_settings.md",
+    "docs/resources/powerpack.md",
+    "docs/resources/powerpack_v2.md",
+    "docs/resources/reference_table.md",
+    "docs/resources/restriction_policy.md",
+    "docs/resources/role.md",
+    "docs/resources/rum_application.md",
+    "docs/resources/rum_exclusion_filter.md",
+    "docs/resources/rum_metric.md",
+    "docs/resources/rum_operation.md",
+    "docs/resources/rum_operation_journey_link.md",
+    "docs/resources/rum_retention_filter.md",
+    "docs/resources/rum_retention_filters_order.md",
+    "docs/resources/rum_retention_quota.md",
+    "docs/resources/saml_idp_metadata.md",
+    "docs/resources/secure_embed_dashboard.md",
+    "docs/resources/security_findings_default_inbox_rule.md",
+    "docs/resources/security_findings_due_date_rule.md",
+    "docs/resources/security_findings_due_date_rules_order.md",
+    "docs/resources/security_findings_inbox_rule.md",
+    "docs/resources/security_findings_inbox_rules_order.md",
+    "docs/resources/security_findings_mute_rule.md",
+    "docs/resources/security_findings_mute_rules_order.md",
+    "docs/resources/security_findings_severity_modifier_rule.md",
+    "docs/resources/security_findings_severity_modifier_rules_order.md",
+    "docs/resources/security_findings_ticket_creation_rule.md",
+    "docs/resources/security_findings_ticket_creation_rules_order.md",
+    "docs/resources/security_monitoring_critical_asset.md",
+    "docs/resources/security_monitoring_default_rule.md",
+    "docs/resources/security_monitoring_filter.md",
+    "docs/resources/security_monitoring_rule.md",
+    "docs/resources/security_monitoring_rule_json.md",
+    "docs/resources/security_monitoring_suppression.md",
+    "docs/resources/security_notification_rule.md",
+    "docs/resources/sensitive_data_scanner_group.md",
+    "docs/resources/sensitive_data_scanner_group_order.md",
+    "docs/resources/sensitive_data_scanner_rule.md",
+    "docs/resources/service_access_token.md",
+    "docs/resources/service_account.md",
+    "docs/resources/service_account_application_key.md",
+    "docs/resources/service_definition_yaml.md",
+    "docs/resources/service_level_objective.md",
+    "docs/resources/slo_correction.md",
+    "docs/resources/software_catalog.md",
+    "docs/resources/spans_metric.md",
+    "docs/resources/status_page.md",
+    "docs/resources/status_page_component.md",
+    "docs/resources/status_page_degradation_template.md",
+    "docs/resources/status_page_email_access_policy.md",
+    "docs/resources/status_page_maintenance_template.md",
+    "docs/resources/synthetics_concurrency_cap.md",
+    "docs/resources/synthetics_global_variable.md",
+    "docs/resources/synthetics_private_location.md",
+    "docs/resources/synthetics_suite.md",
+    "docs/resources/synthetics_test.md",
+    "docs/resources/tag_indexing_rule.md",
+    "docs/resources/tag_indexing_rule_exemption.md",
+    "docs/resources/tag_indexing_rule_order.md",
+    "docs/resources/tag_pipeline_ruleset.md",
+    "docs/resources/tag_pipeline_rulesets.md",
+    "docs/resources/tag_rule.md",
+    "docs/resources/team.md",
+    "docs/resources/team_connection.md",
+    "docs/resources/team_hierarchy_links.md",
+    "docs/resources/team_link.md",
+    "docs/resources/team_membership.md",
+    "docs/resources/team_notification_rule.md",
+    "docs/resources/team_permission_setting.md",
+    "docs/resources/team_sync.md",
+    "docs/resources/usage_quota.md",
+    "docs/resources/user.md",
+    "docs/resources/user_role.md",
+    "docs/resources/webhook.md",
+    "docs/resources/webhook_custom_variable.md",
+    "docs/resources/webhook_oauth2_client_credentials.md",
+    "docs/resources/workflow_automation.md"
+  ],
+  "examples": [
+    "examples/data-sources/datadog_action_connection/data-source.tf",
+    "examples/data-sources/datadog_api_key/data-source.tf",
+    "examples/data-sources/datadog_apm_retention_filters_order/data-source.tf",
+    "examples/data-sources/datadog_app_builder_app/data-source.tf",
+    "examples/data-sources/datadog_aws_logs_services/data-source.tf",
+    "examples/data-sources/datadog_cloud_workload_security_agent_rules/data-source.tf",
+    "examples/data-sources/datadog_cost_custom_forecast/data-source.tf",
+    "examples/data-sources/datadog_csm_threats_agent_rules/data-source.tf",
+    "examples/data-sources/datadog_csm_threats_policies/data-source.tf",
+    "examples/data-sources/datadog_current_user/data-source.tf",
+    "examples/data-sources/datadog_dashboard/data-source.tf",
+    "examples/data-sources/datadog_dashboard_list/data-source.tf",
+    "examples/data-sources/datadog_fleet_schedule/data-source.tf",
+    "examples/data-sources/datadog_fleet_schedules/data-source.tf",
+    "examples/data-sources/datadog_hosts/data-source.tf",
+    "examples/data-sources/datadog_incident_notification_rule/data-source.tf",
+    "examples/data-sources/datadog_incident_notification_template/data-source.tf",
+    "examples/data-sources/datadog_incident_type/data-source.tf",
+    "examples/data-sources/datadog_integration_aws_account/data-source.tf",
+    "examples/data-sources/datadog_integration_aws_external_id/data-source.tf",
+    "examples/data-sources/datadog_integration_aws_namespace_rules/data-source.tf",
+    "examples/data-sources/datadog_integration_slack_channels/data-source.tf",
+    "examples/data-sources/datadog_ip_ranges/data-source.tf",
+    "examples/data-sources/datadog_logs_indexes/data-source.tf",
+    "examples/data-sources/datadog_logs_indexes_order/data-source.tf",
+    "examples/data-sources/datadog_logs_pipelines/data-source.tf",
+    "examples/data-sources/datadog_logs_pipelines_order/data-source.tf",
+    "examples/data-sources/datadog_monitor/data-source.tf",
+    "examples/data-sources/datadog_monitor_config_policies/data-source.tf",
+    "examples/data-sources/datadog_oidc_identity_mapping/data-source.tf",
+    "examples/data-sources/datadog_oidc_identity_mappings/data-source.tf",
+    "examples/data-sources/datadog_oidc_intake_mapping/data-source.tf",
+    "examples/data-sources/datadog_oidc_intake_mappings/data-source.tf",
+    "examples/data-sources/datadog_oidc_provider/data-source.tf",
+    "examples/data-sources/datadog_oidc_providers/data-source.tf",
+    "examples/data-sources/datadog_org_group_memberships/data-source.tf",
+    "examples/data-sources/datadog_org_group_policies/data-source.tf",
+    "examples/data-sources/datadog_org_group_policy_overrides/data-source.tf",
+    "examples/data-sources/datadog_org_groups/data-source.tf",
+    "examples/data-sources/datadog_permissions/data-source.tf",
+    "examples/data-sources/datadog_role/data-source.tf",
+    "examples/data-sources/datadog_role_permissions/data-source.tf",
+    "examples/data-sources/datadog_role_users/data-source.tf",
+    "examples/data-sources/datadog_roles/data-source.tf",
+    "examples/data-sources/datadog_rum_retention_filters/data-source.tf",
+    "examples/data-sources/datadog_security_monitoring_critical_asset/data-source.tf",
+    "examples/data-sources/datadog_security_monitoring_critical_assets/data-source.tf",
+    "examples/data-sources/datadog_security_monitoring_filters/data-source.tf",
+    "examples/data-sources/datadog_security_monitoring_rules/data-source.tf",
+    "examples/data-sources/datadog_sensitive_data_scanner_group_order/data-source.tf",
+    "examples/data-sources/datadog_sensitive_data_scanner_standard_pattern/data-source.tf",
+    "examples/data-sources/datadog_service_level_objective/data-source.tf",
+    "examples/data-sources/datadog_service_level_objectives/data-source.tf",
+    "examples/data-sources/datadog_software_catalog/data-source.tf",
+    "examples/data-sources/datadog_status_page/data-source.tf",
+    "examples/data-sources/datadog_status_page_component/data-source.tf",
+    "examples/data-sources/datadog_status_page_components/data-source.tf",
+    "examples/data-sources/datadog_status_page_degradation_template/data-source.tf",
+    "examples/data-sources/datadog_status_page_degradation_templates/data-source.tf",
+    "examples/data-sources/datadog_status_page_maintenance_template/data-source.tf",
+    "examples/data-sources/datadog_status_page_maintenance_templates/data-source.tf",
+    "examples/data-sources/datadog_status_pages/data-source.tf",
+    "examples/data-sources/datadog_synthetics_locations/data-source.tf",
+    "examples/data-sources/datadog_synthetics_test/data-source.tf",
+    "examples/data-sources/datadog_team/data-source.tf",
+    "examples/data-sources/datadog_team_memberships/data-source.tf",
+    "examples/data-sources/datadog_team_notification_rule/data-source.tf",
+    "examples/data-sources/datadog_team_notification_rules/data-source.tf",
+    "examples/data-sources/datadog_teams/data-source.tf",
+    "examples/data-sources/datadog_user/data-source.tf",
+    "examples/data-sources/datadog_users/data-source.tf",
+    "examples/data-sources/datadog_workflow_automation/data-source.tf",
+    "examples/guides/anomaly_monitor.tf",
+    "examples/guides/composite_monitor.tf",
+    "examples/guides/process_monitor.tf",
+    "examples/guides/watchdog_monitor.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/datadog_action_connection/import.sh",
+    "examples/resources/datadog_action_connection/resource.tf",
+    "examples/resources/datadog_action_execution_policy/import.sh",
+    "examples/resources/datadog_action_execution_policy/resource.tf",
+    "examples/resources/datadog_agentless_scanning_aws_scan_options/import.sh",
+    "examples/resources/datadog_agentless_scanning_aws_scan_options/resource.tf",
+    "examples/resources/datadog_agentless_scanning_azure_scan_options/import.sh",
+    "examples/resources/datadog_agentless_scanning_azure_scan_options/resource.tf",
+    "examples/resources/datadog_agentless_scanning_gcp_scan_options/import.sh",
+    "examples/resources/datadog_agentless_scanning_gcp_scan_options/resource.tf",
+    "examples/resources/datadog_ai_gateway_budget/import.sh",
+    "examples/resources/datadog_ai_gateway_budget/resource.tf",
+    "examples/resources/datadog_ai_gateway_data_capture_override/import.sh",
+    "examples/resources/datadog_ai_gateway_data_capture_override/resource.tf",
+    "examples/resources/datadog_ai_gateway_governance/import.sh",
+    "examples/resources/datadog_ai_gateway_governance/resource.tf",
+    "examples/resources/datadog_ai_gateway_model_group/import.sh",
+    "examples/resources/datadog_ai_gateway_model_group/resource.tf",
+    "examples/resources/datadog_ai_gateway_policy/import.sh",
+    "examples/resources/datadog_ai_gateway_policy/resource.tf",
+    "examples/resources/datadog_ai_gateway_provider/import.sh",
+    "examples/resources/datadog_ai_gateway_provider/resource.tf",
+    "examples/resources/datadog_ai_gateway_rate_limit/import.sh",
+    "examples/resources/datadog_ai_gateway_rate_limit/resource.tf",
+    "examples/resources/datadog_ai_gateway_routing_rule/import.sh",
+    "examples/resources/datadog_ai_gateway_routing_rule/resource.tf",
+    "examples/resources/datadog_api_key/import.sh",
+    "examples/resources/datadog_api_key/resource.tf",
+    "examples/resources/datadog_apm_retention_filter/import.sh",
+    "examples/resources/datadog_apm_retention_filter/resource.tf",
+    "examples/resources/datadog_apm_retention_filter_order/import.sh",
+    "examples/resources/datadog_apm_retention_filter_order/resource.tf",
+    "examples/resources/datadog_app_builder_app/import.sh",
+    "examples/resources/datadog_app_builder_app/resource.json",
+    "examples/resources/datadog_app_builder_app/resource.tf",
+    "examples/resources/datadog_app_key_registration/import.sh",
+    "examples/resources/datadog_app_key_registration/resource.tf",
+    "examples/resources/datadog_application_key/resource.tf",
+    "examples/resources/datadog_appsec_waf_custom_rule/import.sh",
+    "examples/resources/datadog_appsec_waf_custom_rule/resource.tf",
+    "examples/resources/datadog_appsec_waf_exclusion_filter/import.sh",
+    "examples/resources/datadog_appsec_waf_exclusion_filter/resource.tf",
+    "examples/resources/datadog_authn_mapping/import.sh",
+    "examples/resources/datadog_authn_mapping/resource.tf",
+    "examples/resources/datadog_aws_cur_config/import.sh",
+    "examples/resources/datadog_aws_cur_config/resource.tf",
+    "examples/resources/datadog_aws_wif_identity_mapping/import.sh",
+    "examples/resources/datadog_aws_wif_identity_mapping/resource.tf",
+    "examples/resources/datadog_aws_wif_intake_mapping/import.sh",
+    "examples/resources/datadog_aws_wif_intake_mapping/resource.tf",
+    "examples/resources/datadog_azure_uc_config/import.sh",
+    "examples/resources/datadog_azure_uc_config/resource.tf",
+    "examples/resources/datadog_child_organization/resource.tf",
+    "examples/resources/datadog_cloud_configuration_rule/import.sh",
+    "examples/resources/datadog_cloud_configuration_rule/resource.tf",
+    "examples/resources/datadog_cloud_inventory_sync_config/import.sh",
+    "examples/resources/datadog_cloud_inventory_sync_config/resource.tf",
+    "examples/resources/datadog_cloud_workload_security_agent_rule/import.sh",
+    "examples/resources/datadog_cloud_workload_security_agent_rule/resource.tf",
+    "examples/resources/datadog_compliance_custom_framework/resource.tf",
+    "examples/resources/datadog_compliance_resource_evaluation_filter/import.sh",
+    "examples/resources/datadog_compliance_resource_evaluation_filter/resource.tf",
+    "examples/resources/datadog_cost_budget/import.sh",
+    "examples/resources/datadog_cost_budget/resource.tf",
+    "examples/resources/datadog_cost_budget/resource_hierarchical.tf",
+    "examples/resources/datadog_cost_budget/resource_legacy.tf",
+    "examples/resources/datadog_cost_custom_forecast/import.sh",
+    "examples/resources/datadog_cost_custom_forecast/resource.tf",
+    "examples/resources/datadog_csm_threats_agent_rule/import.sh",
+    "examples/resources/datadog_csm_threats_agent_rule/resource.tf",
+    "examples/resources/datadog_csm_threats_policy/import.sh",
+    "examples/resources/datadog_csm_threats_policy/resource.tf",
+    "examples/resources/datadog_custom_allocation_rule/import.sh",
+    "examples/resources/datadog_custom_allocation_rule/resource.tf",
+    "examples/resources/datadog_custom_allocation_rules/import.sh",
+    "examples/resources/datadog_custom_allocation_rules/resource.tf",
+    "examples/resources/datadog_dashboard/default_timeframe.tf",
+    "examples/resources/datadog_dashboard/import.sh",
+    "examples/resources/datadog_dashboard/resource.tf",
+    "examples/resources/datadog_dashboard_json/import.sh",
+    "examples/resources/datadog_dashboard_json/resource.tf",
+    "examples/resources/datadog_dashboard_list/import.sh",
+    "examples/resources/datadog_dashboard_list/resource.tf",
+    "examples/resources/datadog_dashboard_v2/import.sh",
+    "examples/resources/datadog_dashboard_v2/resource.tf",
+    "examples/resources/datadog_dataset/import.sh",
+    "examples/resources/datadog_dataset/resource.tf",
+    "examples/resources/datadog_datastore/import.sh",
+    "examples/resources/datadog_datastore/resource.tf",
+    "examples/resources/datadog_datastore_item/import.sh",
+    "examples/resources/datadog_datastore_item/resource.tf",
+    "examples/resources/datadog_deployment_gate/all_environments.tf",
+    "examples/resources/datadog_deployment_gate/import.sh",
+    "examples/resources/datadog_deployment_gate/resource.tf",
+    "examples/resources/datadog_derived_metric/import.sh",
+    "examples/resources/datadog_derived_metric/resource.tf",
+    "examples/resources/datadog_domain_allowlist/resource.tf",
+    "examples/resources/datadog_downtime/import.sh",
+    "examples/resources/datadog_downtime/resource.tf",
+    "examples/resources/datadog_downtime_schedule/import.sh",
+    "examples/resources/datadog_downtime_schedule/resource.tf",
+    "examples/resources/datadog_fleet_schedule/import.sh",
+    "examples/resources/datadog_fleet_schedule/resource.tf",
+    "examples/resources/datadog_gcp_uc_config/import.sh",
+    "examples/resources/datadog_gcp_uc_config/resource.tf",
+    "examples/resources/datadog_github_oidc_identity_mapping/import.sh",
+    "examples/resources/datadog_github_oidc_identity_mapping/resource.tf",
+    "examples/resources/datadog_github_oidc_intake_mapping/import.sh",
+    "examples/resources/datadog_github_oidc_intake_mapping/resource.tf",
+    "examples/resources/datadog_governance_control/import.sh",
+    "examples/resources/datadog_governance_control/resource.tf",
+    "examples/resources/datadog_hcp_terraform_identity_mapping/import.sh",
+    "examples/resources/datadog_hcp_terraform_identity_mapping/resource.tf",
+    "examples/resources/datadog_historical_metrics_configuration/import.sh",
+    "examples/resources/datadog_historical_metrics_configuration/resource.tf",
+    "examples/resources/datadog_incident_notification_rule/import.sh",
+    "examples/resources/datadog_incident_notification_rule/resource.tf",
+    "examples/resources/datadog_incident_notification_template/import.sh",
+    "examples/resources/datadog_incident_notification_template/resource.tf",
+    "examples/resources/datadog_incident_type/import.sh",
+    "examples/resources/datadog_incident_type/resource.tf",
+    "examples/resources/datadog_incident_user_defined_field/import.sh",
+    "examples/resources/datadog_incident_user_defined_field/resource.tf",
+    "examples/resources/datadog_incident_user_defined_role/import.sh",
+    "examples/resources/datadog_incident_user_defined_role/resource.tf",
+    "examples/resources/datadog_integration_aws_account/import.sh",
+    "examples/resources/datadog_integration_aws_account/resource.tf",
+    "examples/resources/datadog_integration_aws_account_ccm_config/import.sh",
+    "examples/resources/datadog_integration_aws_account_ccm_config/resource.tf",
+    "examples/resources/datadog_integration_aws_event_bridge/import.sh",
+    "examples/resources/datadog_integration_aws_event_bridge/resource.tf",
+    "examples/resources/datadog_integration_aws_external_id/import.sh",
+    "examples/resources/datadog_integration_aws_external_id/resource.tf",
+    "examples/resources/datadog_integration_azure/import.sh",
+    "examples/resources/datadog_integration_azure/resource.tf",
+    "examples/resources/datadog_integration_cloudflare_account/import.sh",
+    "examples/resources/datadog_integration_cloudflare_account/resource.tf",
+    "examples/resources/datadog_integration_confluent_account/import.sh",
+    "examples/resources/datadog_integration_confluent_account/resource.tf",
+    "examples/resources/datadog_integration_confluent_resource/import.sh",
+    "examples/resources/datadog_integration_confluent_resource/resource.tf",
+    "examples/resources/datadog_integration_fastly_account/import.sh",
+    "examples/resources/datadog_integration_fastly_account/resource.tf",
+    "examples/resources/datadog_integration_fastly_service/import.sh",
+    "examples/resources/datadog_integration_fastly_service/resource.tf",
+    "examples/resources/datadog_integration_gcp/import.sh",
+    "examples/resources/datadog_integration_gcp/resource.tf",
+    "examples/resources/datadog_integration_gcp_sts/import.sh",
+    "examples/resources/datadog_integration_gcp_sts/resource.tf",
+    "examples/resources/datadog_integration_microsoft_teams_microsoft_workflows_webhook_handle/import.sh",
+    "examples/resources/datadog_integration_microsoft_teams_microsoft_workflows_webhook_handle/resource.tf",
+    "examples/resources/datadog_integration_microsoft_teams_tenant_based_handle/import.sh",
+    "examples/resources/datadog_integration_microsoft_teams_tenant_based_handle/resource.tf",
+    "examples/resources/datadog_integration_opsgenie_service_object/resource.tf",
+    "examples/resources/datadog_integration_pagerduty/resource.tf",
+    "examples/resources/datadog_integration_pagerduty_service_object/import.sh",
+    "examples/resources/datadog_integration_pagerduty_service_object/resource.tf",
+    "examples/resources/datadog_integration_slack_channel/import.sh",
+    "examples/resources/datadog_integration_slack_channel/resource.tf",
+    "examples/resources/datadog_ip_allowlist/resource.tf",
+    "examples/resources/datadog_logs_archive/import.sh",
+    "examples/resources/datadog_logs_archive/resource.tf",
+    "examples/resources/datadog_logs_archive_order/import.sh",
+    "examples/resources/datadog_logs_archive_order/resource.tf",
+    "examples/resources/datadog_logs_custom_destination/import.sh",
+    "examples/resources/datadog_logs_custom_destination/resource.tf",
+    "examples/resources/datadog_logs_custom_pipeline/import.sh",
+    "examples/resources/datadog_logs_custom_pipeline/resource.tf",
+    "examples/resources/datadog_logs_index/import.sh",
+    "examples/resources/datadog_logs_index/resource.tf",
+    "examples/resources/datadog_logs_index_order/import.sh",
+    "examples/resources/datadog_logs_index_order/resource.tf",
+    "examples/resources/datadog_logs_integration_pipeline/import.sh",
+    "examples/resources/datadog_logs_integration_pipeline/resource.tf",
+    "examples/resources/datadog_logs_metric/import.sh",
+    "examples/resources/datadog_logs_metric/resource.tf",
+    "examples/resources/datadog_logs_pipeline_order/import.sh",
+    "examples/resources/datadog_logs_pipeline_order/resource.tf",
+    "examples/resources/datadog_logs_restriction_query/import.sh",
+    "examples/resources/datadog_logs_restriction_query/resource.tf",
+    "examples/resources/datadog_metric_metadata/import.sh",
+    "examples/resources/datadog_metric_metadata/resource.tf",
+    "examples/resources/datadog_metric_tag_configuration/import.sh",
+    "examples/resources/datadog_metric_tag_configuration/resource.tf",
+    "examples/resources/datadog_monitor/import.sh",
+    "examples/resources/datadog_monitor/resource.tf",
+    "examples/resources/datadog_monitor_config_policy/resource.tf",
+    "examples/resources/datadog_monitor_json/import.sh",
+    "examples/resources/datadog_monitor_json/resource.tf",
+    "examples/resources/datadog_monitor_notification_rule/import.sh",
+    "examples/resources/datadog_monitor_notification_rule/resource.tf",
+    "examples/resources/datadog_observability_pipeline/import.sh",
+    "examples/resources/datadog_observability_pipeline/resource.tf",
+    "examples/resources/datadog_on_call_escalation_policy/import.sh",
+    "examples/resources/datadog_on_call_escalation_policy/resource.tf",
+    "examples/resources/datadog_on_call_schedule/import.sh",
+    "examples/resources/datadog_on_call_schedule/resource.tf",
+    "examples/resources/datadog_on_call_team_routing_rules/import.sh",
+    "examples/resources/datadog_on_call_team_routing_rules/resource.tf",
+    "examples/resources/datadog_openapi_api/import.sh",
+    "examples/resources/datadog_openapi_api/resource.tf",
+    "examples/resources/datadog_org_connection/import.sh",
+    "examples/resources/datadog_org_connection/resource.tf",
+    "examples/resources/datadog_org_group/import.sh",
+    "examples/resources/datadog_org_group/resource.tf",
+    "examples/resources/datadog_org_group_membership/import.sh",
+    "examples/resources/datadog_org_group_membership/resource.tf",
+    "examples/resources/datadog_org_group_policy/import.sh",
+    "examples/resources/datadog_org_group_policy/resource.tf",
+    "examples/resources/datadog_org_group_policy_override/import.sh",
+    "examples/resources/datadog_org_group_policy_override/resource.tf",
+    "examples/resources/datadog_organization_settings/import.sh",
+    "examples/resources/datadog_organization_settings/resource.tf",
+    "examples/resources/datadog_powerpack/import.sh",
+    "examples/resources/datadog_powerpack/resource.tf",
+    "examples/resources/datadog_powerpack_v2/import.sh",
+    "examples/resources/datadog_powerpack_v2/resource.tf",
+    "examples/resources/datadog_reference_table/azure.tf",
+    "examples/resources/datadog_reference_table/gcs.tf",
+    "examples/resources/datadog_reference_table/import.sh",
+    "examples/resources/datadog_reference_table/resource.tf",
+    "examples/resources/datadog_restriction_policy/import.sh",
+    "examples/resources/datadog_restriction_policy/resource.tf",
+    "examples/resources/datadog_role/import.sh",
+    "examples/resources/datadog_role/resource.tf",
+    "examples/resources/datadog_rum_application/import.sh",
+    "examples/resources/datadog_rum_application/resource.tf",
+    "examples/resources/datadog_rum_exclusion_filter/import.sh",
+    "examples/resources/datadog_rum_exclusion_filter/resource.tf",
+    "examples/resources/datadog_rum_metric/import.sh",
+    "examples/resources/datadog_rum_metric/resource.tf",
+    "examples/resources/datadog_rum_operation/import.sh",
+    "examples/resources/datadog_rum_operation/resource.tf",
+    "examples/resources/datadog_rum_operation_journey_link/import.sh",
+    "examples/resources/datadog_rum_operation_journey_link/resource.tf",
+    "examples/resources/datadog_rum_retention_filter/import.sh",
+    "examples/resources/datadog_rum_retention_filter/resource.tf",
+    "examples/resources/datadog_rum_retention_filters_order/import.sh",
+    "examples/resources/datadog_rum_retention_filters_order/resource.tf",
+    "examples/resources/datadog_rum_retention_quota/import.sh",
+    "examples/resources/datadog_rum_retention_quota/resource.tf",
+    "examples/resources/datadog_saml_idp_metadata/resource.tf",
+    "examples/resources/datadog_security_findings_default_inbox_rule/import.sh",
+    "examples/resources/datadog_security_findings_default_inbox_rule/resource.tf",
+    "examples/resources/datadog_security_findings_due_date_rule/import.sh",
+    "examples/resources/datadog_security_findings_due_date_rule/resource.tf",
+    "examples/resources/datadog_security_findings_due_date_rules_order/import.sh",
+    "examples/resources/datadog_security_findings_due_date_rules_order/resource.tf",
+    "examples/resources/datadog_security_findings_inbox_rule/import.sh",
+    "examples/resources/datadog_security_findings_inbox_rule/resource.tf",
+    "examples/resources/datadog_security_findings_inbox_rules_order/import.sh",
+    "examples/resources/datadog_security_findings_inbox_rules_order/resource.tf",
+    "examples/resources/datadog_security_findings_mute_rule/import.sh",
+    "examples/resources/datadog_security_findings_mute_rule/resource.tf",
+    "examples/resources/datadog_security_findings_mute_rules_order/import.sh",
+    "examples/resources/datadog_security_findings_mute_rules_order/resource.tf",
+    "examples/resources/datadog_security_findings_severity_modifier_rule/import.sh",
+    "examples/resources/datadog_security_findings_severity_modifier_rule/resource.tf",
+    "examples/resources/datadog_security_findings_severity_modifier_rules_order/import.sh",
+    "examples/resources/datadog_security_findings_severity_modifier_rules_order/resource.tf",
+    "examples/resources/datadog_security_findings_ticket_creation_rule/import.sh",
+    "examples/resources/datadog_security_findings_ticket_creation_rule/resource.tf",
+    "examples/resources/datadog_security_findings_ticket_creation_rules_order/import.sh",
+    "examples/resources/datadog_security_findings_ticket_creation_rules_order/resource.tf",
+    "examples/resources/datadog_security_monitoring_critical_asset/import.sh",
+    "examples/resources/datadog_security_monitoring_critical_asset/resource.tf",
+    "examples/resources/datadog_security_monitoring_default_rule/import.sh",
+    "examples/resources/datadog_security_monitoring_default_rule/resource.tf",
+    "examples/resources/datadog_security_monitoring_filter/import.sh",
+    "examples/resources/datadog_security_monitoring_filter/resource.tf",
+    "examples/resources/datadog_security_monitoring_rule/import.sh",
+    "examples/resources/datadog_security_monitoring_rule/resource.tf",
+    "examples/resources/datadog_security_monitoring_rule_json/import.sh",
+    "examples/resources/datadog_security_monitoring_rule_json/resource.tf",
+    "examples/resources/datadog_security_monitoring_suppression/import.sh",
+    "examples/resources/datadog_security_monitoring_suppression/resource.tf",
+    "examples/resources/datadog_security_notification_rule/import.sh",
+    "examples/resources/datadog_security_notification_rule/resource.tf",
+    "examples/resources/datadog_sensitive_data_scanner_group/import.sh",
+    "examples/resources/datadog_sensitive_data_scanner_group/resource.tf",
+    "examples/resources/datadog_sensitive_data_scanner_group_order/import.sh",
+    "examples/resources/datadog_sensitive_data_scanner_group_order/resource.tf",
+    "examples/resources/datadog_sensitive_data_scanner_rule/import.sh",
+    "examples/resources/datadog_sensitive_data_scanner_rule/resource.tf",
+    "examples/resources/datadog_service_access_token/import.sh",
+    "examples/resources/datadog_service_access_token/resource.tf",
+    "examples/resources/datadog_service_account/import.sh",
+    "examples/resources/datadog_service_account/resource.tf",
+    "examples/resources/datadog_service_account_application_key/import.sh",
+    "examples/resources/datadog_service_account_application_key/resource.tf",
+    "examples/resources/datadog_service_definition_yaml/import.sh",
+    "examples/resources/datadog_service_definition_yaml/resource.tf",
+    "examples/resources/datadog_service_level_objective/import.sh",
+    "examples/resources/datadog_service_level_objective/resource.tf",
+    "examples/resources/datadog_slo_correction/import.sh",
+    "examples/resources/datadog_slo_correction/resource.tf",
+    "examples/resources/datadog_software_catalog/import.sh",
+    "examples/resources/datadog_software_catalog/resource.tf",
+    "examples/resources/datadog_spans_metric/import.sh",
+    "examples/resources/datadog_spans_metric/resource.tf",
+    "examples/resources/datadog_status_page/import.sh",
+    "examples/resources/datadog_status_page/resource.tf",
+    "examples/resources/datadog_status_page_component/import.sh",
+    "examples/resources/datadog_status_page_component/resource.tf",
+    "examples/resources/datadog_status_page_degradation_template/import.sh",
+    "examples/resources/datadog_status_page_degradation_template/resource.tf",
+    "examples/resources/datadog_status_page_email_access_policy/import.sh",
+    "examples/resources/datadog_status_page_email_access_policy/resource.tf",
+    "examples/resources/datadog_status_page_maintenance_template/import.sh",
+    "examples/resources/datadog_status_page_maintenance_template/resource.tf",
+    "examples/resources/datadog_synthetics_concurrency_cap/import.sh",
+    "examples/resources/datadog_synthetics_concurrency_cap/resource.tf",
+    "examples/resources/datadog_synthetics_global_variable/import.sh",
+    "examples/resources/datadog_synthetics_global_variable/resource.tf",
+    "examples/resources/datadog_synthetics_private_location/import.sh",
+    "examples/resources/datadog_synthetics_private_location/resource.tf",
+    "examples/resources/datadog_synthetics_test/import.sh",
+    "examples/resources/datadog_synthetics_test/resource.tf",
+    "examples/resources/datadog_tag_indexing_rule/resource.tf",
+    "examples/resources/datadog_tag_indexing_rule/resource_exclude_mode.tf",
+    "examples/resources/datadog_tag_indexing_rule_exemption/resource.tf",
+    "examples/resources/datadog_tag_indexing_rule_order/resource.tf",
+    "examples/resources/datadog_tag_pipeline_ruleset/import.sh",
+    "examples/resources/datadog_tag_pipeline_ruleset/resource.tf",
+    "examples/resources/datadog_tag_pipeline_rulesets/import.sh",
+    "examples/resources/datadog_tag_pipeline_rulesets/resource.tf",
+    "examples/resources/datadog_tag_rule/import.sh",
+    "examples/resources/datadog_tag_rule/resource.tf",
+    "examples/resources/datadog_team-hierarchy-links/import.sh",
+    "examples/resources/datadog_team-hierarchy-links/resource.tf",
+    "examples/resources/datadog_team/import.sh",
+    "examples/resources/datadog_team/resource.tf",
+    "examples/resources/datadog_team_connection/import.sh",
+    "examples/resources/datadog_team_connection/resource.tf",
+    "examples/resources/datadog_team_link/import.sh",
+    "examples/resources/datadog_team_link/resource.tf",
+    "examples/resources/datadog_team_membership/import.sh",
+    "examples/resources/datadog_team_membership/resource.tf",
+    "examples/resources/datadog_team_notification_rule/import.sh",
+    "examples/resources/datadog_team_notification_rule/resource.tf",
+    "examples/resources/datadog_team_permission_setting/import.sh",
+    "examples/resources/datadog_team_permission_setting/resource.tf",
+    "examples/resources/datadog_team_sync/import.sh",
+    "examples/resources/datadog_team_sync/resource.tf",
+    "examples/resources/datadog_usage_quota/import.sh",
+    "examples/resources/datadog_usage_quota/resource.tf",
+    "examples/resources/datadog_user/import.sh",
+    "examples/resources/datadog_user/resource.tf",
+    "examples/resources/datadog_user_role/import.sh",
+    "examples/resources/datadog_user_role/resource.tf",
+    "examples/resources/datadog_webhook/import.sh",
+    "examples/resources/datadog_webhook/resource.tf",
+    "examples/resources/datadog_webhook_custom_variable/import.sh",
+    "examples/resources/datadog_webhook_custom_variable/resource.tf",
+    "examples/resources/datadog_webhook_oauth2_client_credentials/import.sh",
+    "examples/resources/datadog_webhook_oauth2_client_credentials/resource.tf",
+    "examples/resources/datadog_workflow_automation/import.sh",
+    "examples/resources/datadog_workflow_automation/resource.tf"
+  ],
+  "key": "datadog",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs",
+  "published_at": "2026-12-16T15:29:57Z",
+  "registry": "https://registry.terraform.io/v1/providers/datadog/datadog/4.34.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/action_connection.md",
+      "slug": "action_connection",
+      "subcategory": "",
+      "title": "action_connection"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/api_key.md",
+      "slug": "api_key",
+      "subcategory": "",
+      "title": "api_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/apm_retention_filters_order.md",
+      "slug": "apm_retention_filters_order",
+      "subcategory": "",
+      "title": "apm_retention_filters_order"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/app_builder_app.md",
+      "slug": "app_builder_app",
+      "subcategory": "",
+      "title": "app_builder_app"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/aws_cur_config.md",
+      "slug": "aws_cur_config",
+      "subcategory": "",
+      "title": "aws_cur_config"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/azure_uc_config.md",
+      "slug": "azure_uc_config",
+      "subcategory": "",
+      "title": "azure_uc_config"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloud_workload_security_agent_rules.md",
+      "slug": "cloud_workload_security_agent_rules",
+      "subcategory": "",
+      "title": "cloud_workload_security_agent_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cost_budget.md",
+      "slug": "cost_budget",
+      "subcategory": "",
+      "title": "cost_budget"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cost_custom_forecast.md",
+      "slug": "cost_custom_forecast",
+      "subcategory": "",
+      "title": "cost_custom_forecast"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/csm_threats_agent_rules.md",
+      "slug": "csm_threats_agent_rules",
+      "subcategory": "",
+      "title": "csm_threats_agent_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/csm_threats_policies.md",
+      "slug": "csm_threats_policies",
+      "subcategory": "",
+      "title": "csm_threats_policies"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/current_user.md",
+      "slug": "current_user",
+      "subcategory": "",
+      "title": "current_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/custom_allocation_rule.md",
+      "slug": "custom_allocation_rule",
+      "subcategory": "",
+      "title": "custom_allocation_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dashboard.md",
+      "slug": "dashboard",
+      "subcategory": "",
+      "title": "dashboard"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dashboard_list.md",
+      "slug": "dashboard_list",
+      "subcategory": "",
+      "title": "dashboard_list"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/datastore.md",
+      "slug": "datastore",
+      "subcategory": "",
+      "title": "datastore"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/datastore_item.md",
+      "slug": "datastore_item",
+      "subcategory": "",
+      "title": "datastore_item"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fleet_schedule.md",
+      "slug": "fleet_schedule",
+      "subcategory": "",
+      "title": "fleet_schedule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fleet_schedules.md",
+      "slug": "fleet_schedules",
+      "subcategory": "",
+      "title": "fleet_schedules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/gcp_uc_config.md",
+      "slug": "gcp_uc_config",
+      "subcategory": "",
+      "title": "gcp_uc_config"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/hosts.md",
+      "slug": "hosts",
+      "subcategory": "",
+      "title": "hosts"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/incident_notification_rule.md",
+      "slug": "incident_notification_rule",
+      "subcategory": "",
+      "title": "incident_notification_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/incident_notification_template.md",
+      "slug": "incident_notification_template",
+      "subcategory": "",
+      "title": "incident_notification_template"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/incident_type.md",
+      "slug": "incident_type",
+      "subcategory": "",
+      "title": "incident_type"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/integration_aws_account.md",
+      "slug": "integration_aws_account",
+      "subcategory": "",
+      "title": "integration_aws_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/integration_aws_available_logs_services.md",
+      "slug": "integration_aws_available_logs_services",
+      "subcategory": "",
+      "title": "integration_aws_available_logs_services"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/integration_aws_available_namespaces.md",
+      "slug": "integration_aws_available_namespaces",
+      "subcategory": "",
+      "title": "integration_aws_available_namespaces"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/integration_aws_external_id.md",
+      "slug": "integration_aws_external_id",
+      "subcategory": "",
+      "title": "integration_aws_external_id"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/integration_aws_iam_permissions.md",
+      "slug": "integration_aws_iam_permissions",
+      "subcategory": "",
+      "title": "integration_aws_iam_permissions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/integration_aws_iam_permissions_resource_collection.md",
+      "slug": "integration_aws_iam_permissions_resource_collection",
+      "subcategory": "",
+      "title": "integration_aws_iam_permissions_resource_collection"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/integration_aws_iam_permissions_standard.md",
+      "slug": "integration_aws_iam_permissions_standard",
+      "subcategory": "",
+      "title": "integration_aws_iam_permissions_standard"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/integration_aws_logs_services.md",
+      "slug": "integration_aws_logs_services",
+      "subcategory": "",
+      "title": "integration_aws_logs_services"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/integration_aws_namespace_rules.md",
+      "slug": "integration_aws_namespace_rules",
+      "subcategory": "",
+      "title": "integration_aws_namespace_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/integration_slack_channels.md",
+      "slug": "integration_slack_channels",
+      "subcategory": "",
+      "title": "integration_slack_channels"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ip_ranges.md",
+      "slug": "ip_ranges",
+      "subcategory": "",
+      "title": "ip_ranges"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/logs_archives_order.md",
+      "slug": "logs_archives_order",
+      "subcategory": "",
+      "title": "logs_archives_order"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/logs_indexes.md",
+      "slug": "logs_indexes",
+      "subcategory": "",
+      "title": "logs_indexes"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/logs_indexes_order.md",
+      "slug": "logs_indexes_order",
+      "subcategory": "",
+      "title": "logs_indexes_order"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/logs_pipelines.md",
+      "slug": "logs_pipelines",
+      "subcategory": "",
+      "title": "logs_pipelines"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/logs_pipelines_order.md",
+      "slug": "logs_pipelines_order",
+      "subcategory": "",
+      "title": "logs_pipelines_order"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/metric_active_tags_and_aggregations.md",
+      "slug": "metric_active_tags_and_aggregations",
+      "subcategory": "",
+      "title": "metric_active_tags_and_aggregations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/metric_metadata.md",
+      "slug": "metric_metadata",
+      "subcategory": "",
+      "title": "metric_metadata"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/metrics.md",
+      "slug": "metrics",
+      "subcategory": "",
+      "title": "metrics"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/metric_tags.md",
+      "slug": "metric_tags",
+      "subcategory": "",
+      "title": "metric_tags"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/monitor.md",
+      "slug": "monitor",
+      "subcategory": "",
+      "title": "monitor"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/monitor_config_policies.md",
+      "slug": "monitor_config_policies",
+      "subcategory": "",
+      "title": "monitor_config_policies"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/monitors.md",
+      "slug": "monitors",
+      "subcategory": "",
+      "title": "monitors"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/oidc_identity_mapping.md",
+      "slug": "oidc_identity_mapping",
+      "subcategory": "",
+      "title": "oidc_identity_mapping"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/oidc_identity_mappings.md",
+      "slug": "oidc_identity_mappings",
+      "subcategory": "",
+      "title": "oidc_identity_mappings"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/oidc_intake_mapping.md",
+      "slug": "oidc_intake_mapping",
+      "subcategory": "",
+      "title": "oidc_intake_mapping"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/oidc_intake_mappings.md",
+      "slug": "oidc_intake_mappings",
+      "subcategory": "",
+      "title": "oidc_intake_mappings"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/oidc_provider.md",
+      "slug": "oidc_provider",
+      "subcategory": "",
+      "title": "oidc_provider"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/oidc_providers.md",
+      "slug": "oidc_providers",
+      "subcategory": "",
+      "title": "oidc_providers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_settings.md",
+      "slug": "organization_settings",
+      "subcategory": "",
+      "title": "organization_settings"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/org_group_memberships.md",
+      "slug": "org_group_memberships",
+      "subcategory": "",
+      "title": "org_group_memberships"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/org_group_policies.md",
+      "slug": "org_group_policies",
+      "subcategory": "",
+      "title": "org_group_policies"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/org_group_policy_overrides.md",
+      "slug": "org_group_policy_overrides",
+      "subcategory": "",
+      "title": "org_group_policy_overrides"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/org_groups.md",
+      "slug": "org_groups",
+      "subcategory": "",
+      "title": "org_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/permissions.md",
+      "slug": "permissions",
+      "subcategory": "",
+      "title": "permissions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/powerpack.md",
+      "slug": "powerpack",
+      "subcategory": "",
+      "title": "powerpack"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/reference_table.md",
+      "slug": "reference_table",
+      "subcategory": "",
+      "title": "reference_table"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/reference_table_rows.md",
+      "slug": "reference_table_rows",
+      "subcategory": "",
+      "title": "reference_table_rows"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/role.md",
+      "slug": "role",
+      "subcategory": "",
+      "title": "role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/role_permissions.md",
+      "slug": "role_permissions",
+      "subcategory": "",
+      "title": "role_permissions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/roles.md",
+      "slug": "roles",
+      "subcategory": "",
+      "title": "roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/role_users.md",
+      "slug": "role_users",
+      "subcategory": "",
+      "title": "role_users"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rum_application.md",
+      "slug": "rum_application",
+      "subcategory": "",
+      "title": "rum_application"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rum_retention_filters.md",
+      "slug": "rum_retention_filters",
+      "subcategory": "",
+      "title": "rum_retention_filters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/security_monitoring_critical_asset.md",
+      "slug": "security_monitoring_critical_asset",
+      "subcategory": "",
+      "title": "security_monitoring_critical_asset"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/security_monitoring_critical_assets.md",
+      "slug": "security_monitoring_critical_assets",
+      "subcategory": "",
+      "title": "security_monitoring_critical_assets"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/security_monitoring_filters.md",
+      "slug": "security_monitoring_filters",
+      "subcategory": "",
+      "title": "security_monitoring_filters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/security_monitoring_rules.md",
+      "slug": "security_monitoring_rules",
+      "subcategory": "",
+      "title": "security_monitoring_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/security_monitoring_suppressions.md",
+      "slug": "security_monitoring_suppressions",
+      "subcategory": "",
+      "title": "security_monitoring_suppressions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sensitive_data_scanner_group_order.md",
+      "slug": "sensitive_data_scanner_group_order",
+      "subcategory": "",
+      "title": "sensitive_data_scanner_group_order"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sensitive_data_scanner_standard_pattern.md",
+      "slug": "sensitive_data_scanner_standard_pattern",
+      "subcategory": "",
+      "title": "sensitive_data_scanner_standard_pattern"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service_account.md",
+      "slug": "service_account",
+      "subcategory": "",
+      "title": "service_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service_level_objective.md",
+      "slug": "service_level_objective",
+      "subcategory": "",
+      "title": "service_level_objective"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service_level_objectives.md",
+      "slug": "service_level_objectives",
+      "subcategory": "",
+      "title": "service_level_objectives"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/software_catalog.md",
+      "slug": "software_catalog",
+      "subcategory": "",
+      "title": "software_catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/status_page.md",
+      "slug": "status_page",
+      "subcategory": "",
+      "title": "status_page"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/status_page_component.md",
+      "slug": "status_page_component",
+      "subcategory": "",
+      "title": "status_page_component"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/status_page_components.md",
+      "slug": "status_page_components",
+      "subcategory": "",
+      "title": "status_page_components"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/status_page_degradation_template.md",
+      "slug": "status_page_degradation_template",
+      "subcategory": "",
+      "title": "status_page_degradation_template"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/status_page_degradation_templates.md",
+      "slug": "status_page_degradation_templates",
+      "subcategory": "",
+      "title": "status_page_degradation_templates"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/status_page_maintenance_template.md",
+      "slug": "status_page_maintenance_template",
+      "subcategory": "",
+      "title": "status_page_maintenance_template"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/status_page_maintenance_templates.md",
+      "slug": "status_page_maintenance_templates",
+      "subcategory": "",
+      "title": "status_page_maintenance_templates"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/status_pages.md",
+      "slug": "status_pages",
+      "subcategory": "",
+      "title": "status_pages"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/synthetics_global_variable.md",
+      "slug": "synthetics_global_variable",
+      "subcategory": "",
+      "title": "synthetics_global_variable"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/synthetics_locations.md",
+      "slug": "synthetics_locations",
+      "subcategory": "",
+      "title": "synthetics_locations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/synthetics_test.md",
+      "slug": "synthetics_test",
+      "subcategory": "",
+      "title": "synthetics_test"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tag_pipeline_ruleset.md",
+      "slug": "tag_pipeline_ruleset",
+      "subcategory": "",
+      "title": "tag_pipeline_ruleset"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/team.md",
+      "slug": "team",
+      "subcategory": "",
+      "title": "team"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/team_hierarchy_links.md",
+      "slug": "team_hierarchy_links",
+      "subcategory": "",
+      "title": "team_hierarchy_links"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/team_memberships.md",
+      "slug": "team_memberships",
+      "subcategory": "",
+      "title": "team_memberships"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/team_notification_rule.md",
+      "slug": "team_notification_rule",
+      "subcategory": "",
+      "title": "team_notification_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/team_notification_rules.md",
+      "slug": "team_notification_rules",
+      "subcategory": "",
+      "title": "team_notification_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/teams.md",
+      "slug": "teams",
+      "subcategory": "",
+      "title": "teams"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/user.md",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/users.md",
+      "slug": "users",
+      "subcategory": "",
+      "title": "users"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/workflow_automation.md",
+      "slug": "workflow_automation",
+      "subcategory": "",
+      "title": "workflow_automation"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/dashboard_resource_names.md",
+      "slug": "dashboard_resource_names",
+      "subcategory": "",
+      "title": "Dashboard resource names"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/dynamic_provider_credentials.md",
+      "slug": "dynamic_provider_credentials",
+      "subcategory": "",
+      "title": "Terraform Dynamic Provider Credentials"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/monitors.md",
+      "slug": "monitors",
+      "subcategory": "",
+      "title": "Monitor Resource Examples"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/powerpack_v2_migration.md",
+      "slug": "powerpack_v2_migration",
+      "subcategory": "",
+      "title": "Migrating from datadog_powerpack to datadog_powerpack_v2"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/v4-upgrade-guide.md",
+      "slug": "v4-upgrade-guide",
+      "subcategory": "",
+      "title": "Datadog Provider v4.0.0 Upgrade Guide"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/action_connection.md",
+      "slug": "action_connection",
+      "subcategory": "",
+      "title": "action_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/action_execution_policy.md",
+      "slug": "action_execution_policy",
+      "subcategory": "",
+      "title": "action_execution_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/agentless_scanning_aws_scan_options.md",
+      "slug": "agentless_scanning_aws_scan_options",
+      "subcategory": "",
+      "title": "agentless_scanning_aws_scan_options"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/agentless_scanning_azure_scan_options.md",
+      "slug": "agentless_scanning_azure_scan_options",
+      "subcategory": "",
+      "title": "agentless_scanning_azure_scan_options"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/agentless_scanning_gcp_scan_options.md",
+      "slug": "agentless_scanning_gcp_scan_options",
+      "subcategory": "",
+      "title": "agentless_scanning_gcp_scan_options"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ai_gateway_budget.md",
+      "slug": "ai_gateway_budget",
+      "subcategory": "",
+      "title": "ai_gateway_budget"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ai_gateway_data_capture_override.md",
+      "slug": "ai_gateway_data_capture_override",
+      "subcategory": "",
+      "title": "ai_gateway_data_capture_override"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ai_gateway_governance.md",
+      "slug": "ai_gateway_governance",
+      "subcategory": "",
+      "title": "ai_gateway_governance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ai_gateway_model_group.md",
+      "slug": "ai_gateway_model_group",
+      "subcategory": "",
+      "title": "ai_gateway_model_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ai_gateway_policy.md",
+      "slug": "ai_gateway_policy",
+      "subcategory": "",
+      "title": "ai_gateway_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ai_gateway_provider.md",
+      "slug": "ai_gateway_provider",
+      "subcategory": "",
+      "title": "ai_gateway_provider"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ai_gateway_rate_limit.md",
+      "slug": "ai_gateway_rate_limit",
+      "subcategory": "",
+      "title": "ai_gateway_rate_limit"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ai_gateway_routing_rule.md",
+      "slug": "ai_gateway_routing_rule",
+      "subcategory": "",
+      "title": "ai_gateway_routing_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/api_key.md",
+      "slug": "api_key",
+      "subcategory": "",
+      "title": "api_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apm_retention_filter.md",
+      "slug": "apm_retention_filter",
+      "subcategory": "",
+      "title": "apm_retention_filter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apm_retention_filter_order.md",
+      "slug": "apm_retention_filter_order",
+      "subcategory": "",
+      "title": "apm_retention_filter_order"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/app_builder_app.md",
+      "slug": "app_builder_app",
+      "subcategory": "",
+      "title": "app_builder_app"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/app_key_registration.md",
+      "slug": "app_key_registration",
+      "subcategory": "",
+      "title": "app_key_registration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/application_key.md",
+      "slug": "application_key",
+      "subcategory": "",
+      "title": "application_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/appsec_waf_custom_rule.md",
+      "slug": "appsec_waf_custom_rule",
+      "subcategory": "",
+      "title": "appsec_waf_custom_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/appsec_waf_exclusion_filter.md",
+      "slug": "appsec_waf_exclusion_filter",
+      "subcategory": "",
+      "title": "appsec_waf_exclusion_filter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/authn_mapping.md",
+      "slug": "authn_mapping",
+      "subcategory": "",
+      "title": "authn_mapping"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/aws_cur_config.md",
+      "slug": "aws_cur_config",
+      "subcategory": "",
+      "title": "aws_cur_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/aws_wif_identity_mapping.md",
+      "slug": "aws_wif_identity_mapping",
+      "subcategory": "",
+      "title": "aws_wif_identity_mapping"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/aws_wif_intake_mapping.md",
+      "slug": "aws_wif_intake_mapping",
+      "subcategory": "",
+      "title": "aws_wif_intake_mapping"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/azure_uc_config.md",
+      "slug": "azure_uc_config",
+      "subcategory": "",
+      "title": "azure_uc_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/child_organization.md",
+      "slug": "child_organization",
+      "subcategory": "",
+      "title": "child_organization"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_configuration_rule.md",
+      "slug": "cloud_configuration_rule",
+      "subcategory": "",
+      "title": "cloud_configuration_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_inventory_sync_config.md",
+      "slug": "cloud_inventory_sync_config",
+      "subcategory": "",
+      "title": "cloud_inventory_sync_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_workload_security_agent_rule.md",
+      "slug": "cloud_workload_security_agent_rule",
+      "subcategory": "",
+      "title": "cloud_workload_security_agent_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compliance_custom_framework.md",
+      "slug": "compliance_custom_framework",
+      "subcategory": "",
+      "title": "compliance_custom_framework"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compliance_resource_evaluation_filter.md",
+      "slug": "compliance_resource_evaluation_filter",
+      "subcategory": "",
+      "title": "compliance_resource_evaluation_filter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cost_budget.md",
+      "slug": "cost_budget",
+      "subcategory": "",
+      "title": "cost_budget"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cost_custom_forecast.md",
+      "slug": "cost_custom_forecast",
+      "subcategory": "",
+      "title": "cost_custom_forecast"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/csm_threats_agent_rule.md",
+      "slug": "csm_threats_agent_rule",
+      "subcategory": "",
+      "title": "csm_threats_agent_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/csm_threats_policy.md",
+      "slug": "csm_threats_policy",
+      "subcategory": "",
+      "title": "csm_threats_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/custom_allocation_rule.md",
+      "slug": "custom_allocation_rule",
+      "subcategory": "",
+      "title": "custom_allocation_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/custom_allocation_rules.md",
+      "slug": "custom_allocation_rules",
+      "subcategory": "",
+      "title": "custom_allocation_rules"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dashboard.md",
+      "slug": "dashboard",
+      "subcategory": "",
+      "title": "dashboard"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dashboard_json.md",
+      "slug": "dashboard_json",
+      "subcategory": "",
+      "title": "dashboard_json"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dashboard_list.md",
+      "slug": "dashboard_list",
+      "subcategory": "",
+      "title": "dashboard_list"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dashboard_v2.md",
+      "slug": "dashboard_v2",
+      "subcategory": "",
+      "title": "dashboard_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dataset.md",
+      "slug": "dataset",
+      "subcategory": "",
+      "title": "dataset"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/datastore.md",
+      "slug": "datastore",
+      "subcategory": "",
+      "title": "datastore"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/datastore_item.md",
+      "slug": "datastore_item",
+      "subcategory": "",
+      "title": "datastore_item"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/deployment_gate.md",
+      "slug": "deployment_gate",
+      "subcategory": "",
+      "title": "deployment_gate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/derived_metric.md",
+      "slug": "derived_metric",
+      "subcategory": "",
+      "title": "derived_metric"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/domain_allowlist.md",
+      "slug": "domain_allowlist",
+      "subcategory": "",
+      "title": "domain_allowlist"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/downtime.md",
+      "slug": "downtime",
+      "subcategory": "",
+      "title": "downtime"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/downtime_schedule.md",
+      "slug": "downtime_schedule",
+      "subcategory": "",
+      "title": "downtime_schedule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fleet_schedule.md",
+      "slug": "fleet_schedule",
+      "subcategory": "",
+      "title": "fleet_schedule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/gcp_uc_config.md",
+      "slug": "gcp_uc_config",
+      "subcategory": "",
+      "title": "gcp_uc_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/github_oidc_identity_mapping.md",
+      "slug": "github_oidc_identity_mapping",
+      "subcategory": "",
+      "title": "github_oidc_identity_mapping"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/github_oidc_intake_mapping.md",
+      "slug": "github_oidc_intake_mapping",
+      "subcategory": "",
+      "title": "github_oidc_intake_mapping"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/governance_control.md",
+      "slug": "governance_control",
+      "subcategory": "",
+      "title": "governance_control"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/hcp_terraform_identity_mapping.md",
+      "slug": "hcp_terraform_identity_mapping",
+      "subcategory": "",
+      "title": "hcp_terraform_identity_mapping"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/historical_metrics_configuration.md",
+      "slug": "historical_metrics_configuration",
+      "subcategory": "",
+      "title": "historical_metrics_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/incident_notification_rule.md",
+      "slug": "incident_notification_rule",
+      "subcategory": "",
+      "title": "incident_notification_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/incident_notification_template.md",
+      "slug": "incident_notification_template",
+      "subcategory": "",
+      "title": "incident_notification_template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/incident_postmortem_template.md",
+      "slug": "incident_postmortem_template",
+      "subcategory": "",
+      "title": "incident_postmortem_template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/incident_type.md",
+      "slug": "incident_type",
+      "subcategory": "",
+      "title": "incident_type"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/incident_user_defined_field.md",
+      "slug": "incident_user_defined_field",
+      "subcategory": "",
+      "title": "incident_user_defined_field"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/incident_user_defined_role.md",
+      "slug": "incident_user_defined_role",
+      "subcategory": "",
+      "title": "incident_user_defined_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_anthropic_usage_and_costs_account.md",
+      "slug": "integration_anthropic_usage_and_costs_account",
+      "subcategory": "",
+      "title": "integration_anthropic_usage_and_costs_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_aws_account.md",
+      "slug": "integration_aws_account",
+      "subcategory": "",
+      "title": "integration_aws_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_aws_account_ccm_config.md",
+      "slug": "integration_aws_account_ccm_config",
+      "subcategory": "",
+      "title": "integration_aws_account_ccm_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_aws_event_bridge.md",
+      "slug": "integration_aws_event_bridge",
+      "subcategory": "",
+      "title": "integration_aws_event_bridge"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_aws_external_id.md",
+      "slug": "integration_aws_external_id",
+      "subcategory": "",
+      "title": "integration_aws_external_id"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_azure.md",
+      "slug": "integration_azure",
+      "subcategory": "",
+      "title": "integration_azure"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_azure_openai_account.md",
+      "slug": "integration_azure_openai_account",
+      "subcategory": "",
+      "title": "integration_azure_openai_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_chatgpt_enterprise_account.md",
+      "slug": "integration_chatgpt_enterprise_account",
+      "subcategory": "",
+      "title": "integration_chatgpt_enterprise_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_claude_compliance_account.md",
+      "slug": "integration_claude_compliance_account",
+      "subcategory": "",
+      "title": "integration_claude_compliance_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_cloudflare_account.md",
+      "slug": "integration_cloudflare_account",
+      "subcategory": "",
+      "title": "integration_cloudflare_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_confluent_account.md",
+      "slug": "integration_confluent_account",
+      "subcategory": "",
+      "title": "integration_confluent_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_confluent_resource.md",
+      "slug": "integration_confluent_resource",
+      "subcategory": "",
+      "title": "integration_confluent_resource"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_coreweave_cloud_account.md",
+      "slug": "integration_coreweave_cloud_account",
+      "subcategory": "",
+      "title": "integration_coreweave_cloud_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_databricks_account.md",
+      "slug": "integration_databricks_account",
+      "subcategory": "",
+      "title": "integration_databricks_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_elastic_cloud_account.md",
+      "slug": "integration_elastic_cloud_account",
+      "subcategory": "",
+      "title": "integration_elastic_cloud_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_fastly_account.md",
+      "slug": "integration_fastly_account",
+      "subcategory": "",
+      "title": "integration_fastly_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_fastly_service.md",
+      "slug": "integration_fastly_service",
+      "subcategory": "",
+      "title": "integration_fastly_service"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_gcp.md",
+      "slug": "integration_gcp",
+      "subcategory": "",
+      "title": "integration_gcp"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_gcp_sts.md",
+      "slug": "integration_gcp_sts",
+      "subcategory": "",
+      "title": "integration_gcp_sts"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_github_costs_account.md",
+      "slug": "integration_github_costs_account",
+      "subcategory": "",
+      "title": "integration_github_costs_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_ms_teams_tenant_based_handle.md",
+      "slug": "integration_ms_teams_tenant_based_handle",
+      "subcategory": "",
+      "title": "integration_ms_teams_tenant_based_handle"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_ms_teams_workflows_webhook_handle.md",
+      "slug": "integration_ms_teams_workflows_webhook_handle",
+      "subcategory": "",
+      "title": "integration_ms_teams_workflows_webhook_handle"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_nebius_cloud_account.md",
+      "slug": "integration_nebius_cloud_account",
+      "subcategory": "",
+      "title": "integration_nebius_cloud_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_openai_audit_logs_account.md",
+      "slug": "integration_openai_audit_logs_account",
+      "subcategory": "",
+      "title": "integration_openai_audit_logs_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_openai_codex_account.md",
+      "slug": "integration_openai_codex_account",
+      "subcategory": "",
+      "title": "integration_openai_codex_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_openai_model_inference_account.md",
+      "slug": "integration_openai_model_inference_account",
+      "subcategory": "",
+      "title": "integration_openai_model_inference_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_openai_usage_and_costs_account.md",
+      "slug": "integration_openai_usage_and_costs_account",
+      "subcategory": "",
+      "title": "integration_openai_usage_and_costs_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_opsgenie_service_object.md",
+      "slug": "integration_opsgenie_service_object",
+      "subcategory": "",
+      "title": "integration_opsgenie_service_object"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_pagerduty.md",
+      "slug": "integration_pagerduty",
+      "subcategory": "",
+      "title": "integration_pagerduty"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_pagerduty_service_object.md",
+      "slug": "integration_pagerduty_service_object",
+      "subcategory": "",
+      "title": "integration_pagerduty_service_object"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_slack_channel.md",
+      "slug": "integration_slack_channel",
+      "subcategory": "",
+      "title": "integration_slack_channel"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_snowflake_account.md",
+      "slug": "integration_snowflake_account",
+      "subcategory": "",
+      "title": "integration_snowflake_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_temporal_cloud_openmetrics_account.md",
+      "slug": "integration_temporal_cloud_openmetrics_account",
+      "subcategory": "",
+      "title": "integration_temporal_cloud_openmetrics_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_twilio_account.md",
+      "slug": "integration_twilio_account",
+      "subcategory": "",
+      "title": "integration_twilio_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ip_allowlist.md",
+      "slug": "ip_allowlist",
+      "subcategory": "",
+      "title": "ip_allowlist"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/logs_archive.md",
+      "slug": "logs_archive",
+      "subcategory": "",
+      "title": "logs_archive"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/logs_archive_order.md",
+      "slug": "logs_archive_order",
+      "subcategory": "",
+      "title": "logs_archive_order"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/logs_custom_destination.md",
+      "slug": "logs_custom_destination",
+      "subcategory": "",
+      "title": "logs_custom_destination"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/logs_custom_pipeline.md",
+      "slug": "logs_custom_pipeline",
+      "subcategory": "",
+      "title": "logs_custom_pipeline"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/logs_index.md",
+      "slug": "logs_index",
+      "subcategory": "",
+      "title": "logs_index"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/logs_index_order.md",
+      "slug": "logs_index_order",
+      "subcategory": "",
+      "title": "logs_index_order"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/logs_integration_pipeline.md",
+      "slug": "logs_integration_pipeline",
+      "subcategory": "",
+      "title": "logs_integration_pipeline"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/logs_metric.md",
+      "slug": "logs_metric",
+      "subcategory": "",
+      "title": "logs_metric"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/logs_pipeline_order.md",
+      "slug": "logs_pipeline_order",
+      "subcategory": "",
+      "title": "logs_pipeline_order"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/logs_restriction_query.md",
+      "slug": "logs_restriction_query",
+      "subcategory": "",
+      "title": "logs_restriction_query"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/metric_metadata.md",
+      "slug": "metric_metadata",
+      "subcategory": "",
+      "title": "metric_metadata"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/metric_tag_configuration.md",
+      "slug": "metric_tag_configuration",
+      "subcategory": "",
+      "title": "metric_tag_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/monitor.md",
+      "slug": "monitor",
+      "subcategory": "",
+      "title": "monitor"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/monitor_config_policy.md",
+      "slug": "monitor_config_policy",
+      "subcategory": "",
+      "title": "monitor_config_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/monitor_json.md",
+      "slug": "monitor_json",
+      "subcategory": "",
+      "title": "monitor_json"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/monitor_notification_rule.md",
+      "slug": "monitor_notification_rule",
+      "subcategory": "",
+      "title": "monitor_notification_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/observability_pipeline.md",
+      "slug": "observability_pipeline",
+      "subcategory": "",
+      "title": "observability_pipeline"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oidc_identity_mapping.md",
+      "slug": "oidc_identity_mapping",
+      "subcategory": "",
+      "title": "oidc_identity_mapping"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oidc_intake_mapping.md",
+      "slug": "oidc_intake_mapping",
+      "subcategory": "",
+      "title": "oidc_intake_mapping"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oidc_provider.md",
+      "slug": "oidc_provider",
+      "subcategory": "",
+      "title": "oidc_provider"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/on_call_escalation_policy.md",
+      "slug": "on_call_escalation_policy",
+      "subcategory": "",
+      "title": "on_call_escalation_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/on_call_schedule.md",
+      "slug": "on_call_schedule",
+      "subcategory": "",
+      "title": "on_call_schedule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/on_call_team_routing_rules.md",
+      "slug": "on_call_team_routing_rules",
+      "subcategory": "",
+      "title": "on_call_team_routing_rules"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/on_call_user_notification_channel.md",
+      "slug": "on_call_user_notification_channel",
+      "subcategory": "",
+      "title": "on_call_user_notification_channel"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/on_call_user_notification_rule.md",
+      "slug": "on_call_user_notification_rule",
+      "subcategory": "",
+      "title": "on_call_user_notification_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/openapi_api.md",
+      "slug": "openapi_api",
+      "subcategory": "",
+      "title": "openapi_api"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organization_settings.md",
+      "slug": "organization_settings",
+      "subcategory": "",
+      "title": "organization_settings"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/org_connection.md",
+      "slug": "org_connection",
+      "subcategory": "",
+      "title": "org_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/org_group.md",
+      "slug": "org_group",
+      "subcategory": "",
+      "title": "org_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/org_group_membership.md",
+      "slug": "org_group_membership",
+      "subcategory": "",
+      "title": "org_group_membership"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/org_group_policy.md",
+      "slug": "org_group_policy",
+      "subcategory": "",
+      "title": "org_group_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/org_group_policy_override.md",
+      "slug": "org_group_policy_override",
+      "subcategory": "",
+      "title": "org_group_policy_override"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/powerpack.md",
+      "slug": "powerpack",
+      "subcategory": "",
+      "title": "powerpack"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/powerpack_v2.md",
+      "slug": "powerpack_v2",
+      "subcategory": "",
+      "title": "powerpack_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/reference_table.md",
+      "slug": "reference_table",
+      "subcategory": "",
+      "title": "reference_table"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/restriction_policy.md",
+      "slug": "restriction_policy",
+      "subcategory": "",
+      "title": "restriction_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/role.md",
+      "slug": "role",
+      "subcategory": "",
+      "title": "role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rum_application.md",
+      "slug": "rum_application",
+      "subcategory": "",
+      "title": "rum_application"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rum_exclusion_filter.md",
+      "slug": "rum_exclusion_filter",
+      "subcategory": "",
+      "title": "rum_exclusion_filter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rum_metric.md",
+      "slug": "rum_metric",
+      "subcategory": "",
+      "title": "rum_metric"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rum_operation.md",
+      "slug": "rum_operation",
+      "subcategory": "",
+      "title": "rum_operation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rum_operation_journey_link.md",
+      "slug": "rum_operation_journey_link",
+      "subcategory": "",
+      "title": "rum_operation_journey_link"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rum_retention_filter.md",
+      "slug": "rum_retention_filter",
+      "subcategory": "",
+      "title": "rum_retention_filter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rum_retention_filters_order.md",
+      "slug": "rum_retention_filters_order",
+      "subcategory": "",
+      "title": "rum_retention_filters_order"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rum_retention_quota.md",
+      "slug": "rum_retention_quota",
+      "subcategory": "",
+      "title": "rum_retention_quota"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/saml_idp_metadata.md",
+      "slug": "saml_idp_metadata",
+      "subcategory": "",
+      "title": "saml_idp_metadata"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/secure_embed_dashboard.md",
+      "slug": "secure_embed_dashboard",
+      "subcategory": "",
+      "title": "secure_embed_dashboard"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_findings_default_inbox_rule.md",
+      "slug": "security_findings_default_inbox_rule",
+      "subcategory": "",
+      "title": "security_findings_default_inbox_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_findings_due_date_rule.md",
+      "slug": "security_findings_due_date_rule",
+      "subcategory": "",
+      "title": "security_findings_due_date_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_findings_due_date_rules_order.md",
+      "slug": "security_findings_due_date_rules_order",
+      "subcategory": "",
+      "title": "security_findings_due_date_rules_order"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_findings_inbox_rule.md",
+      "slug": "security_findings_inbox_rule",
+      "subcategory": "",
+      "title": "security_findings_inbox_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_findings_inbox_rules_order.md",
+      "slug": "security_findings_inbox_rules_order",
+      "subcategory": "",
+      "title": "security_findings_inbox_rules_order"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_findings_mute_rule.md",
+      "slug": "security_findings_mute_rule",
+      "subcategory": "",
+      "title": "security_findings_mute_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_findings_mute_rules_order.md",
+      "slug": "security_findings_mute_rules_order",
+      "subcategory": "",
+      "title": "security_findings_mute_rules_order"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_findings_severity_modifier_rule.md",
+      "slug": "security_findings_severity_modifier_rule",
+      "subcategory": "",
+      "title": "security_findings_severity_modifier_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_findings_severity_modifier_rules_order.md",
+      "slug": "security_findings_severity_modifier_rules_order",
+      "subcategory": "",
+      "title": "security_findings_severity_modifier_rules_order"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_findings_ticket_creation_rule.md",
+      "slug": "security_findings_ticket_creation_rule",
+      "subcategory": "",
+      "title": "security_findings_ticket_creation_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_findings_ticket_creation_rules_order.md",
+      "slug": "security_findings_ticket_creation_rules_order",
+      "subcategory": "",
+      "title": "security_findings_ticket_creation_rules_order"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_monitoring_critical_asset.md",
+      "slug": "security_monitoring_critical_asset",
+      "subcategory": "",
+      "title": "security_monitoring_critical_asset"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_monitoring_default_rule.md",
+      "slug": "security_monitoring_default_rule",
+      "subcategory": "",
+      "title": "security_monitoring_default_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_monitoring_filter.md",
+      "slug": "security_monitoring_filter",
+      "subcategory": "",
+      "title": "security_monitoring_filter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_monitoring_rule.md",
+      "slug": "security_monitoring_rule",
+      "subcategory": "",
+      "title": "security_monitoring_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_monitoring_rule_json.md",
+      "slug": "security_monitoring_rule_json",
+      "subcategory": "",
+      "title": "security_monitoring_rule_json"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_monitoring_suppression.md",
+      "slug": "security_monitoring_suppression",
+      "subcategory": "",
+      "title": "security_monitoring_suppression"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_notification_rule.md",
+      "slug": "security_notification_rule",
+      "subcategory": "",
+      "title": "security_notification_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sensitive_data_scanner_group.md",
+      "slug": "sensitive_data_scanner_group",
+      "subcategory": "",
+      "title": "sensitive_data_scanner_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sensitive_data_scanner_group_order.md",
+      "slug": "sensitive_data_scanner_group_order",
+      "subcategory": "",
+      "title": "sensitive_data_scanner_group_order"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sensitive_data_scanner_rule.md",
+      "slug": "sensitive_data_scanner_rule",
+      "subcategory": "",
+      "title": "sensitive_data_scanner_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_access_token.md",
+      "slug": "service_access_token",
+      "subcategory": "",
+      "title": "service_access_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account.md",
+      "slug": "service_account",
+      "subcategory": "",
+      "title": "service_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account_application_key.md",
+      "slug": "service_account_application_key",
+      "subcategory": "",
+      "title": "service_account_application_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_definition_yaml.md",
+      "slug": "service_definition_yaml",
+      "subcategory": "",
+      "title": "service_definition_yaml"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_level_objective.md",
+      "slug": "service_level_objective",
+      "subcategory": "",
+      "title": "service_level_objective"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/slo_correction.md",
+      "slug": "slo_correction",
+      "subcategory": "",
+      "title": "slo_correction"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/software_catalog.md",
+      "slug": "software_catalog",
+      "subcategory": "",
+      "title": "software_catalog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/spans_metric.md",
+      "slug": "spans_metric",
+      "subcategory": "",
+      "title": "spans_metric"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/status_page.md",
+      "slug": "status_page",
+      "subcategory": "",
+      "title": "status_page"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/status_page_component.md",
+      "slug": "status_page_component",
+      "subcategory": "",
+      "title": "status_page_component"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/status_page_degradation_template.md",
+      "slug": "status_page_degradation_template",
+      "subcategory": "",
+      "title": "status_page_degradation_template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/status_page_email_access_policy.md",
+      "slug": "status_page_email_access_policy",
+      "subcategory": "",
+      "title": "status_page_email_access_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/status_page_maintenance_template.md",
+      "slug": "status_page_maintenance_template",
+      "subcategory": "",
+      "title": "status_page_maintenance_template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/synthetics_concurrency_cap.md",
+      "slug": "synthetics_concurrency_cap",
+      "subcategory": "",
+      "title": "synthetics_concurrency_cap"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/synthetics_global_variable.md",
+      "slug": "synthetics_global_variable",
+      "subcategory": "",
+      "title": "synthetics_global_variable"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/synthetics_private_location.md",
+      "slug": "synthetics_private_location",
+      "subcategory": "",
+      "title": "synthetics_private_location"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/synthetics_suite.md",
+      "slug": "synthetics_suite",
+      "subcategory": "",
+      "title": "synthetics_suite"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/synthetics_test.md",
+      "slug": "synthetics_test",
+      "subcategory": "",
+      "title": "synthetics_test"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tag_indexing_rule.md",
+      "slug": "tag_indexing_rule",
+      "subcategory": "",
+      "title": "tag_indexing_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tag_indexing_rule_exemption.md",
+      "slug": "tag_indexing_rule_exemption",
+      "subcategory": "",
+      "title": "tag_indexing_rule_exemption"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tag_indexing_rule_order.md",
+      "slug": "tag_indexing_rule_order",
+      "subcategory": "",
+      "title": "tag_indexing_rule_order"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tag_pipeline_ruleset.md",
+      "slug": "tag_pipeline_ruleset",
+      "subcategory": "",
+      "title": "tag_pipeline_ruleset"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tag_pipeline_rulesets.md",
+      "slug": "tag_pipeline_rulesets",
+      "subcategory": "",
+      "title": "tag_pipeline_rulesets"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tag_rule.md",
+      "slug": "tag_rule",
+      "subcategory": "",
+      "title": "tag_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/team.md",
+      "slug": "team",
+      "subcategory": "",
+      "title": "team"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/team_connection.md",
+      "slug": "team_connection",
+      "subcategory": "",
+      "title": "team_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/team_hierarchy_links.md",
+      "slug": "team_hierarchy_links",
+      "subcategory": "",
+      "title": "team_hierarchy_links"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/team_link.md",
+      "slug": "team_link",
+      "subcategory": "",
+      "title": "team_link"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/team_membership.md",
+      "slug": "team_membership",
+      "subcategory": "",
+      "title": "team_membership"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/team_notification_rule.md",
+      "slug": "team_notification_rule",
+      "subcategory": "",
+      "title": "team_notification_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/team_permission_setting.md",
+      "slug": "team_permission_setting",
+      "subcategory": "",
+      "title": "team_permission_setting"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/team_sync.md",
+      "slug": "team_sync",
+      "subcategory": "",
+      "title": "team_sync"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/usage_quota.md",
+      "slug": "usage_quota",
+      "subcategory": "",
+      "title": "usage_quota"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user.md",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user_role.md",
+      "slug": "user_role",
+      "subcategory": "",
+      "title": "user_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/webhook.md",
+      "slug": "webhook",
+      "subcategory": "",
+      "title": "webhook"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/webhook_custom_variable.md",
+      "slug": "webhook_custom_variable",
+      "subcategory": "",
+      "title": "webhook_custom_variable"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/webhook_oauth2_client_credentials.md",
+      "slug": "webhook_oauth2_client_credentials",
+      "subcategory": "",
+      "title": "webhook_oauth2_client_credentials"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/workflow_automation.md",
+      "slug": "workflow_automation",
+      "subcategory": "",
+      "title": "workflow_automation"
+    }
+  ],
+  "registry_docs_count": 311,
+  "repo": "DataDog/terraform-provider-datadog",
+  "revision": "v4.34.0",
+  "sdk": "https://github.com/DataDog/terraform-provider-datadog",
+  "skills": [
+    ".agents/skills/add-datadog-resource/SKILL.md",
+    ".claude/skills/add-resource-field/SKILL.md",
+    ".claude/skills/dd-tf-provider-test-runner/SKILL.md",
+    ".claude/skills/fix-broken-integration-tests/SKILL.md",
+    ".claude/skills/generate-datadog-datasource/SKILL.md"
+  ],
+  "tree_sha": null,
+  "truncated": false
+}

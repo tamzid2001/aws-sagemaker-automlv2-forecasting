@@ -1,0 +1,1 @@
+{"cloudamqp_account_actions":{"attributes":{"action":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"},"instance_id":{"required":true,"type":"number"}},"blocks":{}}}

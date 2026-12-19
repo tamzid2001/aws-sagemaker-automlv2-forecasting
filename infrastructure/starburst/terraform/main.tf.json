@@ -1,0 +1,31 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "galaxy": {
+        "source": "starburstdata/galaxy",
+        "version": "0.44.0"
+      }
+    }
+  },
+  "resource": {
+    "galaxy_tag": {
+      "example": {
+        "color": "${var.sandbox_color}",
+        "name": "${var.sandbox_name}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_color": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

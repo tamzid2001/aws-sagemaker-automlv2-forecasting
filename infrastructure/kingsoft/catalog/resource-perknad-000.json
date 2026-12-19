@@ -1,0 +1,1 @@
+{"ksyun_perknad":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"ip_count":{"required":true,"type":"number"},"knad_id":{"computed":true,"type":"string"},"knad_name":{"optional":true,"type":"string"},"max_band":{"required":true,"type":"number"},"project_id":{"optional":true,"type":"string"}},"blocks":{}}}

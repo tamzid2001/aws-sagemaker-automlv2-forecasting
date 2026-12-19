@@ -1,0 +1,1 @@
+{"cloudsigma_tag":{"attributes":{"id":{"computed":true,"type":"string"},"name":{"required":true,"type":"string"},"resource_uri":{"computed":true,"type":"string"}},"blocks":{}}}

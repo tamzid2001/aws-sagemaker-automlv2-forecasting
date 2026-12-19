@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "1759dc3a2a1531fb9676b7fbd1f2f5744203ef77d841c46bf5cecdcf9cb90d54",
+  "category": "Private cloud",
+  "data_sources": 92,
+  "display_name": "Proxmox VE",
+  "download_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.126.0/terraform-provider-proxmox_0.126.0_linux_amd64.zip",
+  "downloads": 21215117,
+  "ephemeral_resources": 0,
+  "families": 33,
+  "functions": 0,
+  "key": "proxmox",
+  "name": "Proxmox VE",
+  "provider_required": [],
+  "published_at": "2026-12-13T21:41:45Z",
+  "registry": "https://registry.terraform.io/providers/bpg/proxmox/0.126.0/docs",
+  "repo": "https://github.com/bpg/terraform-provider-proxmox",
+  "resources": 123,
+  "schema_sha256": "7d8c54bafe8e77e72739587cc5bde7450b8e4a23e7d5c34f93f1788d86bf6f79",
+  "source": "bpg/proxmox",
+  "source_index": {
+    "documentation_paths": 238,
+    "example_paths": 336,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 228,
+    "revision": "v0.126.0",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "proxmox_sdn_zones",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "proxmox_sdn_zones",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "0.126.0"
+}

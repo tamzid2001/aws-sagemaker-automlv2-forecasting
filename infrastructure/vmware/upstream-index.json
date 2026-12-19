@@ -1,0 +1,2314 @@
+{
+  "archive_sha256": "8cc050750f732a86bab2a65596d74d30ac9cbd117c85b5e21cf52eb037c90b9b",
+  "description": "Terraform Provider for VMware Cloud Director",
+  "docs": [
+    "website/docs/d/api_filter.html.markdown",
+    "website/docs/d/catalog.html.markdown",
+    "website/docs/d/catalog_access_control.html.markdown",
+    "website/docs/d/catalog_item.html.markdown",
+    "website/docs/d/catalog_media.html.markdown",
+    "website/docs/d/catalog_vapp_template.html.markdown",
+    "website/docs/d/certificate_library.html.markdown",
+    "website/docs/d/cse_kubernetes_cluster.html.markdown",
+    "website/docs/d/dse_registry_configuration.html.markdown",
+    "website/docs/d/dse_solution_publish.html.markdown",
+    "website/docs/d/edgegateway.html.markdown",
+    "website/docs/d/external_endpoint.html.markdown",
+    "website/docs/d/external_network.html.markdown",
+    "website/docs/d/external_network_v2.html.markdown",
+    "website/docs/d/global_role.html.markdown",
+    "website/docs/d/independent_disk.html.markdown",
+    "website/docs/d/ip_space.html.markdown",
+    "website/docs/d/ip_space_custom_quota.html.markdown",
+    "website/docs/d/ip_space_ip_allocation.html.markdown",
+    "website/docs/d/ip_space_uplink.html.markdown",
+    "website/docs/d/lb_app_profile.html.markdown",
+    "website/docs/d/lb_app_rule.html.markdown",
+    "website/docs/d/lb_server_pool.html.markdown",
+    "website/docs/d/lb_service_monitor.html.markdown",
+    "website/docs/d/lb_virtual_server.html.markdown",
+    "website/docs/d/multisite_org_association.html.markdown",
+    "website/docs/d/multisite_org_data.html.markdown",
+    "website/docs/d/multisite_site.html.markdown",
+    "website/docs/d/multisite_site_association.html.markdown",
+    "website/docs/d/multisite_site_data.html.markdown",
+    "website/docs/d/network_direct.html.markdown",
+    "website/docs/d/network_isolated.html.markdown",
+    "website/docs/d/network_isolated_v2.html.markdown",
+    "website/docs/d/network_pool.html.markdown",
+    "website/docs/d/network_routed.html.markdown",
+    "website/docs/d/network_routed_v2.html.markdown",
+    "website/docs/d/nsxt_alb_cloud.html.markdown",
+    "website/docs/d/nsxt_alb_controller.html.markdown",
+    "website/docs/d/nsxt_alb_edgegateway_service_engine_group.html.markdown",
+    "website/docs/d/nsxt_alb_importable_cloud.html.markdown",
+    "website/docs/d/nsxt_alb_pool.html.markdown",
+    "website/docs/d/nsxt_alb_service_engine_group.html.markdown",
+    "website/docs/d/nsxt_alb_settings.html.markdown",
+    "website/docs/d/nsxt_alb_virtual_service.html.markdown",
+    "website/docs/d/nsxt_alb_virtual_service_http_req_rules.html.markdown",
+    "website/docs/d/nsxt_alb_virtual_service_http_resp_rules.html.markdown",
+    "website/docs/d/nsxt_alb_virtual_service_http_sec_rules.html.markdown",
+    "website/docs/d/nsxt_app_port_profile.html.markdown",
+    "website/docs/d/nsxt_distributed_firewall.html.markdown",
+    "website/docs/d/nsxt_distributed_firewall_rule.html.markdown",
+    "website/docs/d/nsxt_dynamic_security_group.html.markdown",
+    "website/docs/d/nsxt_edge_cluster.html.markdown",
+    "website/docs/d/nsxt_edgegateway.html.markdown",
+    "website/docs/d/nsxt_edgegateway_bgp_configuration.html.markdown",
+    "website/docs/d/nsxt_edgegateway_bgp_ip_prefix_list.html.markdown",
+    "website/docs/d/nsxt_edgegateway_bgp_neighbor.html.markdown",
+    "website/docs/d/nsxt_edgegateway_dhcp_forwarding.html.markdown",
+    "website/docs/d/nsxt_edgegateway_dhcpv6.html.markdown",
+    "website/docs/d/nsxt_edgegateway_dns.html.markdown",
+    "website/docs/d/nsxt_edgegateway_l2_vpn_tunnel.html.markdown",
+    "website/docs/d/nsxt_edgegateway_qos_profile.html.markdown",
+    "website/docs/d/nsxt_edgegateway_rate_limiting.html.markdown",
+    "website/docs/d/nsxt_edgegateway_static_route.html.markdown",
+    "website/docs/d/nsxt_firewall.html.markdown",
+    "website/docs/d/nsxt_global_default_segment_profile_template.html.markdown",
+    "website/docs/d/nsxt_ip_set.html.markdown",
+    "website/docs/d/nsxt_ipsec_vpn_tunnel.html.markdown",
+    "website/docs/d/nsxt_manager.html.markdown",
+    "website/docs/d/nsxt_nat_rule.html.markdown",
+    "website/docs/d/nsxt_network_context_profile.html.markdown",
+    "website/docs/d/nsxt_network_dhcp.html.markdown",
+    "website/docs/d/nsxt_network_dhcp_binding.html.markdown",
+    "website/docs/d/nsxt_network_imported.html.markdown",
+    "website/docs/d/nsxt_network_segment_profile.html.markdown",
+    "website/docs/d/nsxt_route_advertisement.html.markdown",
+    "website/docs/d/nsxt_security_group.html.markdown",
+    "website/docs/d/nsxt_segment_ip_discovery_profile.html.markdown",
+    "website/docs/d/nsxt_segment_mac_discovery_profile.html.markdown",
+    "website/docs/d/nsxt_segment_profile_template.html.markdown",
+    "website/docs/d/nsxt_segment_qos_profile.html.markdown",
+    "website/docs/d/nsxt_segment_security_profile.html.markdown",
+    "website/docs/d/nsxt_segment_spoof_guard_profile.html.markdown",
+    "website/docs/d/nsxt_tier0_router.html.markdown",
+    "website/docs/d/nsxt_tier0_router_interface.html.markdown",
+    "website/docs/d/nsxv_application.html.markdown",
+    "website/docs/d/nsxv_application_finder.html.markdown",
+    "website/docs/d/nsxv_application_group.html.markdown",
+    "website/docs/d/nsxv_dhcp_relay.html.markdown",
+    "website/docs/d/nsxv_distributed_firewall.html.markdown",
+    "website/docs/d/nsxv_dnat.html.markdown",
+    "website/docs/d/nsxv_firewall_rule.html.markdown",
+    "website/docs/d/nsxv_ip_set.html.markdown",
+    "website/docs/d/nsxv_snat.html.markdown",
+    "website/docs/d/org.html.markdown",
+    "website/docs/d/org_group.html.markdown",
+    "website/docs/d/org_ldap.html.markdown",
+    "website/docs/d/org_oidc.html.markdown",
+    "website/docs/d/org_saml.html.markdown",
+    "website/docs/d/org_saml_metadata.html.markdown",
+    "website/docs/d/org_user.html.markdown",
+    "website/docs/d/org_vdc.html.markdown",
+    "website/docs/d/org_vdc_nsxt_network_profile.html.markdown",
+    "website/docs/d/org_vdc_template.html.markdown",
+    "website/docs/d/portgroup.html.markdown",
+    "website/docs/d/provider_vdc.html.markdown",
+    "website/docs/d/rde.html.markdown",
+    "website/docs/d/rde_behavior_invocation.html.markdown",
+    "website/docs/d/rde_interface.html.markdown",
+    "website/docs/d/rde_interface_behavior.html.markdown",
+    "website/docs/d/rde_type.html.markdown",
+    "website/docs/d/rde_type_behavior.html.markdown",
+    "website/docs/d/rde_type_behavior_acl.html.markdown",
+    "website/docs/d/resource_list.html.markdown",
+    "website/docs/d/resource_pool.html.markdown",
+    "website/docs/d/resource_schema.html.markdown",
+    "website/docs/d/right.html.markdown",
+    "website/docs/d/rights_bundle.html.markdown",
+    "website/docs/d/role.html.markdown",
+    "website/docs/d/service_account.html.markdown",
+    "website/docs/d/solution_add_on.html.markdown",
+    "website/docs/d/solution_add_on_instance.html.markdown",
+    "website/docs/d/solution_add_on_instance_publish.html.markdown",
+    "website/docs/d/solution_landing_zone.html.markdown",
+    "website/docs/d/storage_profile.html.markdown",
+    "website/docs/d/subscribed_catalog.html.markdown",
+    "website/docs/d/task.html.markdown",
+    "website/docs/d/ui_plugin.html.markdown",
+    "website/docs/d/vapp.html.markdown",
+    "website/docs/d/vapp_network.html.markdown",
+    "website/docs/d/vapp_org_network.html.markdown",
+    "website/docs/d/vapp_vm.html.markdown",
+    "website/docs/d/vcenter.html.markdown",
+    "website/docs/d/vdc_group.html.markdown",
+    "website/docs/d/version.html.markdown",
+    "website/docs/d/vgpu_profile.html.markdown",
+    "website/docs/d/vm.html.markdown",
+    "website/docs/d/vm_affinity_rule.html.markdown",
+    "website/docs/d/vm_group.html.markdown",
+    "website/docs/d/vm_placement_policy.html.markdown",
+    "website/docs/d/vm_sizing_policy.html.markdown",
+    "website/docs/d/vm_vgpu_policy.html.markdown",
+    "website/docs/guides/catalog_subscription_and_sharing.html.markdown",
+    "website/docs/guides/container_service_extension_3_1_x.html.markdown",
+    "website/docs/guides/container_service_extension_4_x_cluster_management.html.markdown",
+    "website/docs/guides/container_service_extension_4_x_install.html.markdown",
+    "website/docs/guides/data_solution_extension.html.markdown",
+    "website/docs/guides/data_source_filters.html.markdown",
+    "website/docs/guides/importing_resources.html.markdown",
+    "website/docs/guides/ip_spaces.html.markdown",
+    "website/docs/guides/nsxt_alb.html.markdown",
+    "website/docs/guides/roles_management.html.markdown",
+    "website/docs/guides/site_org_association.html.markdown",
+    "website/docs/guides/vdc_groups.html.markdown",
+    "website/docs/guides/vm_guest_customization.html.markdown",
+    "website/docs/index.html.markdown",
+    "website/docs/r/api_filter.html.markdown",
+    "website/docs/r/api_token.html.markdown",
+    "website/docs/r/catalog.html.markdown",
+    "website/docs/r/catalog_access_control.html.markdown",
+    "website/docs/r/catalog_item.html.markdown",
+    "website/docs/r/catalog_media.html.markdown",
+    "website/docs/r/catalog_vapp_template.html.markdown",
+    "website/docs/r/certificate_library.html.markdown",
+    "website/docs/r/cloned_vapp.html.markdown",
+    "website/docs/r/cse_kubernetes_cluster.html.markdown",
+    "website/docs/r/dse_registry_configuration.html.markdown",
+    "website/docs/r/dse_solution_publish.html.markdown",
+    "website/docs/r/edgegateway.html.markdown",
+    "website/docs/r/edgegateway_settings.html.markdown",
+    "website/docs/r/edgegateway_vpn.html.markdown",
+    "website/docs/r/external_endpoint.html.markdown",
+    "website/docs/r/external_network.html.markdown",
+    "website/docs/r/external_network_v2.html.markdown",
+    "website/docs/r/global_role.html.markdown",
+    "website/docs/r/independent_disk.html.markdown",
+    "website/docs/r/inserted_media.html.markdown",
+    "website/docs/r/ip_space.html.markdown",
+    "website/docs/r/ip_space_custom_quota.html.markdown",
+    "website/docs/r/ip_space_ip_allocation.html.markdown",
+    "website/docs/r/ip_space_uplink.html.markdown",
+    "website/docs/r/lb_app_profile.html.markdown",
+    "website/docs/r/lb_app_rule.html.markdown",
+    "website/docs/r/lb_server_pool.html.markdown",
+    "website/docs/r/lb_service_monitor.html.markdown",
+    "website/docs/r/lb_virtual_server.html.markdown",
+    "website/docs/r/multisite_org_association.html.markdown",
+    "website/docs/r/multisite_site_association.html.markdown",
+    "website/docs/r/network_direct.html.markdown",
+    "website/docs/r/network_isolated.html.markdown",
+    "website/docs/r/network_isolated_v2.html.markdown",
+    "website/docs/r/network_pool.html.markdown",
+    "website/docs/r/network_routed.html.markdown",
+    "website/docs/r/network_routed_v2.html.markdown",
+    "website/docs/r/nsxt_alb_cloud.html.markdown",
+    "website/docs/r/nsxt_alb_controller.html.markdown",
+    "website/docs/r/nsxt_alb_edgegateway_service_engine_group.html.markdown",
+    "website/docs/r/nsxt_alb_pool.html.markdown",
+    "website/docs/r/nsxt_alb_service_engine_group.html.markdown",
+    "website/docs/r/nsxt_alb_settings.html.markdown",
+    "website/docs/r/nsxt_alb_virtual_service.html.markdown",
+    "website/docs/r/nsxt_alb_virtual_service_http_req_rules.html.markdown",
+    "website/docs/r/nsxt_alb_virtual_service_http_resp_rules.html.markdown",
+    "website/docs/r/nsxt_alb_virtual_service_http_sec_rules.html.markdown",
+    "website/docs/r/nsxt_app_port_profile.html.markdown",
+    "website/docs/r/nsxt_distributed_firewall.html.markdown",
+    "website/docs/r/nsxt_distributed_firewall_rule.html.markdown",
+    "website/docs/r/nsxt_dynamic_security_group.html.markdown",
+    "website/docs/r/nsxt_edgegateway.html.markdown",
+    "website/docs/r/nsxt_edgegateway_bgp_configuration.html.markdown",
+    "website/docs/r/nsxt_edgegateway_bgp_ip_prefix_list.html.markdown",
+    "website/docs/r/nsxt_edgegateway_bgp_neighbor.html.markdown",
+    "website/docs/r/nsxt_edgegateway_dhcp_forwarding.html.markdown",
+    "website/docs/r/nsxt_edgegateway_dhcpv6.html.markdown",
+    "website/docs/r/nsxt_edgegateway_dns.html.markdown",
+    "website/docs/r/nsxt_edgegateway_l2_vpn_tunnel.html.markdown",
+    "website/docs/r/nsxt_edgegateway_rate_limiting.html.markdown",
+    "website/docs/r/nsxt_edgegateway_static_route.html.markdown",
+    "website/docs/r/nsxt_firewall.html.markdown",
+    "website/docs/r/nsxt_global_default_segment_profile_template.html.markdown",
+    "website/docs/r/nsxt_ip_set.html.markdown",
+    "website/docs/r/nsxt_ipsec_vpn_tunnel.html.markdown",
+    "website/docs/r/nsxt_nat_rule.html.markdown",
+    "website/docs/r/nsxt_network_dhcp.html.markdown",
+    "website/docs/r/nsxt_network_dhcp_binding.html.markdown",
+    "website/docs/r/nsxt_network_imported.html.markdown",
+    "website/docs/r/nsxt_network_segment_profile.html.markdown",
+    "website/docs/r/nsxt_route_advertisement.html.markdown",
+    "website/docs/r/nsxt_security_group.html.markdown",
+    "website/docs/r/nsxt_segment_profile_template.html.markdown",
+    "website/docs/r/nsxv_dhcp_relay.html.markdown",
+    "website/docs/r/nsxv_distributed_firewall.html.markdown",
+    "website/docs/r/nsxv_dnat.html.markdown",
+    "website/docs/r/nsxv_firewall_rule.html.markdown",
+    "website/docs/r/nsxv_ip_set.html.markdown",
+    "website/docs/r/nsxv_snat.html.markdown",
+    "website/docs/r/org.html.markdown",
+    "website/docs/r/org_group.html.markdown",
+    "website/docs/r/org_ldap.html.markdown",
+    "website/docs/r/org_oidc.html.markdown",
+    "website/docs/r/org_saml.html.markdown",
+    "website/docs/r/org_user.html.markdown",
+    "website/docs/r/org_vdc.html.markdown",
+    "website/docs/r/org_vdc_access_control.html.markdown",
+    "website/docs/r/org_vdc_nsxt_network_profile.html.markdown",
+    "website/docs/r/org_vdc_template.html.markdown",
+    "website/docs/r/org_vdc_template_instance.html.markdown",
+    "website/docs/r/provider_vdc.html.markdown",
+    "website/docs/r/rde.html.markdown",
+    "website/docs/r/rde_interface.html.markdown",
+    "website/docs/r/rde_interface_behavior.html.markdown",
+    "website/docs/r/rde_type.html.markdown",
+    "website/docs/r/rde_type_behavior.html.markdown",
+    "website/docs/r/rde_type_behavior_acl.html.markdown",
+    "website/docs/r/rights_bundle.html.markdown",
+    "website/docs/r/role.html.markdown",
+    "website/docs/r/security_tag.html.markdown",
+    "website/docs/r/service_account.html.markdown",
+    "website/docs/r/solution_add_on.html.markdown",
+    "website/docs/r/solution_add_on_instance.html.markdown",
+    "website/docs/r/solution_add_on_instance_publish.html.markdown",
+    "website/docs/r/solution_landing_zone.html.markdown",
+    "website/docs/r/subscribed_catalog.html.markdown",
+    "website/docs/r/ui_plugin.html.markdown",
+    "website/docs/r/vapp.html.markdown",
+    "website/docs/r/vapp_access_control.html.markdown",
+    "website/docs/r/vapp_firewall_rules.html.markdown",
+    "website/docs/r/vapp_nat_rules.html.markdown",
+    "website/docs/r/vapp_network.html.markdown",
+    "website/docs/r/vapp_org_network.html.markdown",
+    "website/docs/r/vapp_static_routing.html.markdown",
+    "website/docs/r/vapp_vm.html.markdown",
+    "website/docs/r/vdc_group.html.markdown",
+    "website/docs/r/vm.html.markdown",
+    "website/docs/r/vm_affinity_rule.html.markdown",
+    "website/docs/r/vm_internal_disk.html.markdown",
+    "website/docs/r/vm_placement_policy.html.markdown",
+    "website/docs/r/vm_sizing_policy.html.markdown",
+    "website/docs/r/vm_vgpu_policy.html.markdown"
+  ],
+  "examples": [
+    "examples/container-service-extension-3.1.x/3.8-cse-3.1.x-install.tf",
+    "examples/container-service-extension-3.1.x/cse-install.sh",
+    "examples/container-service-extension-3.1.x/variables-cse.tf",
+    "examples/container-service-extension-3.1.x/variables-provider.tf",
+    "examples/container-service-extension/v4.0/schemas/capvcd-type-schema-v1.1.0.json",
+    "examples/container-service-extension/v4.0/schemas/vcdkeconfig-type-schema-v1.0.0.json",
+    "examples/container-service-extension/v4.1/cluster/3.11-cluster-creation.tf",
+    "examples/container-service-extension/v4.1/cluster/cluster-template-v1.25.7.yaml",
+    "examples/container-service-extension/v4.1/cluster/variables.tf",
+    "examples/container-service-extension/v4.1/install/step1/3.11-cse-install-1-provider-config.tf",
+    "examples/container-service-extension/v4.1/install/step1/3.11-cse-install-2-cse-server-prerequisites.tf",
+    "examples/container-service-extension/v4.1/install/step1/3.11-cse-install-3-cse-server-settings.tf",
+    "examples/container-service-extension/v4.1/install/step1/variables.tf",
+    "examples/container-service-extension/v4.1/install/step2/3.11-cse-install-4-provider-config.tf",
+    "examples/container-service-extension/v4.1/install/step2/3.11-cse-install-5-infrastructure.tf",
+    "examples/container-service-extension/v4.1/install/step2/3.11-cse-install-6-ovas.tf",
+    "examples/container-service-extension/v4.1/install/step2/3.11-cse-install-7-cse-server-init.tf",
+    "examples/container-service-extension/v4.1/install/step2/3.11-cse-install-8-optionals.tf",
+    "examples/container-service-extension/v4.1/install/step2/variables.tf",
+    "examples/container-service-extension/v4.1/schemas/capvcd-type-schema-v1.2.0.json",
+    "examples/container-service-extension/v4.1/schemas/vcdkeconfig-type-schema-v1.1.0.json",
+    "examples/container-service-extension/v4.2/install/step1/3.11-cse-install-1-provider-config.tf",
+    "examples/container-service-extension/v4.2/install/step1/3.11-cse-install-2-cse-server-prerequisites.tf",
+    "examples/container-service-extension/v4.2/install/step1/3.11-cse-install-3-cse-server-settings.tf",
+    "examples/container-service-extension/v4.2/install/step1/variables.tf",
+    "examples/container-service-extension/v4.2/install/step2/3.11-cse-install-4-provider-config.tf",
+    "examples/container-service-extension/v4.2/install/step2/3.11-cse-install-5-infrastructure.tf",
+    "examples/container-service-extension/v4.2/install/step2/3.11-cse-install-6-ovas.tf",
+    "examples/container-service-extension/v4.2/install/step2/3.11-cse-install-7-cse-server-init.tf",
+    "examples/container-service-extension/v4.2/install/step2/3.11-cse-install-8-optionals.tf",
+    "examples/container-service-extension/v4.2/install/step2/variables.tf",
+    "examples/container-service-extension/v4.2/schemas/capvcd-type-schema-v1.3.0.json",
+    "examples/container-service-extension/v4.2/schemas/vcdkeconfig-type-schema-v1.1.0.json",
+    "examples/data-solution-extension/step-1-install-solution-add-on/main.tf",
+    "examples/data-solution-extension/step-1-install-solution-add-on/variables.tf",
+    "examples/data-solution-extension/step-1-install-solution-add-on/versions.tf",
+    "examples/data-solution-extension/step-2-publish-data-solution/main.tf",
+    "examples/data-solution-extension/step-2-publish-data-solution/variables.tf",
+    "examples/data-solution-extension/step-2-publish-data-solution/versions.tf",
+    "examples/importing/catalog-contents/catalog-sharing/3.11-catalog-share.tf",
+    "examples/importing/catalog-contents/catalog-sharing/3.11-provider.tf",
+    "examples/importing/catalog-contents/catalog-sharing/versions.tf",
+    "examples/importing/catalog-contents/catalog-using/3.11-catalog-using.tf",
+    "examples/importing/catalog-contents/catalog-using/3.11-provider.tf",
+    "examples/importing/catalog-contents/catalog-using/versions.tf",
+    "examples/importing/vapp-vm/3.11-cloned-vapps.tf",
+    "examples/importing/vapp-vm/3.11-provider.tf",
+    "examples/importing/vapp-vm/3.11-vapp-template.tf",
+    "examples/importing/vapp-vm/versions.tf",
+    "examples/multi-site/org-all-at-once/config.tf",
+    "examples/multi-site/org-all-at-once/variables.tf",
+    "examples/multi-site/org-all-at-once/versions.tf",
+    "examples/multi-site/site-all-at-once/config1.tf",
+    "examples/multi-site/site-all-at-once/config1a.tf",
+    "examples/multi-site/site-all-at-once/config2.tf",
+    "examples/multi-site/site-all-at-once/config2a.tf",
+    "examples/multi-site/site-all-at-once/variables.tf",
+    "examples/multi-site/site-all-at-once/versions.tf",
+    "examples/nsxt-resources/3.2-sample.tf",
+    "examples/nsxt-resources/3.3-ipsec-vpn.tf",
+    "examples/nsxt-resources/3.3-nat-fw.tf",
+    "examples/roles-management/3.3-roles-provider.tf",
+    "examples/roles-management/3.3-roles-tenant.tf",
+    "examples/roles-management/3.3-variables.tf",
+    "examples/subscribed_catalog/publisher/3.8-catalog_publisher.tf",
+    "examples/subscribed_catalog/publisher/versions.tf",
+    "examples/subscribed_catalog/subscriber/3.8-catalog_subscriber.tf",
+    "examples/subscribed_catalog/subscriber/versions.tf"
+  ],
+  "key": "vmware",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/vmware/vcd/3.14.2/docs",
+  "published_at": "2026-07-10T18:36:37Z",
+  "registry": "https://registry.terraform.io/v1/providers/vmware/vcd/3.14.2",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/api_filter.html.markdown",
+      "slug": "api_filter",
+      "subcategory": "",
+      "title": "api_filter"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/catalog.html.markdown",
+      "slug": "catalog",
+      "subcategory": "",
+      "title": "catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/catalog_access_control.html.markdown",
+      "slug": "catalog_access_control",
+      "subcategory": "",
+      "title": "catalog_access_control"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/catalog_item.html.markdown",
+      "slug": "catalog_item",
+      "subcategory": "",
+      "title": "catalog_item"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/catalog_media.html.markdown",
+      "slug": "catalog_media",
+      "subcategory": "",
+      "title": "catalog_media"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/catalog_vapp_template.html.markdown",
+      "slug": "catalog_vapp_template",
+      "subcategory": "",
+      "title": "catalog_vapp_template"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/certificate_library.html.markdown",
+      "slug": "certificate_library",
+      "subcategory": "",
+      "title": "certificate_library"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/cse_kubernetes_cluster.html.markdown",
+      "slug": "cse_kubernetes_cluster",
+      "subcategory": "",
+      "title": "cse_kubernetes_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/dse_registry_configuration.html.markdown",
+      "slug": "dse_registry_configuration",
+      "subcategory": "",
+      "title": "dse_registry_configuration"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/dse_solution_publish.html.markdown",
+      "slug": "dse_solution_publish",
+      "subcategory": "",
+      "title": "dse_solution_publish"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/edgegateway.html.markdown",
+      "slug": "edgegateway",
+      "subcategory": "",
+      "title": "edgegateway"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/external_endpoint.html.markdown",
+      "slug": "external_endpoint",
+      "subcategory": "",
+      "title": "external_endpoint"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/external_network.html.markdown",
+      "slug": "external_network",
+      "subcategory": "",
+      "title": "external_network"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/external_network_v2.html.markdown",
+      "slug": "external_network_v2",
+      "subcategory": "",
+      "title": "external_network_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/global_role.html.markdown",
+      "slug": "global_role",
+      "subcategory": "",
+      "title": "global_role"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/independent_disk.html.markdown",
+      "slug": "independent_disk",
+      "subcategory": "",
+      "title": "independent_disk"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ip_space.html.markdown",
+      "slug": "ip_space",
+      "subcategory": "",
+      "title": "ip_space"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ip_space_custom_quota.html.markdown",
+      "slug": "ip_space_custom_quota",
+      "subcategory": "",
+      "title": "ip_space_custom_quota"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ip_space_ip_allocation.html.markdown",
+      "slug": "ip_space_ip_allocation",
+      "subcategory": "",
+      "title": "ip_space_ip_allocation"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ip_space_uplink.html.markdown",
+      "slug": "ip_space_uplink",
+      "subcategory": "",
+      "title": "ip_space_uplink"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lb_app_profile.html.markdown",
+      "slug": "lb_app_profile",
+      "subcategory": "",
+      "title": "lb_app_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lb_app_rule.html.markdown",
+      "slug": "lb_app_rule",
+      "subcategory": "",
+      "title": "lb_app_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lb_server_pool.html.markdown",
+      "slug": "lb_server_pool",
+      "subcategory": "",
+      "title": "lb_server_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lb_service_monitor.html.markdown",
+      "slug": "lb_service_monitor",
+      "subcategory": "",
+      "title": "lb_service_monitor"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lb_virtual_server.html.markdown",
+      "slug": "lb_virtual_server",
+      "subcategory": "",
+      "title": "lb_virtual_server"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/multisite_org_association.html.markdown",
+      "slug": "multisite_org_association",
+      "subcategory": "",
+      "title": "multisite_org_association"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/multisite_org_data.html.markdown",
+      "slug": "multisite_org_data",
+      "subcategory": "",
+      "title": "multisite_org_data"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/multisite_site.html.markdown",
+      "slug": "multisite_site",
+      "subcategory": "",
+      "title": "multisite_site"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/multisite_site_association.html.markdown",
+      "slug": "multisite_site_association",
+      "subcategory": "",
+      "title": "multisite_site_association"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/multisite_site_data.html.markdown",
+      "slug": "multisite_site_data",
+      "subcategory": "",
+      "title": "multisite_site_data"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/network_direct.html.markdown",
+      "slug": "network_direct",
+      "subcategory": "",
+      "title": "network_direct"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/network_isolated.html.markdown",
+      "slug": "network_isolated",
+      "subcategory": "",
+      "title": "network_isolated"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/network_isolated_v2.html.markdown",
+      "slug": "network_isolated_v2",
+      "subcategory": "",
+      "title": "network_isolated_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/network_pool.html.markdown",
+      "slug": "network_pool",
+      "subcategory": "",
+      "title": "network_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/network_routed.html.markdown",
+      "slug": "network_routed",
+      "subcategory": "",
+      "title": "network_routed"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/network_routed_v2.html.markdown",
+      "slug": "network_routed_v2",
+      "subcategory": "",
+      "title": "network_routed_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_alb_cloud.html.markdown",
+      "slug": "nsxt_alb_cloud",
+      "subcategory": "",
+      "title": "nsxt_alb_cloud"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_alb_controller.html.markdown",
+      "slug": "nsxt_alb_controller",
+      "subcategory": "",
+      "title": "nsxt_alb_controller"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_alb_edgegateway_service_engine_group.html.markdown",
+      "slug": "nsxt_alb_edgegateway_service_engine_group",
+      "subcategory": "",
+      "title": "nsxt_alb_edgegateway_service_engine_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_alb_importable_cloud.html.markdown",
+      "slug": "nsxt_alb_importable_cloud",
+      "subcategory": "",
+      "title": "nsxt_alb_importable_cloud"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_alb_pool.html.markdown",
+      "slug": "nsxt_alb_pool",
+      "subcategory": "",
+      "title": "nsxt_alb_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_alb_service_engine_group.html.markdown",
+      "slug": "nsxt_alb_service_engine_group",
+      "subcategory": "",
+      "title": "nsxt_alb_service_engine_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_alb_settings.html.markdown",
+      "slug": "nsxt_alb_settings",
+      "subcategory": "",
+      "title": "nsxt_alb_settings"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_alb_virtual_service.html.markdown",
+      "slug": "nsxt_alb_virtual_service",
+      "subcategory": "",
+      "title": "nsxt_alb_virtual_service"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_alb_virtual_service_http_req_rules.html.markdown",
+      "slug": "nsxt_alb_virtual_service_http_req_rules",
+      "subcategory": "",
+      "title": "nsxt_alb_virtual_service_http_req_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_alb_virtual_service_http_resp_rules.html.markdown",
+      "slug": "nsxt_alb_virtual_service_http_resp_rules",
+      "subcategory": "",
+      "title": "nsxt_alb_virtual_service_http_resp_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_alb_virtual_service_http_sec_rules.html.markdown",
+      "slug": "nsxt_alb_virtual_service_http_sec_rules",
+      "subcategory": "",
+      "title": "nsxt_alb_virtual_service_http_sec_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_app_port_profile.html.markdown",
+      "slug": "nsxt_app_port_profile",
+      "subcategory": "",
+      "title": "nsxt_app_port_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_distributed_firewall.html.markdown",
+      "slug": "nsxt_distributed_firewall",
+      "subcategory": "",
+      "title": "nsxt_distributed_firewall"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_distributed_firewall_rule.html.markdown",
+      "slug": "nsxt_distributed_firewall_rule",
+      "subcategory": "",
+      "title": "nsxt_distributed_firewall_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_dynamic_security_group.html.markdown",
+      "slug": "nsxt_dynamic_security_group",
+      "subcategory": "",
+      "title": "nsxt_dynamic_security_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_edge_cluster.html.markdown",
+      "slug": "nsxt_edge_cluster",
+      "subcategory": "",
+      "title": "nsxt_edge_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_edgegateway.html.markdown",
+      "slug": "nsxt_edgegateway",
+      "subcategory": "",
+      "title": "nsxt_edgegateway"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_edgegateway_bgp_configuration.html.markdown",
+      "slug": "nsxt_edgegateway_bgp_configuration",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_bgp_configuration"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_edgegateway_bgp_ip_prefix_list.html.markdown",
+      "slug": "nsxt_edgegateway_bgp_ip_prefix_list",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_bgp_ip_prefix_list"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_edgegateway_bgp_neighbor.html.markdown",
+      "slug": "nsxt_edgegateway_bgp_neighbor",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_bgp_neighbor"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_edgegateway_dhcp_forwarding.html.markdown",
+      "slug": "nsxt_edgegateway_dhcp_forwarding",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_dhcp_forwarding"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_edgegateway_dhcpv6.html.markdown",
+      "slug": "nsxt_edgegateway_dhcpv6",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_dhcpv6"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_edgegateway_dns.html.markdown",
+      "slug": "nsxt_edgegateway_dns",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_dns"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_edgegateway_l2_vpn_tunnel.html.markdown",
+      "slug": "nsxt_edgegateway_l2_vpn_tunnel",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_l2_vpn_tunnel"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_edgegateway_qos_profile.html.markdown",
+      "slug": "nsxt_edgegateway_qos_profile",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_qos_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_edgegateway_rate_limiting.html.markdown",
+      "slug": "nsxt_edgegateway_rate_limiting",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_rate_limiting"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_edgegateway_static_route.html.markdown",
+      "slug": "nsxt_edgegateway_static_route",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_static_route"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_firewall.html.markdown",
+      "slug": "nsxt_firewall",
+      "subcategory": "",
+      "title": "nsxt_firewall"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_global_default_segment_profile_template.html.markdown",
+      "slug": "nsxt_global_default_segment_profile_template",
+      "subcategory": "",
+      "title": "nsxt_global_default_segment_profile_template"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_ipsec_vpn_tunnel.html.markdown",
+      "slug": "nsxt_ipsec_vpn_tunnel",
+      "subcategory": "",
+      "title": "nsxt_ipsec_vpn_tunnel"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_ip_set.html.markdown",
+      "slug": "nsxt_ip_set",
+      "subcategory": "",
+      "title": "nsxt_ip_set"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_manager.html.markdown",
+      "slug": "nsxt_manager",
+      "subcategory": "",
+      "title": "nsxt_manager"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_nat_rule.html.markdown",
+      "slug": "nsxt_nat_rule",
+      "subcategory": "",
+      "title": "nsxt_nat_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_network_context_profile.html.markdown",
+      "slug": "nsxt_network_context_profile",
+      "subcategory": "",
+      "title": "nsxt_network_context_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_network_dhcp.html.markdown",
+      "slug": "nsxt_network_dhcp",
+      "subcategory": "",
+      "title": "nsxt_network_dhcp"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_network_dhcp_binding.html.markdown",
+      "slug": "nsxt_network_dhcp_binding",
+      "subcategory": "",
+      "title": "nsxt_network_dhcp_binding"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_network_imported.html.markdown",
+      "slug": "nsxt_network_imported",
+      "subcategory": "",
+      "title": "nsxt_network_imported"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_network_segment_profile.html.markdown",
+      "slug": "nsxt_network_segment_profile",
+      "subcategory": "",
+      "title": "nsxt_network_segment_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_route_advertisement.html.markdown",
+      "slug": "nsxt_route_advertisement",
+      "subcategory": "",
+      "title": "nsxt_route_advertisement"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_security_group.html.markdown",
+      "slug": "nsxt_security_group",
+      "subcategory": "",
+      "title": "nsxt_security_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_segment_ip_discovery_profile.html.markdown",
+      "slug": "nsxt_segment_ip_discovery_profile",
+      "subcategory": "",
+      "title": "nsxt_segment_ip_discovery_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_segment_mac_discovery_profile.html.markdown",
+      "slug": "nsxt_segment_mac_discovery_profile",
+      "subcategory": "",
+      "title": "nsxt_segment_mac_discovery_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_segment_profile_template.html.markdown",
+      "slug": "nsxt_segment_profile_template",
+      "subcategory": "",
+      "title": "nsxt_segment_profile_template"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_segment_qos_profile.html.markdown",
+      "slug": "nsxt_segment_qos_profile",
+      "subcategory": "",
+      "title": "nsxt_segment_qos_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_segment_security_profile.html.markdown",
+      "slug": "nsxt_segment_security_profile",
+      "subcategory": "",
+      "title": "nsxt_segment_security_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_segment_spoof_guard_profile.html.markdown",
+      "slug": "nsxt_segment_spoof_guard_profile",
+      "subcategory": "",
+      "title": "nsxt_segment_spoof_guard_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_tier0_router.html.markdown",
+      "slug": "nsxt_tier0_router",
+      "subcategory": "",
+      "title": "nsxt_tier0_router"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxt_tier0_router_interface.html.markdown",
+      "slug": "nsxt_tier0_router_interface",
+      "subcategory": "",
+      "title": "nsxt_tier0_router_interface"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxv_application.html.markdown",
+      "slug": "nsxv_application",
+      "subcategory": "",
+      "title": "nsxv_application"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxv_application_finder.html.markdown",
+      "slug": "nsxv_application_finder",
+      "subcategory": "",
+      "title": "nsxv_application_finder"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxv_application_group.html.markdown",
+      "slug": "nsxv_application_group",
+      "subcategory": "",
+      "title": "nsxv_application_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxv_dhcp_relay.html.markdown",
+      "slug": "nsxv_dhcp_relay",
+      "subcategory": "",
+      "title": "nsxv_dhcp_relay"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxv_distributed_firewall.html.markdown",
+      "slug": "nsxv_distributed_firewall",
+      "subcategory": "",
+      "title": "nsxv_distributed_firewall"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxv_dnat.html.markdown",
+      "slug": "nsxv_dnat",
+      "subcategory": "",
+      "title": "nsxv_dnat"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxv_firewall_rule.html.markdown",
+      "slug": "nsxv_firewall_rule",
+      "subcategory": "",
+      "title": "nsxv_firewall_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxv_ip_set.html.markdown",
+      "slug": "nsxv_ip_set",
+      "subcategory": "",
+      "title": "nsxv_ip_set"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nsxv_snat.html.markdown",
+      "slug": "nsxv_snat",
+      "subcategory": "",
+      "title": "nsxv_snat"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/org.html.markdown",
+      "slug": "org",
+      "subcategory": "",
+      "title": "org"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/org_group.html.markdown",
+      "slug": "org_group",
+      "subcategory": "",
+      "title": "org_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/org_ldap.html.markdown",
+      "slug": "org_ldap",
+      "subcategory": "",
+      "title": "org_ldap"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/org_oidc.html.markdown",
+      "slug": "org_oidc",
+      "subcategory": "",
+      "title": "org_oidc"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/org_saml.html.markdown",
+      "slug": "org_saml",
+      "subcategory": "",
+      "title": "org_saml"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/org_saml_metadata.html.markdown",
+      "slug": "org_saml_metadata",
+      "subcategory": "",
+      "title": "org_saml_metadata"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/org_user.html.markdown",
+      "slug": "org_user",
+      "subcategory": "",
+      "title": "org_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/org_vdc.html.markdown",
+      "slug": "org_vdc",
+      "subcategory": "",
+      "title": "org_vdc"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/org_vdc_nsxt_network_profile.html.markdown",
+      "slug": "org_vdc_nsxt_network_profile",
+      "subcategory": "",
+      "title": "org_vdc_nsxt_network_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/org_vdc_template.html.markdown",
+      "slug": "org_vdc_template",
+      "subcategory": "",
+      "title": "org_vdc_template"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/portgroup.html.markdown",
+      "slug": "portgroup",
+      "subcategory": "",
+      "title": "portgroup"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/provider_vdc.html.markdown",
+      "slug": "provider_vdc",
+      "subcategory": "",
+      "title": "provider_vdc"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/rde.html.markdown",
+      "slug": "rde",
+      "subcategory": "",
+      "title": "rde"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/rde_behavior_invocation.html.markdown",
+      "slug": "rde_behavior_invocation",
+      "subcategory": "",
+      "title": "rde_behavior_invocation"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/rde_interface.html.markdown",
+      "slug": "rde_interface",
+      "subcategory": "",
+      "title": "rde_interface"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/rde_interface_behavior.html.markdown",
+      "slug": "rde_interface_behavior",
+      "subcategory": "",
+      "title": "rde_interface_behavior"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/rde_type.html.markdown",
+      "slug": "rde_type",
+      "subcategory": "",
+      "title": "rde_type"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/rde_type_behavior.html.markdown",
+      "slug": "rde_type_behavior",
+      "subcategory": "",
+      "title": "rde_type_behavior"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/rde_type_behavior_acl.html.markdown",
+      "slug": "rde_type_behavior_acl",
+      "subcategory": "",
+      "title": "rde_type_behavior_acl"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/resource_list.html.markdown",
+      "slug": "resource_list",
+      "subcategory": "",
+      "title": "resource_list"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/resource_pool.html.markdown",
+      "slug": "resource_pool",
+      "subcategory": "",
+      "title": "resource_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/resource_schema.html.markdown",
+      "slug": "resource_schema",
+      "subcategory": "",
+      "title": "resource_schema"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/right.html.markdown",
+      "slug": "right",
+      "subcategory": "",
+      "title": "right"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/rights_bundle.html.markdown",
+      "slug": "rights_bundle",
+      "subcategory": "",
+      "title": "rights_bundle"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/role.html.markdown",
+      "slug": "role",
+      "subcategory": "",
+      "title": "role"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/service_account.html.markdown",
+      "slug": "service_account",
+      "subcategory": "",
+      "title": "service_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/solution_add_on.html.markdown",
+      "slug": "solution_add_on",
+      "subcategory": "",
+      "title": "solution_add_on"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/solution_add_on_instance.html.markdown",
+      "slug": "solution_add_on_instance",
+      "subcategory": "",
+      "title": "solution_add_on_instance"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/solution_add_on_instance_publish.html.markdown",
+      "slug": "solution_add_on_instance_publish",
+      "subcategory": "",
+      "title": "solution_add_on_instance_publish"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/solution_landing_zone.html.markdown",
+      "slug": "solution_landing_zone",
+      "subcategory": "",
+      "title": "solution_landing_zone"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/storage_profile.html.markdown",
+      "slug": "storage_profile",
+      "subcategory": "",
+      "title": "storage_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/subscribed_catalog.html.markdown",
+      "slug": "subscribed_catalog",
+      "subcategory": "",
+      "title": "subscribed_catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/task.html.markdown",
+      "slug": "task",
+      "subcategory": "",
+      "title": "task"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ui_plugin.html.markdown",
+      "slug": "ui_plugin",
+      "subcategory": "",
+      "title": "ui_plugin"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vapp.html.markdown",
+      "slug": "vapp",
+      "subcategory": "",
+      "title": "vapp"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vapp_network.html.markdown",
+      "slug": "vapp_network",
+      "subcategory": "",
+      "title": "vapp_network"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vapp_org_network.html.markdown",
+      "slug": "vapp_org_network",
+      "subcategory": "",
+      "title": "vapp_org_network"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vapp_vm.html.markdown",
+      "slug": "vapp_vm",
+      "subcategory": "",
+      "title": "vapp_vm"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vcenter.html.markdown",
+      "slug": "vcenter",
+      "subcategory": "",
+      "title": "vcenter"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vdc_group.html.markdown",
+      "slug": "vdc_group",
+      "subcategory": "",
+      "title": "vdc_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/version.html.markdown",
+      "slug": "version",
+      "subcategory": "",
+      "title": "version"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vgpu_profile.html.markdown",
+      "slug": "vgpu_profile",
+      "subcategory": "",
+      "title": "vgpu_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm.html.markdown",
+      "slug": "vm",
+      "subcategory": "",
+      "title": "vm"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_affinity_rule.html.markdown",
+      "slug": "vm_affinity_rule",
+      "subcategory": "",
+      "title": "vm_affinity_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_group.html.markdown",
+      "slug": "vm_group",
+      "subcategory": "",
+      "title": "vm_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_placement_policy.html.markdown",
+      "slug": "vm_placement_policy",
+      "subcategory": "",
+      "title": "vm_placement_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_sizing_policy.html.markdown",
+      "slug": "vm_sizing_policy",
+      "subcategory": "",
+      "title": "vm_sizing_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vm_vgpu_policy.html.markdown",
+      "slug": "vm_vgpu_policy",
+      "subcategory": "",
+      "title": "vm_vgpu_policy"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/catalog_subscription_and_sharing.html.markdown",
+      "slug": "catalog_subscription_and_sharing",
+      "subcategory": "",
+      "title": "VMware Cloud Director: Catalog Subscription and Sharing"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/container_service_extension_3_1_x.html.markdown",
+      "slug": "container_service_extension_3_1_x",
+      "subcategory": "",
+      "title": "VMware Cloud Director: Container Service Extension v3.1.x"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/container_service_extension_4_x_cluster_management.html.markdown",
+      "slug": "container_service_extension_4_x_cluster_management",
+      "subcategory": "",
+      "title": "VMware Cloud Director: Container Service Extension v4.1 Kubernetes clusters management"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/container_service_extension_4_x_install.html.markdown",
+      "slug": "container_service_extension_4_x_install",
+      "subcategory": "",
+      "title": "VMware Cloud Director: Container Service Extension 4.2 installation"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/data_solution_extension.html.markdown",
+      "slug": "data_solution_extension",
+      "subcategory": "",
+      "title": "VMware Cloud Director: Data Solution Extension guide"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/data_source_filters.html.markdown",
+      "slug": "data_source_filters",
+      "subcategory": "",
+      "title": "VMware Cloud Director: Data Source Filters"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/importing_resources.html.markdown",
+      "slug": "importing_resources",
+      "subcategory": "",
+      "title": "VMware Cloud Director: Importing resources"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/ip_spaces.html.markdown",
+      "slug": "ip_spaces",
+      "subcategory": "",
+      "title": "VMware Cloud Director: IP Spaces"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/nsxt_alb.html.markdown",
+      "slug": "nsxt_alb",
+      "subcategory": "",
+      "title": "VMware Cloud Director: Avi Load Balancer"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/roles_management.html.markdown",
+      "slug": "roles_management",
+      "subcategory": "",
+      "title": "VMware Cloud Director: Roles Management"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/site_org_association.html.markdown",
+      "slug": "site_org_association",
+      "subcategory": "",
+      "title": "VMware Cloud Director: Site and Org Association"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/vdc_groups.html.markdown",
+      "slug": "vdc_groups",
+      "subcategory": "",
+      "title": "VMware Cloud Director: VDC Groups"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/vm_guest_customization.html.markdown",
+      "slug": "vm_guest_customization",
+      "subcategory": "",
+      "title": "VMware Cloud Director: VM Guest Customization"
+    },
+    {
+      "category": "overview",
+      "path": "website/docs/index.html.markdown",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/api_filter.html.markdown",
+      "slug": "api_filter",
+      "subcategory": "",
+      "title": "api_filter"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/api_token.html.markdown",
+      "slug": "api_token",
+      "subcategory": "",
+      "title": "api_token"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/catalog.html.markdown",
+      "slug": "catalog",
+      "subcategory": "",
+      "title": "catalog"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/catalog_access_control.html.markdown",
+      "slug": "catalog_access_control",
+      "subcategory": "",
+      "title": "catalog_access_control"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/catalog_item.html.markdown",
+      "slug": "catalog_item",
+      "subcategory": "",
+      "title": "catalog_item"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/catalog_media.html.markdown",
+      "slug": "catalog_media",
+      "subcategory": "",
+      "title": "catalog_media"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/catalog_vapp_template.html.markdown",
+      "slug": "catalog_vapp_template",
+      "subcategory": "",
+      "title": "catalog_vapp_template"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/certificate_library.html.markdown",
+      "slug": "certificate_library",
+      "subcategory": "",
+      "title": "certificate_library"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/cloned_vapp.html.markdown",
+      "slug": "cloned_vapp",
+      "subcategory": "",
+      "title": "cloned_vapp"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/cse_kubernetes_cluster.html.markdown",
+      "slug": "cse_kubernetes_cluster",
+      "subcategory": "",
+      "title": "cse_kubernetes_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/dse_registry_configuration.html.markdown",
+      "slug": "dse_registry_configuration",
+      "subcategory": "",
+      "title": "dse_registry_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/dse_solution_publish.html.markdown",
+      "slug": "dse_solution_publish",
+      "subcategory": "",
+      "title": "dse_solution_publish"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/edgegateway.html.markdown",
+      "slug": "edgegateway",
+      "subcategory": "",
+      "title": "edgegateway"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/edgegateway_settings.html.markdown",
+      "slug": "edgegateway_settings",
+      "subcategory": "",
+      "title": "edgegateway_settings"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/edgegateway_vpn.html.markdown",
+      "slug": "edgegateway_vpn",
+      "subcategory": "",
+      "title": "edgegateway_vpn"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/external_endpoint.html.markdown",
+      "slug": "external_endpoint",
+      "subcategory": "",
+      "title": "external_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/external_network.html.markdown",
+      "slug": "external_network",
+      "subcategory": "",
+      "title": "external_network"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/external_network_v2.html.markdown",
+      "slug": "external_network_v2",
+      "subcategory": "",
+      "title": "external_network_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/global_role.html.markdown",
+      "slug": "global_role",
+      "subcategory": "",
+      "title": "global_role"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/independent_disk.html.markdown",
+      "slug": "independent_disk",
+      "subcategory": "",
+      "title": "independent_disk"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/inserted_media.html.markdown",
+      "slug": "inserted_media",
+      "subcategory": "",
+      "title": "inserted_media"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ip_space.html.markdown",
+      "slug": "ip_space",
+      "subcategory": "",
+      "title": "ip_space"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ip_space_custom_quota.html.markdown",
+      "slug": "ip_space_custom_quota",
+      "subcategory": "",
+      "title": "ip_space_custom_quota"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ip_space_ip_allocation.html.markdown",
+      "slug": "ip_space_ip_allocation",
+      "subcategory": "",
+      "title": "ip_space_ip_allocation"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ip_space_uplink.html.markdown",
+      "slug": "ip_space_uplink",
+      "subcategory": "",
+      "title": "ip_space_uplink"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_app_profile.html.markdown",
+      "slug": "lb_app_profile",
+      "subcategory": "",
+      "title": "lb_app_profile"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_app_rule.html.markdown",
+      "slug": "lb_app_rule",
+      "subcategory": "",
+      "title": "lb_app_rule"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_server_pool.html.markdown",
+      "slug": "lb_server_pool",
+      "subcategory": "",
+      "title": "lb_server_pool"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_service_monitor.html.markdown",
+      "slug": "lb_service_monitor",
+      "subcategory": "",
+      "title": "lb_service_monitor"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_virtual_server.html.markdown",
+      "slug": "lb_virtual_server",
+      "subcategory": "",
+      "title": "lb_virtual_server"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/multisite_org_association.html.markdown",
+      "slug": "multisite_org_association",
+      "subcategory": "",
+      "title": "multisite_org_association"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/multisite_site_association.html.markdown",
+      "slug": "multisite_site_association",
+      "subcategory": "",
+      "title": "multisite_site_association"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/network_direct.html.markdown",
+      "slug": "network_direct",
+      "subcategory": "",
+      "title": "network_direct"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/network_isolated.html.markdown",
+      "slug": "network_isolated",
+      "subcategory": "",
+      "title": "network_isolated"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/network_isolated_v2.html.markdown",
+      "slug": "network_isolated_v2",
+      "subcategory": "",
+      "title": "network_isolated_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/network_pool.html.markdown",
+      "slug": "network_pool",
+      "subcategory": "",
+      "title": "network_pool"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/network_routed.html.markdown",
+      "slug": "network_routed",
+      "subcategory": "",
+      "title": "network_routed"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/network_routed_v2.html.markdown",
+      "slug": "network_routed_v2",
+      "subcategory": "",
+      "title": "network_routed_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_alb_cloud.html.markdown",
+      "slug": "nsxt_alb_cloud",
+      "subcategory": "",
+      "title": "nsxt_alb_cloud"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_alb_controller.html.markdown",
+      "slug": "nsxt_alb_controller",
+      "subcategory": "",
+      "title": "nsxt_alb_controller"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_alb_edgegateway_service_engine_group.html.markdown",
+      "slug": "nsxt_alb_edgegateway_service_engine_group",
+      "subcategory": "",
+      "title": "nsxt_alb_edgegateway_service_engine_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_alb_pool.html.markdown",
+      "slug": "nsxt_alb_pool",
+      "subcategory": "",
+      "title": "nsxt_alb_pool"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_alb_service_engine_group.html.markdown",
+      "slug": "nsxt_alb_service_engine_group",
+      "subcategory": "",
+      "title": "nsxt_alb_service_engine_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_alb_settings.html.markdown",
+      "slug": "nsxt_alb_settings",
+      "subcategory": "",
+      "title": "nsxt_alb_settings"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_alb_virtual_service.html.markdown",
+      "slug": "nsxt_alb_virtual_service",
+      "subcategory": "",
+      "title": "nsxt_alb_virtual_service"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_alb_virtual_service_http_req_rules.html.markdown",
+      "slug": "nsxt_alb_virtual_service_http_req_rules",
+      "subcategory": "",
+      "title": "nsxt_alb_virtual_service_http_req_rules"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_alb_virtual_service_http_resp_rules.html.markdown",
+      "slug": "nsxt_alb_virtual_service_http_resp_rules",
+      "subcategory": "",
+      "title": "nsxt_alb_virtual_service_http_resp_rules"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_alb_virtual_service_http_sec_rules.html.markdown",
+      "slug": "nsxt_alb_virtual_service_http_sec_rules",
+      "subcategory": "",
+      "title": "nsxt_alb_virtual_service_http_sec_rules"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_app_port_profile.html.markdown",
+      "slug": "nsxt_app_port_profile",
+      "subcategory": "",
+      "title": "nsxt_app_port_profile"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_distributed_firewall.html.markdown",
+      "slug": "nsxt_distributed_firewall",
+      "subcategory": "",
+      "title": "nsxt_distributed_firewall"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_distributed_firewall_rule.html.markdown",
+      "slug": "nsxt_distributed_firewall_rule",
+      "subcategory": "",
+      "title": "nsxt_distributed_firewall_rule"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_dynamic_security_group.html.markdown",
+      "slug": "nsxt_dynamic_security_group",
+      "subcategory": "",
+      "title": "nsxt_dynamic_security_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_edgegateway.html.markdown",
+      "slug": "nsxt_edgegateway",
+      "subcategory": "",
+      "title": "nsxt_edgegateway"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_edgegateway_bgp_configuration.html.markdown",
+      "slug": "nsxt_edgegateway_bgp_configuration",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_bgp_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_edgegateway_bgp_ip_prefix_list.html.markdown",
+      "slug": "nsxt_edgegateway_bgp_ip_prefix_list",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_bgp_ip_prefix_list"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_edgegateway_bgp_neighbor.html.markdown",
+      "slug": "nsxt_edgegateway_bgp_neighbor",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_bgp_neighbor"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_edgegateway_dhcp_forwarding.html.markdown",
+      "slug": "nsxt_edgegateway_dhcp_forwarding",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_dhcp_forwarding"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_edgegateway_dhcpv6.html.markdown",
+      "slug": "nsxt_edgegateway_dhcpv6",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_dhcpv6"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_edgegateway_dns.html.markdown",
+      "slug": "nsxt_edgegateway_dns",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_dns"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_edgegateway_l2_vpn_tunnel.html.markdown",
+      "slug": "nsxt_edgegateway_l2_vpn_tunnel",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_l2_vpn_tunnel"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_edgegateway_rate_limiting.html.markdown",
+      "slug": "nsxt_edgegateway_rate_limiting",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_rate_limiting"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_edgegateway_static_route.html.markdown",
+      "slug": "nsxt_edgegateway_static_route",
+      "subcategory": "",
+      "title": "nsxt_edgegateway_static_route"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_firewall.html.markdown",
+      "slug": "nsxt_firewall",
+      "subcategory": "",
+      "title": "nsxt_firewall"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_global_default_segment_profile_template.html.markdown",
+      "slug": "nsxt_global_default_segment_profile_template",
+      "subcategory": "",
+      "title": "nsxt_global_default_segment_profile_template"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_ipsec_vpn_tunnel.html.markdown",
+      "slug": "nsxt_ipsec_vpn_tunnel",
+      "subcategory": "",
+      "title": "nsxt_ipsec_vpn_tunnel"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_ip_set.html.markdown",
+      "slug": "nsxt_ip_set",
+      "subcategory": "",
+      "title": "nsxt_ip_set"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_nat_rule.html.markdown",
+      "slug": "nsxt_nat_rule",
+      "subcategory": "",
+      "title": "nsxt_nat_rule"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_network_dhcp.html.markdown",
+      "slug": "nsxt_network_dhcp",
+      "subcategory": "",
+      "title": "nsxt_network_dhcp"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_network_dhcp_binding.html.markdown",
+      "slug": "nsxt_network_dhcp_binding",
+      "subcategory": "",
+      "title": "nsxt_network_dhcp_binding"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_network_imported.html.markdown",
+      "slug": "nsxt_network_imported",
+      "subcategory": "",
+      "title": "nsxt_network_imported"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_network_segment_profile.html.markdown",
+      "slug": "nsxt_network_segment_profile",
+      "subcategory": "",
+      "title": "nsxt_network_segment_profile"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_route_advertisement.html.markdown",
+      "slug": "nsxt_route_advertisement",
+      "subcategory": "",
+      "title": "nsxt_route_advertisement"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_security_group.html.markdown",
+      "slug": "nsxt_security_group",
+      "subcategory": "",
+      "title": "nsxt_security_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxt_segment_profile_template.html.markdown",
+      "slug": "nsxt_segment_profile_template",
+      "subcategory": "",
+      "title": "nsxt_segment_profile_template"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxv_dhcp_relay.html.markdown",
+      "slug": "nsxv_dhcp_relay",
+      "subcategory": "",
+      "title": "nsxv_dhcp_relay"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxv_distributed_firewall.html.markdown",
+      "slug": "nsxv_distributed_firewall",
+      "subcategory": "",
+      "title": "nsxv_distributed_firewall"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxv_dnat.html.markdown",
+      "slug": "nsxv_dnat",
+      "subcategory": "",
+      "title": "nsxv_dnat"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxv_firewall_rule.html.markdown",
+      "slug": "nsxv_firewall_rule",
+      "subcategory": "",
+      "title": "nsxv_firewall_rule"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxv_ip_set.html.markdown",
+      "slug": "nsxv_ip_set",
+      "subcategory": "",
+      "title": "nsxv_ip_set"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nsxv_snat.html.markdown",
+      "slug": "nsxv_snat",
+      "subcategory": "",
+      "title": "nsxv_snat"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/org.html.markdown",
+      "slug": "org",
+      "subcategory": "",
+      "title": "org"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/org_group.html.markdown",
+      "slug": "org_group",
+      "subcategory": "",
+      "title": "org_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/org_ldap.html.markdown",
+      "slug": "org_ldap",
+      "subcategory": "",
+      "title": "org_ldap"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/org_oidc.html.markdown",
+      "slug": "org_oidc",
+      "subcategory": "",
+      "title": "org_oidc"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/org_saml.html.markdown",
+      "slug": "org_saml",
+      "subcategory": "",
+      "title": "org_saml"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/org_user.html.markdown",
+      "slug": "org_user",
+      "subcategory": "",
+      "title": "org_user"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/org_vdc.html.markdown",
+      "slug": "org_vdc",
+      "subcategory": "",
+      "title": "org_vdc"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/org_vdc_access_control.html.markdown",
+      "slug": "org_vdc_access_control",
+      "subcategory": "",
+      "title": "org_vdc_access_control"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/org_vdc_nsxt_network_profile.html.markdown",
+      "slug": "org_vdc_nsxt_network_profile",
+      "subcategory": "",
+      "title": "org_vdc_nsxt_network_profile"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/org_vdc_template.html.markdown",
+      "slug": "org_vdc_template",
+      "subcategory": "",
+      "title": "org_vdc_template"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/org_vdc_template_instance.html.markdown",
+      "slug": "org_vdc_template_instance",
+      "subcategory": "",
+      "title": "org_vdc_template_instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/provider_vdc.html.markdown",
+      "slug": "provider_vdc",
+      "subcategory": "",
+      "title": "provider_vdc"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/rde.html.markdown",
+      "slug": "rde",
+      "subcategory": "",
+      "title": "rde"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/rde_interface.html.markdown",
+      "slug": "rde_interface",
+      "subcategory": "",
+      "title": "rde_interface"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/rde_interface_behavior.html.markdown",
+      "slug": "rde_interface_behavior",
+      "subcategory": "",
+      "title": "rde_interface_behavior"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/rde_type.html.markdown",
+      "slug": "rde_type",
+      "subcategory": "",
+      "title": "rde_type"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/rde_type_behavior.html.markdown",
+      "slug": "rde_type_behavior",
+      "subcategory": "",
+      "title": "rde_type_behavior"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/rde_type_behavior_acl.html.markdown",
+      "slug": "rde_type_behavior_acl",
+      "subcategory": "",
+      "title": "rde_type_behavior_acl"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/rights_bundle.html.markdown",
+      "slug": "rights_bundle",
+      "subcategory": "",
+      "title": "rights_bundle"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/role.html.markdown",
+      "slug": "role",
+      "subcategory": "",
+      "title": "role"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/security_tag.html.markdown",
+      "slug": "security_tag",
+      "subcategory": "",
+      "title": "security_tag"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/service_account.html.markdown",
+      "slug": "service_account",
+      "subcategory": "",
+      "title": "service_account"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/solution_add_on.html.markdown",
+      "slug": "solution_add_on",
+      "subcategory": "",
+      "title": "solution_add_on"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/solution_add_on_instance.html.markdown",
+      "slug": "solution_add_on_instance",
+      "subcategory": "",
+      "title": "solution_add_on_instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/solution_add_on_instance_publish.html.markdown",
+      "slug": "solution_add_on_instance_publish",
+      "subcategory": "",
+      "title": "solution_add_on_instance_publish"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/solution_landing_zone.html.markdown",
+      "slug": "solution_landing_zone",
+      "subcategory": "",
+      "title": "solution_landing_zone"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/subscribed_catalog.html.markdown",
+      "slug": "subscribed_catalog",
+      "subcategory": "",
+      "title": "subscribed_catalog"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ui_plugin.html.markdown",
+      "slug": "ui_plugin",
+      "subcategory": "",
+      "title": "ui_plugin"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vapp.html.markdown",
+      "slug": "vapp",
+      "subcategory": "",
+      "title": "vapp"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vapp_access_control.html.markdown",
+      "slug": "vapp_access_control",
+      "subcategory": "",
+      "title": "vapp_access_control"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vapp_firewall_rules.html.markdown",
+      "slug": "vapp_firewall_rules",
+      "subcategory": "",
+      "title": "vapp_firewall_rules"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vapp_nat_rules.html.markdown",
+      "slug": "vapp_nat_rules",
+      "subcategory": "",
+      "title": "vapp_nat_rules"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vapp_network.html.markdown",
+      "slug": "vapp_network",
+      "subcategory": "",
+      "title": "vapp_network"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vapp_org_network.html.markdown",
+      "slug": "vapp_org_network",
+      "subcategory": "",
+      "title": "vapp_org_network"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vapp_static_routing.html.markdown",
+      "slug": "vapp_static_routing",
+      "subcategory": "",
+      "title": "vapp_static_routing"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vapp_vm.html.markdown",
+      "slug": "vapp_vm",
+      "subcategory": "",
+      "title": "vapp_vm"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vdc_group.html.markdown",
+      "slug": "vdc_group",
+      "subcategory": "",
+      "title": "vdc_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vm.html.markdown",
+      "slug": "vm",
+      "subcategory": "",
+      "title": "vm"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vm_affinity_rule.html.markdown",
+      "slug": "vm_affinity_rule",
+      "subcategory": "",
+      "title": "vm_affinity_rule"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vm_internal_disk.html.markdown",
+      "slug": "vm_internal_disk",
+      "subcategory": "",
+      "title": "vm_internal_disk"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vm_placement_policy.html.markdown",
+      "slug": "vm_placement_policy",
+      "subcategory": "",
+      "title": "vm_placement_policy"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vm_sizing_policy.html.markdown",
+      "slug": "vm_sizing_policy",
+      "subcategory": "",
+      "title": "vm_sizing_policy"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vm_vgpu_policy.html.markdown",
+      "slug": "vm_vgpu_policy",
+      "subcategory": "",
+      "title": "vm_vgpu_policy"
+    }
+  ],
+  "registry_docs_count": 278,
+  "repo": "vmware/terraform-provider-vcd",
+  "revision": "v3.14.2",
+  "sdk": "https://github.com/vmware/terraform-provider-vcd",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

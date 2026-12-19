@@ -1,0 +1,1 @@
+{"fastly_services":{"attributes":{"details":{"computed":true,"type":["set",["object",{"comment":"string","created_at":"string","customer_id":"string","id":"string","name":"string","type":"string","updated_at":"string","version":"number"}]]},"id":{"computed":true,"optional":true,"type":"string"},"ids":{"computed":true,"type":["set","string"]}},"blocks":{}}}

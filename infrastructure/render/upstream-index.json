@@ -1,0 +1,327 @@
+{
+  "description": "Source code for the official Render Terraform provider",
+  "docs": [
+    "docs/data-sources/background_worker.md",
+    "docs/data-sources/cron_job.md",
+    "docs/data-sources/dedicated_ip.md",
+    "docs/data-sources/env_group.md",
+    "docs/data-sources/env_group_link.md",
+    "docs/data-sources/keyvalue.md",
+    "docs/data-sources/log_stream.md",
+    "docs/data-sources/metrics_stream.md",
+    "docs/data-sources/notification_setting.md",
+    "docs/data-sources/postgres.md",
+    "docs/data-sources/private_service.md",
+    "docs/data-sources/project.md",
+    "docs/data-sources/redis.md",
+    "docs/data-sources/registry_credential.md",
+    "docs/data-sources/static_site.md",
+    "docs/data-sources/web_service.md",
+    "docs/data-sources/webhook.md",
+    "docs/index.md",
+    "docs/migrate-redis-to-keyvalue.md",
+    "docs/resources/background_worker.md",
+    "docs/resources/cron_job.md",
+    "docs/resources/dedicated_ip.md",
+    "docs/resources/env_group.md",
+    "docs/resources/env_group_link.md",
+    "docs/resources/keyvalue.md",
+    "docs/resources/log_stream.md",
+    "docs/resources/metrics_stream.md",
+    "docs/resources/notification_setting.md",
+    "docs/resources/postgres.md",
+    "docs/resources/private_service.md",
+    "docs/resources/project.md",
+    "docs/resources/redis.md",
+    "docs/resources/registry_credential.md",
+    "docs/resources/static_site.md",
+    "docs/resources/web_service.md",
+    "docs/resources/webhook.md"
+  ],
+  "examples": [
+    "examples/data-sources/render_dedicated_ip/data-source.tf",
+    "examples/resources/render_background_worker/import.sh",
+    "examples/resources/render_background_worker/resource.tf",
+    "examples/resources/render_cron_job/import.sh",
+    "examples/resources/render_cron_job/resource.tf",
+    "examples/resources/render_dedicated_ip/import.sh",
+    "examples/resources/render_dedicated_ip/resource.tf",
+    "examples/resources/render_env_group/import.sh",
+    "examples/resources/render_env_group/resource.tf",
+    "examples/resources/render_env_group_link/import.sh",
+    "examples/resources/render_env_group_link/resource.tf",
+    "examples/resources/render_postgres/import.sh",
+    "examples/resources/render_postgres/resource.tf",
+    "examples/resources/render_private_service/import.sh",
+    "examples/resources/render_private_service/resource.tf",
+    "examples/resources/render_project/import.sh",
+    "examples/resources/render_project/resource.tf",
+    "examples/resources/render_redis/import.sh",
+    "examples/resources/render_redis/resource.tf",
+    "examples/resources/render_registry_credential/import.sh",
+    "examples/resources/render_registry_credential/resource.tf",
+    "examples/resources/render_static_site/import.sh",
+    "examples/resources/render_static_site/resource.tf",
+    "examples/resources/render_web_service/import.sh",
+    "examples/resources/render_web_service/resource.tf"
+  ],
+  "key": "render",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/render-oss/render/1.9.2/docs",
+  "published_at": "2026-12-07T21:52:51Z",
+  "registry": "https://registry.terraform.io/v1/providers/render-oss/render/1.9.2",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/background_worker.md",
+      "slug": "background_worker",
+      "subcategory": "",
+      "title": "background_worker"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cron_job.md",
+      "slug": "cron_job",
+      "subcategory": "",
+      "title": "cron_job"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_ip.md",
+      "slug": "dedicated_ip",
+      "subcategory": "",
+      "title": "dedicated_ip"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/env_group.md",
+      "slug": "env_group",
+      "subcategory": "",
+      "title": "env_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/env_group_link.md",
+      "slug": "env_group_link",
+      "subcategory": "",
+      "title": "env_group_link"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/keyvalue.md",
+      "slug": "keyvalue",
+      "subcategory": "",
+      "title": "keyvalue"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/log_stream.md",
+      "slug": "log_stream",
+      "subcategory": "",
+      "title": "log_stream"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/metrics_stream.md",
+      "slug": "metrics_stream",
+      "subcategory": "",
+      "title": "metrics_stream"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/notification_setting.md",
+      "slug": "notification_setting",
+      "subcategory": "",
+      "title": "notification_setting"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres.md",
+      "slug": "postgres",
+      "subcategory": "",
+      "title": "postgres"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/private_service.md",
+      "slug": "private_service",
+      "subcategory": "",
+      "title": "private_service"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/redis.md",
+      "slug": "redis",
+      "subcategory": "",
+      "title": "redis"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/registry_credential.md",
+      "slug": "registry_credential",
+      "subcategory": "",
+      "title": "registry_credential"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/static_site.md",
+      "slug": "static_site",
+      "subcategory": "",
+      "title": "static_site"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/webhook.md",
+      "slug": "webhook",
+      "subcategory": "",
+      "title": "webhook"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/web_service.md",
+      "slug": "web_service",
+      "subcategory": "",
+      "title": "web_service"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/background_worker.md",
+      "slug": "background_worker",
+      "subcategory": "",
+      "title": "background_worker"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cron_job.md",
+      "slug": "cron_job",
+      "subcategory": "",
+      "title": "cron_job"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dedicated_ip.md",
+      "slug": "dedicated_ip",
+      "subcategory": "",
+      "title": "dedicated_ip"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/env_group.md",
+      "slug": "env_group",
+      "subcategory": "",
+      "title": "env_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/env_group_link.md",
+      "slug": "env_group_link",
+      "subcategory": "",
+      "title": "env_group_link"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/keyvalue.md",
+      "slug": "keyvalue",
+      "subcategory": "",
+      "title": "keyvalue"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/log_stream.md",
+      "slug": "log_stream",
+      "subcategory": "",
+      "title": "log_stream"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/metrics_stream.md",
+      "slug": "metrics_stream",
+      "subcategory": "",
+      "title": "metrics_stream"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/notification_setting.md",
+      "slug": "notification_setting",
+      "subcategory": "",
+      "title": "notification_setting"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/postgres.md",
+      "slug": "postgres",
+      "subcategory": "",
+      "title": "postgres"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/private_service.md",
+      "slug": "private_service",
+      "subcategory": "",
+      "title": "private_service"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/redis.md",
+      "slug": "redis",
+      "subcategory": "",
+      "title": "redis"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/registry_credential.md",
+      "slug": "registry_credential",
+      "subcategory": "",
+      "title": "registry_credential"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/static_site.md",
+      "slug": "static_site",
+      "subcategory": "",
+      "title": "static_site"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/webhook.md",
+      "slug": "webhook",
+      "subcategory": "",
+      "title": "webhook"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/web_service.md",
+      "slug": "web_service",
+      "subcategory": "",
+      "title": "web_service"
+    }
+  ],
+  "registry_docs_count": 35,
+  "repo": "render-oss/terraform-provider-render",
+  "revision": "v1.9.2",
+  "sdk": "https://github.com/render-oss/terraform-provider-render",
+  "skills": [],
+  "tree_sha": "49d7c48f05108ce6adc213e08370b561ba6a193e",
+  "truncated": false
+}

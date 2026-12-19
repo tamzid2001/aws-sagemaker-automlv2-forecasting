@@ -1,0 +1,1 @@
+{"vkcs_dc_api_options":{"attributes":{"availability_zones":{"computed":true,"type":["list","string"]},"flavors":{"computed":true,"type":["list","string"]},"id":{"computed":true,"type":"string"},"region":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

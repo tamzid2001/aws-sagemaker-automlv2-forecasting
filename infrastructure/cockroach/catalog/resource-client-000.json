@@ -1,0 +1,1 @@
+{"cockroach_client_ca_cert":{"attributes":{"id":{"required":true,"type":"string"},"status":{"computed":true,"type":"string"},"x509_pem_cert":{"required":true,"type":"string"}},"blocks":{}}}

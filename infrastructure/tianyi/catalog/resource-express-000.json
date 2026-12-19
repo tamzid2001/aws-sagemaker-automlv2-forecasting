@@ -1,0 +1,1 @@
+{"ctyun_express_connect":{"attributes":{"create_time":{"computed":true,"type":"string"},"description":{"optional":true,"type":"string"},"id":{"computed":true,"type":"string"},"name":{"required":true,"type":"string"},"project_id":{"computed":true,"optional":true,"type":"string"},"status":{"computed":true,"type":"number"}},"blocks":{}}}

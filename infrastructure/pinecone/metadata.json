@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "bcf575a999d81a18f11bb2a9e956d6e1f8e6071a332e325a3005cb8972b07b91",
+  "category": "Vector database cloud",
+  "data_sources": 14,
+  "display_name": "Pinecone",
+  "download_url": "https://github.com/pinecone-io/terraform-provider-pinecone/releases/download/v5.1.1/terraform-provider-pinecone_5.1.1_linux_amd64.zip",
+  "downloads": 292143,
+  "ephemeral_resources": 0,
+  "families": 13,
+  "functions": 0,
+  "key": "pinecone",
+  "name": "Pinecone",
+  "provider_required": [],
+  "published_at": "2026-10-23T20:54:49.403476Z",
+  "registry": "https://registry.terraform.io/providers/pinecone-io/pinecone/5.1.1/docs",
+  "repo": "https://github.com/pinecone-io/terraform-provider-pinecone",
+  "resources": 8,
+  "schema_sha256": "8aa89226f0dd64dcc5c4393016da22a58cda796b9ec81e3a2c44d7ef46d045a3",
+  "source": "pinecone-io/pinecone",
+  "source_index": {
+    "documentation_paths": 24,
+    "example_paths": 30,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 24,
+    "revision": "v5.1.1",
+    "tree_sha": "b38af8cd014ad36d67b429550425325ccce95e56",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "pinecone_project",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "pinecone_project",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "5.1.1"
+}

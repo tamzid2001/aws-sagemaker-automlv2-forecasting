@@ -1,0 +1,1 @@
+{"confluent_role_binding":{"attributes":{"crn_pattern":{"computed":true,"type":"string"},"id":{"required":true,"type":"string"},"principal":{"computed":true,"type":"string"},"role_name":{"computed":true,"type":"string"}},"blocks":{}}}

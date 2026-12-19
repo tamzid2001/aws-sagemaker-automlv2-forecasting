@@ -1,0 +1,1 @@
+{"cloudsigma_ssh_key":{"attributes":{"id":{"computed":true,"type":"string"},"name":{"required":true,"type":"string"},"private_key":{"computed":true,"optional":true,"sensitive":true,"type":"string"},"public_key":{"computed":true,"optional":true,"type":"string"},"uuid":{"computed":true,"type":"string"}},"blocks":{}}}

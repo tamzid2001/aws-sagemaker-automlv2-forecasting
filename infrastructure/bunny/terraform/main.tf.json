@@ -1,0 +1,25 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "bunnynet": {
+        "source": "bunnyway/bunnynet",
+        "version": "0.21.1"
+      }
+    }
+  },
+  "data": {
+    "bunnynet_region": {
+      "example": {
+        "region_code": "${var.sandbox_region_code}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_region_code": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"attributes":{"auth_token":{"required":true,"sensitive":true,"type":"string"},"host":{"required":true,"type":"string"},"use_secure_host":{"optional":true,"type":"bool"}},"blocks":{}}

@@ -1,0 +1,47 @@
+{
+  "archive_sha256": "d34b69ced15067ac66f08e8d6ba03c4f0f9fe9084f2d9049c86050d5bedfd90e",
+  "category": "Private object storage",
+  "data_sources": 56,
+  "display_name": "MinIO",
+  "download_url": "https://github.com/aminueza/terraform-provider-minio/releases/download/v3.49.0/terraform-provider-minio_3.49.0_linux_amd64.zip",
+  "downloads": 23095993,
+  "ephemeral_resources": 1,
+  "families": 24,
+  "functions": 0,
+  "key": "minio",
+  "name": "MinIO",
+  "provider_required": [
+    "minio_server"
+  ],
+  "published_at": "2026-12-19T00:26:13Z",
+  "registry": "https://registry.terraform.io/providers/aminueza/minio/3.49.0/docs",
+  "repo": "https://github.com/aminueza/terraform-provider-minio",
+  "resources": 75,
+  "schema_sha256": "77d04bb057b96228df423cf7df1f9c4dd4f1bbafb678d332e10d1d9cbd9b72e0",
+  "source": "aminueza/minio",
+  "source_index": {
+    "documentation_paths": 146,
+    "example_paths": 203,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 142,
+    "revision": "v3.49.0",
+    "tree_sha": "2a6f65763afde61e5caf0f3ef98ac10cde30ccf0",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "minio_s3_bucket",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "minio_s3_bucket",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "3.49.0"
+}

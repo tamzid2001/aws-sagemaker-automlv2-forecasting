@@ -1,0 +1,1 @@
+{"vercel_integration_project_access":{"attributes":{"id":{"computed":true,"type":"string"},"integration_id":{"required":true,"type":"string"},"project_id":{"required":true,"type":"string"},"team_id":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

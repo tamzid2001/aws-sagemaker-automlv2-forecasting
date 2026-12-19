@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "8d4ba475fd8e33801aab4572c8bef0afd5eab7074c8f83b01f217a4142a33b9d",
+  "category": "Observability cloud",
+  "data_sources": 50,
+  "display_name": "Grafana Cloud",
+  "download_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v5.3.0/terraform-provider-grafana_5.3.0_linux_amd64.zip",
+  "downloads": 267104099,
+  "ephemeral_resources": 0,
+  "families": 40,
+  "functions": 2,
+  "key": "grafana",
+  "name": "Grafana Cloud",
+  "provider_required": [],
+  "published_at": "2026-12-15T00:16:31Z",
+  "registry": "https://registry.terraform.io/providers/grafana/grafana/5.3.0/docs",
+  "repo": "https://github.com/grafana/terraform-provider-grafana",
+  "resources": 137,
+  "schema_sha256": "866e4038b392a5569fd99e7cb49c87307a537fdfff9b16b1c6582519abb0c8c4",
+  "source": "grafana/grafana",
+  "source_index": {
+    "documentation_paths": 190,
+    "example_paths": 398,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 190,
+    "revision": "v5.3.0",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "grafana_cloud_private_data_source_connect_network",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "grafana_cloud_private_data_source_connect_network",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "5.3.0"
+}

@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "7f1916e6524d60de87a7e9659af72fa672d96e8f8fdee9b4b5c12ee5cb616d6d",
+  "category": "GPU cloud",
+  "data_sources": 37,
+  "display_name": "RunPod",
+  "download_url": "https://github.com/runpod/terraform-provider-runpod/releases/download/v2.0.0/terraform-provider-runpod_2.0.0_linux_amd64.zip",
+  "downloads": 42201,
+  "ephemeral_resources": 0,
+  "families": 21,
+  "functions": 0,
+  "key": "runpod",
+  "name": "RunPod",
+  "provider_required": [],
+  "published_at": "2026-10-27T19:50:31.823456Z",
+  "registry": "https://registry.terraform.io/providers/runpod/runpod/2.0.0/docs",
+  "repo": "https://github.com/runpod/terraform-provider-runpod",
+  "resources": 11,
+  "schema_sha256": "c844185757a78146fefadac0de82bb9e99d20abaad640345c2230b3ccb73aaaa",
+  "source": "runpod/runpod",
+  "source_index": {
+    "documentation_paths": 66,
+    "example_paths": 0,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 66,
+    "revision": "v2.0.0",
+    "tree_sha": "1b31519314e48fb452e21d458bebb96aa301194f",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "runpod_pods",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "runpod_pods",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "2.0.0"
+}

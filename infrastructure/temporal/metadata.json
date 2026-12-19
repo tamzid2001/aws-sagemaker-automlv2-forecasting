@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "660bcfa306d9ed0c3b56bd5c1df248308c0395d63e6e317ad0cb183a4adc08d1",
+  "category": "Workflow cloud",
+  "data_sources": 12,
+  "display_name": "Temporal Cloud",
+  "download_url": "https://github.com/temporalio/terraform-provider-temporalcloud/releases/download/v1.13.0/terraform-provider-temporalcloud_1.13.0_linux_amd64.zip",
+  "downloads": 10371229,
+  "ephemeral_resources": 0,
+  "families": 16,
+  "functions": 0,
+  "key": "temporal",
+  "name": "Temporal Cloud",
+  "provider_required": [],
+  "published_at": "2026-11-17T18:40:07Z",
+  "registry": "https://registry.terraform.io/providers/temporalio/temporalcloud/1.13.0/docs",
+  "repo": "https://github.com/temporalio/terraform-provider-temporalcloud",
+  "resources": 17,
+  "schema_sha256": "20662fc8c4b5afc150bca783c9f99d39266b6e8815784e030217fb9984561770",
+  "source": "temporalio/temporalcloud",
+  "source_index": {
+    "documentation_paths": 30,
+    "example_paths": 37,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 30,
+    "revision": "v1.13.0",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "temporalcloud_namespace",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "temporalcloud_namespace",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "1.13.0"
+}

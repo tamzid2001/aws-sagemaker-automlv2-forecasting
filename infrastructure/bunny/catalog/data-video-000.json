@@ -1,0 +1,1 @@
+{"bunnynet_video_language":{"attributes":{"code":{"required":true,"type":"string"},"name":{"computed":true,"type":"string"},"support_player_translation":{"computed":true,"type":"bool"},"support_transcribing":{"computed":true,"type":"bool"},"transcribing_accuracy":{"computed":true,"type":"number"}},"blocks":{}}}

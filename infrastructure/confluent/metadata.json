@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "8b362d0157f5574880f9f1a65afa7082ca67c3853a0c4187845b65870ce7a9f7",
+  "category": "Streaming cloud",
+  "data_sources": 74,
+  "display_name": "Confluent Cloud",
+  "download_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_linux_amd64.zip",
+  "downloads": 669902400,
+  "ephemeral_resources": 0,
+  "families": 44,
+  "functions": 0,
+  "key": "confluent",
+  "name": "Confluent Cloud",
+  "provider_required": [],
+  "published_at": "2026-12-18T02:38:25Z",
+  "registry": "https://registry.terraform.io/providers/confluentinc/confluent/2.97.0/docs",
+  "repo": "https://github.com/confluentinc/terraform-provider-confluent",
+  "resources": 70,
+  "schema_sha256": "cf87b334027f278a967e7959f4ecfef61a4b46ce5dd8d98d860ab15ceec27636",
+  "source": "confluentinc/confluent",
+  "source_index": {
+    "documentation_paths": 158,
+    "example_paths": 285,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 154,
+    "revision": "v2.97.0",
+    "tree_sha": "d499bb164ef4e2d93e01692bd42f20bc0097d4b0",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "confluent_tag",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "confluent_tag",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "2.97.0"
+}

@@ -1,0 +1,1 @@
+{"vercel_connect_application":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"name":{"computed":true,"type":"string"},"team_id":{"computed":true,"optional":true,"type":"string"},"type":{"computed":true,"type":"string"},"uid":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

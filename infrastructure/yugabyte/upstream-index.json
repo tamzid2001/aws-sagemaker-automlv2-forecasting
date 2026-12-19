@@ -1,0 +1,328 @@
+{
+  "description": "Terraform Provider for YugabyteDB Aeon (database-as-a-service)",
+  "docs": [
+    "docs/data-sources/allow_list.md",
+    "docs/data-sources/backup.md",
+    "docs/data-sources/cluster.md",
+    "docs/data-sources/db_audit_logging.md",
+    "docs/data-sources/integration.md",
+    "docs/data-sources/vpc.md",
+    "docs/guides/configuration.md",
+    "docs/guides/import.md",
+    "docs/index.md",
+    "docs/resources/allow_list.md",
+    "docs/resources/api_key.md",
+    "docs/resources/associate_metrics_exporter_cluster.md",
+    "docs/resources/autoscaler_policy.md",
+    "docs/resources/backup.md",
+    "docs/resources/backup_restore.md",
+    "docs/resources/cluster.md",
+    "docs/resources/db_audit_logging.md",
+    "docs/resources/db_query_logging.md",
+    "docs/resources/integration.md",
+    "docs/resources/metrics_exporter.md",
+    "docs/resources/pitr_clone.md",
+    "docs/resources/pitr_config.md",
+    "docs/resources/private_service_endpoint.md",
+    "docs/resources/read_replicas.md",
+    "docs/resources/role.md",
+    "docs/resources/user.md",
+    "docs/resources/vpc.md",
+    "docs/resources/vpc_peering.md"
+  ],
+  "examples": [
+    "examples/data-sources/ybm_allow_list/data-source.tf",
+    "examples/data-sources/ybm_backup/data-source.tf",
+    "examples/data-sources/ybm_cluster/data-source.tf",
+    "examples/data-sources/ybm_db_audit_logging/data-source.tf",
+    "examples/data-sources/ybm_integration/data-source.tf",
+    "examples/data-sources/ybm_vpc/data-source.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/ybm_allow_list/import.sh",
+    "examples/resources/ybm_allow_list/resource.tf",
+    "examples/resources/ybm_amp_branch/import.sh",
+    "examples/resources/ybm_amp_branch/resource.tf",
+    "examples/resources/ybm_amp_byoc_cluster/import.sh",
+    "examples/resources/ybm_amp_byoc_cluster/resource.tf",
+    "examples/resources/ybm_amp_byoc_environment/import.sh",
+    "examples/resources/ybm_amp_byoc_environment/resource.tf",
+    "examples/resources/ybm_amp_byoc_storage_pool/import.sh",
+    "examples/resources/ybm_amp_byoc_storage_pool/resource.tf",
+    "examples/resources/ybm_amp_cluster/import.sh",
+    "examples/resources/ybm_amp_cluster/resource.tf",
+    "examples/resources/ybm_amp_endpoint/import.sh",
+    "examples/resources/ybm_amp_endpoint/resource.tf",
+    "examples/resources/ybm_api_key/allow-list-api-key.tf",
+    "examples/resources/ybm_api_key/built-in-role-api-key.tf",
+    "examples/resources/ybm_api_key/custom-role-api-key.tf",
+    "examples/resources/ybm_associate_metrics_exporter_cluster/resource.tf",
+    "examples/resources/ybm_autoscaler_policy/import.sh",
+    "examples/resources/ybm_autoscaler_policy/resource.tf",
+    "examples/resources/ybm_backup/resource.tf",
+    "examples/resources/ybm_backup_restore/resource.tf",
+    "examples/resources/ybm_cluster/asymmetric-geo-partitioned.tf",
+    "examples/resources/ybm_cluster/autoscaler-drift-handling.tf",
+    "examples/resources/ybm_cluster/backup-replication-enable-disable.tf",
+    "examples/resources/ybm_cluster/cluster-edit-backup-replication.tf",
+    "examples/resources/ybm_cluster/geo-partitioned-backup-replication.tf",
+    "examples/resources/ybm_cluster/import.sh",
+    "examples/resources/ybm_cluster/multi-region-common-credentials.tf",
+    "examples/resources/ybm_cluster/multi-region-distinct-credentials.tf",
+    "examples/resources/ybm_cluster/multi-region-rf5.tf",
+    "examples/resources/ybm_cluster/multi-region-sync-backup-replication.tf",
+    "examples/resources/ybm_cluster/single-region-aws-cmk.tf",
+    "examples/resources/ybm_cluster/single-region-azure-cmk.tf",
+    "examples/resources/ybm_cluster/single-region-azure-vpc-pse.tf",
+    "examples/resources/ybm_cluster/single-region-azure.tf",
+    "examples/resources/ybm_cluster/single-region-backup-replication.tf",
+    "examples/resources/ybm_cluster/single-region-common-credentials.tf",
+    "examples/resources/ybm_cluster/single-region-distinct-credentials.tf",
+    "examples/resources/ybm_cluster/single-region-gcp-cmk.tf",
+    "examples/resources/ybm_cluster/single-region-public-access.tf",
+    "examples/resources/ybm_db_audit_logging/import.sh",
+    "examples/resources/ybm_db_audit_logging/resource.tf",
+    "examples/resources/ybm_db_query_logging/import.sh",
+    "examples/resources/ybm_db_query_logging/resource.tf",
+    "examples/resources/ybm_integration/aws-s3-integration.tf",
+    "examples/resources/ybm_integration/aws_s3_logs.tf",
+    "examples/resources/ybm_integration/datadog-integration.tf",
+    "examples/resources/ybm_integration/googlecloud-integration.tf",
+    "examples/resources/ybm_integration/grafana-integration.tf",
+    "examples/resources/ybm_integration/mimir-integration.tf",
+    "examples/resources/ybm_integration/newrelic-integration.tf",
+    "examples/resources/ybm_integration/prometheus-integration.tf",
+    "examples/resources/ybm_integration/sumologic-integration.tf",
+    "examples/resources/ybm_integration/tsuga-integration.tf",
+    "examples/resources/ybm_integration/victoriametrics-integration.tf",
+    "examples/resources/ybm_metrics_exporter/resource.tf",
+    "examples/resources/ybm_pitr/pitr_clone.tf",
+    "examples/resources/ybm_pitr/pitr_config.tf",
+    "examples/resources/ybm_private_service_endpoint/import.sh",
+    "examples/resources/ybm_private_service_endpoint/resource.tf",
+    "examples/resources/ybm_read_replicas/import.sh",
+    "examples/resources/ybm_read_replicas/resource.tf",
+    "examples/resources/ybm_role/resource.tf",
+    "examples/resources/ybm_user/built-in-role-user.tf",
+    "examples/resources/ybm_user/custom-role-user.tf",
+    "examples/resources/ybm_vpc/aws-regional-vpc.tf",
+    "examples/resources/ybm_vpc/azure-vpc.tf",
+    "examples/resources/ybm_vpc/gcp-global-cidr.tf",
+    "examples/resources/ybm_vpc/generated_resources.tf",
+    "examples/resources/ybm_vpc/import.sh",
+    "examples/resources/ybm_vpc/import.tf",
+    "examples/resources/ybm_vpc_peering/resource.tf",
+    "samples/cluster-multi-region.tf",
+    "samples/cluster-single-region.tf",
+    "samples/refresh.sh"
+  ],
+  "key": "yugabyte",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/yugabyte/ybm/1.0.38/docs",
+  "published_at": "2026-11-26T17:54:51Z",
+  "registry": "https://registry.terraform.io/v1/providers/yugabyte/ybm/1.0.38",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/allow_list.md",
+      "slug": "allow_list",
+      "subcategory": "",
+      "title": "allow_list"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/backup.md",
+      "slug": "backup",
+      "subcategory": "",
+      "title": "backup"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cluster.md",
+      "slug": "cluster",
+      "subcategory": "",
+      "title": "cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/db_audit_logging.md",
+      "slug": "db_audit_logging",
+      "subcategory": "",
+      "title": "db_audit_logging"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/integration.md",
+      "slug": "integration",
+      "subcategory": "",
+      "title": "integration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc.md",
+      "slug": "vpc",
+      "subcategory": "",
+      "title": "vpc"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/configuration.md",
+      "slug": "configuration",
+      "subcategory": "",
+      "title": "Configuration"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/import.md",
+      "slug": "import",
+      "subcategory": "",
+      "title": "Imports with generated config"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/allow_list.md",
+      "slug": "allow_list",
+      "subcategory": "",
+      "title": "allow_list"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/api_key.md",
+      "slug": "api_key",
+      "subcategory": "",
+      "title": "api_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/associate_metrics_exporter_cluster.md",
+      "slug": "associate_metrics_exporter_cluster",
+      "subcategory": "",
+      "title": "associate_metrics_exporter_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/autoscaler_policy.md",
+      "slug": "autoscaler_policy",
+      "subcategory": "",
+      "title": "autoscaler_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/backup.md",
+      "slug": "backup",
+      "subcategory": "",
+      "title": "backup"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/backup_restore.md",
+      "slug": "backup_restore",
+      "subcategory": "",
+      "title": "backup_restore"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cluster.md",
+      "slug": "cluster",
+      "subcategory": "",
+      "title": "cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/db_audit_logging.md",
+      "slug": "db_audit_logging",
+      "subcategory": "",
+      "title": "db_audit_logging"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/db_query_logging.md",
+      "slug": "db_query_logging",
+      "subcategory": "",
+      "title": "db_query_logging"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration.md",
+      "slug": "integration",
+      "subcategory": "",
+      "title": "integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/metrics_exporter.md",
+      "slug": "metrics_exporter",
+      "subcategory": "",
+      "title": "metrics_exporter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pitr_clone.md",
+      "slug": "pitr_clone",
+      "subcategory": "",
+      "title": "pitr_clone"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pitr_config.md",
+      "slug": "pitr_config",
+      "subcategory": "",
+      "title": "pitr_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/private_service_endpoint.md",
+      "slug": "private_service_endpoint",
+      "subcategory": "",
+      "title": "private_service_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/read_replicas.md",
+      "slug": "read_replicas",
+      "subcategory": "",
+      "title": "read_replicas"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/role.md",
+      "slug": "role",
+      "subcategory": "",
+      "title": "role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user.md",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc.md",
+      "slug": "vpc",
+      "subcategory": "",
+      "title": "vpc"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_peering.md",
+      "slug": "vpc_peering",
+      "subcategory": "",
+      "title": "vpc_peering"
+    }
+  ],
+  "registry_docs_count": 28,
+  "repo": "yugabyte/terraform-provider-ybm",
+  "revision": "v1.0.38",
+  "sdk": "https://github.com/yugabyte/terraform-provider-ybm",
+  "skills": [],
+  "tree_sha": "2358d74f0a528ecedc4250c7dfe2a2439a43ef49",
+  "truncated": false
+}

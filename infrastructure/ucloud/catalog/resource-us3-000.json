@@ -1,0 +1,1 @@
+{"ucloud_us3_bucket":{"attributes":{"create_time":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"},"source_domain_names":{"computed":true,"type":["list","string"]},"tag":{"optional":true,"type":"string"},"type":{"required":true,"type":"string"}},"blocks":{}}}

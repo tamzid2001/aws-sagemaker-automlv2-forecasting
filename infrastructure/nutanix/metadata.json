@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "831bebcbb43e41773ea92b339a4f8a2d11f9e8992bd566b9dd1988bf2d31f7d1",
+  "category": "Private cloud",
+  "data_sources": 232,
+  "display_name": "Nutanix",
+  "download_url": "https://github.com/nutanix/terraform-provider-nutanix/releases/download/v2.5.1/terraform-provider-nutanix_2.5.1_linux_amd64.zip",
+  "downloads": 5649078,
+  "ephemeral_resources": 0,
+  "families": 83,
+  "functions": 0,
+  "key": "nutanix",
+  "name": "Nutanix",
+  "provider_required": [],
+  "published_at": "2026-11-12T22:09:38Z",
+  "registry": "https://registry.terraform.io/providers/nutanix/nutanix/2.5.1/docs",
+  "repo": "https://github.com/nutanix/terraform-provider-nutanix",
+  "resources": 152,
+  "schema_sha256": "29cd335e6870a625c9984f10d39a6593246a0ba95451481b1c228c411943324a",
+  "source": "nutanix/nutanix",
+  "source_index": {
+    "documentation_paths": 383,
+    "example_paths": 322,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 383,
+    "revision": "v2.5.1",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "nutanix_vpc",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "nutanix_vpc",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "2.5.1"
+}

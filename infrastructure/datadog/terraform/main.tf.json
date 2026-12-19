@@ -1,0 +1,16 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "datadog": {
+        "source": "datadog/datadog",
+        "version": "4.34.0"
+      }
+    }
+  },
+  "data": {
+    "datadog_synthetics_locations": {
+      "example": {}
+    }
+  }
+}

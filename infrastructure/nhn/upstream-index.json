@@ -1,0 +1,376 @@
+{
+  "description": "Terraform Provider for NHN Cloud",
+  "docs": [
+    "docs/data-sources/nhncloud_blockstorage_snapshot_v2.md",
+    "docs/data-sources/nhncloud_blockstorage_volume_v2.md",
+    "docs/data-sources/nhncloud_compute_flavor_v2.md",
+    "docs/data-sources/nhncloud_compute_keypair_v2.md",
+    "docs/data-sources/nhncloud_images_image_v2.md",
+    "docs/data-sources/nhncloud_keymanager_container_v1.md",
+    "docs/data-sources/nhncloud_keymanager_secret_v1.md",
+    "docs/data-sources/nhncloud_kubernetes_cluster_v1.md",
+    "docs/data-sources/nhncloud_kubernetes_nodegroup_v1.md",
+    "docs/data-sources/nhncloud_networking_internet_gateway_v2.md",
+    "docs/data-sources/nhncloud_networking_routingtable_v2.md",
+    "docs/data-sources/nhncloud_networking_secgroup_v2.md",
+    "docs/data-sources/nhncloud_networking_vpc_v2.md",
+    "docs/data-sources/nhncloud_networking_vpcsubnet_v2.md",
+    "docs/index.md",
+    "docs/resources/nhncloud_blockstorage_volume_v2.md",
+    "docs/resources/nhncloud_compute_instance_v2.md",
+    "docs/resources/nhncloud_compute_keypair_v2.md",
+    "docs/resources/nhncloud_compute_volume_attach_v2.md",
+    "docs/resources/nhncloud_keymanager_container_v1.md",
+    "docs/resources/nhncloud_keymanager_secret_v1.md",
+    "docs/resources/nhncloud_kubernetes_cluster_resize_v1.md",
+    "docs/resources/nhncloud_kubernetes_cluster_v1.md",
+    "docs/resources/nhncloud_kubernetes_nodegroup_upgrade_v1.md",
+    "docs/resources/nhncloud_kubernetes_nodegroup_v1.md",
+    "docs/resources/nhncloud_lb_listener_v2.md",
+    "docs/resources/nhncloud_lb_loadbalancer_v2.md",
+    "docs/resources/nhncloud_lb_member_v2.md",
+    "docs/resources/nhncloud_lb_monitor_v2.md",
+    "docs/resources/nhncloud_lb_pool_v2.md",
+    "docs/resources/nhncloud_nas_storage_volume_interface_v1.md",
+    "docs/resources/nhncloud_nas_storage_volume_mirror_v1.md",
+    "docs/resources/nhncloud_nas_storage_volume_v1.md",
+    "docs/resources/nhncloud_networking_floatingip_associate_v2.md",
+    "docs/resources/nhncloud_networking_floatingip_v2.md",
+    "docs/resources/nhncloud_networking_internet_gateway_v2.md",
+    "docs/resources/nhncloud_networking_port_v2.md",
+    "docs/resources/nhncloud_networking_routingtable_attach_gateway_v2.md",
+    "docs/resources/nhncloud_networking_routingtable_v2.md",
+    "docs/resources/nhncloud_networking_secgroup_rule.md",
+    "docs/resources/nhncloud_networking_secgroup_v2.md",
+    "docs/resources/nhncloud_networking_vpc_v2.md",
+    "docs/resources/nhncloud_networking_vpcsubnet_v2.md"
+  ],
+  "examples": [
+    "examples/app-with-networking/datasources.tf",
+    "examples/app-with-networking/main.tf",
+    "examples/app-with-networking/outputs.tf",
+    "examples/app-with-networking/variables.tf",
+    "examples/attach-format-mount-volume/main.tf",
+    "examples/attach-format-mount-volume/outputs.tf",
+    "examples/attach-format-mount-volume/variables.tf",
+    "examples/attach-format-mount-volume/volumes.tf",
+    "examples/multiple-vm-with-floating-ip/main.tf",
+    "examples/multiple-vm-with-floating-ip/outputs.tf",
+    "examples/multiple-vm-with-floating-ip/variables.tf"
+  ],
+  "key": "nhn",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/nhn-cloud/nhncloud/1.0.10/docs",
+  "published_at": "2026-08-25T00:47:09Z",
+  "registry": "https://registry.terraform.io/v1/providers/nhn-cloud/nhncloud/1.0.10",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nhncloud_blockstorage_snapshot_v2.md",
+      "slug": "nhncloud_blockstorage_snapshot_v2",
+      "subcategory": "",
+      "title": "nhncloud_blockstorage_snapshot_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nhncloud_blockstorage_volume_v2.md",
+      "slug": "nhncloud_blockstorage_volume_v2",
+      "subcategory": "",
+      "title": "nhncloud_blockstorage_volume_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nhncloud_compute_flavor_v2.md",
+      "slug": "nhncloud_compute_flavor_v2",
+      "subcategory": "",
+      "title": "nhncloud_compute_flavor_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nhncloud_compute_keypair_v2.md",
+      "slug": "nhncloud_compute_keypair_v2",
+      "subcategory": "",
+      "title": "nhncloud_compute_keypair_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nhncloud_images_image_v2.md",
+      "slug": "nhncloud_images_image_v2",
+      "subcategory": "",
+      "title": "nhncloud_images_image_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nhncloud_keymanager_container_v1.md",
+      "slug": "nhncloud_keymanager_container_v1",
+      "subcategory": "",
+      "title": "nhncloud_keymanager_container_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nhncloud_keymanager_secret_v1.md",
+      "slug": "nhncloud_keymanager_secret_v1",
+      "subcategory": "",
+      "title": "nhncloud_keymanager_secret_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nhncloud_kubernetes_cluster_v1.md",
+      "slug": "nhncloud_kubernetes_cluster_v1",
+      "subcategory": "",
+      "title": "nhncloud_kubernetes_cluster_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nhncloud_kubernetes_nodegroup_v1.md",
+      "slug": "nhncloud_kubernetes_nodegroup_v1",
+      "subcategory": "",
+      "title": "nhncloud_kubernetes_nodegroup_v1"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nhncloud_networking_internet_gateway_v2.md",
+      "slug": "nhncloud_networking_internet_gateway_v2",
+      "subcategory": "",
+      "title": "nhncloud_networking_internet_gateway_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nhncloud_networking_routingtable_v2.md",
+      "slug": "nhncloud_networking_routingtable_v2",
+      "subcategory": "",
+      "title": "nhncloud_networking_routingtable_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nhncloud_networking_secgroup_v2.md",
+      "slug": "nhncloud_networking_secgroup_v2",
+      "subcategory": "",
+      "title": "nhncloud_networking_secgroup_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nhncloud_networking_vpcsubnet_v2.md",
+      "slug": "nhncloud_networking_vpcsubnet_v2",
+      "subcategory": "",
+      "title": "nhncloud_networking_vpcsubnet_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nhncloud_networking_vpc_v2.md",
+      "slug": "nhncloud_networking_vpc_v2",
+      "subcategory": "",
+      "title": "nhncloud_networking_vpc_v2"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_blockstorage_volume_v2.md",
+      "slug": "nhncloud_blockstorage_volume_v2",
+      "subcategory": "",
+      "title": "nhncloud_blockstorage_volume_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_compute_instance_v2.md",
+      "slug": "nhncloud_compute_instance_v2",
+      "subcategory": "",
+      "title": "nhncloud_compute_instance_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_compute_keypair_v2.md",
+      "slug": "nhncloud_compute_keypair_v2",
+      "subcategory": "",
+      "title": "nhncloud_compute_keypair_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_compute_volume_attach_v2.md",
+      "slug": "nhncloud_compute_volume_attach_v2",
+      "subcategory": "",
+      "title": "nhncloud_compute_volume_attach_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_keymanager_container_v1.md",
+      "slug": "nhncloud_keymanager_container_v1",
+      "subcategory": "",
+      "title": "nhncloud_keymanager_container_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_keymanager_secret_v1.md",
+      "slug": "nhncloud_keymanager_secret_v1",
+      "subcategory": "",
+      "title": "nhncloud_keymanager_secret_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_kubernetes_cluster_resize_v1.md",
+      "slug": "nhncloud_kubernetes_cluster_resize_v1",
+      "subcategory": "",
+      "title": "nhncloud_kubernetes_cluster_resize_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_kubernetes_cluster_v1.md",
+      "slug": "nhncloud_kubernetes_cluster_v1",
+      "subcategory": "",
+      "title": "nhncloud_kubernetes_cluster_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_kubernetes_nodegroup_upgrade_v1.md",
+      "slug": "nhncloud_kubernetes_nodegroup_upgrade_v1",
+      "subcategory": "",
+      "title": "nhncloud_kubernetes_nodegroup_upgrade_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_kubernetes_nodegroup_v1.md",
+      "slug": "nhncloud_kubernetes_nodegroup_v1",
+      "subcategory": "",
+      "title": "nhncloud_kubernetes_nodegroup_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_lb_listener_v2.md",
+      "slug": "nhncloud_lb_listener_v2",
+      "subcategory": "",
+      "title": "nhncloud_lb_listener_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_lb_loadbalancer_v2.md",
+      "slug": "nhncloud_lb_loadbalancer_v2",
+      "subcategory": "",
+      "title": "nhncloud_lb_loadbalancer_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_lb_member_v2.md",
+      "slug": "nhncloud_lb_member_v2",
+      "subcategory": "",
+      "title": "nhncloud_lb_member_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_lb_monitor_v2.md",
+      "slug": "nhncloud_lb_monitor_v2",
+      "subcategory": "",
+      "title": "nhncloud_lb_monitor_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_lb_pool_v2.md",
+      "slug": "nhncloud_lb_pool_v2",
+      "subcategory": "",
+      "title": "nhncloud_lb_pool_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_nas_storage_volume_interface_v1.md",
+      "slug": "nhncloud_nas_storage_volume_interface_v1",
+      "subcategory": "",
+      "title": "nhncloud_nas_storage_volume_interface_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_nas_storage_volume_mirror_v1.md",
+      "slug": "nhncloud_nas_storage_volume_mirror_v1",
+      "subcategory": "",
+      "title": "nhncloud_nas_storage_volume_mirror_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_nas_storage_volume_v1.md",
+      "slug": "nhncloud_nas_storage_volume_v1",
+      "subcategory": "",
+      "title": "nhncloud_nas_storage_volume_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_networking_floatingip_associate_v2.md",
+      "slug": "nhncloud_networking_floatingip_associate_v2",
+      "subcategory": "",
+      "title": "nhncloud_networking_floatingip_associate_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_networking_floatingip_v2.md",
+      "slug": "nhncloud_networking_floatingip_v2",
+      "subcategory": "",
+      "title": "nhncloud_networking_floatingip_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_networking_internet_gateway_v2.md",
+      "slug": "nhncloud_networking_internet_gateway_v2",
+      "subcategory": "",
+      "title": "nhncloud_networking_internet_gateway_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_networking_port_v2.md",
+      "slug": "nhncloud_networking_port_v2",
+      "subcategory": "",
+      "title": "nhncloud_networking_port_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_networking_routingtable_attach_gateway_v2.md",
+      "slug": "nhncloud_networking_routingtable_attach_gateway_v2",
+      "subcategory": "",
+      "title": "nhncloud_networking_routingtable_attach_gateway_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_networking_routingtable_v2.md",
+      "slug": "nhncloud_networking_routingtable_v2",
+      "subcategory": "",
+      "title": "nhncloud_networking_routingtable_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_networking_secgroup_rule.md",
+      "slug": "nhncloud_networking_secgroup_rule",
+      "subcategory": "",
+      "title": "nhncloud_networking_secgroup_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_networking_secgroup_v2.md",
+      "slug": "nhncloud_networking_secgroup_v2",
+      "subcategory": "",
+      "title": "nhncloud_networking_secgroup_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_networking_vpcsubnet_v2.md",
+      "slug": "nhncloud_networking_vpcsubnet_v2",
+      "subcategory": "",
+      "title": "nhncloud_networking_vpcsubnet_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nhncloud_networking_vpc_v2.md",
+      "slug": "nhncloud_networking_vpc_v2",
+      "subcategory": "",
+      "title": "nhncloud_networking_vpc_v2"
+    }
+  ],
+  "registry_docs_count": 43,
+  "repo": "nhn-cloud/terraform-provider-nhncloud",
+  "revision": "v1.0.10",
+  "sdk": "https://github.com/nhn-cloud/terraform-provider-nhncloud",
+  "skills": [],
+  "tree_sha": "60dfdf570e5363f4da99ad47185e826a810e61bb",
+  "truncated": false
+}

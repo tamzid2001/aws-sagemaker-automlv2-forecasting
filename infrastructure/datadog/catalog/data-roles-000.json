@@ -1,0 +1,1 @@
+{"datadog_roles":{"attributes":{"filter":{"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"roles":{"computed":true,"type":["list",["object",{"id":"string","name":"string","user_count":"number"}]]}},"blocks":{}}}

@@ -1,0 +1,1896 @@
+{
+  "description": "Terraform KingsoftCloud(ksyun) provider. Please note: This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html",
+  "docs": [
+    "website/docs/d/alb_backend_server_groups.html.markdown",
+    "website/docs/d/alb_listener_cert_groups.html.markdown",
+    "website/docs/d/alb_listeners.html.markdown",
+    "website/docs/d/alb_rule_groups.html.markdown",
+    "website/docs/d/albs.html.markdown",
+    "website/docs/d/auto_snapshot_policy.html.markdown",
+    "website/docs/d/auto_snapshot_volume_association.html.markdown",
+    "website/docs/d/availability_zones.html.markdown",
+    "website/docs/d/bare_metal_images.html.markdown",
+    "website/docs/d/bare_metal_raid_attributes.html.markdown",
+    "website/docs/d/bare_metals.html.markdown",
+    "website/docs/d/bwses.html.markdown",
+    "website/docs/d/cens.html.markdown",
+    "website/docs/d/certificates.html.markdown",
+    "website/docs/d/clickhouse.html.markdown",
+    "website/docs/d/data_guard_group.html.markdown",
+    "website/docs/d/direct_connects.html.markdown",
+    "website/docs/d/dnats.html.markdown",
+    "website/docs/d/eips.html.markdown",
+    "website/docs/d/health_checks.html.markdown",
+    "website/docs/d/iam_groups.html.markdown",
+    "website/docs/d/iam_roles.html.markdown",
+    "website/docs/d/iam_users.html.markdown",
+    "website/docs/d/images.html.markdown",
+    "website/docs/d/instance_local_volumes.html.markdown",
+    "website/docs/d/instances.html.markdown",
+    "website/docs/d/kce_clusters.html.markdown",
+    "website/docs/d/kce_instance_images.html.markdown",
+    "website/docs/d/kcrs_instances.html.markdown",
+    "website/docs/d/kcrs_namespaces.html.markdown",
+    "website/docs/d/kcrs_tokens.html.markdown",
+    "website/docs/d/kcrs_webhook_triggers.html.markdown",
+    "website/docs/d/kes_cluster.html.markdown",
+    "website/docs/d/kes_cluster_vector.html.markdown",
+    "website/docs/d/kes_clusters.html.markdown",
+    "website/docs/d/kes_clusters_vector.html.markdown",
+    "website/docs/d/kes_instance_groups.html.markdown",
+    "website/docs/d/kes_instance_groups_vector.html.markdown",
+    "website/docs/d/kfw_acls.html.markdown",
+    "website/docs/d/kfw_addrbooks.html.markdown",
+    "website/docs/d/kfw_instances.html.markdown",
+    "website/docs/d/kfw_service_groups.html.markdown",
+    "website/docs/d/klog_projects.html.markdown",
+    "website/docs/d/kmr_clusters.html.markdown",
+    "website/docs/d/knads.html.markdown",
+    "website/docs/d/kpfs_client_install.html.markdown",
+    "website/docs/d/kpfs_clusters.html.markdown",
+    "website/docs/d/kpfs_file_systems.html.markdown",
+    "website/docs/d/krds.html.markdown",
+    "website/docs/d/krds_parameter_group.html.markdown",
+    "website/docs/d/krds_security_groups.html.markdown",
+    "website/docs/d/ks3_buckets.html.markdown",
+    "website/docs/d/lb_acls.html.markdown",
+    "website/docs/d/lb_backend_server_groups.html.markdown",
+    "website/docs/d/lb_host_headers.html.markdown",
+    "website/docs/d/lb_listener_servers.html.markdown",
+    "website/docs/d/lb_register_backend_servers.html.markdown",
+    "website/docs/d/lb_rules.html.markdown",
+    "website/docs/d/lbs.html.markdown",
+    "website/docs/d/lines.html.markdown",
+    "website/docs/d/listeners.html.markdown",
+    "website/docs/d/local_snapshots.html.markdown",
+    "website/docs/d/local_volumes.html.markdown",
+    "website/docs/d/mongodbs.html.markdown",
+    "website/docs/d/nats.html.markdown",
+    "website/docs/d/network_acls.html.markdown",
+    "website/docs/d/network_interfaces.html.markdown",
+    "website/docs/d/perknads.html.markdown",
+    "website/docs/d/postgresql.html.markdown",
+    "website/docs/d/postgresql_parameter_group.html.markdown",
+    "website/docs/d/postgresql_security_groups.html.markdown",
+    "website/docs/d/private_dns_records.html.markdown",
+    "website/docs/d/private_dns_zones.html.markdown",
+    "website/docs/d/rabbitmqs.html.markdown",
+    "website/docs/d/redis_instances.html.markdown",
+    "website/docs/d/redis_security_groups.html.markdown",
+    "website/docs/d/routes.html.markdown",
+    "website/docs/d/scaling_activities.html.markdown",
+    "website/docs/d/scaling_configurations.html.markdown",
+    "website/docs/d/scaling_groups.html.markdown",
+    "website/docs/d/scaling_instances.html.markdown",
+    "website/docs/d/scaling_notifications.html.markdown",
+    "website/docs/d/scaling_policies.html.markdown",
+    "website/docs/d/scaling_scheduled_tasks.html.markdown",
+    "website/docs/d/security_groups.html.markdown",
+    "website/docs/d/snapshots.html.markdown",
+    "website/docs/d/sqlservers.html.markdown",
+    "website/docs/d/ssh_keys.html.markdown",
+    "website/docs/d/subnet_allocated_ip_addresses.html.markdown",
+    "website/docs/d/subnet_available_addresses.html.markdown",
+    "website/docs/d/subnets.html.markdown",
+    "website/docs/d/tags.html.markdown",
+    "website/docs/d/volumes.html.markdown",
+    "website/docs/d/vpcs.html.markdown",
+    "website/docs/d/vpn_customer_gateways.html.markdown",
+    "website/docs/d/vpn_gateway_routes.html.markdown",
+    "website/docs/d/vpn_gateways.html.markdown",
+    "website/docs/d/vpn_tunnels.html.markdown",
+    "website/docs/index.html.markdown",
+    "website/docs/r/alb.html.markdown",
+    "website/docs/r/alb_backend_server_group.html.markdown",
+    "website/docs/r/alb_listener.html.markdown",
+    "website/docs/r/alb_listener_associate_acl.html.markdown",
+    "website/docs/r/alb_listener_cert_group.html.markdown",
+    "website/docs/r/alb_register_backend_server.html.markdown",
+    "website/docs/r/alb_rule_group.html.markdown",
+    "website/docs/r/auto_snapshot_policy.html.markdown",
+    "website/docs/r/auto_snapshot_volume_association.html.markdown",
+    "website/docs/r/bare_metal.html.markdown",
+    "website/docs/r/bare_metal_hot_standby_action.html.markdown",
+    "website/docs/r/bws.html.markdown",
+    "website/docs/r/bws_associate.html.markdown",
+    "website/docs/r/cen.html.markdown",
+    "website/docs/r/certificate.html.markdown",
+    "website/docs/r/data_guard_group.html.markdown",
+    "website/docs/r/dc_interface_associate.html.markdown",
+    "website/docs/r/direct_connect_bfd_config.html.markdown",
+    "website/docs/r/direct_connect_gateway.html.markdown",
+    "website/docs/r/direct_connect_gateway_route.html.markdown",
+    "website/docs/r/direct_connect_interface.html.markdown",
+    "website/docs/r/dnat.html.markdown",
+    "website/docs/r/eip.html.markdown",
+    "website/docs/r/eip_associate.html.markdown",
+    "website/docs/r/healthcheck.html.markdown",
+    "website/docs/r/iam_group.html.markdown",
+    "website/docs/r/iam_policy.html.markdown",
+    "website/docs/r/iam_project.html.markdown",
+    "website/docs/r/iam_relation_policy.html.markdown",
+    "website/docs/r/iam_role.html.markdown",
+    "website/docs/r/iam_user.html.markdown",
+    "website/docs/r/instance.html.markdown",
+    "website/docs/r/instance_model.html.markdown",
+    "website/docs/r/kce_auth_attachment.html.markdown",
+    "website/docs/r/kce_cluster.html.markdown",
+    "website/docs/r/kce_cluster_attach_existence.html.markdown",
+    "website/docs/r/kce_cluster_attachment.html.markdown",
+    "website/docs/r/kcrs_instance.html.markdown",
+    "website/docs/r/kcrs_namespace.html.markdown",
+    "website/docs/r/kcrs_token.html.markdown",
+    "website/docs/r/kcrs_vpc_attachment.html.markdown",
+    "website/docs/r/kcrs_webhook_trigger.html.markdown",
+    "website/docs/r/kec_network_interface.html.markdown",
+    "website/docs/r/kec_network_interface_attachment.html.markdown",
+    "website/docs/r/kes_cluster.html.markdown",
+    "website/docs/r/kes_cluster_vector.html.markdown",
+    "website/docs/r/kfw_acl.html.markdown",
+    "website/docs/r/kfw_addrbook.html.markdown",
+    "website/docs/r/kfw_instance.html.markdown",
+    "website/docs/r/kfw_service_group.html.markdown",
+    "website/docs/r/knad.html.markdown",
+    "website/docs/r/knad_associate.html.markdown",
+    "website/docs/r/kpfs_acl.html.markdown",
+    "website/docs/r/kpfs_file_system.html.markdown",
+    "website/docs/r/krds.html.markdown",
+    "website/docs/r/krds_parameter_group.html.markdown",
+    "website/docs/r/krds_rr.html.markdown",
+    "website/docs/r/krds_security_group.html.markdown",
+    "website/docs/r/krds_security_group_rule.html.markdown",
+    "website/docs/r/ks3_bucket.html.markdown",
+    "website/docs/r/lb.html.markdown",
+    "website/docs/r/lb_acl.html.markdown",
+    "website/docs/r/lb_acl_entry.html.markdown",
+    "website/docs/r/lb_backend_server_group.html.markdown",
+    "website/docs/r/lb_host_header.html.markdown",
+    "website/docs/r/lb_listener.html.markdown",
+    "website/docs/r/lb_listener_associate_acl.html.markdown",
+    "website/docs/r/lb_listener_associate_backendgroup.html.markdown",
+    "website/docs/r/lb_listener_server.html.markdown",
+    "website/docs/r/lb_register_backend_server.html.markdown",
+    "website/docs/r/lb_rule.html.markdown",
+    "website/docs/r/mongodb_instance.html.markdown",
+    "website/docs/r/monitor_alarm_policy.html.markdown",
+    "website/docs/r/nat.html.markdown",
+    "website/docs/r/nat_associate.html.markdown",
+    "website/docs/r/nat_instance_bandwidth_limit.html.markdown",
+    "website/docs/r/network_acl.html.markdown",
+    "website/docs/r/network_acl_associate.html.markdown",
+    "website/docs/r/network_acl_entry.html.markdown",
+    "website/docs/r/perknad.html.markdown",
+    "website/docs/r/postgresql.html.markdown",
+    "website/docs/r/postgresql_parameter_group.html.markdown",
+    "website/docs/r/postgresql_rr.html.markdown",
+    "website/docs/r/postgresql_security_group.html.markdown",
+    "website/docs/r/postgresql_security_group_rule.html.markdown",
+    "website/docs/r/private_dns_record.html.markdown",
+    "website/docs/r/private_dns_record_v3.html.markdown",
+    "website/docs/r/private_dns_zone.html.markdown",
+    "website/docs/r/private_dns_zone_vpc_attachment.html.markdown",
+    "website/docs/r/rabbitmq_instance.html.markdown",
+    "website/docs/r/rabbitmq_security_rule.html.markdown",
+    "website/docs/r/redis_instance.html.markdown",
+    "website/docs/r/redis_instance_node.html.markdown",
+    "website/docs/r/redis_sec_group.html.markdown",
+    "website/docs/r/route.html.markdown",
+    "website/docs/r/scaling_configuration.html.markdown",
+    "website/docs/r/scaling_group.html.markdown",
+    "website/docs/r/scaling_instance.html.markdown",
+    "website/docs/r/scaling_notification.html.markdown",
+    "website/docs/r/scaling_policy.html.markdown",
+    "website/docs/r/scaling_scheduled_task.html.markdown",
+    "website/docs/r/security_group.html.markdown",
+    "website/docs/r/security_group_entry.html.markdown",
+    "website/docs/r/security_group_entry_lite.html.markdown",
+    "website/docs/r/snapshot.html.markdown",
+    "website/docs/r/ssh_key.html.markdown",
+    "website/docs/r/subnet.html.markdown",
+    "website/docs/r/tag.html.markdown",
+    "website/docs/r/tag_v2.html.markdown",
+    "website/docs/r/tag_v2_attachment.html.markdown",
+    "website/docs/r/volume.html.markdown",
+    "website/docs/r/volume_attach.html.markdown",
+    "website/docs/r/vpc.html.markdown",
+    "website/docs/r/vpn_customer_gateway.html.markdown",
+    "website/docs/r/vpn_gateway.html.markdown",
+    "website/docs/r/vpn_gateway_route.html.markdown",
+    "website/docs/r/vpn_tunnel.html.markdown"
+  ],
+  "examples": [
+    "example/alb/alb.tf",
+    "example/alb/alb_acl.tf",
+    "example/alb/alb_backend_server.tf",
+    "example/alb/alb_eip.tf",
+    "example/alb/alb_healthcheck.tf",
+    "example/alb/kec.tf",
+    "example/alb/main.tf",
+    "example/alb/vpc.tf",
+    "example/bareMetal/main.tf",
+    "example/bws/main.tf",
+    "example/bwsAssociate/main.tf",
+    "example/cen/main.tf",
+    "example/certificate/main.tf",
+    "example/dataAlb/main.tf",
+    "example/dataAvailibilityZones/main.tf",
+    "example/dataBareMetalImages/main.tf",
+    "example/dataBareMetalRaidAttributes/main.tf",
+    "example/dataBareMetals/main.tf",
+    "example/dataBwses/main.tf",
+    "example/dataCens/main.tf",
+    "example/dataCertificates/main.tf",
+    "example/dataClickhouse/main.tf",
+    "example/dataDnats/main.tf",
+    "example/dataEips/main.tf",
+    "example/dataHealthChecks/main.tf",
+    "example/dataImages/main.tf",
+    "example/dataImages/outputs.tf",
+    "example/dataInstances/main.tf",
+    "example/dataKesCluster/main.tf",
+    "example/dataKesClusters/main.tf",
+    "example/dataKesInstanceGroups/main.tf",
+    "example/dataKnads/main.tf",
+    "example/dataLbAcl/main.tf",
+    "example/dataLbBackendServerGroups/main.tf",
+    "example/dataLbHostHeaders/main.tf",
+    "example/dataLbRegisterBackendServers/main.tf",
+    "example/dataLbRules/main.tf",
+    "example/dataLbs/main.tf",
+    "example/dataLines/main.tf",
+    "example/dataListenerServers/main.tf",
+    "example/dataListeners/main.tf",
+    "example/dataMongodb/main.tf",
+    "example/dataNats/main.tf",
+    "example/dataNetworkAcls/main.tf",
+    "example/dataNetworkInterface/main.tf",
+    "example/dataPrivateDns/main.tf",
+    "example/dataRabbitmq/main.tf",
+    "example/dataRds/main.tf",
+    "example/dataRdsSecGroup/main.tf",
+    "example/dataRedis/main.tf",
+    "example/dataRedisSecGroup/main.tf",
+    "example/dataRoutes/main.tf",
+    "example/dataSSHKeys/main.tf",
+    "example/dataScalingActivities/main.tf",
+    "example/dataScalingConfigurations/main.tf",
+    "example/dataScalingGroups/main.tf",
+    "example/dataScalingInstances/main.tf",
+    "example/dataScalingNotifications/main.tf",
+    "example/dataScalingPolicies/main.tf",
+    "example/dataScalingScheduledTasks/main.tf",
+    "example/dataSecurityGroups/main.tf",
+    "example/dataSlbs/main.tf",
+    "example/dataSqlserver/main.tf",
+    "example/dataSubnetAllocatedIpAddresses/main.tf",
+    "example/dataSubnetAvailableAddresses/main.tf",
+    "example/dataSubnets/main.tf",
+    "example/dataTags/main.tf",
+    "example/dataVolumes/main.tf",
+    "example/dataVpcs/main.tf",
+    "example/dataVpnCustomerGateways/main.tf",
+    "example/dataVpnGateways/main.tf",
+    "example/dataVpnTunnels/main.tf",
+    "example/dnat/main.tf",
+    "example/eip/main.tf",
+    "example/eipAssociate/main.tf",
+    "example/epc/main.tf",
+    "example/healthCheck/main.tf",
+    "example/instance/main.tf",
+    "example/instanceService/main.tf",
+    "example/instanceService/outputs.tf",
+    "example/instanceService/variables.tf",
+    "example/kcrs/instance.tf",
+    "example/kcrs/main.tf",
+    "example/kcrs/namespace.tf",
+    "example/kcrs/token.tf",
+    "example/kcrs/trigger.tf",
+    "example/kcrs/vpc_attachment.tf",
+    "example/kecAutoSnapshotPolicy/main.tf",
+    "example/kecAutoSnapshotPolicyAssociation/main.tf",
+    "example/kecNetworkInterface/main.tf",
+    "example/kecNetworkInterfaceAttachment/main.tf",
+    "example/kesCluster/main.tf",
+    "example/kesClusterVector/main.tf",
+    "example/kfw/main.tf",
+    "example/kmr/main.tf",
+    "example/knad/main.tf",
+    "example/knadAssociate/main.tf",
+    "example/kpfs/main.tf",
+    "example/lb/main.tf",
+    "example/lbAcl/main.tf",
+    "example/lbAclEntry/main.tf",
+    "example/lbBackendServerGroup/main.tf",
+    "example/lbHostHeader/main.tf",
+    "example/lbRegisterBackendServer/main.tf",
+    "example/lbRule/main.tf",
+    "example/lbService/main.tf",
+    "example/listener/main.tf",
+    "example/listenerAssociateAcl/main.tf",
+    "example/listenerServer/main.tf",
+    "example/mongodb/main.tf",
+    "example/nat/main.tf",
+    "example/natAssociate/main.tf",
+    "example/natInstanceBandwidthLimit/main.tf",
+    "example/networkAcl/main.tf",
+    "example/networkAclAssociate/main.tf",
+    "example/networkAclEntry/main.tf",
+    "example/privateDns/main.tf",
+    "example/rabbitmq/main.tf",
+    "example/rabbitmq/variables.tf",
+    "example/rds-rr/main.tf",
+    "example/rds-sec-rule/main.tf",
+    "example/rds-sec/main.tf",
+    "example/rds/main.tf",
+    "example/rdsParameterGroup/main.tf",
+    "example/redis/main.tf",
+    "example/redis/variables.tf",
+    "example/route/main.tf",
+    "example/scalingConfiguration/main.tf",
+    "example/scalingGroup/main.tf",
+    "example/scalingInstance/main.tf",
+    "example/scalingNotification/main.tf",
+    "example/scalingPolicy/main.tf",
+    "example/scalingScheduledTask/main.tf",
+    "example/securityGroup/main.tf",
+    "example/securityGroupEntry/main.tf",
+    "example/sqlserver/main.tf",
+    "example/sshKey/main.tf",
+    "example/subnet/main.tf",
+    "example/tag/main.tf",
+    "example/volume/main.tf",
+    "example/volumeAttach/main.tf",
+    "example/vpc/main.tf",
+    "example/vpcService/main.tf",
+    "example/vpcService/variables.tf",
+    "example/vpnCustomerGateway/main.tf",
+    "example/vpnGateway/main.tf",
+    "example/vpnTunnel/main.tf"
+  ],
+  "key": "kingsoft",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/kingsoftcloud/ksyun/1.27.5/docs",
+  "published_at": "2026-12-16T06:33:41Z",
+  "registry": "https://registry.terraform.io/v1/providers/kingsoftcloud/ksyun/1.27.5",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/alb_backend_server_groups.html.markdown",
+      "slug": "alb_backend_server_groups",
+      "subcategory": "ALB",
+      "title": "alb_backend_server_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/alb_listener_cert_groups.html.markdown",
+      "slug": "alb_listener_cert_groups",
+      "subcategory": "ALB",
+      "title": "alb_listener_cert_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/alb_listeners.html.markdown",
+      "slug": "alb_listeners",
+      "subcategory": "ALB",
+      "title": "alb_listeners"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/alb_rule_groups.html.markdown",
+      "slug": "alb_rule_groups",
+      "subcategory": "ALB",
+      "title": "alb_rule_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/albs.html.markdown",
+      "slug": "albs",
+      "subcategory": "ALB",
+      "title": "albs"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/auto_snapshot_policy.html.markdown",
+      "slug": "auto_snapshot_policy",
+      "subcategory": "Instance(KEC)",
+      "title": "auto_snapshot_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/auto_snapshot_volume_association.html.markdown",
+      "slug": "auto_snapshot_volume_association",
+      "subcategory": "Instance(KEC)",
+      "title": "auto_snapshot_volume_association"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/availability_zones.html.markdown",
+      "slug": "availability_zones",
+      "subcategory": "Provider Data Sources",
+      "title": "availability_zones"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/bare_metal_images.html.markdown",
+      "slug": "bare_metal_images",
+      "subcategory": "Bare Metal",
+      "title": "bare_metal_images"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/bare_metal_raid_attributes.html.markdown",
+      "slug": "bare_metal_raid_attributes",
+      "subcategory": "Bare Metal",
+      "title": "bare_metal_raid_attributes"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/bare_metals.html.markdown",
+      "slug": "bare_metals",
+      "subcategory": "Bare Metal",
+      "title": "bare_metals"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/bwses.html.markdown",
+      "slug": "bwses",
+      "subcategory": "EIP",
+      "title": "bwses"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/cens.html.markdown",
+      "slug": "cens",
+      "subcategory": "CEN",
+      "title": "cens"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/certificates.html.markdown",
+      "slug": "certificates",
+      "subcategory": "KCM",
+      "title": "certificates"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/clickhouse.html.markdown",
+      "slug": "clickhouse",
+      "subcategory": "Clickhouse",
+      "title": "clickhouse"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/data_guard_group.html.markdown",
+      "slug": "data_guard_group",
+      "subcategory": "Instance(KEC)",
+      "title": "data_guard_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/direct_connects.html.markdown",
+      "slug": "direct_connects",
+      "subcategory": "VPC",
+      "title": "direct_connects"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/dnats.html.markdown",
+      "slug": "dnats",
+      "subcategory": "VPC",
+      "title": "dnats"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/eips.html.markdown",
+      "slug": "eips",
+      "subcategory": "EIP",
+      "title": "eips"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/health_checks.html.markdown",
+      "slug": "health_checks",
+      "subcategory": "SLB",
+      "title": "health_checks"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/iam_groups.html.markdown",
+      "slug": "iam_groups",
+      "subcategory": "IAM",
+      "title": "iam_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/iam_roles.html.markdown",
+      "slug": "iam_roles",
+      "subcategory": "IAM",
+      "title": "iam_roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/iam_users.html.markdown",
+      "slug": "iam_users",
+      "subcategory": "IAM",
+      "title": "iam_users"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/images.html.markdown",
+      "slug": "images",
+      "subcategory": "Instance(KEC)",
+      "title": "images"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/instance_local_volumes.html.markdown",
+      "slug": "instance_local_volumes",
+      "subcategory": "Instance(KEC)",
+      "title": "instance_local_volumes"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/instances.html.markdown",
+      "slug": "instances",
+      "subcategory": "Instance(KEC)",
+      "title": "instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kce_clusters.html.markdown",
+      "slug": "kce_clusters",
+      "subcategory": "KCE",
+      "title": "kce_clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kce_instance_images.html.markdown",
+      "slug": "kce_instance_images",
+      "subcategory": "KCE",
+      "title": "kce_instance_images"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kcrs_instances.html.markdown",
+      "slug": "kcrs_instances",
+      "subcategory": "KCR",
+      "title": "kcrs_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kcrs_namespaces.html.markdown",
+      "slug": "kcrs_namespaces",
+      "subcategory": "KCR",
+      "title": "kcrs_namespaces"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kcrs_tokens.html.markdown",
+      "slug": "kcrs_tokens",
+      "subcategory": "KCR",
+      "title": "kcrs_tokens"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kcrs_webhook_triggers.html.markdown",
+      "slug": "kcrs_webhook_triggers",
+      "subcategory": "KCR",
+      "title": "kcrs_webhook_triggers"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kes_cluster.html.markdown",
+      "slug": "kes_cluster",
+      "subcategory": "KES",
+      "title": "kes_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kes_clusters.html.markdown",
+      "slug": "kes_clusters",
+      "subcategory": "KES",
+      "title": "kes_clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kes_clusters_vector.html.markdown",
+      "slug": "kes_clusters_vector",
+      "subcategory": "KES8",
+      "title": "kes_clusters_vector"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kes_cluster_vector.html.markdown",
+      "slug": "kes_cluster_vector",
+      "subcategory": "KES8",
+      "title": "kes_cluster_vector"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kes_instance_groups.html.markdown",
+      "slug": "kes_instance_groups",
+      "subcategory": "KES",
+      "title": "kes_instance_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kes_instance_groups_vector.html.markdown",
+      "slug": "kes_instance_groups_vector",
+      "subcategory": "KES8",
+      "title": "kes_instance_groups_vector"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kfw_acls.html.markdown",
+      "slug": "kfw_acls",
+      "subcategory": "KFW",
+      "title": "kfw_acls"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kfw_addrbooks.html.markdown",
+      "slug": "kfw_addrbooks",
+      "subcategory": "KFW",
+      "title": "kfw_addrbooks"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kfw_instances.html.markdown",
+      "slug": "kfw_instances",
+      "subcategory": "KFW",
+      "title": "kfw_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kfw_service_groups.html.markdown",
+      "slug": "kfw_service_groups",
+      "subcategory": "KFW",
+      "title": "kfw_service_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/klog_projects.html.markdown",
+      "slug": "klog_projects",
+      "subcategory": "KLog",
+      "title": "klog_projects"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kmr_clusters.html.markdown",
+      "slug": "kmr_clusters",
+      "subcategory": "KMR",
+      "title": "kmr_clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/knads.html.markdown",
+      "slug": "knads",
+      "subcategory": "KNAD",
+      "title": "knads"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kpfs_client_install.html.markdown",
+      "slug": "kpfs_client_install",
+      "subcategory": "KPFS",
+      "title": "kpfs_client_install"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kpfs_clusters.html.markdown",
+      "slug": "kpfs_clusters",
+      "subcategory": "KPFS",
+      "title": "kpfs_clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kpfs_file_systems.html.markdown",
+      "slug": "kpfs_file_systems",
+      "subcategory": "KPFS",
+      "title": "kpfs_file_systems"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/krds.html.markdown",
+      "slug": "krds",
+      "subcategory": "KRDS",
+      "title": "krds"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/krds_parameter_group.html.markdown",
+      "slug": "krds_parameter_group",
+      "subcategory": "KRDS",
+      "title": "krds_parameter_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/krds_security_groups.html.markdown",
+      "slug": "krds_security_groups",
+      "subcategory": "KRDS",
+      "title": "krds_security_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ks3_buckets.html.markdown",
+      "slug": "ks3_buckets",
+      "subcategory": "KS3",
+      "title": "ks3_buckets"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lb_acls.html.markdown",
+      "slug": "lb_acls",
+      "subcategory": "SLB",
+      "title": "lb_acls"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lb_backend_server_groups.html.markdown",
+      "slug": "lb_backend_server_groups",
+      "subcategory": "SLB",
+      "title": "lb_backend_server_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lb_host_headers.html.markdown",
+      "slug": "lb_host_headers",
+      "subcategory": "SLB",
+      "title": "lb_host_headers"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lb_listener_servers.html.markdown",
+      "slug": "lb_listener_servers",
+      "subcategory": "SLB",
+      "title": "lb_listener_servers"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lb_register_backend_servers.html.markdown",
+      "slug": "lb_register_backend_servers",
+      "subcategory": "SLB",
+      "title": "lb_register_backend_servers"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lb_rules.html.markdown",
+      "slug": "lb_rules",
+      "subcategory": "SLB",
+      "title": "lb_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lbs.html.markdown",
+      "slug": "lbs",
+      "subcategory": "SLB",
+      "title": "lbs"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lines.html.markdown",
+      "slug": "lines",
+      "subcategory": "EIP",
+      "title": "lines"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/listeners.html.markdown",
+      "slug": "listeners",
+      "subcategory": "SLB",
+      "title": "listeners"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/local_snapshots.html.markdown",
+      "slug": "local_snapshots",
+      "subcategory": "Instance(KEC)",
+      "title": "local_snapshots"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/local_volumes.html.markdown",
+      "slug": "local_volumes",
+      "subcategory": "Instance(KEC)",
+      "title": "local_volumes"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/mongodbs.html.markdown",
+      "slug": "mongodbs",
+      "subcategory": "MongoDB",
+      "title": "mongodbs"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nats.html.markdown",
+      "slug": "nats",
+      "subcategory": "VPC",
+      "title": "nats"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/network_acls.html.markdown",
+      "slug": "network_acls",
+      "subcategory": "VPC",
+      "title": "network_acls"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/network_interfaces.html.markdown",
+      "slug": "network_interfaces",
+      "subcategory": "VPC",
+      "title": "network_interfaces"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/perknads.html.markdown",
+      "slug": "perknads",
+      "subcategory": "KNAD",
+      "title": "perknads"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/postgresql.html.markdown",
+      "slug": "postgresql",
+      "subcategory": "PostgreSQL",
+      "title": "postgresql"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/postgresql_parameter_group.html.markdown",
+      "slug": "postgresql_parameter_group",
+      "subcategory": "PostgreSQL",
+      "title": "postgresql_parameter_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/postgresql_security_groups.html.markdown",
+      "slug": "postgresql_security_groups",
+      "subcategory": "PostgreSQL",
+      "title": "postgresql_security_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/private_dns_records.html.markdown",
+      "slug": "private_dns_records",
+      "subcategory": "VPC",
+      "title": "private_dns_records"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/private_dns_zones.html.markdown",
+      "slug": "private_dns_zones",
+      "subcategory": "VPC",
+      "title": "private_dns_zones"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/rabbitmqs.html.markdown",
+      "slug": "rabbitmqs",
+      "subcategory": "RabbitMQ",
+      "title": "rabbitmqs"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/redis_instances.html.markdown",
+      "slug": "redis_instances",
+      "subcategory": "Redis",
+      "title": "redis_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/redis_security_groups.html.markdown",
+      "slug": "redis_security_groups",
+      "subcategory": "Redis",
+      "title": "redis_security_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/routes.html.markdown",
+      "slug": "routes",
+      "subcategory": "VPC",
+      "title": "routes"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/scaling_activities.html.markdown",
+      "slug": "scaling_activities",
+      "subcategory": "Auto Scaling",
+      "title": "scaling_activities"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/scaling_configurations.html.markdown",
+      "slug": "scaling_configurations",
+      "subcategory": "Auto Scaling",
+      "title": "scaling_configurations"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/scaling_groups.html.markdown",
+      "slug": "scaling_groups",
+      "subcategory": "Auto Scaling",
+      "title": "scaling_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/scaling_instances.html.markdown",
+      "slug": "scaling_instances",
+      "subcategory": "Auto Scaling",
+      "title": "scaling_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/scaling_notifications.html.markdown",
+      "slug": "scaling_notifications",
+      "subcategory": "Auto Scaling",
+      "title": "scaling_notifications"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/scaling_policies.html.markdown",
+      "slug": "scaling_policies",
+      "subcategory": "Auto Scaling",
+      "title": "scaling_policies"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/scaling_scheduled_tasks.html.markdown",
+      "slug": "scaling_scheduled_tasks",
+      "subcategory": "Auto Scaling",
+      "title": "scaling_scheduled_tasks"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/security_groups.html.markdown",
+      "slug": "security_groups",
+      "subcategory": "VPC",
+      "title": "security_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/snapshots.html.markdown",
+      "slug": "snapshots",
+      "subcategory": "Volume(EBS)",
+      "title": "snapshots"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/sqlservers.html.markdown",
+      "slug": "sqlservers",
+      "subcategory": "SQLServer",
+      "title": "sqlservers"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ssh_keys.html.markdown",
+      "slug": "ssh_keys",
+      "subcategory": "SSH key",
+      "title": "ssh_keys"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/subnet_allocated_ip_addresses.html.markdown",
+      "slug": "subnet_allocated_ip_addresses",
+      "subcategory": "VPC",
+      "title": "subnet_allocated_ip_addresses"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/subnet_available_addresses.html.markdown",
+      "slug": "subnet_available_addresses",
+      "subcategory": "VPC",
+      "title": "subnet_available_addresses"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/subnets.html.markdown",
+      "slug": "subnets",
+      "subcategory": "VPC",
+      "title": "subnets"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/tags.html.markdown",
+      "slug": "tags",
+      "subcategory": "Tag",
+      "title": "tags"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/volumes.html.markdown",
+      "slug": "volumes",
+      "subcategory": "Volume(EBS)",
+      "title": "volumes"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vpcs.html.markdown",
+      "slug": "vpcs",
+      "subcategory": "VPC",
+      "title": "vpcs"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vpn_customer_gateways.html.markdown",
+      "slug": "vpn_customer_gateways",
+      "subcategory": "VPN",
+      "title": "vpn_customer_gateways"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vpn_gateway_routes.html.markdown",
+      "slug": "vpn_gateway_routes",
+      "subcategory": "VPN",
+      "title": "vpn_gateway_routes"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vpn_gateways.html.markdown",
+      "slug": "vpn_gateways",
+      "subcategory": "VPN",
+      "title": "vpn_gateways"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vpn_tunnels.html.markdown",
+      "slug": "vpn_tunnels",
+      "subcategory": "VPN",
+      "title": "vpn_tunnels"
+    },
+    {
+      "category": "overview",
+      "path": "website/docs/index.html.markdown",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/alb.html.markdown",
+      "slug": "alb",
+      "subcategory": "ALB",
+      "title": "alb"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/alb_backend_server_group.html.markdown",
+      "slug": "alb_backend_server_group",
+      "subcategory": "ALB",
+      "title": "alb_backend_server_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/alb_listener.html.markdown",
+      "slug": "alb_listener",
+      "subcategory": "ALB",
+      "title": "alb_listener"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/alb_listener_associate_acl.html.markdown",
+      "slug": "alb_listener_associate_acl",
+      "subcategory": "ALB",
+      "title": "alb_listener_associate_acl"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/alb_listener_cert_group.html.markdown",
+      "slug": "alb_listener_cert_group",
+      "subcategory": "ALB",
+      "title": "alb_listener_cert_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/alb_register_backend_server.html.markdown",
+      "slug": "alb_register_backend_server",
+      "subcategory": "ALB",
+      "title": "alb_register_backend_server"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/alb_rule_group.html.markdown",
+      "slug": "alb_rule_group",
+      "subcategory": "ALB",
+      "title": "alb_rule_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/auto_snapshot_policy.html.markdown",
+      "slug": "auto_snapshot_policy",
+      "subcategory": "Instance(KEC)",
+      "title": "auto_snapshot_policy"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/auto_snapshot_volume_association.html.markdown",
+      "slug": "auto_snapshot_volume_association",
+      "subcategory": "Instance(KEC)",
+      "title": "auto_snapshot_volume_association"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/bare_metal.html.markdown",
+      "slug": "bare_metal",
+      "subcategory": "Bare Metal",
+      "title": "bare_metal"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/bare_metal_hot_standby_action.html.markdown",
+      "slug": "bare_metal_hot_standby_action",
+      "subcategory": "Bare Metal",
+      "title": "bare_metal_hot_standby_action"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/bws.html.markdown",
+      "slug": "bws",
+      "subcategory": "EIP",
+      "title": "bws"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/bws_associate.html.markdown",
+      "slug": "bws_associate",
+      "subcategory": "EIP",
+      "title": "bws_associate"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/cen.html.markdown",
+      "slug": "cen",
+      "subcategory": "CEN",
+      "title": "cen"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/certificate.html.markdown",
+      "slug": "certificate",
+      "subcategory": "KCM",
+      "title": "certificate"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/data_guard_group.html.markdown",
+      "slug": "data_guard_group",
+      "subcategory": "Instance(KEC)",
+      "title": "data_guard_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/dc_interface_associate.html.markdown",
+      "slug": "dc_interface_associate",
+      "subcategory": "VPC",
+      "title": "dc_interface_associate"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/direct_connect_bfd_config.html.markdown",
+      "slug": "direct_connect_bfd_config",
+      "subcategory": "VPC",
+      "title": "direct_connect_bfd_config"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/direct_connect_gateway.html.markdown",
+      "slug": "direct_connect_gateway",
+      "subcategory": "VPC",
+      "title": "direct_connect_gateway"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/direct_connect_gateway_route.html.markdown",
+      "slug": "direct_connect_gateway_route",
+      "subcategory": "VPC",
+      "title": "direct_connect_gateway_route"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/direct_connect_interface.html.markdown",
+      "slug": "direct_connect_interface",
+      "subcategory": "VPC",
+      "title": "direct_connect_interface"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/dnat.html.markdown",
+      "slug": "dnat",
+      "subcategory": "VPC",
+      "title": "dnat"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/eip.html.markdown",
+      "slug": "eip",
+      "subcategory": "EIP",
+      "title": "eip"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/eip_associate.html.markdown",
+      "slug": "eip_associate",
+      "subcategory": "EIP",
+      "title": "eip_associate"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/healthcheck.html.markdown",
+      "slug": "healthcheck",
+      "subcategory": "SLB",
+      "title": "healthcheck"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/iam_group.html.markdown",
+      "slug": "iam_group",
+      "subcategory": "IAM",
+      "title": "iam_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/iam_policy.html.markdown",
+      "slug": "iam_policy",
+      "subcategory": "IAM",
+      "title": "iam_policy"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/iam_project.html.markdown",
+      "slug": "iam_project",
+      "subcategory": "IAM",
+      "title": "iam_project"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/iam_relation_policy.html.markdown",
+      "slug": "iam_relation_policy",
+      "subcategory": "IAM",
+      "title": "iam_relation_policy"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/iam_role.html.markdown",
+      "slug": "iam_role",
+      "subcategory": "IAM",
+      "title": "iam_role"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/iam_user.html.markdown",
+      "slug": "iam_user",
+      "subcategory": "IAM",
+      "title": "iam_user"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/instance.html.markdown",
+      "slug": "instance",
+      "subcategory": "Instance(KEC)",
+      "title": "instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/instance_model.html.markdown",
+      "slug": "instance_model",
+      "subcategory": "Instance(KEC)",
+      "title": "instance_model"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kce_auth_attachment.html.markdown",
+      "slug": "kce_auth_attachment",
+      "subcategory": "KCE",
+      "title": "kce_auth_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kce_cluster.html.markdown",
+      "slug": "kce_cluster",
+      "subcategory": "KCE",
+      "title": "kce_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kce_cluster_attach_existence.html.markdown",
+      "slug": "kce_cluster_attach_existence",
+      "subcategory": "KCE",
+      "title": "kce_cluster_attach_existence"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kce_cluster_attachment.html.markdown",
+      "slug": "kce_cluster_attachment",
+      "subcategory": "KCE",
+      "title": "kce_cluster_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kcrs_instance.html.markdown",
+      "slug": "kcrs_instance",
+      "subcategory": "KCR",
+      "title": "kcrs_instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kcrs_namespace.html.markdown",
+      "slug": "kcrs_namespace",
+      "subcategory": "KCR",
+      "title": "kcrs_namespace"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kcrs_token.html.markdown",
+      "slug": "kcrs_token",
+      "subcategory": "KCR",
+      "title": "kcrs_token"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kcrs_vpc_attachment.html.markdown",
+      "slug": "kcrs_vpc_attachment",
+      "subcategory": "KCR",
+      "title": "kcrs_vpc_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kcrs_webhook_trigger.html.markdown",
+      "slug": "kcrs_webhook_trigger",
+      "subcategory": "KCR",
+      "title": "kcrs_webhook_trigger"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kec_network_interface.html.markdown",
+      "slug": "kec_network_interface",
+      "subcategory": "VPC",
+      "title": "kec_network_interface"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kec_network_interface_attachment.html.markdown",
+      "slug": "kec_network_interface_attachment",
+      "subcategory": "Instance(KEC)",
+      "title": "kec_network_interface_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kes_cluster.html.markdown",
+      "slug": "kes_cluster",
+      "subcategory": "KES",
+      "title": "kes_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kes_cluster_vector.html.markdown",
+      "slug": "kes_cluster_vector",
+      "subcategory": "KES8",
+      "title": "kes_cluster_vector"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kfw_acl.html.markdown",
+      "slug": "kfw_acl",
+      "subcategory": "KFW",
+      "title": "kfw_acl"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kfw_addrbook.html.markdown",
+      "slug": "kfw_addrbook",
+      "subcategory": "KFW",
+      "title": "kfw_addrbook"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kfw_instance.html.markdown",
+      "slug": "kfw_instance",
+      "subcategory": "KFW",
+      "title": "kfw_instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kfw_service_group.html.markdown",
+      "slug": "kfw_service_group",
+      "subcategory": "KFW",
+      "title": "kfw_service_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/knad.html.markdown",
+      "slug": "knad",
+      "subcategory": "KNAD",
+      "title": "knad"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/knad_associate.html.markdown",
+      "slug": "knad_associate",
+      "subcategory": "KNAD",
+      "title": "knad_associate"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kpfs_acl.html.markdown",
+      "slug": "kpfs_acl",
+      "subcategory": "KPFS",
+      "title": "kpfs_acl"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kpfs_file_system.html.markdown",
+      "slug": "kpfs_file_system",
+      "subcategory": "KPFS",
+      "title": "kpfs_file_system"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/krds.html.markdown",
+      "slug": "krds",
+      "subcategory": "KRDS",
+      "title": "krds"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/krds_parameter_group.html.markdown",
+      "slug": "krds_parameter_group",
+      "subcategory": "KRDS",
+      "title": "krds_parameter_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/krds_rr.html.markdown",
+      "slug": "krds_rr",
+      "subcategory": "KRDS",
+      "title": "krds_rr"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/krds_security_group.html.markdown",
+      "slug": "krds_security_group",
+      "subcategory": "KRDS",
+      "title": "krds_security_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/krds_security_group_rule.html.markdown",
+      "slug": "krds_security_group_rule",
+      "subcategory": "KRDS",
+      "title": "krds_security_group_rule"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ks3_bucket.html.markdown",
+      "slug": "ks3_bucket",
+      "subcategory": "KS3",
+      "title": "ks3_bucket"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb.html.markdown",
+      "slug": "lb",
+      "subcategory": "SLB",
+      "title": "lb"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_acl.html.markdown",
+      "slug": "lb_acl",
+      "subcategory": "SLB",
+      "title": "lb_acl"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_acl_entry.html.markdown",
+      "slug": "lb_acl_entry",
+      "subcategory": "SLB",
+      "title": "lb_acl_entry"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_backend_server_group.html.markdown",
+      "slug": "lb_backend_server_group",
+      "subcategory": "SLB",
+      "title": "lb_backend_server_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_host_header.html.markdown",
+      "slug": "lb_host_header",
+      "subcategory": "SLB",
+      "title": "lb_host_header"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_listener.html.markdown",
+      "slug": "lb_listener",
+      "subcategory": "SLB",
+      "title": "lb_listener"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_listener_associate_acl.html.markdown",
+      "slug": "lb_listener_associate_acl",
+      "subcategory": "SLB",
+      "title": "lb_listener_associate_acl"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_listener_associate_backendgroup.html.markdown",
+      "slug": "lb_listener_associate_backendgroup",
+      "subcategory": "SLB",
+      "title": "lb_listener_associate_backendgroup"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_listener_server.html.markdown",
+      "slug": "lb_listener_server",
+      "subcategory": "SLB",
+      "title": "lb_listener_server"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_register_backend_server.html.markdown",
+      "slug": "lb_register_backend_server",
+      "subcategory": "SLB",
+      "title": "lb_register_backend_server"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_rule.html.markdown",
+      "slug": "lb_rule",
+      "subcategory": "SLB",
+      "title": "lb_rule"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/mongodb_instance.html.markdown",
+      "slug": "mongodb_instance",
+      "subcategory": "MongoDB",
+      "title": "mongodb_instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/monitor_alarm_policy.html.markdown",
+      "slug": "monitor_alarm_policy",
+      "subcategory": "Monitor",
+      "title": "monitor_alarm_policy"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nat.html.markdown",
+      "slug": "nat",
+      "subcategory": "VPC",
+      "title": "nat"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nat_associate.html.markdown",
+      "slug": "nat_associate",
+      "subcategory": "VPC",
+      "title": "nat_associate"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nat_instance_bandwidth_limit.html.markdown",
+      "slug": "nat_instance_bandwidth_limit",
+      "subcategory": "VPC",
+      "title": "nat_instance_bandwidth_limit"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/network_acl.html.markdown",
+      "slug": "network_acl",
+      "subcategory": "VPC",
+      "title": "network_acl"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/network_acl_associate.html.markdown",
+      "slug": "network_acl_associate",
+      "subcategory": "VPC",
+      "title": "network_acl_associate"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/network_acl_entry.html.markdown",
+      "slug": "network_acl_entry",
+      "subcategory": "VPC",
+      "title": "network_acl_entry"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/perknad.html.markdown",
+      "slug": "perknad",
+      "subcategory": "KNAD",
+      "title": "perknad"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/postgresql.html.markdown",
+      "slug": "postgresql",
+      "subcategory": "PostgreSQL",
+      "title": "postgresql"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/postgresql_parameter_group.html.markdown",
+      "slug": "postgresql_parameter_group",
+      "subcategory": "PostgreSQL",
+      "title": "postgresql_parameter_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/postgresql_rr.html.markdown",
+      "slug": "postgresql_rr",
+      "subcategory": "PostgreSQL",
+      "title": "postgresql_rr"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/postgresql_security_group.html.markdown",
+      "slug": "postgresql_security_group",
+      "subcategory": "PostgreSQL",
+      "title": "postgresql_security_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/postgresql_security_group_rule.html.markdown",
+      "slug": "postgresql_security_group_rule",
+      "subcategory": "PostgreSQL",
+      "title": "postgresql_security_group_rule"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/private_dns_record.html.markdown",
+      "slug": "private_dns_record",
+      "subcategory": "VPC",
+      "title": "private_dns_record"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/private_dns_record_v3.html.markdown",
+      "slug": "private_dns_record_v3",
+      "subcategory": "VPC",
+      "title": "private_dns_record_v3"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/private_dns_zone.html.markdown",
+      "slug": "private_dns_zone",
+      "subcategory": "VPC",
+      "title": "private_dns_zone"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/private_dns_zone_vpc_attachment.html.markdown",
+      "slug": "private_dns_zone_vpc_attachment",
+      "subcategory": "VPC",
+      "title": "private_dns_zone_vpc_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/rabbitmq_instance.html.markdown",
+      "slug": "rabbitmq_instance",
+      "subcategory": "RabbitMQ",
+      "title": "rabbitmq_instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/rabbitmq_security_rule.html.markdown",
+      "slug": "rabbitmq_security_rule",
+      "subcategory": "RabbitMQ",
+      "title": "rabbitmq_security_rule"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/redis_instance.html.markdown",
+      "slug": "redis_instance",
+      "subcategory": "Redis",
+      "title": "redis_instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/redis_instance_node.html.markdown",
+      "slug": "redis_instance_node",
+      "subcategory": "Redis",
+      "title": "redis_instance_node"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/redis_sec_group.html.markdown",
+      "slug": "redis_sec_group",
+      "subcategory": "Redis",
+      "title": "redis_sec_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/route.html.markdown",
+      "slug": "route",
+      "subcategory": "VPC",
+      "title": "route"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/scaling_configuration.html.markdown",
+      "slug": "scaling_configuration",
+      "subcategory": "Auto Scaling",
+      "title": "scaling_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/scaling_group.html.markdown",
+      "slug": "scaling_group",
+      "subcategory": "Auto Scaling",
+      "title": "scaling_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/scaling_instance.html.markdown",
+      "slug": "scaling_instance",
+      "subcategory": "Auto Scaling",
+      "title": "scaling_instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/scaling_notification.html.markdown",
+      "slug": "scaling_notification",
+      "subcategory": "Auto Scaling",
+      "title": "scaling_notification"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/scaling_policy.html.markdown",
+      "slug": "scaling_policy",
+      "subcategory": "Auto Scaling",
+      "title": "scaling_policy"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/scaling_scheduled_task.html.markdown",
+      "slug": "scaling_scheduled_task",
+      "subcategory": "Auto Scaling",
+      "title": "scaling_scheduled_task"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/security_group.html.markdown",
+      "slug": "security_group",
+      "subcategory": "VPC",
+      "title": "security_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/security_group_entry.html.markdown",
+      "slug": "security_group_entry",
+      "subcategory": "VPC",
+      "title": "security_group_entry"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/security_group_entry_lite.html.markdown",
+      "slug": "security_group_entry_lite",
+      "subcategory": "VPC",
+      "title": "security_group_entry_lite"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/snapshot.html.markdown",
+      "slug": "snapshot",
+      "subcategory": "Volume(EBS)",
+      "title": "snapshot"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ssh_key.html.markdown",
+      "slug": "ssh_key",
+      "subcategory": "SSH key",
+      "title": "ssh_key"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/subnet.html.markdown",
+      "slug": "subnet",
+      "subcategory": "VPC",
+      "title": "subnet"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/tag.html.markdown",
+      "slug": "tag",
+      "subcategory": "Tag",
+      "title": "tag"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/tag_v2.html.markdown",
+      "slug": "tag_v2",
+      "subcategory": "Tag",
+      "title": "tag_v2"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/tag_v2_attachment.html.markdown",
+      "slug": "tag_v2_attachment",
+      "subcategory": "Tag",
+      "title": "tag_v2_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/volume.html.markdown",
+      "slug": "volume",
+      "subcategory": "Volume(EBS)",
+      "title": "volume"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/volume_attach.html.markdown",
+      "slug": "volume_attach",
+      "subcategory": "Volume(EBS)",
+      "title": "volume_attach"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vpc.html.markdown",
+      "slug": "vpc",
+      "subcategory": "VPC",
+      "title": "vpc"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vpn_customer_gateway.html.markdown",
+      "slug": "vpn_customer_gateway",
+      "subcategory": "VPN",
+      "title": "vpn_customer_gateway"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vpn_gateway.html.markdown",
+      "slug": "vpn_gateway",
+      "subcategory": "VPN",
+      "title": "vpn_gateway"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vpn_gateway_route.html.markdown",
+      "slug": "vpn_gateway_route",
+      "subcategory": "",
+      "title": "vpn_gateway_route"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vpn_tunnel.html.markdown",
+      "slug": "vpn_tunnel",
+      "subcategory": "VPN",
+      "title": "vpn_tunnel"
+    }
+  ],
+  "registry_docs_count": 216,
+  "repo": "kingsoftcloud/terraform-provider-ksyun",
+  "revision": "v1.27.5",
+  "sdk": "https://github.com/kingsoftcloud/terraform-provider-ksyun",
+  "skills": [],
+  "tree_sha": "b9621d582a855bb3737b09a79baf645f7da046be",
+  "truncated": false
+}

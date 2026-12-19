@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "e40ccbffa6ea162db1fdac46a7696c4f2b54ecd5c8ccd9d80e123bc1ab7fe24e",
+  "category": "Search and analytics cloud",
+  "data_sources": 8,
+  "display_name": "Elastic Cloud",
+  "download_url": "https://github.com/elastic/terraform-provider-ec/releases/download/v0.15.0/terraform-provider-ec_0.15.0_linux_amd64.zip",
+  "downloads": 28318940,
+  "ephemeral_resources": 0,
+  "families": 13,
+  "functions": 0,
+  "key": "elastic",
+  "name": "Elastic Cloud",
+  "provider_required": [],
+  "published_at": "2026-11-19T17:41:32Z",
+  "registry": "https://registry.terraform.io/providers/elastic/ec/0.15.0/docs",
+  "repo": "https://github.com/elastic/terraform-provider-ec",
+  "resources": 11,
+  "schema_sha256": "5fd21ab5456034095cd721e3daef2e21ab79f8e3055f6e91d6fa9c650bd04eeb",
+  "source": "elastic/ec",
+  "source_index": {
+    "documentation_paths": 21,
+    "example_paths": 58,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 21,
+    "revision": "v0.15.0",
+    "tree_sha": "27cbe776af6044ce4053ed7a14d2d066e4a3288a",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "ec_elasticsearch_project",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "ec_elasticsearch_project",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "0.15.0"
+}

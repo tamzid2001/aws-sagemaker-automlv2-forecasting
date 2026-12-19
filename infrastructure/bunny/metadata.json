@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "ea5e3767ca8ccf5a52e029de518cf30670e7e992e7eaedebdc79862c7940725e",
+  "category": "Edge and CDN",
+  "data_sources": 9,
+  "display_name": "Bunny.net",
+  "download_url": "https://github.com/BunnyWay/terraform-provider-bunnynet/releases/download/v0.21.1/terraform-provider-bunnynet_0.21.1_linux_amd64.zip",
+  "downloads": 3818823,
+  "ephemeral_resources": 0,
+  "families": 10,
+  "functions": 0,
+  "key": "bunny",
+  "name": "Bunny.net",
+  "provider_required": [],
+  "published_at": "2026-12-10T10:43:29Z",
+  "registry": "https://registry.terraform.io/providers/bunnyway/bunnynet/0.21.1/docs",
+  "repo": "https://github.com/BunnyWay/terraform-provider-bunnynet",
+  "resources": 27,
+  "schema_sha256": "2c64ef4fb9c0efcd0287904167bb641fe301d2b3097e654a349e85351db286c9",
+  "source": "bunnyway/bunnynet",
+  "source_index": {
+    "documentation_paths": 39,
+    "example_paths": 59,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 39,
+    "revision": "v0.21.1",
+    "tree_sha": "6dec8e874b9a33a057e8c223a5a83f971f7db2e3",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "bunnynet_region",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "bunnynet_region",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "0.21.1"
+}

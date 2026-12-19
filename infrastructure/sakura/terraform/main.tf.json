@@ -1,0 +1,16 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "sakuracloud": {
+        "source": "sacloud/sakuracloud",
+        "version": "2.36.2"
+      }
+    }
+  },
+  "data": {
+    "sakuracloud_zone": {
+      "example": {}
+    }
+  }
+}

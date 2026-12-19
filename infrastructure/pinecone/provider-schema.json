@@ -1,0 +1,1 @@
+{"attributes":{"api_key":{"optional":true,"sensitive":true,"type":"string"},"client_id":{"optional":true,"sensitive":true,"type":"string"},"client_secret":{"optional":true,"sensitive":true,"type":"string"}},"blocks":{}}

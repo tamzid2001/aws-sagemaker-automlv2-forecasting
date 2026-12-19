@@ -1,0 +1,1942 @@
+{
+  "archive_sha256": "cb57f7907c94bde6f1e244caf6d03030d358e311d3a0086f4ee274fdb72d1e30",
+  "description": "Terraform Grafana provider",
+  "docs": [
+    "docs/data-sources/cloud_access_policies.md",
+    "docs/data-sources/cloud_ips.md",
+    "docs/data-sources/cloud_organization.md",
+    "docs/data-sources/cloud_private_data_source_connect_networks.md",
+    "docs/data-sources/cloud_provider_aws_account.md",
+    "docs/data-sources/cloud_provider_aws_cloudwatch_scrape_job.md",
+    "docs/data-sources/cloud_provider_aws_cloudwatch_scrape_jobs.md",
+    "docs/data-sources/cloud_provider_azure_credential.md",
+    "docs/data-sources/cloud_stack.md",
+    "docs/data-sources/connections_metrics_endpoint_scrape_job.md",
+    "docs/data-sources/dashboard.md",
+    "docs/data-sources/dashboards.md",
+    "docs/data-sources/data_source.md",
+    "docs/data-sources/fleet_management_collector.md",
+    "docs/data-sources/fleet_management_collectors.md",
+    "docs/data-sources/folder.md",
+    "docs/data-sources/folders.md",
+    "docs/data-sources/frontend_o11y_app.md",
+    "docs/data-sources/k6_load_test.md",
+    "docs/data-sources/k6_load_tests.md",
+    "docs/data-sources/k6_project.md",
+    "docs/data-sources/k6_project_allowed_load_zones.md",
+    "docs/data-sources/k6_project_limits.md",
+    "docs/data-sources/k6_projects.md",
+    "docs/data-sources/k6_schedule.md",
+    "docs/data-sources/k6_schedules.md",
+    "docs/data-sources/library_panel.md",
+    "docs/data-sources/library_panels.md",
+    "docs/data-sources/oncall_escalation_chain.md",
+    "docs/data-sources/oncall_integration.md",
+    "docs/data-sources/oncall_label.md",
+    "docs/data-sources/oncall_outgoing_webhook.md",
+    "docs/data-sources/oncall_schedule.md",
+    "docs/data-sources/oncall_slack_channel.md",
+    "docs/data-sources/oncall_team.md",
+    "docs/data-sources/oncall_user.md",
+    "docs/data-sources/oncall_user_group.md",
+    "docs/data-sources/oncall_users.md",
+    "docs/data-sources/organization.md",
+    "docs/data-sources/organization_preferences.md",
+    "docs/data-sources/organization_user.md",
+    "docs/data-sources/role.md",
+    "docs/data-sources/service_account.md",
+    "docs/data-sources/slos.md",
+    "docs/data-sources/synthetic_monitoring_probe.md",
+    "docs/data-sources/synthetic_monitoring_probes.md",
+    "docs/data-sources/team.md",
+    "docs/data-sources/teams.md",
+    "docs/data-sources/user.md",
+    "docs/data-sources/users.md",
+    "docs/functions/adaptive_traces_default_policies.md",
+    "docs/functions/k6bundle.md",
+    "docs/index.md",
+    "docs/resources/adaptive_traces_policy.md",
+    "docs/resources/agento11y_collection.md",
+    "docs/resources/agento11y_evaluation_rule.md",
+    "docs/resources/agento11y_evaluator.md",
+    "docs/resources/agento11y_hook_rule.md",
+    "docs/resources/agento11y_rule_action.md",
+    "docs/resources/annotation.md",
+    "docs/resources/apps_alertenrichment_alertenrichment_v1beta1.md",
+    "docs/resources/apps_dashboard_dashboard_v1beta1.md",
+    "docs/resources/apps_dashboard_dashboard_v2.md",
+    "docs/resources/apps_dashboard_dashboard_v2beta1.md",
+    "docs/resources/apps_generic_resource.md",
+    "docs/resources/apps_notifications_inhibitionrule_v1beta1.md",
+    "docs/resources/apps_notifications_receiver_v1beta1.md",
+    "docs/resources/apps_notifications_routingtree_v1beta1.md",
+    "docs/resources/apps_notifications_templategroup_v1beta1.md",
+    "docs/resources/apps_notifications_timeinterval_v1beta1.md",
+    "docs/resources/apps_playlist_playlist_v0alpha1.md",
+    "docs/resources/apps_playlist_playlist_v1.md",
+    "docs/resources/apps_productactivation_appo11yconfig_v1alpha1.md",
+    "docs/resources/apps_productactivation_dbo11yconfig_v1alpha1.md",
+    "docs/resources/apps_productactivation_k8so11yconfig_v1alpha1.md",
+    "docs/resources/apps_provisioning_connection_v0alpha1.md",
+    "docs/resources/apps_provisioning_repository_v0alpha1.md",
+    "docs/resources/apps_queries_query_v1.md",
+    "docs/resources/apps_rules_alertrule_v0alpha1.md",
+    "docs/resources/apps_rules_alertrule_v1beta1.md",
+    "docs/resources/apps_rules_recordingrule_v0alpha1.md",
+    "docs/resources/apps_rules_recordingrule_v1beta1.md",
+    "docs/resources/apps_rules_rulesequence_v0alpha1.md",
+    "docs/resources/apps_rules_rulesequence_v1beta1.md",
+    "docs/resources/apps_secret_keeper_activation_v1beta1.md",
+    "docs/resources/apps_secret_keeper_v1beta1.md",
+    "docs/resources/apps_secret_securevalue_v1beta1.md",
+    "docs/resources/apps_servicemodel_component_v1alpha1.md",
+    "docs/resources/asserts_custom_model_rules.md",
+    "docs/resources/asserts_log_config.md",
+    "docs/resources/asserts_notification_alerts_config.md",
+    "docs/resources/asserts_profile_config.md",
+    "docs/resources/asserts_prom_rule_file.md",
+    "docs/resources/asserts_stack.md",
+    "docs/resources/asserts_suppressed_assertions_config.md",
+    "docs/resources/asserts_thresholds.md",
+    "docs/resources/asserts_trace_config.md",
+    "docs/resources/assistant_automation.md",
+    "docs/resources/assistant_mcp_server.md",
+    "docs/resources/assistant_quickstart.md",
+    "docs/resources/assistant_rule.md",
+    "docs/resources/assistant_skill.md",
+    "docs/resources/assistant_terms_acceptance.md",
+    "docs/resources/assistant_watcher.md",
+    "docs/resources/assistant_watcher_calibration.md",
+    "docs/resources/cloud_access_policy.md",
+    "docs/resources/cloud_access_policy_rotating_token.md",
+    "docs/resources/cloud_access_policy_token.md",
+    "docs/resources/cloud_integration.md",
+    "docs/resources/cloud_org_member.md",
+    "docs/resources/cloud_plugin_installation.md",
+    "docs/resources/cloud_private_data_source_connect_network.md",
+    "docs/resources/cloud_private_data_source_connect_network_token.md",
+    "docs/resources/cloud_provider_aws_account.md",
+    "docs/resources/cloud_provider_aws_cloudwatch_scrape_job.md",
+    "docs/resources/cloud_provider_aws_resource_metadata_scrape_job.md",
+    "docs/resources/cloud_provider_azure_credential.md",
+    "docs/resources/cloud_stack.md",
+    "docs/resources/cloud_stack_service_account.md",
+    "docs/resources/cloud_stack_service_account_rotating_token.md",
+    "docs/resources/cloud_stack_service_account_token.md",
+    "docs/resources/connections_metrics_endpoint_scrape_job.md",
+    "docs/resources/contact_point.md",
+    "docs/resources/dashboard.md",
+    "docs/resources/dashboard_permission.md",
+    "docs/resources/dashboard_permission_item.md",
+    "docs/resources/dashboard_public.md",
+    "docs/resources/data_source.md",
+    "docs/resources/data_source_cache_config.md",
+    "docs/resources/data_source_config.md",
+    "docs/resources/data_source_config_lbac_rules.md",
+    "docs/resources/data_source_permission.md",
+    "docs/resources/data_source_permission_item.md",
+    "docs/resources/fleet_management_collector.md",
+    "docs/resources/fleet_management_pipeline.md",
+    "docs/resources/folder.md",
+    "docs/resources/folder_owner.md",
+    "docs/resources/folder_permission.md",
+    "docs/resources/folder_permission_item.md",
+    "docs/resources/frontend_o11y_app.md",
+    "docs/resources/incident_custom_field.md",
+    "docs/resources/incident_role.md",
+    "docs/resources/incident_severity.md",
+    "docs/resources/k6_installation.md",
+    "docs/resources/k6_load_test.md",
+    "docs/resources/k6_project.md",
+    "docs/resources/k6_project_allowed_load_zones.md",
+    "docs/resources/k6_project_limits.md",
+    "docs/resources/k6_schedule.md",
+    "docs/resources/library_panel.md",
+    "docs/resources/machine_learning_alert.md",
+    "docs/resources/machine_learning_holiday.md",
+    "docs/resources/machine_learning_job.md",
+    "docs/resources/machine_learning_outlier_detector.md",
+    "docs/resources/message_template.md",
+    "docs/resources/mute_timing.md",
+    "docs/resources/notification_policy.md",
+    "docs/resources/oncall_escalation.md",
+    "docs/resources/oncall_escalation_chain.md",
+    "docs/resources/oncall_integration.md",
+    "docs/resources/oncall_on_call_shift.md",
+    "docs/resources/oncall_outgoing_webhook.md",
+    "docs/resources/oncall_route.md",
+    "docs/resources/oncall_schedule.md",
+    "docs/resources/oncall_team_access_management.md",
+    "docs/resources/oncall_team_hours.md",
+    "docs/resources/oncall_user_notification_rule.md",
+    "docs/resources/organization.md",
+    "docs/resources/organization_preferences.md",
+    "docs/resources/playlist.md",
+    "docs/resources/report.md",
+    "docs/resources/role.md",
+    "docs/resources/role_assignment.md",
+    "docs/resources/role_assignment_item.md",
+    "docs/resources/rule_group.md",
+    "docs/resources/scim_config.md",
+    "docs/resources/service_account.md",
+    "docs/resources/service_account_permission.md",
+    "docs/resources/service_account_permission_item.md",
+    "docs/resources/service_account_rotating_token.md",
+    "docs/resources/service_account_token.md",
+    "docs/resources/slo.md",
+    "docs/resources/sso_settings.md",
+    "docs/resources/synthetic_monitoring_check.md",
+    "docs/resources/synthetic_monitoring_check_alerts.md",
+    "docs/resources/synthetic_monitoring_installation.md",
+    "docs/resources/synthetic_monitoring_probe.md",
+    "docs/resources/team.md",
+    "docs/resources/team_external_group.md",
+    "docs/resources/user.md"
+  ],
+  "examples": [
+    "examples/data-sources/grafana_cloud_ips/data-source.tf",
+    "examples/data-sources/grafana_cloud_organization/data-source.tf",
+    "examples/data-sources/grafana_cloud_provider_aws_account/data-source.tf",
+    "examples/data-sources/grafana_cloud_provider_aws_cloudwatch_scrape_job/data-source.tf",
+    "examples/data-sources/grafana_cloud_provider_aws_cloudwatch_scrape_jobs/data-source.tf",
+    "examples/data-sources/grafana_cloud_provider_azure_credential/data-source.tf",
+    "examples/data-sources/grafana_cloud_stack/data-source.tf",
+    "examples/data-sources/grafana_connections_metrics_endpoint_scrape_job/data-source.tf",
+    "examples/data-sources/grafana_connections_metrics_endpoint_scrape_job/import.sh",
+    "examples/data-sources/grafana_dashboard/data-source.tf",
+    "examples/data-sources/grafana_dashboards/data-source.tf",
+    "examples/data-sources/grafana_data_source/data-source.tf",
+    "examples/data-sources/grafana_fleet_management_collector/data-source.tf",
+    "examples/data-sources/grafana_fleet_management_collectors/data-source.tf",
+    "examples/data-sources/grafana_folder/data-source.tf",
+    "examples/data-sources/grafana_folders/data-source.tf",
+    "examples/data-sources/grafana_frontend_o11y_app/data-source.tf",
+    "examples/data-sources/grafana_frontend_o11y_app/import.sh",
+    "examples/data-sources/grafana_k6_load_test/data-source.tf",
+    "examples/data-sources/grafana_k6_load_tests/data-source.tf",
+    "examples/data-sources/grafana_k6_project/data-source.tf",
+    "examples/data-sources/grafana_k6_project_allowed_load_zones/data-source.tf",
+    "examples/data-sources/grafana_k6_project_limits/data-source.tf",
+    "examples/data-sources/grafana_k6_projects/data-source.tf",
+    "examples/data-sources/grafana_k6_schedule/data-source.tf",
+    "examples/data-sources/grafana_k6_schedules/data-source.tf",
+    "examples/data-sources/grafana_library_panel/bad-ExactlyOneOf.tf",
+    "examples/data-sources/grafana_library_panel/data-source.tf",
+    "examples/data-sources/grafana_library_panels/data-source.tf",
+    "examples/data-sources/grafana_oncall_escalation_chain/data-source.tf",
+    "examples/data-sources/grafana_oncall_integration/data-source.tf",
+    "examples/data-sources/grafana_oncall_outgoing_webhook/data-source.tf",
+    "examples/data-sources/grafana_oncall_schedule/data-source.tf",
+    "examples/data-sources/grafana_oncall_slack_channel/data-source.tf",
+    "examples/data-sources/grafana_oncall_team/data-source.tf",
+    "examples/data-sources/grafana_oncall_user/data-source.tf",
+    "examples/data-sources/grafana_oncall_user_group/data-source.tf",
+    "examples/data-sources/grafana_oncall_users/data-source.tf",
+    "examples/data-sources/grafana_organization/data-source.tf",
+    "examples/data-sources/grafana_organization_preferences/data-source.tf",
+    "examples/data-sources/grafana_organization_user/data-source.tf",
+    "examples/data-sources/grafana_role/data-source.tf",
+    "examples/data-sources/grafana_service_account/data-source.tf",
+    "examples/data-sources/grafana_slos/data-source.tf",
+    "examples/data-sources/grafana_synthetic_monitoring_probe/data-source.tf",
+    "examples/data-sources/grafana_synthetic_monitoring_probes/data-source.tf",
+    "examples/data-sources/grafana_synthetic_monitoring_probes/with-deprecated.tf",
+    "examples/data-sources/grafana_team/data-source.tf",
+    "examples/data-sources/grafana_team/with-team-sync.tf",
+    "examples/data-sources/grafana_teams/_acc_all.tf",
+    "examples/data-sources/grafana_teams/_acc_basic.tf",
+    "examples/data-sources/grafana_teams/data-source.tf",
+    "examples/data-sources/grafana_user/data-source.tf",
+    "examples/data-sources/grafana_users/data-source.tf",
+    "examples/functions/adaptive_traces_default_policies/function.tf",
+    "examples/functions/k6bundle/function.tf",
+    "examples/provider/provider-adaptive-traces.tf",
+    "examples/provider/provider-cloud.tf",
+    "examples/provider/provider-fleet-management.tf",
+    "examples/provider/provider-oncall-sa.tf",
+    "examples/provider/provider-oncall.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/grafana_adaptive_traces_policy/import.sh",
+    "examples/resources/grafana_adaptive_traces_policy/resource.tf",
+    "examples/resources/grafana_agento11y_collection/_acc_basic.tf",
+    "examples/resources/grafana_agento11y_collection/import.sh",
+    "examples/resources/grafana_agento11y_collection/resource.tf",
+    "examples/resources/grafana_agento11y_evaluation_rule/_acc_basic.tf",
+    "examples/resources/grafana_agento11y_evaluation_rule/import.sh",
+    "examples/resources/grafana_agento11y_evaluation_rule/resource.tf",
+    "examples/resources/grafana_agento11y_evaluator/_acc_basic.tf",
+    "examples/resources/grafana_agento11y_evaluator/import.sh",
+    "examples/resources/grafana_agento11y_evaluator/resource.tf",
+    "examples/resources/grafana_agento11y_hook_rule/_acc_basic.tf",
+    "examples/resources/grafana_agento11y_hook_rule/import.sh",
+    "examples/resources/grafana_agento11y_hook_rule/resource.tf",
+    "examples/resources/grafana_agento11y_rule_action/_acc_basic.tf",
+    "examples/resources/grafana_agento11y_rule_action/import.sh",
+    "examples/resources/grafana_agento11y_rule_action/resource.tf",
+    "examples/resources/grafana_annotation/import.sh",
+    "examples/resources/grafana_annotation/resource.tf",
+    "examples/resources/grafana_apps_alertenrichment_alertenrichment_v1beta1/resource.tf",
+    "examples/resources/grafana_apps_dashboard_dashboard_v1beta1/resource.tf",
+    "examples/resources/grafana_apps_dashboard_dashboard_v2/resource.tf",
+    "examples/resources/grafana_apps_dashboard_dashboard_v2beta1/resource.tf",
+    "examples/resources/grafana_apps_generic_resource/folder.yaml",
+    "examples/resources/grafana_apps_generic_resource/resource.tf",
+    "examples/resources/grafana_apps_generic_resource/secure.tf",
+    "examples/resources/grafana_apps_notifications_inhibitionrule_v1beta1/resource.tf",
+    "examples/resources/grafana_apps_notifications_receiver_v1beta1/resource.tf",
+    "examples/resources/grafana_apps_notifications_routingtree_v1beta1/resource.tf",
+    "examples/resources/grafana_apps_notifications_templategroup_v1beta1/resource.tf",
+    "examples/resources/grafana_apps_notifications_timeinterval_v1beta1/resource.tf",
+    "examples/resources/grafana_apps_playlist_playlist_v0alpha1/resource.tf",
+    "examples/resources/grafana_apps_playlist_playlist_v1/resource.tf",
+    "examples/resources/grafana_apps_productactivation_appo11yconfig_v1alpha1/import.sh",
+    "examples/resources/grafana_apps_productactivation_appo11yconfig_v1alpha1/resource.tf",
+    "examples/resources/grafana_apps_productactivation_dbo11yconfig_v1alpha1/import.sh",
+    "examples/resources/grafana_apps_productactivation_dbo11yconfig_v1alpha1/resource.tf",
+    "examples/resources/grafana_apps_productactivation_k8so11yconfig_v1alpha1/import.sh",
+    "examples/resources/grafana_apps_productactivation_k8so11yconfig_v1alpha1/resource.tf",
+    "examples/resources/grafana_apps_provisioning_connection_v0alpha1/resource.tf",
+    "examples/resources/grafana_apps_provisioning_repository_v0alpha1/bitbucket-token-folder.tf",
+    "examples/resources/grafana_apps_provisioning_repository_v0alpha1/github-app-folder.tf",
+    "examples/resources/grafana_apps_provisioning_repository_v0alpha1/github-enterprise-token-folder.tf",
+    "examples/resources/grafana_apps_provisioning_repository_v0alpha1/github-token-folder.tf",
+    "examples/resources/grafana_apps_provisioning_repository_v0alpha1/gitlab-token-folder.tf",
+    "examples/resources/grafana_apps_provisioning_repository_v0alpha1/local-repo-folder.tf",
+    "examples/resources/grafana_apps_provisioning_repository_v0alpha1/pure-git-folder.tf",
+    "examples/resources/grafana_apps_provisioning_repository_v0alpha1/resource.tf",
+    "examples/resources/grafana_apps_queries_query_v1/import.sh",
+    "examples/resources/grafana_apps_queries_query_v1/resource.tf",
+    "examples/resources/grafana_apps_rules_alertrule_v0alpha1/resource.tf",
+    "examples/resources/grafana_apps_rules_alertrule_v1beta1/resource.tf",
+    "examples/resources/grafana_apps_rules_recordingrule_v0alpha1/resource.tf",
+    "examples/resources/grafana_apps_rules_recordingrule_v1beta1/resource.tf",
+    "examples/resources/grafana_apps_rules_rulesequence_v0alpha1/resource.tf",
+    "examples/resources/grafana_apps_rules_rulesequence_v1beta1/resource.tf",
+    "examples/resources/grafana_apps_servicemodel_component_v1alpha1/import.sh",
+    "examples/resources/grafana_apps_servicemodel_component_v1alpha1/resource.tf",
+    "examples/resources/grafana_asserts_custom_model_rules/import.sh",
+    "examples/resources/grafana_asserts_custom_model_rules/resource.tf",
+    "examples/resources/grafana_asserts_log_config/import.sh",
+    "examples/resources/grafana_asserts_log_config/resource.tf",
+    "examples/resources/grafana_asserts_notification_alerts_config/import.sh",
+    "examples/resources/grafana_asserts_notification_alerts_config/resource.tf",
+    "examples/resources/grafana_asserts_profile_config/import.sh",
+    "examples/resources/grafana_asserts_profile_config/resource.tf",
+    "examples/resources/grafana_asserts_prom_rule_file/import.sh",
+    "examples/resources/grafana_asserts_prom_rule_file/resource.tf",
+    "examples/resources/grafana_asserts_stack/import.sh",
+    "examples/resources/grafana_asserts_stack/resource.tf",
+    "examples/resources/grafana_asserts_suppressed_assertions_config/import.sh",
+    "examples/resources/grafana_asserts_suppressed_assertions_config/resource.tf",
+    "examples/resources/grafana_asserts_thresholds/import.sh",
+    "examples/resources/grafana_asserts_thresholds/resource.tf",
+    "examples/resources/grafana_asserts_trace_config/import.sh",
+    "examples/resources/grafana_asserts_trace_config/resource.tf",
+    "examples/resources/grafana_assistant_automation/_acc_basic.tf",
+    "examples/resources/grafana_assistant_automation/import.sh",
+    "examples/resources/grafana_assistant_automation/resource.tf",
+    "examples/resources/grafana_assistant_mcp_server/_acc_basic.tf",
+    "examples/resources/grafana_assistant_mcp_server/import.sh",
+    "examples/resources/grafana_assistant_mcp_server/resource.tf",
+    "examples/resources/grafana_assistant_quickstart/_acc_basic.tf",
+    "examples/resources/grafana_assistant_quickstart/import.sh",
+    "examples/resources/grafana_assistant_quickstart/resource.tf",
+    "examples/resources/grafana_assistant_rule/_acc_basic.tf",
+    "examples/resources/grafana_assistant_rule/import.sh",
+    "examples/resources/grafana_assistant_rule/resource.tf",
+    "examples/resources/grafana_assistant_skill/_acc_basic.tf",
+    "examples/resources/grafana_assistant_skill/import.sh",
+    "examples/resources/grafana_assistant_skill/resource.tf",
+    "examples/resources/grafana_assistant_terms_acceptance/_acc_basic.tf",
+    "examples/resources/grafana_assistant_terms_acceptance/import.sh",
+    "examples/resources/grafana_assistant_terms_acceptance/resource.tf",
+    "examples/resources/grafana_assistant_watcher/import.sh",
+    "examples/resources/grafana_assistant_watcher/resource.tf",
+    "examples/resources/grafana_assistant_watcher_calibration/import.sh",
+    "examples/resources/grafana_assistant_watcher_calibration/resource.tf",
+    "examples/resources/grafana_cloud_access_policy/import.sh",
+    "examples/resources/grafana_cloud_access_policy/resource.tf",
+    "examples/resources/grafana_cloud_access_policy_rotating_token/import.sh",
+    "examples/resources/grafana_cloud_access_policy_rotating_token/resource.tf",
+    "examples/resources/grafana_cloud_access_policy_token/import.sh",
+    "examples/resources/grafana_cloud_access_policy_token/resource.tf",
+    "examples/resources/grafana_cloud_integration/import.sh",
+    "examples/resources/grafana_cloud_integration/resource.tf",
+    "examples/resources/grafana_cloud_org_member/import.sh",
+    "examples/resources/grafana_cloud_plugin_installation/import.sh",
+    "examples/resources/grafana_cloud_plugin_installation/resource.tf",
+    "examples/resources/grafana_cloud_private_data_source_connect_network/import.sh",
+    "examples/resources/grafana_cloud_private_data_source_connect_network/resource.tf",
+    "examples/resources/grafana_cloud_private_data_source_connect_network_token/import.sh",
+    "examples/resources/grafana_cloud_private_data_source_connect_network_token/resource.tf",
+    "examples/resources/grafana_cloud_provider_aws_account/import.sh",
+    "examples/resources/grafana_cloud_provider_aws_account/resource.tf",
+    "examples/resources/grafana_cloud_provider_aws_cloudwatch_scrape_job/import.sh",
+    "examples/resources/grafana_cloud_provider_aws_cloudwatch_scrape_job/resource.tf",
+    "examples/resources/grafana_cloud_provider_aws_resource_metadata_scrape_job/import.sh",
+    "examples/resources/grafana_cloud_provider_aws_resource_metadata_scrape_job/resource.tf",
+    "examples/resources/grafana_cloud_provider_azure_credential/import.sh",
+    "examples/resources/grafana_cloud_provider_azure_credential/resource.tf",
+    "examples/resources/grafana_cloud_stack/import.sh",
+    "examples/resources/grafana_cloud_stack/resource.tf",
+    "examples/resources/grafana_cloud_stack_service_account/import.sh",
+    "examples/resources/grafana_cloud_stack_service_account/resource.tf",
+    "examples/resources/grafana_cloud_stack_service_account_rotating_token/resource.tf",
+    "examples/resources/grafana_cloud_stack_service_account_token/resource.tf",
+    "examples/resources/grafana_connections_metrics_endpoint_scrape_job/import.sh",
+    "examples/resources/grafana_connections_metrics_endpoint_scrape_job/resource.tf",
+    "examples/resources/grafana_contact_point/_acc_compound_receiver.tf",
+    "examples/resources/grafana_contact_point/_acc_compound_receiver_added.tf",
+    "examples/resources/grafana_contact_point/_acc_compound_receiver_subtracted.tf",
+    "examples/resources/grafana_contact_point/_acc_default_settings.tf",
+    "examples/resources/grafana_contact_point/_acc_jira.tf",
+    "examples/resources/grafana_contact_point/_acc_receiver_types.tf",
+    "examples/resources/grafana_contact_point/_acc_receiver_types_10_2.tf",
+    "examples/resources/grafana_contact_point/_acc_receiver_types_10_3.tf",
+    "examples/resources/grafana_contact_point/_acc_receiver_types_11_4.tf",
+    "examples/resources/grafana_contact_point/_acc_receiver_types_11_6.tf",
+    "examples/resources/grafana_contact_point/_acc_receiver_types_12_0.tf",
+    "examples/resources/grafana_contact_point/_acc_receiver_types_12_1.tf",
+    "examples/resources/grafana_contact_point/_acc_receiver_types_9_3.tf",
+    "examples/resources/grafana_contact_point/_acc_receiver_types_minimal.tf",
+    "examples/resources/grafana_contact_point/import.sh",
+    "examples/resources/grafana_contact_point/resource.tf",
+    "examples/resources/grafana_dashboard/_acc_basic.tf",
+    "examples/resources/grafana_dashboard/_acc_basic_update.tf",
+    "examples/resources/grafana_dashboard/_acc_basic_update_uid.tf",
+    "examples/resources/grafana_dashboard/_acc_computed.tf",
+    "examples/resources/grafana_dashboard/_acc_uid_unset.tf",
+    "examples/resources/grafana_dashboard/_acc_uid_unset_set.tf",
+    "examples/resources/grafana_dashboard/_acc_v2beta1.tf",
+    "examples/resources/grafana_dashboard/_acc_v2beta1_update.tf",
+    "examples/resources/grafana_dashboard/import.sh",
+    "examples/resources/grafana_dashboard/resource.tf",
+    "examples/resources/grafana_dashboard_permission/import.sh",
+    "examples/resources/grafana_dashboard_permission/resource.tf",
+    "examples/resources/grafana_dashboard_permission_item/import.sh",
+    "examples/resources/grafana_dashboard_permission_item/resource.tf",
+    "examples/resources/grafana_dashboard_public/import.sh",
+    "examples/resources/grafana_dashboard_public/resource.tf",
+    "examples/resources/grafana_data_source/import.sh",
+    "examples/resources/grafana_data_source/resource.tf",
+    "examples/resources/grafana_data_source_cache_config/import.sh",
+    "examples/resources/grafana_data_source_cache_config/resource.tf",
+    "examples/resources/grafana_data_source_config/import.sh",
+    "examples/resources/grafana_data_source_config/resource.tf",
+    "examples/resources/grafana_data_source_config_lbac_rules/import.sh",
+    "examples/resources/grafana_data_source_config_lbac_rules/resource.tf",
+    "examples/resources/grafana_data_source_permission/import.sh",
+    "examples/resources/grafana_data_source_permission/resource.tf",
+    "examples/resources/grafana_data_source_permission_item/import.sh",
+    "examples/resources/grafana_data_source_permission_item/resource.tf",
+    "examples/resources/grafana_fleet_management_collector/import.sh",
+    "examples/resources/grafana_fleet_management_collector/resource.tf",
+    "examples/resources/grafana_fleet_management_pipeline/import.sh",
+    "examples/resources/grafana_fleet_management_pipeline/resource.tf",
+    "examples/resources/grafana_folder/import.sh",
+    "examples/resources/grafana_folder/resource.tf",
+    "examples/resources/grafana_folder_owner/import.sh",
+    "examples/resources/grafana_folder_owner/resource.tf",
+    "examples/resources/grafana_folder_permission/import.sh",
+    "examples/resources/grafana_folder_permission/resource.tf",
+    "examples/resources/grafana_folder_permission_item/import.sh",
+    "examples/resources/grafana_folder_permission_item/resource.tf",
+    "examples/resources/grafana_frontend_o11y_app/import.sh",
+    "examples/resources/grafana_frontend_o11y_app/resource.tf",
+    "examples/resources/grafana_incident_custom_field/_acc_basic.tf",
+    "examples/resources/grafana_incident_custom_field/_acc_select.tf",
+    "examples/resources/grafana_incident_custom_field/import.sh",
+    "examples/resources/grafana_incident_custom_field/resource.tf",
+    "examples/resources/grafana_incident_role/_acc_archived.tf",
+    "examples/resources/grafana_incident_role/_acc_basic.tf",
+    "examples/resources/grafana_incident_role/import.sh",
+    "examples/resources/grafana_incident_role/resource.tf",
+    "examples/resources/grafana_incident_severity/_acc_archived.tf",
+    "examples/resources/grafana_incident_severity/_acc_basic.tf",
+    "examples/resources/grafana_incident_severity/import.sh",
+    "examples/resources/grafana_incident_severity/resource.tf",
+    "examples/resources/grafana_k6_installation/resource.tf",
+    "examples/resources/grafana_k6_load_test/import.sh",
+    "examples/resources/grafana_k6_load_test/resource.tf",
+    "examples/resources/grafana_k6_project/import.sh",
+    "examples/resources/grafana_k6_project/resource.tf",
+    "examples/resources/grafana_k6_project_allowed_load_zones/import.sh",
+    "examples/resources/grafana_k6_project_allowed_load_zones/resource.tf",
+    "examples/resources/grafana_k6_project_limits/import.sh",
+    "examples/resources/grafana_k6_project_limits/resource.tf",
+    "examples/resources/grafana_k6_schedule/import.sh",
+    "examples/resources/grafana_k6_schedule/resource.tf",
+    "examples/resources/grafana_library_panel/import.sh",
+    "examples/resources/grafana_library_panel/resource.tf",
+    "examples/resources/grafana_machine_learning_alert/forecast_alert.tf",
+    "examples/resources/grafana_machine_learning_alert/import.sh",
+    "examples/resources/grafana_machine_learning_alert/outlier_alert.tf",
+    "examples/resources/grafana_machine_learning_holiday/custom_periods_holiday.tf",
+    "examples/resources/grafana_machine_learning_holiday/ical_holiday.tf",
+    "examples/resources/grafana_machine_learning_holiday/import.sh",
+    "examples/resources/grafana_machine_learning_job/holidays_job.tf",
+    "examples/resources/grafana_machine_learning_job/import.sh",
+    "examples/resources/grafana_machine_learning_job/job.tf",
+    "examples/resources/grafana_machine_learning_job/transformed_job.tf",
+    "examples/resources/grafana_machine_learning_job/tuned_job.tf",
+    "examples/resources/grafana_machine_learning_outlier_detector/dbscan.tf",
+    "examples/resources/grafana_machine_learning_outlier_detector/import.sh",
+    "examples/resources/grafana_machine_learning_outlier_detector/mad.tf",
+    "examples/resources/grafana_message_template/_acc_template_heredoc.tf",
+    "examples/resources/grafana_message_template/import.sh",
+    "examples/resources/grafana_message_template/resource.tf",
+    "examples/resources/grafana_mute_timing/import.sh",
+    "examples/resources/grafana_mute_timing/resource.tf",
+    "examples/resources/grafana_notification_policy/import.sh",
+    "examples/resources/grafana_notification_policy/resource.tf",
+    "examples/resources/grafana_oncall_escalation/import.sh",
+    "examples/resources/grafana_oncall_escalation/resource.tf",
+    "examples/resources/grafana_oncall_escalation_chain/import.sh",
+    "examples/resources/grafana_oncall_escalation_chain/resource.tf",
+    "examples/resources/grafana_oncall_integration/import.sh",
+    "examples/resources/grafana_oncall_integration/resource.tf",
+    "examples/resources/grafana_oncall_on_call_shift/import.sh",
+    "examples/resources/grafana_oncall_on_call_shift/resource.tf",
+    "examples/resources/grafana_oncall_outgoing_webhook/import.sh",
+    "examples/resources/grafana_oncall_outgoing_webhook/resource.tf",
+    "examples/resources/grafana_oncall_route/import.sh",
+    "examples/resources/grafana_oncall_route/resource.tf",
+    "examples/resources/grafana_oncall_schedule/import.sh",
+    "examples/resources/grafana_oncall_schedule/resource.tf",
+    "examples/resources/grafana_oncall_team_access_management/import.sh",
+    "examples/resources/grafana_oncall_team_access_management/resource.tf",
+    "examples/resources/grafana_oncall_team_hours/import.sh",
+    "examples/resources/grafana_oncall_team_hours/resource.tf",
+    "examples/resources/grafana_oncall_user_notification_rule/import.sh",
+    "examples/resources/grafana_oncall_user_notification_rule/resource.tf",
+    "examples/resources/grafana_organization/import.sh",
+    "examples/resources/grafana_organization/resource.tf",
+    "examples/resources/grafana_organization_preferences/import.sh",
+    "examples/resources/grafana_organization_preferences/resource.tf",
+    "examples/resources/grafana_playlist/import.sh",
+    "examples/resources/grafana_playlist/resource.tf",
+    "examples/resources/grafana_report/all-options.tf",
+    "examples/resources/grafana_report/import.sh",
+    "examples/resources/grafana_report/monthly.tf",
+    "examples/resources/grafana_report/multiple-dashboards.tf",
+    "examples/resources/grafana_report/resource.tf",
+    "examples/resources/grafana_role/import.sh",
+    "examples/resources/grafana_role/resource.tf",
+    "examples/resources/grafana_role_assignment/import.sh",
+    "examples/resources/grafana_role_assignment/resource.tf",
+    "examples/resources/grafana_role_assignment_item/import.sh",
+    "examples/resources/grafana_role_assignment_item/resource.tf",
+    "examples/resources/grafana_rule_group/_acc_model_normalization.tf",
+    "examples/resources/grafana_rule_group/_acc_multi_rule_group.tf",
+    "examples/resources/grafana_rule_group/_acc_multi_rule_group_added.tf",
+    "examples/resources/grafana_rule_group/_acc_multi_rule_group_subtracted.tf",
+    "examples/resources/grafana_rule_group/_acc_reparent_folder.tf",
+    "examples/resources/grafana_rule_group/import.sh",
+    "examples/resources/grafana_rule_group/resource.tf",
+    "examples/resources/grafana_scim_config/cloud.tf",
+    "examples/resources/grafana_scim_config/import.sh",
+    "examples/resources/grafana_scim_config/resource.tf",
+    "examples/resources/grafana_service_account/import.sh",
+    "examples/resources/grafana_service_account/resource.tf",
+    "examples/resources/grafana_service_account_permission/import.sh",
+    "examples/resources/grafana_service_account_permission/resource.tf",
+    "examples/resources/grafana_service_account_permission_item/import.sh",
+    "examples/resources/grafana_service_account_permission_item/resource.tf",
+    "examples/resources/grafana_service_account_rotating_token/resource.tf",
+    "examples/resources/grafana_service_account_token/resource.tf",
+    "examples/resources/grafana_slo/import.sh",
+    "examples/resources/grafana_slo/resource.tf",
+    "examples/resources/grafana_slo/resource_appDynamics.tf",
+    "examples/resources/grafana_slo/resource_asserts.tf",
+    "examples/resources/grafana_slo/resource_complex.tf",
+    "examples/resources/grafana_slo/resource_custom_dashboard.tf",
+    "examples/resources/grafana_slo/resource_graphite.tf",
+    "examples/resources/grafana_slo/resource_ratio.tf",
+    "examples/resources/grafana_slo/resource_ratio_advanced_options.tf",
+    "examples/resources/grafana_slo/resource_ratio_enrichments.tf",
+    "examples/resources/grafana_slo/resource_search_expression.tf",
+    "examples/resources/grafana_slo/resource_source_datasource.tf",
+    "examples/resources/grafana_slo/resource_update.tf",
+    "examples/resources/grafana_sso_settings/import.sh",
+    "examples/resources/grafana_sso_settings/resource.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/browser_basic.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/browser_script.js",
+    "examples/resources/grafana_synthetic_monitoring_check/dns_basic.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/dns_complex.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/grpc_basic.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/grpc_complex.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/http_basic.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/http_complex.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/http_secret_manager.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/import.sh",
+    "examples/resources/grafana_synthetic_monitoring_check/multihttp_basic.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/multihttp_complex.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/ping_basic.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/ping_complex.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/script.js",
+    "examples/resources/grafana_synthetic_monitoring_check/scripted_basic.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/tcp_basic.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/tcp_complex.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/traceroute_basic.tf",
+    "examples/resources/grafana_synthetic_monitoring_check/traceroute_complex.tf",
+    "examples/resources/grafana_synthetic_monitoring_check_alerts/import.sh",
+    "examples/resources/grafana_synthetic_monitoring_check_alerts/resource.tf",
+    "examples/resources/grafana_synthetic_monitoring_check_alerts/resource_update.tf",
+    "examples/resources/grafana_synthetic_monitoring_installation/resource.tf",
+    "examples/resources/grafana_synthetic_monitoring_probe/import.sh",
+    "examples/resources/grafana_synthetic_monitoring_probe/resource.tf",
+    "examples/resources/grafana_synthetic_monitoring_probe/resource_update.tf",
+    "examples/resources/grafana_team/import.sh",
+    "examples/resources/grafana_team/resource.tf",
+    "examples/resources/grafana_team_external_group/import.sh",
+    "examples/resources/grafana_team_external_group/resource.tf",
+    "examples/resources/grafana_user/import.sh",
+    "examples/resources/grafana_user/resource.tf"
+  ],
+  "key": "grafana",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/grafana/grafana/5.3.0/docs",
+  "published_at": "2026-12-15T00:16:31Z",
+  "registry": "https://registry.terraform.io/v1/providers/grafana/grafana/5.3.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloud_access_policies.md",
+      "slug": "cloud_access_policies",
+      "subcategory": "Cloud",
+      "title": "cloud_access_policies"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloud_ips.md",
+      "slug": "cloud_ips",
+      "subcategory": "Cloud",
+      "title": "cloud_ips"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloud_organization.md",
+      "slug": "cloud_organization",
+      "subcategory": "Cloud",
+      "title": "cloud_organization"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloud_private_data_source_connect_networks.md",
+      "slug": "cloud_private_data_source_connect_networks",
+      "subcategory": "Cloud",
+      "title": "cloud_private_data_source_connect_networks"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloud_provider_aws_account.md",
+      "slug": "cloud_provider_aws_account",
+      "subcategory": "Cloud Provider",
+      "title": "cloud_provider_aws_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloud_provider_aws_cloudwatch_scrape_job.md",
+      "slug": "cloud_provider_aws_cloudwatch_scrape_job",
+      "subcategory": "Cloud Provider",
+      "title": "cloud_provider_aws_cloudwatch_scrape_job"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloud_provider_aws_cloudwatch_scrape_jobs.md",
+      "slug": "cloud_provider_aws_cloudwatch_scrape_jobs",
+      "subcategory": "Cloud Provider",
+      "title": "cloud_provider_aws_cloudwatch_scrape_jobs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloud_provider_azure_credential.md",
+      "slug": "cloud_provider_azure_credential",
+      "subcategory": "Cloud Provider",
+      "title": "cloud_provider_azure_credential"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloud_stack.md",
+      "slug": "cloud_stack",
+      "subcategory": "Cloud",
+      "title": "cloud_stack"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/connections_metrics_endpoint_scrape_job.md",
+      "slug": "connections_metrics_endpoint_scrape_job",
+      "subcategory": "Connections",
+      "title": "connections_metrics_endpoint_scrape_job"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dashboard.md",
+      "slug": "dashboard",
+      "subcategory": "Grafana OSS",
+      "title": "dashboard"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dashboards.md",
+      "slug": "dashboards",
+      "subcategory": "Grafana OSS",
+      "title": "dashboards"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/data_source.md",
+      "slug": "data_source",
+      "subcategory": "Grafana OSS",
+      "title": "data_source"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fleet_management_collector.md",
+      "slug": "fleet_management_collector",
+      "subcategory": "Fleet Management",
+      "title": "fleet_management_collector"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fleet_management_collectors.md",
+      "slug": "fleet_management_collectors",
+      "subcategory": "Fleet Management",
+      "title": "fleet_management_collectors"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/folder.md",
+      "slug": "folder",
+      "subcategory": "Grafana OSS",
+      "title": "folder"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/folders.md",
+      "slug": "folders",
+      "subcategory": "Grafana OSS",
+      "title": "folders"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/frontend_o11y_app.md",
+      "slug": "frontend_o11y_app",
+      "subcategory": "Frontend Observability",
+      "title": "frontend_o11y_app"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/k6_load_test.md",
+      "slug": "k6_load_test",
+      "subcategory": "k6",
+      "title": "k6_load_test"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/k6_load_tests.md",
+      "slug": "k6_load_tests",
+      "subcategory": "k6",
+      "title": "k6_load_tests"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/k6_project.md",
+      "slug": "k6_project",
+      "subcategory": "k6",
+      "title": "k6_project"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/k6_project_allowed_load_zones.md",
+      "slug": "k6_project_allowed_load_zones",
+      "subcategory": "k6",
+      "title": "k6_project_allowed_load_zones"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/k6_project_limits.md",
+      "slug": "k6_project_limits",
+      "subcategory": "k6",
+      "title": "k6_project_limits"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/k6_projects.md",
+      "slug": "k6_projects",
+      "subcategory": "k6",
+      "title": "k6_projects"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/k6_schedule.md",
+      "slug": "k6_schedule",
+      "subcategory": "k6",
+      "title": "k6_schedule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/k6_schedules.md",
+      "slug": "k6_schedules",
+      "subcategory": "k6",
+      "title": "k6_schedules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/library_panel.md",
+      "slug": "library_panel",
+      "subcategory": "Grafana OSS",
+      "title": "library_panel"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/library_panels.md",
+      "slug": "library_panels",
+      "subcategory": "Grafana OSS",
+      "title": "library_panels"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/oncall_escalation_chain.md",
+      "slug": "oncall_escalation_chain",
+      "subcategory": "OnCall",
+      "title": "oncall_escalation_chain"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/oncall_integration.md",
+      "slug": "oncall_integration",
+      "subcategory": "OnCall",
+      "title": "oncall_integration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/oncall_label.md",
+      "slug": "oncall_label",
+      "subcategory": "OnCall",
+      "title": "oncall_label"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/oncall_outgoing_webhook.md",
+      "slug": "oncall_outgoing_webhook",
+      "subcategory": "OnCall",
+      "title": "oncall_outgoing_webhook"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/oncall_schedule.md",
+      "slug": "oncall_schedule",
+      "subcategory": "OnCall",
+      "title": "oncall_schedule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/oncall_slack_channel.md",
+      "slug": "oncall_slack_channel",
+      "subcategory": "OnCall",
+      "title": "oncall_slack_channel"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/oncall_team.md",
+      "slug": "oncall_team",
+      "subcategory": "OnCall",
+      "title": "oncall_team"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/oncall_user.md",
+      "slug": "oncall_user",
+      "subcategory": "OnCall",
+      "title": "oncall_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/oncall_user_group.md",
+      "slug": "oncall_user_group",
+      "subcategory": "OnCall",
+      "title": "oncall_user_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/oncall_users.md",
+      "slug": "oncall_users",
+      "subcategory": "OnCall",
+      "title": "oncall_users"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization.md",
+      "slug": "organization",
+      "subcategory": "Grafana OSS",
+      "title": "organization"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_preferences.md",
+      "slug": "organization_preferences",
+      "subcategory": "Grafana OSS",
+      "title": "organization_preferences"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_user.md",
+      "slug": "organization_user",
+      "subcategory": "Grafana OSS",
+      "title": "organization_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/role.md",
+      "slug": "role",
+      "subcategory": "Grafana Enterprise",
+      "title": "role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service_account.md",
+      "slug": "service_account",
+      "subcategory": "Grafana OSS",
+      "title": "service_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/slos.md",
+      "slug": "slos",
+      "subcategory": "SLO",
+      "title": "slos"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/synthetic_monitoring_probe.md",
+      "slug": "synthetic_monitoring_probe",
+      "subcategory": "Synthetic Monitoring",
+      "title": "synthetic_monitoring_probe"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/synthetic_monitoring_probes.md",
+      "slug": "synthetic_monitoring_probes",
+      "subcategory": "Synthetic Monitoring",
+      "title": "synthetic_monitoring_probes"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/team.md",
+      "slug": "team",
+      "subcategory": "Grafana OSS",
+      "title": "team"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/teams.md",
+      "slug": "teams",
+      "subcategory": "Grafana OSS",
+      "title": "teams"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/user.md",
+      "slug": "user",
+      "subcategory": "Grafana OSS",
+      "title": "user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/users.md",
+      "slug": "users",
+      "subcategory": "Grafana OSS",
+      "title": "users"
+    },
+    {
+      "category": "functions",
+      "path": "docs/functions/adaptive_traces_default_policies.md",
+      "slug": "adaptive_traces_default_policies",
+      "subcategory": "",
+      "title": "adaptive_traces_default_policies"
+    },
+    {
+      "category": "functions",
+      "path": "docs/functions/k6bundle.md",
+      "slug": "k6bundle",
+      "subcategory": "",
+      "title": "k6bundle"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/adaptive_traces_policy.md",
+      "slug": "adaptive_traces_policy",
+      "subcategory": "Adaptive Traces",
+      "title": "adaptive_traces_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/agento11y_collection.md",
+      "slug": "agento11y_collection",
+      "subcategory": "Agent Observability",
+      "title": "agento11y_collection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/agento11y_evaluation_rule.md",
+      "slug": "agento11y_evaluation_rule",
+      "subcategory": "Agent Observability",
+      "title": "agento11y_evaluation_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/agento11y_evaluator.md",
+      "slug": "agento11y_evaluator",
+      "subcategory": "Agent Observability",
+      "title": "agento11y_evaluator"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/agento11y_hook_rule.md",
+      "slug": "agento11y_hook_rule",
+      "subcategory": "Agent Observability",
+      "title": "agento11y_hook_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/agento11y_rule_action.md",
+      "slug": "agento11y_rule_action",
+      "subcategory": "Agent Observability",
+      "title": "agento11y_rule_action"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/annotation.md",
+      "slug": "annotation",
+      "subcategory": "Grafana OSS",
+      "title": "annotation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_alertenrichment_alertenrichment_v1beta1.md",
+      "slug": "apps_alertenrichment_alertenrichment_v1beta1",
+      "subcategory": "Alerting",
+      "title": "apps_alertenrichment_alertenrichment_v1beta1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_dashboard_dashboard_v1beta1.md",
+      "slug": "apps_dashboard_dashboard_v1beta1",
+      "subcategory": "Grafana Apps",
+      "title": "apps_dashboard_dashboard_v1beta1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_dashboard_dashboard_v2.md",
+      "slug": "apps_dashboard_dashboard_v2",
+      "subcategory": "Grafana Apps",
+      "title": "apps_dashboard_dashboard_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_dashboard_dashboard_v2beta1.md",
+      "slug": "apps_dashboard_dashboard_v2beta1",
+      "subcategory": "Grafana Apps",
+      "title": "apps_dashboard_dashboard_v2beta1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_generic_resource.md",
+      "slug": "apps_generic_resource",
+      "subcategory": "Grafana Apps",
+      "title": "apps_generic_resource"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_notifications_inhibitionrule_v1beta1.md",
+      "slug": "apps_notifications_inhibitionrule_v1beta1",
+      "subcategory": "Alerting",
+      "title": "apps_notifications_inhibitionrule_v1beta1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_notifications_receiver_v1beta1.md",
+      "slug": "apps_notifications_receiver_v1beta1",
+      "subcategory": "Alerting",
+      "title": "apps_notifications_receiver_v1beta1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_notifications_routingtree_v1beta1.md",
+      "slug": "apps_notifications_routingtree_v1beta1",
+      "subcategory": "Alerting",
+      "title": "apps_notifications_routingtree_v1beta1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_notifications_templategroup_v1beta1.md",
+      "slug": "apps_notifications_templategroup_v1beta1",
+      "subcategory": "Alerting",
+      "title": "apps_notifications_templategroup_v1beta1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_notifications_timeinterval_v1beta1.md",
+      "slug": "apps_notifications_timeinterval_v1beta1",
+      "subcategory": "Alerting",
+      "title": "apps_notifications_timeinterval_v1beta1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_playlist_playlist_v0alpha1.md",
+      "slug": "apps_playlist_playlist_v0alpha1",
+      "subcategory": "Grafana Apps",
+      "title": "apps_playlist_playlist_v0alpha1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_playlist_playlist_v1.md",
+      "slug": "apps_playlist_playlist_v1",
+      "subcategory": "Grafana Apps",
+      "title": "apps_playlist_playlist_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_productactivation_appo11yconfig_v1alpha1.md",
+      "slug": "apps_productactivation_appo11yconfig_v1alpha1",
+      "subcategory": "Cloud",
+      "title": "apps_productactivation_appo11yconfig_v1alpha1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_productactivation_dbo11yconfig_v1alpha1.md",
+      "slug": "apps_productactivation_dbo11yconfig_v1alpha1",
+      "subcategory": "Cloud",
+      "title": "apps_productactivation_dbo11yconfig_v1alpha1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_productactivation_k8so11yconfig_v1alpha1.md",
+      "slug": "apps_productactivation_k8so11yconfig_v1alpha1",
+      "subcategory": "Cloud",
+      "title": "apps_productactivation_k8so11yconfig_v1alpha1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_provisioning_connection_v0alpha1.md",
+      "slug": "apps_provisioning_connection_v0alpha1",
+      "subcategory": "Grafana Apps",
+      "title": "apps_provisioning_connection_v0alpha1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_provisioning_repository_v0alpha1.md",
+      "slug": "apps_provisioning_repository_v0alpha1",
+      "subcategory": "Grafana Apps",
+      "title": "apps_provisioning_repository_v0alpha1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_queries_query_v1.md",
+      "slug": "apps_queries_query_v1",
+      "subcategory": "Grafana Apps",
+      "title": "apps_queries_query_v1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_rules_alertrule_v0alpha1.md",
+      "slug": "apps_rules_alertrule_v0alpha1",
+      "subcategory": "Alerting",
+      "title": "apps_rules_alertrule_v0alpha1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_rules_alertrule_v1beta1.md",
+      "slug": "apps_rules_alertrule_v1beta1",
+      "subcategory": "Alerting",
+      "title": "apps_rules_alertrule_v1beta1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_rules_recordingrule_v0alpha1.md",
+      "slug": "apps_rules_recordingrule_v0alpha1",
+      "subcategory": "Alerting",
+      "title": "apps_rules_recordingrule_v0alpha1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_rules_recordingrule_v1beta1.md",
+      "slug": "apps_rules_recordingrule_v1beta1",
+      "subcategory": "Alerting",
+      "title": "apps_rules_recordingrule_v1beta1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_rules_rulesequence_v0alpha1.md",
+      "slug": "apps_rules_rulesequence_v0alpha1",
+      "subcategory": "Alerting",
+      "title": "apps_rules_rulesequence_v0alpha1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_rules_rulesequence_v1beta1.md",
+      "slug": "apps_rules_rulesequence_v1beta1",
+      "subcategory": "Alerting",
+      "title": "apps_rules_rulesequence_v1beta1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_secret_keeper_activation_v1beta1.md",
+      "slug": "apps_secret_keeper_activation_v1beta1",
+      "subcategory": "Grafana Enterprise",
+      "title": "apps_secret_keeper_activation_v1beta1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_secret_keeper_v1beta1.md",
+      "slug": "apps_secret_keeper_v1beta1",
+      "subcategory": "Grafana Enterprise",
+      "title": "apps_secret_keeper_v1beta1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_secret_securevalue_v1beta1.md",
+      "slug": "apps_secret_securevalue_v1beta1",
+      "subcategory": "Grafana Enterprise",
+      "title": "apps_secret_securevalue_v1beta1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apps_servicemodel_component_v1alpha1.md",
+      "slug": "apps_servicemodel_component_v1alpha1",
+      "subcategory": "Cloud",
+      "title": "apps_servicemodel_component_v1alpha1"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/asserts_custom_model_rules.md",
+      "slug": "asserts_custom_model_rules",
+      "subcategory": "Knowledge Graph",
+      "title": "asserts_custom_model_rules"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/asserts_log_config.md",
+      "slug": "asserts_log_config",
+      "subcategory": "Knowledge Graph",
+      "title": "asserts_log_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/asserts_notification_alerts_config.md",
+      "slug": "asserts_notification_alerts_config",
+      "subcategory": "Knowledge Graph",
+      "title": "asserts_notification_alerts_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/asserts_profile_config.md",
+      "slug": "asserts_profile_config",
+      "subcategory": "Knowledge Graph",
+      "title": "asserts_profile_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/asserts_prom_rule_file.md",
+      "slug": "asserts_prom_rule_file",
+      "subcategory": "Knowledge Graph",
+      "title": "asserts_prom_rule_file"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/asserts_stack.md",
+      "slug": "asserts_stack",
+      "subcategory": "Knowledge Graph",
+      "title": "asserts_stack"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/asserts_suppressed_assertions_config.md",
+      "slug": "asserts_suppressed_assertions_config",
+      "subcategory": "Knowledge Graph",
+      "title": "asserts_suppressed_assertions_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/asserts_thresholds.md",
+      "slug": "asserts_thresholds",
+      "subcategory": "Knowledge Graph",
+      "title": "asserts_thresholds"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/asserts_trace_config.md",
+      "slug": "asserts_trace_config",
+      "subcategory": "Knowledge Graph",
+      "title": "asserts_trace_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/assistant_automation.md",
+      "slug": "assistant_automation",
+      "subcategory": "Grafana Assistant",
+      "title": "assistant_automation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/assistant_mcp_server.md",
+      "slug": "assistant_mcp_server",
+      "subcategory": "Grafana Assistant",
+      "title": "assistant_mcp_server"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/assistant_quickstart.md",
+      "slug": "assistant_quickstart",
+      "subcategory": "Grafana Assistant",
+      "title": "assistant_quickstart"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/assistant_rule.md",
+      "slug": "assistant_rule",
+      "subcategory": "Grafana Assistant",
+      "title": "assistant_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/assistant_skill.md",
+      "slug": "assistant_skill",
+      "subcategory": "Grafana Assistant",
+      "title": "assistant_skill"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/assistant_terms_acceptance.md",
+      "slug": "assistant_terms_acceptance",
+      "subcategory": "Grafana Assistant",
+      "title": "assistant_terms_acceptance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/assistant_watcher.md",
+      "slug": "assistant_watcher",
+      "subcategory": "Grafana Assistant",
+      "title": "assistant_watcher"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/assistant_watcher_calibration.md",
+      "slug": "assistant_watcher_calibration",
+      "subcategory": "Grafana Assistant",
+      "title": "assistant_watcher_calibration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_access_policy.md",
+      "slug": "cloud_access_policy",
+      "subcategory": "Cloud",
+      "title": "cloud_access_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_access_policy_rotating_token.md",
+      "slug": "cloud_access_policy_rotating_token",
+      "subcategory": "Cloud",
+      "title": "cloud_access_policy_rotating_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_access_policy_token.md",
+      "slug": "cloud_access_policy_token",
+      "subcategory": "Cloud",
+      "title": "cloud_access_policy_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_integration.md",
+      "slug": "cloud_integration",
+      "subcategory": "Cloud Integrations",
+      "title": "cloud_integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_org_member.md",
+      "slug": "cloud_org_member",
+      "subcategory": "Cloud",
+      "title": "cloud_org_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_plugin_installation.md",
+      "slug": "cloud_plugin_installation",
+      "subcategory": "Cloud",
+      "title": "cloud_plugin_installation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_private_data_source_connect_network.md",
+      "slug": "cloud_private_data_source_connect_network",
+      "subcategory": "Cloud",
+      "title": "cloud_private_data_source_connect_network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_private_data_source_connect_network_token.md",
+      "slug": "cloud_private_data_source_connect_network_token",
+      "subcategory": "Cloud",
+      "title": "cloud_private_data_source_connect_network_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_provider_aws_account.md",
+      "slug": "cloud_provider_aws_account",
+      "subcategory": "Cloud Provider",
+      "title": "cloud_provider_aws_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_provider_aws_cloudwatch_scrape_job.md",
+      "slug": "cloud_provider_aws_cloudwatch_scrape_job",
+      "subcategory": "Cloud Provider",
+      "title": "cloud_provider_aws_cloudwatch_scrape_job"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_provider_aws_resource_metadata_scrape_job.md",
+      "slug": "cloud_provider_aws_resource_metadata_scrape_job",
+      "subcategory": "Cloud Provider",
+      "title": "cloud_provider_aws_resource_metadata_scrape_job"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_provider_azure_credential.md",
+      "slug": "cloud_provider_azure_credential",
+      "subcategory": "Cloud Provider",
+      "title": "cloud_provider_azure_credential"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_stack.md",
+      "slug": "cloud_stack",
+      "subcategory": "Cloud",
+      "title": "cloud_stack"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_stack_service_account.md",
+      "slug": "cloud_stack_service_account",
+      "subcategory": "Cloud",
+      "title": "cloud_stack_service_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_stack_service_account_rotating_token.md",
+      "slug": "cloud_stack_service_account_rotating_token",
+      "subcategory": "Cloud",
+      "title": "cloud_stack_service_account_rotating_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_stack_service_account_token.md",
+      "slug": "cloud_stack_service_account_token",
+      "subcategory": "Cloud",
+      "title": "cloud_stack_service_account_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/connections_metrics_endpoint_scrape_job.md",
+      "slug": "connections_metrics_endpoint_scrape_job",
+      "subcategory": "Connections",
+      "title": "connections_metrics_endpoint_scrape_job"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/contact_point.md",
+      "slug": "contact_point",
+      "subcategory": "Alerting",
+      "title": "contact_point"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dashboard.md",
+      "slug": "dashboard",
+      "subcategory": "Grafana OSS",
+      "title": "dashboard"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dashboard_permission.md",
+      "slug": "dashboard_permission",
+      "subcategory": "Grafana OSS",
+      "title": "dashboard_permission"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dashboard_permission_item.md",
+      "slug": "dashboard_permission_item",
+      "subcategory": "Grafana OSS",
+      "title": "dashboard_permission_item"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dashboard_public.md",
+      "slug": "dashboard_public",
+      "subcategory": "Grafana OSS",
+      "title": "dashboard_public"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/data_source.md",
+      "slug": "data_source",
+      "subcategory": "Grafana OSS",
+      "title": "data_source"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/data_source_cache_config.md",
+      "slug": "data_source_cache_config",
+      "subcategory": "Grafana Enterprise",
+      "title": "data_source_cache_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/data_source_config.md",
+      "slug": "data_source_config",
+      "subcategory": "Grafana OSS",
+      "title": "data_source_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/data_source_config_lbac_rules.md",
+      "slug": "data_source_config_lbac_rules",
+      "subcategory": "Grafana Enterprise",
+      "title": "data_source_config_lbac_rules"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/data_source_permission.md",
+      "slug": "data_source_permission",
+      "subcategory": "Grafana Enterprise",
+      "title": "data_source_permission"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/data_source_permission_item.md",
+      "slug": "data_source_permission_item",
+      "subcategory": "Grafana Enterprise",
+      "title": "data_source_permission_item"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fleet_management_collector.md",
+      "slug": "fleet_management_collector",
+      "subcategory": "Fleet Management",
+      "title": "fleet_management_collector"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fleet_management_pipeline.md",
+      "slug": "fleet_management_pipeline",
+      "subcategory": "Fleet Management",
+      "title": "fleet_management_pipeline"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/folder.md",
+      "slug": "folder",
+      "subcategory": "Grafana OSS",
+      "title": "folder"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/folder_owner.md",
+      "slug": "folder_owner",
+      "subcategory": "Grafana OSS",
+      "title": "folder_owner"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/folder_permission.md",
+      "slug": "folder_permission",
+      "subcategory": "Grafana OSS",
+      "title": "folder_permission"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/folder_permission_item.md",
+      "slug": "folder_permission_item",
+      "subcategory": "Grafana OSS",
+      "title": "folder_permission_item"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/frontend_o11y_app.md",
+      "slug": "frontend_o11y_app",
+      "subcategory": "Frontend Observability",
+      "title": "frontend_o11y_app"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/incident_custom_field.md",
+      "slug": "incident_custom_field",
+      "subcategory": "Incident",
+      "title": "incident_custom_field"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/incident_role.md",
+      "slug": "incident_role",
+      "subcategory": "Incident",
+      "title": "incident_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/incident_severity.md",
+      "slug": "incident_severity",
+      "subcategory": "Incident",
+      "title": "incident_severity"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/k6_installation.md",
+      "slug": "k6_installation",
+      "subcategory": "k6",
+      "title": "k6_installation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/k6_load_test.md",
+      "slug": "k6_load_test",
+      "subcategory": "k6",
+      "title": "k6_load_test"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/k6_project.md",
+      "slug": "k6_project",
+      "subcategory": "k6",
+      "title": "k6_project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/k6_project_allowed_load_zones.md",
+      "slug": "k6_project_allowed_load_zones",
+      "subcategory": "k6",
+      "title": "k6_project_allowed_load_zones"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/k6_project_limits.md",
+      "slug": "k6_project_limits",
+      "subcategory": "k6",
+      "title": "k6_project_limits"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/k6_schedule.md",
+      "slug": "k6_schedule",
+      "subcategory": "k6",
+      "title": "k6_schedule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/library_panel.md",
+      "slug": "library_panel",
+      "subcategory": "Grafana OSS",
+      "title": "library_panel"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/machine_learning_alert.md",
+      "slug": "machine_learning_alert",
+      "subcategory": "Machine Learning",
+      "title": "machine_learning_alert"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/machine_learning_holiday.md",
+      "slug": "machine_learning_holiday",
+      "subcategory": "Machine Learning",
+      "title": "machine_learning_holiday"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/machine_learning_job.md",
+      "slug": "machine_learning_job",
+      "subcategory": "Machine Learning",
+      "title": "machine_learning_job"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/machine_learning_outlier_detector.md",
+      "slug": "machine_learning_outlier_detector",
+      "subcategory": "Machine Learning",
+      "title": "machine_learning_outlier_detector"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/message_template.md",
+      "slug": "message_template",
+      "subcategory": "Alerting",
+      "title": "message_template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mute_timing.md",
+      "slug": "mute_timing",
+      "subcategory": "Alerting",
+      "title": "mute_timing"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/notification_policy.md",
+      "slug": "notification_policy",
+      "subcategory": "Alerting",
+      "title": "notification_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oncall_escalation.md",
+      "slug": "oncall_escalation",
+      "subcategory": "OnCall",
+      "title": "oncall_escalation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oncall_escalation_chain.md",
+      "slug": "oncall_escalation_chain",
+      "subcategory": "OnCall",
+      "title": "oncall_escalation_chain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oncall_integration.md",
+      "slug": "oncall_integration",
+      "subcategory": "OnCall",
+      "title": "oncall_integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oncall_on_call_shift.md",
+      "slug": "oncall_on_call_shift",
+      "subcategory": "OnCall",
+      "title": "oncall_on_call_shift"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oncall_outgoing_webhook.md",
+      "slug": "oncall_outgoing_webhook",
+      "subcategory": "OnCall",
+      "title": "oncall_outgoing_webhook"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oncall_route.md",
+      "slug": "oncall_route",
+      "subcategory": "OnCall",
+      "title": "oncall_route"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oncall_schedule.md",
+      "slug": "oncall_schedule",
+      "subcategory": "OnCall",
+      "title": "oncall_schedule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oncall_team_access_management.md",
+      "slug": "oncall_team_access_management",
+      "subcategory": "OnCall",
+      "title": "oncall_team_access_management"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oncall_team_hours.md",
+      "slug": "oncall_team_hours",
+      "subcategory": "OnCall",
+      "title": "oncall_team_hours"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oncall_user_notification_rule.md",
+      "slug": "oncall_user_notification_rule",
+      "subcategory": "OnCall",
+      "title": "oncall_user_notification_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organization.md",
+      "slug": "organization",
+      "subcategory": "Grafana OSS",
+      "title": "organization"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organization_preferences.md",
+      "slug": "organization_preferences",
+      "subcategory": "Grafana OSS",
+      "title": "organization_preferences"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/playlist.md",
+      "slug": "playlist",
+      "subcategory": "Grafana OSS",
+      "title": "playlist"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/report.md",
+      "slug": "report",
+      "subcategory": "Grafana Enterprise",
+      "title": "report"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/role.md",
+      "slug": "role",
+      "subcategory": "Grafana Enterprise",
+      "title": "role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/role_assignment.md",
+      "slug": "role_assignment",
+      "subcategory": "Grafana Enterprise",
+      "title": "role_assignment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/role_assignment_item.md",
+      "slug": "role_assignment_item",
+      "subcategory": "Grafana Enterprise",
+      "title": "role_assignment_item"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rule_group.md",
+      "slug": "rule_group",
+      "subcategory": "Alerting",
+      "title": "rule_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/scim_config.md",
+      "slug": "scim_config",
+      "subcategory": "Grafana Enterprise",
+      "title": "scim_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account.md",
+      "slug": "service_account",
+      "subcategory": "Grafana OSS",
+      "title": "service_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account_permission.md",
+      "slug": "service_account_permission",
+      "subcategory": "Grafana OSS",
+      "title": "service_account_permission"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account_permission_item.md",
+      "slug": "service_account_permission_item",
+      "subcategory": "Grafana OSS",
+      "title": "service_account_permission_item"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account_rotating_token.md",
+      "slug": "service_account_rotating_token",
+      "subcategory": "Grafana OSS",
+      "title": "service_account_rotating_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account_token.md",
+      "slug": "service_account_token",
+      "subcategory": "Grafana OSS",
+      "title": "service_account_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/slo.md",
+      "slug": "slo",
+      "subcategory": "SLO",
+      "title": "slo"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sso_settings.md",
+      "slug": "sso_settings",
+      "subcategory": "Grafana OSS",
+      "title": "sso_settings"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/synthetic_monitoring_check.md",
+      "slug": "synthetic_monitoring_check",
+      "subcategory": "Synthetic Monitoring",
+      "title": "synthetic_monitoring_check"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/synthetic_monitoring_check_alerts.md",
+      "slug": "synthetic_monitoring_check_alerts",
+      "subcategory": "Synthetic Monitoring",
+      "title": "synthetic_monitoring_check_alerts"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/synthetic_monitoring_installation.md",
+      "slug": "synthetic_monitoring_installation",
+      "subcategory": "Synthetic Monitoring",
+      "title": "synthetic_monitoring_installation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/synthetic_monitoring_probe.md",
+      "slug": "synthetic_monitoring_probe",
+      "subcategory": "Synthetic Monitoring",
+      "title": "synthetic_monitoring_probe"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/team.md",
+      "slug": "team",
+      "subcategory": "Grafana OSS",
+      "title": "team"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/team_external_group.md",
+      "slug": "team_external_group",
+      "subcategory": "Grafana Enterprise",
+      "title": "team_external_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user.md",
+      "slug": "user",
+      "subcategory": "Grafana OSS",
+      "title": "user"
+    }
+  ],
+  "registry_docs_count": 190,
+  "repo": "grafana/terraform-provider-grafana",
+  "revision": "v5.3.0",
+  "sdk": "https://github.com/grafana/terraform-provider-grafana",
+  "skills": [
+    ".claude/skills/add-app-platform-resource/SKILL.md"
+  ],
+  "tree_sha": null,
+  "truncated": false
+}

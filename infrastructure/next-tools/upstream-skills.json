@@ -1,0 +1,1650 @@
+{
+  "vercel": {
+    "repo": "vercel-labs/agent-skills",
+    "branch": "main",
+    "archive_sha256": "c4d49efb8d4fc2a30a6dc631eb1566bd896088a74a9464f5b1f57d48d5a019f0",
+    "count": 9,
+    "skills": [
+      {
+        "path": "skills/composition-patterns/SKILL.md",
+        "name": "vercel-composition-patterns",
+        "sha256": "bb3fd3c7778f65e40abcdb4eebac909ea563e72ad30dd7fa28e655c45d64113b",
+        "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/composition-patterns/SKILL.md",
+        "example_paths": [
+          "skills/composition-patterns/metadata.json"
+        ]
+      },
+      {
+        "path": "skills/deploy-to-vercel/SKILL.md",
+        "name": "deploy-to-vercel",
+        "sha256": "418ca2a60d35c551e6cb645f4e82c1b704a8335486ffe74b1b3d0617a17504e5",
+        "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/deploy-to-vercel/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/react-best-practices/SKILL.md",
+        "name": "vercel-react-best-practices",
+        "sha256": "0d00155e1626c715a89a7d006f46b388df2bbe955cf46f67ca05dce49babeec5",
+        "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/react-best-practices/SKILL.md",
+        "example_paths": [
+          "skills/react-best-practices/metadata.json"
+        ]
+      },
+      {
+        "path": "skills/react-native-skills/SKILL.md",
+        "name": "vercel-react-native-skills",
+        "sha256": "1823075a2836b0cf26aed329d0b10b00f1d8453f57e14c68c5338ebdadcef33a",
+        "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/react-native-skills/SKILL.md",
+        "example_paths": [
+          "skills/react-native-skills/metadata.json"
+        ]
+      },
+      {
+        "path": "skills/react-view-transitions/SKILL.md",
+        "name": "vercel-react-view-transitions",
+        "sha256": "1a7db5ba5ee3dfd31f213568f95e5c5d6d7bb37b3db2b56ca8ece53a4f1e472a",
+        "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/react-view-transitions/SKILL.md",
+        "example_paths": [
+          "skills/react-view-transitions/metadata.json"
+        ]
+      },
+      {
+        "path": "skills/vercel-cli-with-tokens/SKILL.md",
+        "name": "vercel-cli-with-tokens",
+        "sha256": "c06bea99e75eab07fde4fae26069baa002f82f39b53f07981704c2901551dd4c",
+        "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/vercel-cli-with-tokens/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/vercel-optimize/SKILL.md",
+        "name": "vercel-optimize",
+        "sha256": "95ae2683b30d892d165af92a350c5628b68106f395a59b448857b654e306ed91",
+        "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/vercel-optimize/SKILL.md",
+        "example_paths": [
+          "skills/vercel-optimize/lib/gates/types.d.ts",
+          "skills/vercel-optimize/metadata.json",
+          "skills/vercel-optimize/references/docs-library.json"
+        ]
+      },
+      {
+        "path": "skills/web-design-guidelines/SKILL.md",
+        "name": "web-design-guidelines",
+        "sha256": "360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070",
+        "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/writing-guidelines/SKILL.md",
+        "name": "writing-guidelines",
+        "sha256": "89a5f581193289b80af58b980090aeed535047c8df2b55ccbaae0de40283a99d",
+        "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/writing-guidelines/SKILL.md",
+        "example_paths": []
+      }
+    ]
+  },
+  "supabase": {
+    "repo": "supabase/agent-skills",
+    "branch": "main",
+    "archive_sha256": "7c394d97f6da1b1df40406979c5676df43346a9224ea8643c749cf773963bd56",
+    "count": 2,
+    "skills": [
+      {
+        "path": "skills/supabase-postgres-best-practices/SKILL.md",
+        "name": "supabase-postgres-best-practices",
+        "sha256": "ad65e776f45e761bafc609d3f506c77c1032225aa65e0c4c02f241b8071e5855",
+        "url": "https://github.com/supabase/agent-skills/blob/main/skills/supabase-postgres-best-practices/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/supabase/SKILL.md",
+        "name": "supabase",
+        "sha256": "697e0e949f97621c6fc1784169eb3ccbf673747d6bb8299a52962d3d84d93dc6",
+        "url": "https://github.com/supabase/agent-skills/blob/main/skills/supabase/SKILL.md",
+        "example_paths": []
+      }
+    ]
+  },
+  "neon": {
+    "repo": "neondatabase/agent-skills",
+    "branch": "main",
+    "archive_sha256": "54b0ad2881bf0185a76efdf0f6e8fc4cbdb0ebf42c3adc9d78f1f4a6ca48b3d0",
+    "count": 30,
+    "skills": [
+      {
+        "path": "evals/neon-postgres-egress-optimizer/.claude/skills/score-eval/SKILL.md",
+        "name": "score-eval",
+        "sha256": "c4a89dff2db303488a8be3a04739e97a12f688fb681ec2a54608dd4b98f10ab3",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/evals/neon-postgres-egress-optimizer/.claude/skills/score-eval/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/antigravity/skills/neon-ai-gateway/SKILL.md",
+        "name": "neon-ai-gateway",
+        "sha256": "348fc982c35310e1285fd96516df40a140b3122c826c299935b49579ca440085",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/antigravity/skills/neon-ai-gateway/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/antigravity/skills/neon-auth/SKILL.md",
+        "name": "neon-auth",
+        "sha256": "fae71a91e6b2b309175b9e0b67d2711baab3208f830bbd01ec48b10471c118ea",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/antigravity/skills/neon-auth/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/antigravity/skills/neon-functions/SKILL.md",
+        "name": "neon-functions",
+        "sha256": "4cd350eb6fa515814f16e7205f89334b02ce4725930c569b5da8c13d647ca85e",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/antigravity/skills/neon-functions/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/antigravity/skills/neon-object-storage/SKILL.md",
+        "name": "neon-object-storage",
+        "sha256": "eb7958dbd27dd1a0ec5b2a9f29ba11928517864ea2dd41e568314ba735c182da",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/antigravity/skills/neon-object-storage/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/antigravity/skills/neon-postgres/SKILL.md",
+        "name": "neon-postgres",
+        "sha256": "a0782ada96cafc8e30fbcc8d667f40d5a8fe6df781424c10a22da1452e71bb5e",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/antigravity/skills/neon-postgres/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/antigravity/skills/neon-realtime/SKILL.md",
+        "name": "neon-realtime",
+        "sha256": "2a88276381c09a02ba9c4d97c6805beea9fbd0e207b73c8beb3ef237a6dbb7b3",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/antigravity/skills/neon-realtime/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/antigravity/skills/neon/SKILL.md",
+        "name": "neon",
+        "sha256": "a94ddda60d229258627802471b5d53d14c880aac48c743c7835ed819d99eb04f",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/antigravity/skills/neon/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/minimax/skills/neon-ai-gateway/SKILL.md",
+        "name": "neon-ai-gateway",
+        "sha256": "348fc982c35310e1285fd96516df40a140b3122c826c299935b49579ca440085",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/minimax/skills/neon-ai-gateway/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/minimax/skills/neon-auth/SKILL.md",
+        "name": "neon-auth",
+        "sha256": "fae71a91e6b2b309175b9e0b67d2711baab3208f830bbd01ec48b10471c118ea",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/minimax/skills/neon-auth/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/minimax/skills/neon-functions/SKILL.md",
+        "name": "neon-functions",
+        "sha256": "4cd350eb6fa515814f16e7205f89334b02ce4725930c569b5da8c13d647ca85e",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/minimax/skills/neon-functions/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/minimax/skills/neon-object-storage/SKILL.md",
+        "name": "neon-object-storage",
+        "sha256": "eb7958dbd27dd1a0ec5b2a9f29ba11928517864ea2dd41e568314ba735c182da",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/minimax/skills/neon-object-storage/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/minimax/skills/neon-postgres/SKILL.md",
+        "name": "neon-postgres",
+        "sha256": "a0782ada96cafc8e30fbcc8d667f40d5a8fe6df781424c10a22da1452e71bb5e",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/minimax/skills/neon-postgres/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/minimax/skills/neon-realtime/SKILL.md",
+        "name": "neon-realtime",
+        "sha256": "2a88276381c09a02ba9c4d97c6805beea9fbd0e207b73c8beb3ef237a6dbb7b3",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/minimax/skills/neon-realtime/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/minimax/skills/neon/SKILL.md",
+        "name": "neon",
+        "sha256": "a94ddda60d229258627802471b5d53d14c880aac48c743c7835ed819d99eb04f",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/minimax/skills/neon/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/neon-postgres/skills/neon-ai-gateway/SKILL.md",
+        "name": "neon-ai-gateway",
+        "sha256": "348fc982c35310e1285fd96516df40a140b3122c826c299935b49579ca440085",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/neon-postgres/skills/neon-ai-gateway/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/neon-postgres/skills/neon-auth/SKILL.md",
+        "name": "neon-auth",
+        "sha256": "fae71a91e6b2b309175b9e0b67d2711baab3208f830bbd01ec48b10471c118ea",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/neon-postgres/skills/neon-auth/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/neon-postgres/skills/neon-functions/SKILL.md",
+        "name": "neon-functions",
+        "sha256": "4cd350eb6fa515814f16e7205f89334b02ce4725930c569b5da8c13d647ca85e",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/neon-postgres/skills/neon-functions/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/neon-postgres/skills/neon-object-storage/SKILL.md",
+        "name": "neon-object-storage",
+        "sha256": "eb7958dbd27dd1a0ec5b2a9f29ba11928517864ea2dd41e568314ba735c182da",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/neon-postgres/skills/neon-object-storage/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/neon-postgres/skills/neon-postgres/SKILL.md",
+        "name": "neon-postgres",
+        "sha256": "a0782ada96cafc8e30fbcc8d667f40d5a8fe6df781424c10a22da1452e71bb5e",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/neon-postgres/skills/neon-postgres/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/neon-postgres/skills/neon-realtime/SKILL.md",
+        "name": "neon-realtime",
+        "sha256": "2a88276381c09a02ba9c4d97c6805beea9fbd0e207b73c8beb3ef237a6dbb7b3",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/neon-postgres/skills/neon-realtime/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/neon-postgres/skills/neon/SKILL.md",
+        "name": "neon",
+        "sha256": "a94ddda60d229258627802471b5d53d14c880aac48c743c7835ed819d99eb04f",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/plugins/neon-postgres/skills/neon/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/neon-ai-gateway/SKILL.md",
+        "name": "neon-ai-gateway",
+        "sha256": "348fc982c35310e1285fd96516df40a140b3122c826c299935b49579ca440085",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/skills/neon-ai-gateway/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/neon-auth/SKILL.md",
+        "name": "neon-auth",
+        "sha256": "fae71a91e6b2b309175b9e0b67d2711baab3208f830bbd01ec48b10471c118ea",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/skills/neon-auth/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/neon-functions/SKILL.md",
+        "name": "neon-functions",
+        "sha256": "4cd350eb6fa515814f16e7205f89334b02ce4725930c569b5da8c13d647ca85e",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/skills/neon-functions/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/neon-object-storage/SKILL.md",
+        "name": "neon-object-storage",
+        "sha256": "eb7958dbd27dd1a0ec5b2a9f29ba11928517864ea2dd41e568314ba735c182da",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/skills/neon-object-storage/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/neon-postgres/SKILL.md",
+        "name": "neon-postgres",
+        "sha256": "a0782ada96cafc8e30fbcc8d667f40d5a8fe6df781424c10a22da1452e71bb5e",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/skills/neon-postgres/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/neon-realtime/SKILL.md",
+        "name": "neon-realtime",
+        "sha256": "2a88276381c09a02ba9c4d97c6805beea9fbd0e207b73c8beb3ef237a6dbb7b3",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/skills/neon-realtime/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/neon/SKILL.md",
+        "name": "neon",
+        "sha256": "a94ddda60d229258627802471b5d53d14c880aac48c743c7835ed819d99eb04f",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/skills/neon/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "vendor/github.com/neondatabase/postgres-skills/skills/postgres-best-practices/SKILL.md",
+        "name": "postgres-best-practices",
+        "sha256": "469aa14484979964d742c204615ae9634fa0cc4cb460770050f9e57f4d61e84f",
+        "url": "https://github.com/neondatabase/agent-skills/blob/main/vendor/github.com/neondatabase/postgres-skills/skills/postgres-best-practices/SKILL.md",
+        "example_paths": []
+      }
+    ]
+  },
+  "mongodb": {
+    "repo": "mongodb/agent-skills",
+    "branch": "main",
+    "archive_sha256": "cb0353aeab08c0920b6e859b9fb900f083b2a8c97bed3cd35c217274f4440c5c",
+    "count": 27,
+    "skills": [
+      {
+        "path": "plugins/mongodb-atlas/skills/mongodb-atlas-stream-processing/SKILL.md",
+        "name": "mongodb-atlas-stream-processing",
+        "sha256": "54a2a3b84e7120e33139c35172e065265178550f87b569f7f1bdf2ae5cdf7b99",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb-atlas/skills/mongodb-atlas-stream-processing/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/mongodb-atlas/skills/mongodb-connection/SKILL.md",
+        "name": "mongodb-connection",
+        "sha256": "71f4fbbc1c6a1f9c9ad0c9cbb7aa6ab601a1d77f9e0f988bbfae9f03a8b3615f",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb-atlas/skills/mongodb-connection/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/mongodb-atlas/skills/mongodb-natural-language-querying/SKILL.md",
+        "name": "mongodb-natural-language-querying",
+        "sha256": "6d03a09ef3ada35d8a0d63530dc30c2b9cc315cfb30716706034634d242d4af6",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb-atlas/skills/mongodb-natural-language-querying/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/mongodb-atlas/skills/mongodb-qe-size-estimation/SKILL.md",
+        "name": "mongodb-qe-size-estimation",
+        "sha256": "c5cf378cf48c6a6e1f517cf33066a1099eaf1ebb5734cc47f7f9340e1320e231",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb-atlas/skills/mongodb-qe-size-estimation/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/mongodb-atlas/skills/mongodb-query-optimizer/SKILL.md",
+        "name": "mongodb-query-optimizer",
+        "sha256": "368dee58ba8ea64052c6e22eae3a259c29bc11ccd8e262917846ba60ed6be834",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb-atlas/skills/mongodb-query-optimizer/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/mongodb-atlas/skills/mongodb-schema-design/SKILL.md",
+        "name": "mongodb-schema-design",
+        "sha256": "aed61db13cd2d77d31e762d22d1a2301bdaf533b66580ee948d8478d767ee6be",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb-atlas/skills/mongodb-schema-design/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/mongodb-atlas/skills/mongodb-search-and-ai/SKILL.md",
+        "name": "mongodb-search-and-ai",
+        "sha256": "a91810ac71ca99b35073a857ff7375734932e57b20c687b955dadeca248f24b8",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb-atlas/skills/mongodb-search-and-ai/SKILL.md",
+        "example_paths": [
+          "plugins/mongodb-atlas/skills/mongodb-search-and-ai/scripts/quickstart_complete.py"
+        ]
+      },
+      {
+        "path": "plugins/mongodb-atlas/skills/mongodb/SKILL.md",
+        "name": "mongodb",
+        "sha256": "975e1d59a839543a0a250936d88c2a78c4941b66c01c2e07feea560cc64cfee8",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb-atlas/skills/mongodb/SKILL.md",
+        "example_paths": [
+          "plugins/mongodb-atlas/skills/mongodb/scripts/create-ephemeral.sh"
+        ]
+      },
+      {
+        "path": "plugins/mongodb/skills/mongodb-atlas-stream-processing/SKILL.md",
+        "name": "mongodb-atlas-stream-processing",
+        "sha256": "54a2a3b84e7120e33139c35172e065265178550f87b569f7f1bdf2ae5cdf7b99",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb/skills/mongodb-atlas-stream-processing/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/mongodb/skills/mongodb-connection/SKILL.md",
+        "name": "mongodb-connection",
+        "sha256": "71f4fbbc1c6a1f9c9ad0c9cbb7aa6ab601a1d77f9e0f988bbfae9f03a8b3615f",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb/skills/mongodb-connection/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/mongodb/skills/mongodb-mcp-setup/SKILL.md",
+        "name": "mongodb-mcp-setup",
+        "sha256": "b3bd9b245a9d400df60701b00f3e310429bd22fdcbb079ea29d216cfdf88f735",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb/skills/mongodb-mcp-setup/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/mongodb/skills/mongodb-natural-language-querying/SKILL.md",
+        "name": "mongodb-natural-language-querying",
+        "sha256": "6d03a09ef3ada35d8a0d63530dc30c2b9cc315cfb30716706034634d242d4af6",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb/skills/mongodb-natural-language-querying/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/mongodb/skills/mongodb-qe-size-estimation/SKILL.md",
+        "name": "mongodb-qe-size-estimation",
+        "sha256": "c5cf378cf48c6a6e1f517cf33066a1099eaf1ebb5734cc47f7f9340e1320e231",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb/skills/mongodb-qe-size-estimation/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/mongodb/skills/mongodb-query-optimizer/SKILL.md",
+        "name": "mongodb-query-optimizer",
+        "sha256": "368dee58ba8ea64052c6e22eae3a259c29bc11ccd8e262917846ba60ed6be834",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb/skills/mongodb-query-optimizer/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/mongodb/skills/mongodb-schema-design/SKILL.md",
+        "name": "mongodb-schema-design",
+        "sha256": "aed61db13cd2d77d31e762d22d1a2301bdaf533b66580ee948d8478d767ee6be",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb/skills/mongodb-schema-design/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/mongodb/skills/mongodb-search-and-ai/SKILL.md",
+        "name": "mongodb-search-and-ai",
+        "sha256": "a91810ac71ca99b35073a857ff7375734932e57b20c687b955dadeca248f24b8",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb/skills/mongodb-search-and-ai/SKILL.md",
+        "example_paths": [
+          "plugins/mongodb/skills/mongodb-search-and-ai/scripts/quickstart_complete.py"
+        ]
+      },
+      {
+        "path": "plugins/mongodb/skills/mongodb/SKILL.md",
+        "name": "mongodb",
+        "sha256": "975e1d59a839543a0a250936d88c2a78c4941b66c01c2e07feea560cc64cfee8",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/plugins/mongodb/skills/mongodb/SKILL.md",
+        "example_paths": [
+          "plugins/mongodb/skills/mongodb/scripts/create-ephemeral.sh"
+        ]
+      },
+      {
+        "path": "skills/mongodb-atlas-stream-processing/SKILL.md",
+        "name": "mongodb-atlas-stream-processing",
+        "sha256": "54a2a3b84e7120e33139c35172e065265178550f87b569f7f1bdf2ae5cdf7b99",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-atlas-stream-processing/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/mongodb-connection/SKILL.md",
+        "name": "mongodb-connection",
+        "sha256": "71f4fbbc1c6a1f9c9ad0c9cbb7aa6ab601a1d77f9e0f988bbfae9f03a8b3615f",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-connection/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/mongodb-mcp-setup/SKILL.md",
+        "name": "mongodb-mcp-setup",
+        "sha256": "b3bd9b245a9d400df60701b00f3e310429bd22fdcbb079ea29d216cfdf88f735",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-mcp-setup/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/mongodb-natural-language-querying/SKILL.md",
+        "name": "mongodb-natural-language-querying",
+        "sha256": "6d03a09ef3ada35d8a0d63530dc30c2b9cc315cfb30716706034634d242d4af6",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-natural-language-querying/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/mongodb-qe-size-estimation/SKILL.md",
+        "name": "mongodb-qe-size-estimation",
+        "sha256": "c5cf378cf48c6a6e1f517cf33066a1099eaf1ebb5734cc47f7f9340e1320e231",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-qe-size-estimation/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/mongodb-query-optimizer/SKILL.md",
+        "name": "mongodb-query-optimizer",
+        "sha256": "368dee58ba8ea64052c6e22eae3a259c29bc11ccd8e262917846ba60ed6be834",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-query-optimizer/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/mongodb-schema-design/SKILL.md",
+        "name": "mongodb-schema-design",
+        "sha256": "aed61db13cd2d77d31e762d22d1a2301bdaf533b66580ee948d8478d767ee6be",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-schema-design/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "skills/mongodb-search-and-ai/SKILL.md",
+        "name": "mongodb-search-and-ai",
+        "sha256": "a91810ac71ca99b35073a857ff7375734932e57b20c687b955dadeca248f24b8",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-search-and-ai/SKILL.md",
+        "example_paths": [
+          "skills/mongodb-search-and-ai/scripts/quickstart_complete.py"
+        ]
+      },
+      {
+        "path": "skills/mongodb/SKILL.md",
+        "name": "mongodb",
+        "sha256": "975e1d59a839543a0a250936d88c2a78c4941b66c01c2e07feea560cc64cfee8",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb/SKILL.md",
+        "example_paths": [
+          "skills/mongodb/scripts/create-ephemeral.sh"
+        ]
+      },
+      {
+        "path": "tools/review-skill/SKILL.md",
+        "name": "review-skill",
+        "sha256": "de0aaa14c754cc164c77484f4e9da78fb07f8ba42fef6f90e771cc5c299843e9",
+        "url": "https://github.com/mongodb/agent-skills/blob/main/tools/review-skill/SKILL.md",
+        "example_paths": []
+      }
+    ]
+  },
+  "datadog": {
+    "repo": "datadog-labs/agent-skills",
+    "branch": "main",
+    "archive_sha256": "bd22c911c1e7654c06e4cd4d5d9752f20213e52e7064799c8ef8a1fc02255e40",
+    "count": 109,
+    "skills": [
+      {
+        "path": "agent-observability/agent-observability-auto-experiment/SKILL.md",
+        "name": "agent-observability-auto-experiment",
+        "sha256": "9d2ecb7e0024f24e542d92f3327b44993a0fc197a33563eb77a063544090fc3c",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/agent-observability/agent-observability-auto-experiment/SKILL.md",
+        "example_paths": [
+          "agent-observability/agent-observability-auto-experiment/references/eval_harness_template.py",
+          "agent-observability/agent-observability-auto-experiment/scripts/loop_helper.py",
+          "agent-observability/agent-observability-auto-experiment/scripts/stats.py",
+          "agent-observability/agent-observability-auto-experiment/scripts/test_auto_experiment.py"
+        ]
+      },
+      {
+        "path": "agent-observability/agent-observability-build-eval-from-annotations/SKILL.md",
+        "name": "agent-observability-build-eval-from-annotations",
+        "sha256": "f75d72f7c643067af238bd8cf4263d9211023be806f27e441bf7c81dd955a9d7",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/agent-observability/agent-observability-build-eval-from-annotations/SKILL.md",
+        "example_paths": [
+          "agent-observability/agent-observability-build-eval-from-annotations/references/judge_runner.py",
+          "agent-observability/agent-observability-build-eval-from-annotations/references/scoring.py",
+          "agent-observability/agent-observability-build-eval-from-annotations/references/test_scoring.py"
+        ]
+      },
+      {
+        "path": "agent-observability/agent-observability-eval-bootstrap/SKILL.md",
+        "name": "agent-observability-eval-bootstrap",
+        "sha256": "e7f5627918269184ad3e60e6f0b6bfb8ed89c040e6e6de40e57d38d34e7f1fc2",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/agent-observability/agent-observability-eval-bootstrap/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "agent-observability/agent-observability-eval-pipeline/SKILL.md",
+        "name": "agent-observability-eval-pipeline",
+        "sha256": "70b108ef3970980203d19071fbadc6b504d5111ffcd8f9511e1278ace8e9d140",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/agent-observability/agent-observability-eval-pipeline/SKILL.md",
+        "example_paths": [
+          "agent-observability/agent-observability-eval-pipeline/scripts/load_env.py",
+          "agent-observability/agent-observability-eval-pipeline/scripts/publish_dataset.py"
+        ]
+      },
+      {
+        "path": "agent-observability/agent-observability-experiment-analyzer/SKILL.md",
+        "name": "agent-observability-experiment-analyzer",
+        "sha256": "5520feb76b9588363a3ccf1939b6d90b4faacbe9fc5e8fd9a619d24f426361dc",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/agent-observability/agent-observability-experiment-analyzer/SKILL.md",
+        "example_paths": [
+          "agent-observability/agent-observability-experiment-analyzer/evals/__init__.py",
+          "agent-observability/agent-observability-experiment-analyzer/evals/data/experiment_analyzer_v0.json",
+          "agent-observability/agent-observability-experiment-analyzer/evals/data/experiment_analyzer_v1.json",
+          "agent-observability/agent-observability-experiment-analyzer/evals/evaluator.py",
+          "agent-observability/agent-observability-experiment-analyzer/evals/example_config.json",
+          "agent-observability/agent-observability-experiment-analyzer/evals/executor.py"
+        ]
+      },
+      {
+        "path": "agent-observability/agent-observability-experiment-bootstrap/SKILL.md",
+        "name": "agent-observability-experiment-bootstrap",
+        "sha256": "edd3948f6d959dbf42cebbdb7ae6068eb267d34f629e55e79f185033094f771b",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/agent-observability/agent-observability-experiment-bootstrap/SKILL.md",
+        "example_paths": [
+          "agent-observability/agent-observability-experiment-bootstrap/references/python/env_setup_template.py"
+        ]
+      },
+      {
+        "path": "agent-observability/agent-observability-online-experiment/SKILL.md",
+        "name": "agent-observability-online-experiment",
+        "sha256": "f8f309493c8d5945c2b68bdb1a72525414969145d32713e2bb7cb10c89f531e6",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/agent-observability/agent-observability-online-experiment/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "agent-observability/agent-observability-replay-trace/SKILL.md",
+        "name": "agent-observability-replay-trace",
+        "sha256": "9c947358fc29e46bcb22ba2b6c88865e8f915c9fd84e491ac013f53617f8d2bf",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/agent-observability/agent-observability-replay-trace/SKILL.md",
+        "example_paths": [
+          "agent-observability/agent-observability-replay-trace/scripts/replay_runner_template.py"
+        ]
+      },
+      {
+        "path": "agent-observability/agent-observability-session-classify/SKILL.md",
+        "name": "agent-observability-session-classify",
+        "sha256": "03d52222bdd8dc792f40d1815f118a88ef7ff1c196bc5ef4a53e42635baa26a8",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/agent-observability/agent-observability-session-classify/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "agent-observability/agent-observability-trace-rca/SKILL.md",
+        "name": "agent-observability-trace-rca",
+        "sha256": "ba7a4f6fdcf252d53d619d952445da7029be18cfcf2028886211a5f3d0048252",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/agent-observability/agent-observability-trace-rca/SKILL.md",
+        "example_paths": [
+          "agent-observability/agent-observability-trace-rca/evals/__init__.py",
+          "agent-observability/agent-observability-trace-rca/evals/data/llm_obs_trace_rca_v1.json",
+          "agent-observability/agent-observability-trace-rca/evals/evaluator.py",
+          "agent-observability/agent-observability-trace-rca/evals/example_config.json",
+          "agent-observability/agent-observability-trace-rca/evals/executor.py"
+        ]
+      },
+      {
+        "path": "dd-account-setup/SKILL.md",
+        "name": "dd-account-setup",
+        "sha256": "623fdf5b4cc7bee724994bd5d28c6277dd0f63cea572bef08a2593a361bf0aa5",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-account-setup/SKILL.md",
+        "example_paths": [
+          "dd-account-setup/scripts/account-setup.sh"
+        ]
+      },
+      {
+        "path": "dd-agent-install-docker/SKILL.md",
+        "name": "dd-agent-install-docker",
+        "sha256": "4c68d7b2bc8cfd3873045aa33319993515394d74459379700b275831dcc59ec5",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-agent-install-docker/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-agent-install-ecs/SKILL.md",
+        "name": "dd-agent-install-ecs",
+        "sha256": "65d40f2e47e80ebb0f1a45827ad57dd3a3a874005d8370ab58618d344b218f4a",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-agent-install-ecs/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-agent-install-kubernetes/SKILL.md",
+        "name": "dd-agent-install-kubernetes",
+        "sha256": "e68a77caec2f3db627147828e646d0afaab581deea3b5ffc4de372c860bcf544",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-agent-install-kubernetes/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-agent-install-linux/SKILL.md",
+        "name": "dd-agent-install-linux",
+        "sha256": "202ffa7fcf28e09a8ffc65a9b74fb68a619946a47c7af29ec01fd4413ef83efd",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-agent-install-linux/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-agent-install-macos/SKILL.md",
+        "name": "dd-agent-install-macos",
+        "sha256": "aa845cacd1c3748d6626c952f4fdc5004c7e0aeebccfff031559da48c2b3822e",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-agent-install-macos/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-agent-install-windows/SKILL.md",
+        "name": "dd-agent-install-windows",
+        "sha256": "d7a2cd82b9379e78b986c960e3427da95ae3ecd86119e80577100c4ec96046a4",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-agent-install-windows/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-android-sdk/SKILL.md",
+        "name": "dd-android-sdk",
+        "sha256": "19fbae223ac00dca39f542a894e66a323cf59ef42fedcfaf7d126409a1dde34b",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-android-sdk/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-android-sdk/upgrade-v3/SKILL.md",
+        "name": "dd-android-sdk-v3-upgrade",
+        "sha256": "dcb1965e5b93c4061addb1e034112dc6fc226cde8e733df34ad60a1f68b73b33",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-android-sdk/upgrade-v3/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-anthropic-usage-and-costs-onboarding/SKILL.md",
+        "name": "dd-anthropic-usage-and-costs-onboarding",
+        "sha256": "61038d7ba856c64bcf597edb99455ea67dc5dd1d73923b19410d6628232f9af1",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-anthropic-usage-and-costs-onboarding/SKILL.md",
+        "example_paths": [
+          "dd-anthropic-usage-and-costs-onboarding/scripts/setup.py",
+          "dd-anthropic-usage-and-costs-onboarding/scripts/verify_data.py"
+        ]
+      },
+      {
+        "path": "dd-apm/SKILL.md",
+        "name": "dd-apm",
+        "sha256": "84a5c0f253d39d3f3ff0855466121bf5e3812ecc6e6d680e94b0477c810ccfda",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/enable-dsm/SKILL.md",
+        "name": "enable-dsm",
+        "sha256": "8ba49012eb91e1abdacd9a69963a9865b15d73551e4bd40e8cb9e8f8f28d7dca",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/enable-dsm/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/k8s-otel/adapt-otel/SKILL.md",
+        "name": "adapt-otel",
+        "sha256": "938fcb97b80b9712f5bb9a9a7709399c947669e0f300eaff46dd89243c561de4",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/k8s-otel/adapt-otel/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/k8s-otel/install-otel/SKILL.md",
+        "name": "install-otel",
+        "sha256": "424db020844f17f57c4f5520be04843ac35da99af0091d8630f26660c8afbd15",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/k8s-otel/install-otel/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/k8s-otel/onboarding-summary-otel/SKILL.md",
+        "name": "onboarding-summary-otel",
+        "sha256": "5c09b38b78a104543ce2c9103b3f8d5cd37cf585f032b177bd7d0ca9eda958ae",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/k8s-otel/onboarding-summary-otel/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/k8s-otel/troubleshoot-otel/SKILL.md",
+        "name": "troubleshoot-otel",
+        "sha256": "284f8d15d40390d467b36dbd7d5583a4a94d22508fbf8a65b9b29eb9d43c7b2b",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/k8s-otel/troubleshoot-otel/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/k8s-otel/verify-otel/SKILL.md",
+        "name": "verify-otel",
+        "sha256": "dcbad9bf1d9a7560ccd5ed0f29b3170023f915cb40f31effe8d656405c4f6512",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/k8s-otel/verify-otel/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/k8s-ssi/agent-install/SKILL.md",
+        "name": "agent-install",
+        "sha256": "7ff4c01251ce24580e71bea9ec7d373e4f4c47e668e1f692d13834279c9b6c01",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/k8s-ssi/agent-install/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/k8s-ssi/enable-ssi/SKILL.md",
+        "name": "enable-ssi",
+        "sha256": "9bf75f32402a3a93cf6bec80ab312814169f148369de7a79019a2393deecb544",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/k8s-ssi/enable-ssi/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/k8s-ssi/onboarding-summary/SKILL.md",
+        "name": "onboarding-summary",
+        "sha256": "59689ae95fbb37fd7794aa43d9cfcc6661b3be070aeca99642a7defa47983c84",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/k8s-ssi/onboarding-summary/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/k8s-ssi/troubleshoot-ssi/SKILL.md",
+        "name": "troubleshoot-ssi",
+        "sha256": "0e2881dbd7deb857283346b55a248c1fd8924e9f67570ac8437d8f1304ee3bb6",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/k8s-ssi/troubleshoot-ssi/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/k8s-ssi/verify-ssi/SKILL.md",
+        "name": "verify-ssi",
+        "sha256": "3ba0ea7e3404654cb8348780d18331ec2fc9fb175f28775f0ee03758f0b4e8be",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/k8s-ssi/verify-ssi/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/linux-ssi/agent-install/SKILL.md",
+        "name": "agent-install",
+        "sha256": "e0f4ffeede434a1997d05709b1f451e153444ecc07738fa1228887db25504c5f",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/linux-ssi/agent-install/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/linux-ssi/enable-ssi/SKILL.md",
+        "name": "enable-ssi",
+        "sha256": "589ece071b97e4fe80cda82e5b073200db09a16a44e61a82e8a7b28a6de270f1",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/linux-ssi/enable-ssi/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/linux-ssi/onboarding-summary/SKILL.md",
+        "name": "onboarding-summary",
+        "sha256": "52cbfe57132f916f0d0ca76b5c8e431e55f0689a0dfe62f3a1cf7f3b54760694",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/linux-ssi/onboarding-summary/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/linux-ssi/troubleshoot-ssi/SKILL.md",
+        "name": "troubleshoot-ssi",
+        "sha256": "4c3f1c21c26b25c1cdee6b10f748e2895b1f157fd8e21a542c3345c82cf41050",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/linux-ssi/troubleshoot-ssi/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/linux-ssi/verify-ssi/SKILL.md",
+        "name": "verify-ssi",
+        "sha256": "a2c96b495ebd4589bde4a7e937dd8a97ca40f093fbaf8442c6bd1fbe90458b48",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/linux-ssi/verify-ssi/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/serverless-ssi/SKILL.md",
+        "name": "serverless-ssi",
+        "sha256": "014c2d75347379815c05e36c7627cb838e68ebbb3ee5b1a6ca941dd46957cb6c",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/serverless-ssi/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apm/service-remapping/SKILL.md",
+        "name": "service-remapping",
+        "sha256": "ed385f0f0c266834b0c32812df439ecb889e9cab76fb58ccaefb5ca8d387fc78",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apm/service-remapping/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-apps/datadog-app/SKILL.md",
+        "name": "datadog-app",
+        "sha256": "01c58fa37d31206fab20a5d36ddd97279cac53d6ea101587eae7914a0ccb35c8",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-apps/datadog-app/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-audit/SKILL.md",
+        "name": "dd-audit",
+        "sha256": "00f8c81827022b1dbd2de8238dfaecada1b7ef62ce9b0227fb65ef5c2d774844",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-audit/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-audit/ai-activity-audit/SKILL.md",
+        "name": "dd-audit-ai-activity",
+        "sha256": "5e1be2b4f6e6c7634eb5404a6370a1cff9007314b7a5bbf074f1c39bdedd8138",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-audit/ai-activity-audit/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-audit/compliance-report/SKILL.md",
+        "name": "dd-audit-compliance-report",
+        "sha256": "22a4cca665bff4806cde1fda9d6d2f16cd0f14d115f28ec337c595030d16dcb1",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-audit/compliance-report/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-audit/cost-spike-investigation/SKILL.md",
+        "name": "dd-audit-cost-spike-investigation",
+        "sha256": "efe21404e39fc973d4666bf1dc6fa741e9601bb53da0da57bde706b229b0f2c5",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-audit/cost-spike-investigation/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-audit/key-compromise/SKILL.md",
+        "name": "dd-audit-key-compromise",
+        "sha256": "0080f8d5956b333eb00ccac85401c84bc0729020e5112c32335d126dc8236c91",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-audit/key-compromise/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-audit/security-investigation/SKILL.md",
+        "name": "dd-audit-security-investigation",
+        "sha256": "588e6e10eddc1756a8d8556d7ca6d638cf26cebf47191ff71d62492dea345511",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-audit/security-investigation/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-aws-ccm/SKILL.md",
+        "name": "dd-aws-ccm",
+        "sha256": "7800d1680c749c7ceb78266e0343c8d0df730969fccca34cd70b14cae918af2c",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-aws-ccm/SKILL.md",
+        "example_paths": [
+          "dd-aws-ccm/scripts/aws-setup.sh",
+          "dd-aws-ccm/scripts/aws_ccm.py"
+        ]
+      },
+      {
+        "path": "dd-aws-integration/SKILL.md",
+        "name": "dd-aws-integration",
+        "sha256": "4c412d16b8498437611f040a37cc9ce32c88207d8597d6c2a70c77ff72e86a05",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-aws-integration/SKILL.md",
+        "example_paths": [
+          "dd-aws-integration/scripts/aws-setup.sh",
+          "dd-aws-integration/scripts/aws.py",
+          "dd-aws-integration/scripts/dd-env.sh",
+          "dd-aws-integration/scripts/tf.py",
+          "dd-aws-integration/scripts/verify.py"
+        ]
+      },
+      {
+        "path": "dd-aws-log-forwarding/SKILL.md",
+        "name": "dd-aws-log-forwarding",
+        "sha256": "f0fa77cc7396544d6b94c8d393013ab671e347f88a6dd8c122eb381b414b4f62",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-aws-log-forwarding/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-aws-storage-management/SKILL.md",
+        "name": "dd-aws-storage-management",
+        "sha256": "e8cde7976784546f420a9ff92dc1e9e0a3b8fb8765857a6a8059460f6cffb884",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-aws-storage-management/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-azure-ccm/SKILL.md",
+        "name": "dd-azure-ccm",
+        "sha256": "a8f2db8f036b8442271315c3b373832fb86362f0764fa09c75bc334bf4a3da18",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-azure-ccm/SKILL.md",
+        "example_paths": [
+          "dd-azure-ccm/scripts/azure-setup.sh",
+          "dd-azure-ccm/scripts/azure_ccm.py"
+        ]
+      },
+      {
+        "path": "dd-azure-integration/SKILL.md",
+        "name": "dd-azure-integration",
+        "sha256": "99700ef6c25bedefe92228c9a396902038ae91c81e7c4a5f9038a55ac450f545",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-azure-integration/SKILL.md",
+        "example_paths": [
+          "dd-azure-integration/scripts/azure.py",
+          "dd-azure-integration/scripts/dd-env.sh"
+        ]
+      },
+      {
+        "path": "dd-azure-log-forwarding/SKILL.md",
+        "name": "dd-azure-log-forwarding",
+        "sha256": "8c7bb769b6da32cca15bef29e545e1ca59d3eacd909ce7b8789c93535a7a263e",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-azure-log-forwarding/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-browser-sdk/SKILL.md",
+        "name": "dd-browser-sdk",
+        "sha256": "f22b4e4254109948d22996bfaa46de73d47c0e56d34f281db6c56db7f7c55dc6",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-browser-sdk/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-browser-sdk/setup-sourcemaps/SKILL.md",
+        "name": "setup-browser-sdk-sourcemaps",
+        "sha256": "ef302c80776e04192232705a8fe961e1cb5cf4a03b176d04c2b93c1c435cbbdf",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-browser-sdk/setup-sourcemaps/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-browser-sdk/upgrade-v5/SKILL.md",
+        "name": "upgrade-browser-sdk-v5",
+        "sha256": "ae031571304f297860edd1d9a830c57e4a620224065a6fca140cd838b8bfbef9",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-browser-sdk/upgrade-v5/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-browser-sdk/upgrade-v6/SKILL.md",
+        "name": "upgrade-browser-sdk-v6",
+        "sha256": "78ea8e9ea0627015a4e96ad298437826078ba3fc26010357d14836cfe6a359c1",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-browser-sdk/upgrade-v6/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-browser-sdk/upgrade-v7/SKILL.md",
+        "name": "upgrade-browser-sdk-v7",
+        "sha256": "8f85cd04026d2711215d105ba40a83bc19a9799752f97418a38b11a2925744df",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-browser-sdk/upgrade-v7/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-chatgpt-enterprise-onboarding/SKILL.md",
+        "name": "dd-chatgpt-enterprise-onboarding",
+        "sha256": "24006be84c2a310f50f6e06e5c361c46bd16c5ee356db74a187c32c6c2965809",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-chatgpt-enterprise-onboarding/SKILL.md",
+        "example_paths": [
+          "dd-chatgpt-enterprise-onboarding/scripts/setup.py"
+        ]
+      },
+      {
+        "path": "dd-cld-compliance-log-onboarding/SKILL.md",
+        "name": "dd-cld-compliance-log-onboarding",
+        "sha256": "106a40fe762270669040dec68a7f68f6b2d02e3ee29b14709117300bccf7ec28",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-cld-compliance-log-onboarding/SKILL.md",
+        "example_paths": [
+          "dd-cld-compliance-log-onboarding/scripts/setup.py",
+          "dd-cld-compliance-log-onboarding/scripts/verify_data.py"
+        ]
+      },
+      {
+        "path": "dd-coding-agent-mcp/SKILL.md",
+        "name": "dd-coding-agent-mcp",
+        "sha256": "04855efd7e9dcd6c622a4a1f3c3503aa8db5944986f35f43b60d255d45ebbdc8",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-coding-agent-mcp/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-confluent-cloud-integration/SKILL.md",
+        "name": "dd-confluent-cloud-integration",
+        "sha256": "4231b1f8c5ae28c3acb92c73dea6bc9e08baac5b59bd5619cdd445bec53189dc",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-confluent-cloud-integration/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-coreweave-agent-fleet-installation-on-clusters/SKILL.md",
+        "name": "dd-coreweave-agent-fleet-installation-on-clusters",
+        "sha256": "b2042c592c0db212744c541fdc2bf407bcbc159078321bcda8c2174a2b851562",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-coreweave-agent-fleet-installation-on-clusters/SKILL.md",
+        "example_paths": [
+          "dd-coreweave-agent-fleet-installation-on-clusters/scripts/_common.py",
+          "dd-coreweave-agent-fleet-installation-on-clusters/scripts/_coreweave.py",
+          "dd-coreweave-agent-fleet-installation-on-clusters/scripts/_datadog.py",
+          "dd-coreweave-agent-fleet-installation-on-clusters/scripts/dd-env.sh",
+          "dd-coreweave-agent-fleet-installation-on-clusters/scripts/setup.py"
+        ]
+      },
+      {
+        "path": "dd-coreweave-integration/SKILL.md",
+        "name": "dd-coreweave-integration",
+        "sha256": "f8f48dcce59e4ce799391668d086ed8ab70517a7d9cb08255798e27e55e6fbbe",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-coreweave-integration/SKILL.md",
+        "example_paths": [
+          "dd-coreweave-integration/scripts/setup.py",
+          "dd-coreweave-integration/scripts/verify_data.py"
+        ]
+      },
+      {
+        "path": "dd-dbm-rds-postgres/SKILL.md",
+        "name": "dd-dbm-rds-postgres",
+        "sha256": "be789bb237c0eb6538391a063979c5361402d23ce247b90af94a77314fae3abc",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-dbm-rds-postgres/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-docs/SKILL.md",
+        "name": "dd-docs",
+        "sha256": "f298e262eb929e897c934c4da86e1264d0bb36c85a128b038e1f590248fbf107",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-docs/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-gcp-ccm/SKILL.md",
+        "name": "dd-gcp-ccm",
+        "sha256": "914856140ea5517e753f90c9097eb89cc5b44124ceb8b2125c00fb4350e2f9ee",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-gcp-ccm/SKILL.md",
+        "example_paths": [
+          "dd-gcp-ccm/scripts/gcp-setup.sh",
+          "dd-gcp-ccm/scripts/gcp_ccm.py"
+        ]
+      },
+      {
+        "path": "dd-gcp-integration/SKILL.md",
+        "name": "dd-gcp-integration",
+        "sha256": "dab2b6b36c653f740874bddfc533087ef216aaa52d0e1dc1eb060f50e2feab68",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-gcp-integration/SKILL.md",
+        "example_paths": [
+          "dd-gcp-integration/scripts/dd-env.sh",
+          "dd-gcp-integration/scripts/discover.py",
+          "dd-gcp-integration/scripts/gcp-setup.py",
+          "dd-gcp-integration/scripts/gcp.py",
+          "dd-gcp-integration/scripts/logs.py",
+          "dd-gcp-integration/scripts/tf.py",
+          "dd-gcp-integration/scripts/verify.py"
+        ]
+      },
+      {
+        "path": "dd-gcp-log-forwarding/SKILL.md",
+        "name": "dd-gcp-log-forwarding",
+        "sha256": "40203eae4a0f87550842b9f7699fbd6386eb94d0afd73902acb3e8ab742b8cb3",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-gcp-log-forwarding/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-git-tagging/SKILL.md",
+        "name": "dd-git-tagging",
+        "sha256": "df928c60dec22e1dae55f72d1c82625598d525279a64a91adcb928ed9d5121be",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-git-tagging/SKILL.md",
+        "example_paths": [
+          "dd-git-tagging/scripts/check_git_tags.py"
+        ]
+      },
+      {
+        "path": "dd-github-copilot-onboarding/SKILL.md",
+        "name": "dd-github-copilot-onboarding",
+        "sha256": "d1d1a0a7cc4ae84620cfbac1fed999ad06d97363d20feebc016aae294e0a56d2",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-github-copilot-onboarding/SKILL.md",
+        "example_paths": [
+          "dd-github-copilot-onboarding/scripts/github_copilot_setup.py"
+        ]
+      },
+      {
+        "path": "dd-github-costs-onboarding/SKILL.md",
+        "name": "dd-github-costs-onboarding",
+        "sha256": "bf0daaa69a0a4f10deb2fbb8ae215bf24a112627aaa6dce86944c1dc3cd8bab8",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-github-costs-onboarding/SKILL.md",
+        "example_paths": [
+          "dd-github-costs-onboarding/scripts/setup.py",
+          "dd-github-costs-onboarding/scripts/test_setup.py"
+        ]
+      },
+      {
+        "path": "dd-github-onboarding/SKILL.md",
+        "name": "dd-github-onboarding",
+        "sha256": "e4b330bdc62d6a42ba957d2d789410d800bb269df54ce9f682c5d61f80c2d294",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-github-onboarding/SKILL.md",
+        "example_paths": [
+          "dd-github-onboarding/scripts/github_setup.py",
+          "dd-github-onboarding/scripts/test_github_setup.py"
+        ]
+      },
+      {
+        "path": "dd-instrument-aap/SKILL.md",
+        "name": "dd-instrument-aap",
+        "sha256": "9397288fe7d47d0efb616df151153f4ae28b07bd05cd5a797da45177a3ff889e",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-instrument-aap/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-instrument-ai-guard/SKILL.md",
+        "name": "dd-instrument-ai-guard",
+        "sha256": "7e7b02e25a1cef470195aaa439252b3ed18d5082ec8319d9912cc6a364069594",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-instrument-ai-guard/SKILL.md",
+        "example_paths": [
+          "dd-instrument-ai-guard/scripts/_mcp_http.py",
+          "dd-instrument-ai-guard/scripts/ai_guard_mcp.py"
+        ]
+      },
+      {
+        "path": "dd-instrument-azure-serverless/SKILL.md",
+        "name": "dd-instrument-azure-serverless",
+        "sha256": "87b538bbc963cd3b582c4e61ce0ad64febaac0e211a934b516ab3bca5c8247d9",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-instrument-azure-serverless/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-instrument-cloud-run/SKILL.md",
+        "name": "dd-instrument-cloud-run",
+        "sha256": "08ed55b270faaca503a05343fdb17fcf0ff929f9520e2e68faefc65b99ee3a3c",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-instrument-cloud-run/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-instrument-code-coverage/SKILL.md",
+        "name": "dd-instrument-code-coverage",
+        "sha256": "b6919c300cde58bb0922a2742147d218e1af56dc262ed2d968070662dd73b306",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-instrument-code-coverage/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-instrument-error-tracking/SKILL.md",
+        "name": "dd-instrument-error-tracking",
+        "sha256": "b694dce6ef812d5e4591e18cedffb2a6be012651180bd37cc549ea5b771d1e83",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-instrument-error-tracking/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-instrument-lambda/SKILL.md",
+        "name": "dd-instrument-lambda",
+        "sha256": "498345f4993aaf9439612a52776391aa34f6d8de82081a7c560fb6a59bd38cf5",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-instrument-lambda/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-instrument-llmo/SKILL.md",
+        "name": "dd-instrument-llmo",
+        "sha256": "b02f072bcf4d75de7d9f7b26035881a6fe43a9e3e282fb579e9769843b64b339",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-instrument-llmo/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-instrument-product-analytics/SKILL.md",
+        "name": "dd-instrument-product-analytics",
+        "sha256": "e84b13942a501db47f09c7d97b395322025bc585357d60c9f3ab4f1cd12d0903",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-instrument-product-analytics/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-instrument-rum/SKILL.md",
+        "name": "dd-instrument-rum",
+        "sha256": "0a4f2b03665b63240e0820e61656a319df01f108e6a25c7a9aabea3a41c9d721",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-instrument-rum/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-instrument-shipdog/SKILL.md",
+        "name": "dd-instrument-shipdog",
+        "sha256": "8b0590e6258d5e20917723efb109e87215fe855f75e15ec97f6d81d247bb8297",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-instrument-shipdog/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-instrument-sourcemaps/SKILL.md",
+        "name": "dd-instrument-sourcemaps",
+        "sha256": "393d4dbbf9f027b3f1d00d8e7dca8848accc6101213668db625b1131fa73e9b1",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-instrument-sourcemaps/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-instrument-test-optimization/SKILL.md",
+        "name": "dd-instrument-test-optimization",
+        "sha256": "04743e1dff7fdfb18cb31ac927bc977f80bee8f9cf3dc2b32b2335ebdd69c9f8",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-instrument-test-optimization/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-integration-manage-check/SKILL.md",
+        "name": "dd-integration-manage-check",
+        "sha256": "566fc862976936439f958894671bdc1557cb288858a88ee0eec0feae9c0a6b22",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-integration-manage-check/SKILL.md",
+        "example_paths": [
+          "dd-integration-manage-check/scripts/check_permission.py"
+        ]
+      },
+      {
+        "path": "dd-ios-sdk/SKILL.md",
+        "name": "dd-ios-sdk",
+        "sha256": "8dca40d174f9e51871b2734a58cf52dcf0c3f8cf4474bfb873d8df5e2725459b",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-ios-sdk/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-ios-sdk/upgrade-v3/SKILL.md",
+        "name": "dd-ios-sdk-v3-upgrade",
+        "sha256": "683aa2262ea550e6aadad708e48dc401524d300c96745129fa389805553df94b",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-ios-sdk/upgrade-v3/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-logs/SKILL.md",
+        "name": "dd-logs",
+        "sha256": "2ba35259c6430bba19ac3283dbf32f42247c9b7f852ff34966642ef77859e4bd",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-logs/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-monitors/SKILL.md",
+        "name": "dd-monitors",
+        "sha256": "ac7d9eadb64d99aaaee38bfb0cf6eaf2f1c5d4cdba05d0475606a85751af1fbf",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-monitors/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-nebius-agent-fleet-installation-on-clusters/SKILL.md",
+        "name": "dd-nebius-agent-fleet-installation-on-clusters",
+        "sha256": "3481f2856513b615b130467631417d245ed68cf32be70e8fde988476b78ef74f",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-nebius-agent-fleet-installation-on-clusters/SKILL.md",
+        "example_paths": [
+          "dd-nebius-agent-fleet-installation-on-clusters/scripts/_common.py",
+          "dd-nebius-agent-fleet-installation-on-clusters/scripts/_datadog.py",
+          "dd-nebius-agent-fleet-installation-on-clusters/scripts/_nebius.py",
+          "dd-nebius-agent-fleet-installation-on-clusters/scripts/_rule_query.py",
+          "dd-nebius-agent-fleet-installation-on-clusters/scripts/dd-env.sh",
+          "dd-nebius-agent-fleet-installation-on-clusters/scripts/setup.py"
+        ]
+      },
+      {
+        "path": "dd-nebius-ccm/SKILL.md",
+        "name": "dd-nebius-ccm",
+        "sha256": "bd253466a11242b8a58b20668fcb076c7db6184dc00f90b6019d0fd735d3e13c",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-nebius-ccm/SKILL.md",
+        "example_paths": [
+          "dd-nebius-ccm/scripts/setup.py"
+        ]
+      },
+      {
+        "path": "dd-nebius-integration/SKILL.md",
+        "name": "dd-nebius-integration",
+        "sha256": "4216838f5154fb70055b837c37ac88298a7eef7bd36da2b02521474e0cb1b45c",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-nebius-integration/SKILL.md",
+        "example_paths": [
+          "dd-nebius-integration/scripts/_common.py",
+          "dd-nebius-integration/scripts/_datadog.py",
+          "dd-nebius-integration/scripts/_discovery.py",
+          "dd-nebius-integration/scripts/_nebius.py",
+          "dd-nebius-integration/scripts/setup.py",
+          "dd-nebius-integration/scripts/verify_logs.py"
+        ]
+      },
+      {
+        "path": "dd-oci-ccm/SKILL.md",
+        "name": "dd-oci-ccm",
+        "sha256": "9e1aded95f8e9555909a2e4b7a56ddcc99f0cd1d801425615f638a201d0aef86",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-oci-ccm/SKILL.md",
+        "example_paths": [
+          "dd-oci-ccm/scripts/oci_ccm.py"
+        ]
+      },
+      {
+        "path": "dd-oci-integration/SKILL.md",
+        "name": "dd-oci-integration",
+        "sha256": "c6faca96f99dde0adb08428c1a65d57435b9cb9a7a387611539f66fb963266d5",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-oci-integration/SKILL.md",
+        "example_paths": [
+          "dd-oci-integration/scripts/check-oci-profile.sh",
+          "dd-oci-integration/scripts/dd-env.sh",
+          "dd-oci-integration/scripts/list-oci-profiles.sh",
+          "dd-oci-integration/scripts/oci.py",
+          "dd-oci-integration/scripts/profile-setup.py",
+          "dd-oci-integration/scripts/tf.py",
+          "dd-oci-integration/scripts/verify.py"
+        ]
+      },
+      {
+        "path": "dd-openai-codex-onboarding/SKILL.md",
+        "name": "dd-openai-codex-onboarding",
+        "sha256": "7e7b8faf36c8f1c64ce99c853e0564a34a93f87703cc7201a119a1ae707bbcc8",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-openai-codex-onboarding/SKILL.md",
+        "example_paths": [
+          "dd-openai-codex-onboarding/scripts/setup.py"
+        ]
+      },
+      {
+        "path": "dd-openai-onboarding/SKILL.md",
+        "name": "dd-openai-onboarding",
+        "sha256": "cf8930ffb8ae72e9055981b205103f90c3a3637dee68dc8c70866afcc528fa19",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-openai-onboarding/SKILL.md",
+        "example_paths": [
+          "dd-openai-onboarding/scripts/setup.py",
+          "dd-openai-onboarding/scripts/verify_data.py"
+        ]
+      },
+      {
+        "path": "dd-openai-usage-and-cost/SKILL.md",
+        "name": "dd-openai-usage-and-cost",
+        "sha256": "3d64868a1aba2c8c702772d47b3b9c02187f9f3f39d5379b612721276a3e5a2d",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-openai-usage-and-cost/SKILL.md",
+        "example_paths": [
+          "dd-openai-usage-and-cost/scripts/setup.py",
+          "dd-openai-usage-and-cost/scripts/verify_data.py"
+        ]
+      },
+      {
+        "path": "dd-optimization-recommendations/SKILL.md",
+        "name": "dd-optimization-recommendations",
+        "sha256": "29a106596b070c0e45b4f3fb0bd3003432f46a921f9a4a3164931f678f2b9be4",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-optimization-recommendations/SKILL.md",
+        "example_paths": [
+          "dd-optimization-recommendations/scripts/optimization_recommendations.py"
+        ]
+      },
+      {
+        "path": "dd-orchestrator/SKILL.md",
+        "name": "dd-orchestrator",
+        "sha256": "0a7defb5638ddb0888a8c5026bdc807c6ea37e35e56fb9bc8086b99b10711b92",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-orchestrator/SKILL.md",
+        "example_paths": [
+          "dd-orchestrator/catalog.json",
+          "dd-orchestrator/scripts/emit.py",
+          "dd-orchestrator/scripts/fetch_skill.py",
+          "dd-orchestrator/scripts/resolve.py"
+        ]
+      },
+      {
+        "path": "dd-pagerduty-onboarding/SKILL.md",
+        "name": "dd-pagerduty-onboarding",
+        "sha256": "c8a9a57ecc7a74d97bef4b5ed3a2d0ac0a8eec7c6bf977d53c3913f7d494e26f",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-pagerduty-onboarding/SKILL.md",
+        "example_paths": [
+          "dd-pagerduty-onboarding/scripts/pagerduty_setup.py"
+        ]
+      },
+      {
+        "path": "dd-product-recommender/SKILL.md",
+        "name": "dd-product-recommender",
+        "sha256": "dc0482d32254c2761d257380078d5454b696e8c13b3c7cdea4e2348eb1dc9b1e",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-product-recommender/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-profiler-setup/SKILL.md",
+        "name": "dd-profiler-setup",
+        "sha256": "17a6608524f90066dd9b3b244efa49a37b80c4f748c16151ebdd64e5b14951cb",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-profiler-setup/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-pup/SKILL.md",
+        "name": "dd-pup",
+        "sha256": "a341e65a17c28adfc66ff4181170be279678a695cfe27ac62c785dfc666e1d19",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-pup/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-security/csm/ownership-agent/SKILL.md",
+        "name": "k9-ownership-byod-setup",
+        "sha256": "c0761e4e9499c751ada69d9711d1ebe8807f24ad2fd08ca80752a948ee3a736a",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-security/csm/ownership-agent/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-slack-integration/SKILL.md",
+        "name": "dd-slack-integration",
+        "sha256": "7206d6a8692f632010b81b6f882e98efd79ba101820f27c450ff69c28fc489fd",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-slack-integration/SKILL.md",
+        "example_paths": [
+          "dd-slack-integration/scripts/slack_setup.py"
+        ]
+      },
+      {
+        "path": "dd-software-delivery/triage-flaky-test/SKILL.md",
+        "name": "triage-flaky-test",
+        "sha256": "fd1ee456da50616c98ec4af74af8dc77b9dcc4b6cf1fed3f12ee31083ed08028",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-software-delivery/triage-flaky-test/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "dd-software-delivery/unblock-pr/SKILL.md",
+        "name": "unblock-pr",
+        "sha256": "391423163394850752f429f40ec20c85eaacfd30b43a4c29aa6899fe47766975",
+        "url": "https://github.com/datadog-labs/agent-skills/blob/main/dd-software-delivery/unblock-pr/SKILL.md",
+        "example_paths": []
+      }
+    ]
+  },
+  "runpod": {
+    "repo": "runpod/runpod-plugins-official",
+    "branch": "main",
+    "archive_sha256": "8e6c3b9c1f2da59c86c4261d00a008eae196284ba799ad6082527ad5946a5124",
+    "count": 22,
+    "skills": [
+      {
+        "path": ".claude/skills/add-concept/SKILL.md",
+        "name": "add-concept",
+        "sha256": "f0650fc57e676aa83171accf246fc0f433b0bc5af5a28ad3c0ddce145b61f7e1",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/.claude/skills/add-concept/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": ".claude/skills/write-guide/SKILL.md",
+        "name": "write-guide",
+        "sha256": "08ef2d6cc951e1faa20b3b9ee8336bbc0786625371de601ce8aa2f2751108317",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/.claude/skills/write-guide/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "ontology/tools/test/fixtures/skills/demo/SKILL.md",
+        "name": "demo",
+        "sha256": "408b3d4b5dce813e529666774fea2e7bb72f72f205ce83f66b012cb09a06cc9d",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/ontology/tools/test/fixtures/skills/demo/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "ontology/tools/test/fixtures/skills/runpod/SKILL.md",
+        "name": "runpod",
+        "sha256": "ffb6fa343690c58916f6d97c214e7a51245cd202b63fcc81f289cc3c1f23b7f2",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/ontology/tools/test/fixtures/skills/runpod/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/runpod/skills/runpod-build-template/SKILL.md",
+        "name": "runpod-build-template",
+        "sha256": "0cda4628c685c1dfc85660c78b09405f43eb270756fc1aa177875a141388b340",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod-build-template/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/runpod/skills/runpod-cloud-migrate/SKILL.md",
+        "name": "runpod-cloud-migrate",
+        "sha256": "e9f4c079f18f389733f4cce6828f3ebfa4ffdf36a571d5a8ec8fb040eb118048",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod-cloud-migrate/SKILL.md",
+        "example_paths": [
+          "plugins/runpod/skills/runpod-cloud-migrate/scripts/scan_cloud_usage.py",
+          "plugins/runpod/skills/runpod-cloud-migrate/tests/test_scan_cloud_usage.py"
+        ]
+      },
+      {
+        "path": "plugins/runpod/skills/runpod-companion-clis/SKILL.md",
+        "name": "runpod-companion-clis",
+        "sha256": "d1142608dd93cc99a3532b1ccf9d8b77e0648b4241d7d05150823479879a0983",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod-companion-clis/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/runpod/skills/runpod-cost-audit/SKILL.md",
+        "name": "runpod-cost-audit",
+        "sha256": "034c8f26583924dca62c1c52f2704c6a7c329b4bb944aeeaca334201a6ab4c2b",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod-cost-audit/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/runpod/skills/runpod-discovery/SKILL.md",
+        "name": "runpod-discovery",
+        "sha256": "ff4e9d1b257000125aec791f78e99133182a1d01439e0508340eac4bc73eb7c9",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod-discovery/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/runpod/skills/runpod-endpoint-ops/SKILL.md",
+        "name": "runpod-endpoint-ops",
+        "sha256": "283ef9cec7a757a51eb3c5e92eefab069efdf4cdb6f8d9b2deff705551ca9f44",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod-endpoint-ops/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/runpod/skills/runpod-flash/SKILL.md",
+        "name": "runpod-flash",
+        "sha256": "d765d881a76ce30886176e635de98e24f3d070640335b8a032cf552f72af23a8",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod-flash/SKILL.md",
+        "example_paths": [
+          "plugins/runpod/skills/runpod-flash/evals/fixtures/dev-loop/main.py",
+          "plugins/runpod/skills/runpod-flash/examples/api_model_service.py",
+          "plugins/runpod/skills/runpod-flash/examples/call_deployed.py",
+          "plugins/runpod/skills/runpod-flash/examples/cpu_gpu_pipeline.py",
+          "plugins/runpod/skills/runpod-flash/examples/queue_gpu.py",
+          "plugins/runpod/skills/runpod-flash/examples/train_then_serve.py"
+        ]
+      },
+      {
+        "path": "plugins/runpod/skills/runpod-lifecycle-crud/SKILL.md",
+        "name": "runpod-lifecycle-crud",
+        "sha256": "12ffadf0f73e1e5d069bac5a94b509f97978c3030529f9c3f014b9457b05b851",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod-lifecycle-crud/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/runpod/skills/runpod-mcp/SKILL.md",
+        "name": "runpod-mcp",
+        "sha256": "63a4937095cf056019b1211292cc457911b1d49ff19d5b965f7a8f69beec5f61",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod-mcp/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/runpod/skills/runpod-migrate/SKILL.md",
+        "name": "runpod-migrate",
+        "sha256": "bdb7aa5bff2ad1c4100fe039564d637d27c5daa7fca8457dcd762639fc30a8e2",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod-migrate/SKILL.md",
+        "example_paths": [
+          "plugins/runpod/skills/runpod-migrate/scripts/rp_api_inventory.py",
+          "plugins/runpod/skills/runpod-migrate/tests/test_rp_api_inventory.py"
+        ]
+      },
+      {
+        "path": "plugins/runpod/skills/runpod-pod-deploy/SKILL.md",
+        "name": "runpod-pod-deploy",
+        "sha256": "2caca05bbee3c83a595e17fe1d476dd0d4cb5141c0ab0789dfcec73a66e782b8",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod-pod-deploy/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/runpod/skills/runpod-pod-doctor/SKILL.md",
+        "name": "runpod-pod-doctor",
+        "sha256": "1f0fa744f42951b8389872d12b7684a68505e41eca31a84b2333bfc8fc901306",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod-pod-doctor/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/runpod/skills/runpod-serverless-deploy/SKILL.md",
+        "name": "runpod-serverless-deploy",
+        "sha256": "c0e69acdb14178b919f77de282e7ad83544829176b6981aa48c685f929ac3a9c",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod-serverless-deploy/SKILL.md",
+        "example_paths": []
+      },
+      {
+        "path": "plugins/runpod/skills/runpod-templates/SKILL.md",
+        "name": "runpod-templates",
+        "sha256": "d1806604e464421d5acc063ccfbc59bf140704104cf6d3181d95e63d9d86362d",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod-templates/SKILL.md",
+        "example_paths": [
+          "plugins/runpod/skills/runpod-templates/scripts/apply_model_metadata.py",
+          "plugins/runpod/skills/runpod-templates/scripts/extract_png_workflow.py",
+          "plugins/runpod/skills/runpod-templates/scripts/inventory_workflow_models.py",
+          "plugins/runpod/skills/runpod-templates/tests/test_extracted_helpers.py",
+          "plugins/runpod/skills/runpod-templates/tests/test_model_metadata_scripts.py",
+          "plugins/runpod/skills/runpod-templates/tests/test_png_workflow_extractor.py"
+        ]
+      },
+      {
+        "path": "plugins/runpod/skills/runpod-usage/SKILL.md",
+        "name": "runpod-usage",
+        "sha256": "836d26a0b457cd0ecb8a2026e4ffd172d1bc31aafa9af5f6aaf69cebec476571",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod-usage/SKILL.md",
+        "example_paths": [
+          "plugins/runpod/skills/runpod-usage/concepts/api-key.yaml",
+          "plugins/runpod/skills/runpod-usage/concepts/api-rate-limit.yaml",
+          "plugins/runpod/skills/runpod-usage/concepts/audit-log.yaml",
+          "plugins/runpod/skills/runpod-usage/concepts/batch-job.yaml",
+          "plugins/runpod/skills/runpod-usage/concepts/billing-record.yaml",
+          "plugins/runpod/skills/runpod-usage/concepts/cloud-tier.yaml",
+          "plugins/runpod/skills/runpod-usage/concepts/container-disk.yaml",
+          "plugins/runpod/skills/runpod-usage/concepts/container-image.yaml",
+          "plugins/runpod/skills/runpod-usage/concepts/cpu-flavor.yaml",
+          "plugins/runpod/skills/runpod-usage/concepts/cpu-pod.yaml",
+          "plugins/runpod/skills/runpod-usage/concepts/credit-balance.yaml",
+          "plugins/runpod/skills/runpod-usage/concepts/data-center.yaml"
+        ]
+      },
+      {
+        "path": "plugins/runpod/skills/runpod-vllm/SKILL.md",
+        "name": "runpod-vllm",
+        "sha256": "f2fad7223607ef723986341b2f82cfcee14459e03ffc065cd9b231b00039acc5",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod-vllm/SKILL.md",
+        "example_paths": [
+          "plugins/runpod/skills/runpod-vllm/scripts/test_endpoint.py",
+          "plugins/runpod/skills/runpod-vllm/tests/test_test_endpoint.py"
+        ]
+      },
+      {
+        "path": "plugins/runpod/skills/runpod/SKILL.md",
+        "name": "runpod",
+        "sha256": "fc1076b7f67cefb6a4efafa4ef8095879f2af73565907b0d26185234cf82e78e",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpod/SKILL.md",
+        "example_paths": [
+          "plugins/runpod/skills/runpod/golden-paths/01-ollama-pod/skill.json",
+          "plugins/runpod/skills/runpod/golden-paths/02-comfyui-pod/skill.json",
+          "plugins/runpod/skills/runpod/golden-paths/03-whisper-endpoint/skill.json",
+          "plugins/runpod/skills/runpod/golden-paths/04-finetune-pod/skill.json",
+          "plugins/runpod/skills/runpod/golden-paths/05-model-to-endpoint-pipeline/skill.json",
+          "plugins/runpod/skills/runpod/golden-paths/06-dev-pod/skill.json",
+          "plugins/runpod/skills/runpod/golden-paths/07-network-volume-handoff/skill.json",
+          "plugins/runpod/skills/runpod/golden-paths/08-finetune-to-serverless/skill.json",
+          "plugins/runpod/skills/runpod/golden-paths/09-custom-serverless-dev-loop/skill.json",
+          "plugins/runpod/skills/runpod/golden-paths/09-custom-serverless-dev-loop/template/audio_input.py",
+          "plugins/runpod/skills/runpod/golden-paths/09-custom-serverless-dev-loop/template/handler.py",
+          "plugins/runpod/skills/runpod/golden-paths/09-custom-serverless-dev-loop/template/start.sh"
+        ]
+      },
+      {
+        "path": "plugins/runpod/skills/runpodctl/SKILL.md",
+        "name": "runpodctl",
+        "sha256": "b7f0b2895c8c993493a7c85ffc5c27dac1635e3ad66dd7b235763eba3882a8c2",
+        "url": "https://github.com/runpod/runpod-plugins-official/blob/main/plugins/runpod/skills/runpodctl/SKILL.md",
+        "example_paths": []
+      }
+    ]
+  }
+}

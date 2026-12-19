@@ -1,0 +1,1 @@
+{"hivelocity_ignition":{"attributes":{"contents":{"required":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"}},"blocks":{"timeouts":{"block":{"attributes":{"create":{"optional":true,"type":"string"}},"blocks":{}},"mode":"single"}}}}

@@ -1,0 +1,1 @@
+{"cloud":{"data":["ocm_cloud_providers"]},"cluster":{"resource":["ocm_cluster","ocm_cluster_wait"]},"group":{"resource":["ocm_group_membership"]},"groups":{"data":["ocm_groups"]},"identity":{"resource":["ocm_identity_provider"]},"machine":{"data":["ocm_machine_types"],"resource":["ocm_machine_pool"]},"versions":{"data":["ocm_versions"]}}

@@ -1,0 +1,1 @@
+{"datadog_software_catalog":{"attributes":{"entity":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"}},"blocks":{}}}

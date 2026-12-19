@@ -1,0 +1,1 @@
+{"ionoscloud_monitoring_pipeline":{"attributes":{"grafana_endpoint":{"computed":true,"type":"string"},"http_endpoint":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"location":{"optional":true,"type":"string"},"name":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

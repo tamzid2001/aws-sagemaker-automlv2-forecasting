@@ -1,0 +1,4058 @@
+{
+  "description": "Terraform Yandex provider",
+  "docs": [
+    "docs/data-sources/airflow_cluster.md",
+    "docs/data-sources/alb_backend_group.md",
+    "docs/data-sources/alb_http_router.md",
+    "docs/data-sources/alb_load_balancer.md",
+    "docs/data-sources/alb_target_group.md",
+    "docs/data-sources/alb_virtual_host.md",
+    "docs/data-sources/api_gateway.md",
+    "docs/data-sources/audit_trails_trail.md",
+    "docs/data-sources/backup_policy.md",
+    "docs/data-sources/billing_cloud_binding.md",
+    "docs/data-sources/cdn_origin_group.md",
+    "docs/data-sources/cdn_resource.md",
+    "docs/data-sources/cic_partner.md",
+    "docs/data-sources/cic_point_of_presence.md",
+    "docs/data-sources/cic_private_connection.md",
+    "docs/data-sources/cic_public_connection.md",
+    "docs/data-sources/cic_trunk_connection.md",
+    "docs/data-sources/client_config.md",
+    "docs/data-sources/cloudregistry_folder.md",
+    "docs/data-sources/cloudregistry_lifecycle_policy.md",
+    "docs/data-sources/cloudregistry_registry.md",
+    "docs/data-sources/cloudregistry_registry_ip_permission.md",
+    "docs/data-sources/cloudregistry_scan_policy.md",
+    "docs/data-sources/cloudrouter_routing_instance.md",
+    "docs/data-sources/cm_certificate.md",
+    "docs/data-sources/cm_certificate_content.md",
+    "docs/data-sources/compute_disk.md",
+    "docs/data-sources/compute_disk_placement_group.md",
+    "docs/data-sources/compute_filesystem.md",
+    "docs/data-sources/compute_gpu_cluster.md",
+    "docs/data-sources/compute_image.md",
+    "docs/data-sources/compute_instance.md",
+    "docs/data-sources/compute_instance_group.md",
+    "docs/data-sources/compute_placement_group.md",
+    "docs/data-sources/compute_reserved_instance_pool.md",
+    "docs/data-sources/compute_snapshot.md",
+    "docs/data-sources/compute_snapshot_schedule.md",
+    "docs/data-sources/connectionmanager_connection.md",
+    "docs/data-sources/container_registry.md",
+    "docs/data-sources/container_registry_ip_permission.md",
+    "docs/data-sources/container_repository.md",
+    "docs/data-sources/container_repository_lifecycle_policy.md",
+    "docs/data-sources/datacatalog_catalog.md",
+    "docs/data-sources/datalens_connection.md",
+    "docs/data-sources/dataproc_cluster.md",
+    "docs/data-sources/datasphere_community.md",
+    "docs/data-sources/datasphere_project.md",
+    "docs/data-sources/datatransfer_endpoint.md",
+    "docs/data-sources/datatransfer_transfer.md",
+    "docs/data-sources/dns_firewall.md",
+    "docs/data-sources/dns_inbound_endpoint.md",
+    "docs/data-sources/dns_zone.md",
+    "docs/data-sources/function.md",
+    "docs/data-sources/function_scaling_policy.md",
+    "docs/data-sources/function_trigger.md",
+    "docs/data-sources/gitlab_instance.md",
+    "docs/data-sources/iam_oauth_client.md",
+    "docs/data-sources/iam_policy.md",
+    "docs/data-sources/iam_role.md",
+    "docs/data-sources/iam_service_account.md",
+    "docs/data-sources/iam_service_agent.md",
+    "docs/data-sources/iam_user.md",
+    "docs/data-sources/iam_workload_identity_federated_credential.md",
+    "docs/data-sources/iam_workload_identity_oidc_federation.md",
+    "docs/data-sources/kms_asymmetric_encryption_key.md",
+    "docs/data-sources/kms_asymmetric_signature_key.md",
+    "docs/data-sources/kms_symmetric_key.md",
+    "docs/data-sources/kubernetes_cluster.md",
+    "docs/data-sources/kubernetes_node_group.md",
+    "docs/data-sources/lb_network_load_balancer.md",
+    "docs/data-sources/lb_target_group.md",
+    "docs/data-sources/lockbox_secret.md",
+    "docs/data-sources/lockbox_secret_version.md",
+    "docs/data-sources/lockbox_secret_version_entry.md",
+    "docs/data-sources/logging_group.md",
+    "docs/data-sources/mdb_clickhouse_cluster.md",
+    "docs/data-sources/mdb_clickhouse_cluster_v2.md",
+    "docs/data-sources/mdb_clickhouse_database.md",
+    "docs/data-sources/mdb_clickhouse_user.md",
+    "docs/data-sources/mdb_greenplum_cluster.md",
+    "docs/data-sources/mdb_greenplum_cluster_v2.md",
+    "docs/data-sources/mdb_greenplum_resource_group.md",
+    "docs/data-sources/mdb_greenplum_user.md",
+    "docs/data-sources/mdb_kafka_cluster.md",
+    "docs/data-sources/mdb_kafka_connector.md",
+    "docs/data-sources/mdb_kafka_topic.md",
+    "docs/data-sources/mdb_kafka_user.md",
+    "docs/data-sources/mdb_mongodb_backup_retention_policy.md",
+    "docs/data-sources/mdb_mongodb_cluster.md",
+    "docs/data-sources/mdb_mongodb_database.md",
+    "docs/data-sources/mdb_mongodb_user.md",
+    "docs/data-sources/mdb_mysql_backup_retention_policy.md",
+    "docs/data-sources/mdb_mysql_cluster.md",
+    "docs/data-sources/mdb_mysql_database.md",
+    "docs/data-sources/mdb_mysql_database_v2.md",
+    "docs/data-sources/mdb_mysql_user.md",
+    "docs/data-sources/mdb_mysql_user_v2.md",
+    "docs/data-sources/mdb_opensearch_cluster.md",
+    "docs/data-sources/mdb_opensearch_user.md",
+    "docs/data-sources/mdb_postgresql_backup_retention_policy.md",
+    "docs/data-sources/mdb_postgresql_cluster.md",
+    "docs/data-sources/mdb_postgresql_database.md",
+    "docs/data-sources/mdb_postgresql_user.md",
+    "docs/data-sources/mdb_redis_backup_retention_policy.md",
+    "docs/data-sources/mdb_redis_cluster.md",
+    "docs/data-sources/mdb_redis_cluster_v2.md",
+    "docs/data-sources/mdb_redis_user.md",
+    "docs/data-sources/message_queue.md",
+    "docs/data-sources/metastore_cluster.md",
+    "docs/data-sources/monitoring_dashboard.md",
+    "docs/data-sources/organizationmanager_group.md",
+    "docs/data-sources/organizationmanager_idp_application_linked_application.md",
+    "docs/data-sources/organizationmanager_idp_application_oauth_application.md",
+    "docs/data-sources/organizationmanager_idp_application_saml_application.md",
+    "docs/data-sources/organizationmanager_idp_application_saml_signature_certificate.md",
+    "docs/data-sources/organizationmanager_idp_user.md",
+    "docs/data-sources/organizationmanager_idp_userpool.md",
+    "docs/data-sources/organizationmanager_mfa_enforcement.md",
+    "docs/data-sources/organizationmanager_os_login_settings.md",
+    "docs/data-sources/organizationmanager_policy_authentication_policy_rule.md",
+    "docs/data-sources/organizationmanager_saml_federation.md",
+    "docs/data-sources/organizationmanager_saml_federation_user_account.md",
+    "docs/data-sources/organizationmanager_user_ssh_key.md",
+    "docs/data-sources/resourcemanager_cloud.md",
+    "docs/data-sources/resourcemanager_folder.md",
+    "docs/data-sources/serverless_container.md",
+    "docs/data-sources/serverless_eventrouter_bus.md",
+    "docs/data-sources/serverless_eventrouter_connector.md",
+    "docs/data-sources/serverless_eventrouter_rule.md",
+    "docs/data-sources/serverless_triggers.md",
+    "docs/data-sources/serverless_workflow.md",
+    "docs/data-sources/smartcaptcha_captcha.md",
+    "docs/data-sources/smartcaptcha_captcha_keys.md",
+    "docs/data-sources/spark_cluster.md",
+    "docs/data-sources/sws_advanced_rate_limiter_profile.md",
+    "docs/data-sources/sws_domain.md",
+    "docs/data-sources/sws_load_balancer.md",
+    "docs/data-sources/sws_match_list.md",
+    "docs/data-sources/sws_security_profile.md",
+    "docs/data-sources/sws_waf_profile.md",
+    "docs/data-sources/sws_waf_rule_set_descriptor.md",
+    "docs/data-sources/trino_access_control.md",
+    "docs/data-sources/trino_catalog.md",
+    "docs/data-sources/trino_cluster.md",
+    "docs/data-sources/vpc_address.md",
+    "docs/data-sources/vpc_gateway.md",
+    "docs/data-sources/vpc_network.md",
+    "docs/data-sources/vpc_private_endpoint.md",
+    "docs/data-sources/vpc_route_table.md",
+    "docs/data-sources/vpc_security_group.md",
+    "docs/data-sources/vpc_security_group_rule.md",
+    "docs/data-sources/vpc_subnet.md",
+    "docs/data-sources/ydb_database_dedicated.md",
+    "docs/data-sources/ydb_database_serverless.md",
+    "docs/data-sources/ytsaurus_cluster.md",
+    "docs/index.md",
+    "docs/resources/airflow_cluster.md",
+    "docs/resources/airflow_cluster_change_freeze.md",
+    "docs/resources/airflow_cluster_iam_binding.md",
+    "docs/resources/alb_backend_group.md",
+    "docs/resources/alb_http_router.md",
+    "docs/resources/alb_load_balancer.md",
+    "docs/resources/alb_target_group.md",
+    "docs/resources/alb_virtual_host.md",
+    "docs/resources/api_gateway.md",
+    "docs/resources/api_gateway_iam_binding.md",
+    "docs/resources/api_gateway_iam_member.md",
+    "docs/resources/audit_trails_trail.md",
+    "docs/resources/backup_policy.md",
+    "docs/resources/backup_policy_bindings.md",
+    "docs/resources/billing_cloud_binding.md",
+    "docs/resources/cdn_origin_group.md",
+    "docs/resources/cdn_resource.md",
+    "docs/resources/cic_private_connection.md",
+    "docs/resources/cloudregistry_folder.md",
+    "docs/resources/cloudregistry_folder_iam_binding.md",
+    "docs/resources/cloudregistry_folder_iam_member.md",
+    "docs/resources/cloudregistry_lifecycle_policy.md",
+    "docs/resources/cloudregistry_registry.md",
+    "docs/resources/cloudregistry_registry_iam_binding.md",
+    "docs/resources/cloudregistry_registry_iam_member.md",
+    "docs/resources/cloudregistry_registry_ip_permission.md",
+    "docs/resources/cloudregistry_scan_policy.md",
+    "docs/resources/cloudrouter_routing_instance.md",
+    "docs/resources/cm_certificate.md",
+    "docs/resources/cm_certificate_iam_binding.md",
+    "docs/resources/cm_certificate_iam_member.md",
+    "docs/resources/compute_disk.md",
+    "docs/resources/compute_disk_iam_binding.md",
+    "docs/resources/compute_disk_placement_group.md",
+    "docs/resources/compute_disk_placement_group_iam_binding.md",
+    "docs/resources/compute_filesystem.md",
+    "docs/resources/compute_filesystem_iam_binding.md",
+    "docs/resources/compute_gpu_cluster.md",
+    "docs/resources/compute_gpu_cluster_iam_binding.md",
+    "docs/resources/compute_image.md",
+    "docs/resources/compute_image_iam_binding.md",
+    "docs/resources/compute_instance.md",
+    "docs/resources/compute_instance_group.md",
+    "docs/resources/compute_instance_iam_binding.md",
+    "docs/resources/compute_placement_group.md",
+    "docs/resources/compute_placement_group_iam_binding.md",
+    "docs/resources/compute_reserved_instance_pool.md",
+    "docs/resources/compute_reserved_instance_pool_iam_binding.md",
+    "docs/resources/compute_reserved_instance_pool_iam_member.md",
+    "docs/resources/compute_snapshot.md",
+    "docs/resources/compute_snapshot_iam_binding.md",
+    "docs/resources/compute_snapshot_schedule.md",
+    "docs/resources/compute_snapshot_schedule_iam_binding.md",
+    "docs/resources/connectionmanager_connection.md",
+    "docs/resources/container_registry.md",
+    "docs/resources/container_registry_iam_binding.md",
+    "docs/resources/container_registry_ip_permission.md",
+    "docs/resources/container_repository.md",
+    "docs/resources/container_repository_iam_binding.md",
+    "docs/resources/container_repository_lifecycle_policy.md",
+    "docs/resources/datacatalog_catalog.md",
+    "docs/resources/datalens_connection.md",
+    "docs/resources/dataproc_cluster.md",
+    "docs/resources/dataproc_cluster_iam_binding.md",
+    "docs/resources/datasphere_community.md",
+    "docs/resources/datasphere_community_iam_binding.md",
+    "docs/resources/datasphere_project.md",
+    "docs/resources/datasphere_project_iam_binding.md",
+    "docs/resources/datatransfer_endpoint.md",
+    "docs/resources/datatransfer_transfer.md",
+    "docs/resources/dns_firewall.md",
+    "docs/resources/dns_firewall_iam_binding.md",
+    "docs/resources/dns_inbound_endpoint.md",
+    "docs/resources/dns_inbound_endpoint_iam_binding.md",
+    "docs/resources/dns_recordset.md",
+    "docs/resources/dns_zone.md",
+    "docs/resources/dns_zone_iam_binding.md",
+    "docs/resources/function.md",
+    "docs/resources/function_iam_binding.md",
+    "docs/resources/function_iam_member.md",
+    "docs/resources/function_scaling_policy.md",
+    "docs/resources/function_trigger.md",
+    "docs/resources/gitlab_instance.md",
+    "docs/resources/iam_oauth_client.md",
+    "docs/resources/iam_oauth_client_secret.md",
+    "docs/resources/iam_service_account.md",
+    "docs/resources/iam_service_account_api_key.md",
+    "docs/resources/iam_service_account_iam_binding.md",
+    "docs/resources/iam_service_account_iam_member.md",
+    "docs/resources/iam_service_account_iam_policy.md",
+    "docs/resources/iam_service_account_key.md",
+    "docs/resources/iam_service_account_static_access_key.md",
+    "docs/resources/iam_workload_identity_federated_credential.md",
+    "docs/resources/iam_workload_identity_oidc_federation.md",
+    "docs/resources/iam_workload_identity_oidc_federation_iam_binding.md",
+    "docs/resources/kms_asymmetric_encryption_key.md",
+    "docs/resources/kms_asymmetric_encryption_key_iam_binding.md",
+    "docs/resources/kms_asymmetric_encryption_key_iam_member.md",
+    "docs/resources/kms_asymmetric_signature_key.md",
+    "docs/resources/kms_asymmetric_signature_key_iam_binding.md",
+    "docs/resources/kms_asymmetric_signature_key_iam_member.md",
+    "docs/resources/kms_secret_ciphertext.md",
+    "docs/resources/kms_symmetric_key.md",
+    "docs/resources/kms_symmetric_key_iam_binding.md",
+    "docs/resources/kms_symmetric_key_iam_member.md",
+    "docs/resources/kubernetes_cluster.md",
+    "docs/resources/kubernetes_cluster_iam_binding.md",
+    "docs/resources/kubernetes_cluster_iam_member.md",
+    "docs/resources/kubernetes_marketplace_helm_release.md",
+    "docs/resources/kubernetes_node_group.md",
+    "docs/resources/lb_network_load_balancer.md",
+    "docs/resources/lb_target_group.md",
+    "docs/resources/lockbox_secret.md",
+    "docs/resources/lockbox_secret_iam_binding.md",
+    "docs/resources/lockbox_secret_iam_member.md",
+    "docs/resources/lockbox_secret_version.md",
+    "docs/resources/lockbox_secret_version_hashed.md",
+    "docs/resources/logging_group.md",
+    "docs/resources/mdb_clickhouse_cluster.md",
+    "docs/resources/mdb_clickhouse_cluster_change_freeze.md",
+    "docs/resources/mdb_clickhouse_cluster_iam_binding.md",
+    "docs/resources/mdb_clickhouse_cluster_v2.md",
+    "docs/resources/mdb_clickhouse_database.md",
+    "docs/resources/mdb_clickhouse_user.md",
+    "docs/resources/mdb_greenplum_cluster.md",
+    "docs/resources/mdb_greenplum_cluster_change_freeze.md",
+    "docs/resources/mdb_greenplum_cluster_iam_binding.md",
+    "docs/resources/mdb_greenplum_cluster_v2.md",
+    "docs/resources/mdb_greenplum_resource_group.md",
+    "docs/resources/mdb_greenplum_user.md",
+    "docs/resources/mdb_kafka_cluster.md",
+    "docs/resources/mdb_kafka_cluster_change_freeze.md",
+    "docs/resources/mdb_kafka_cluster_iam_binding.md",
+    "docs/resources/mdb_kafka_connector.md",
+    "docs/resources/mdb_kafka_topic.md",
+    "docs/resources/mdb_kafka_user.md",
+    "docs/resources/mdb_mongodb_backup_retention_policy.md",
+    "docs/resources/mdb_mongodb_cluster.md",
+    "docs/resources/mdb_mongodb_cluster_change_freeze.md",
+    "docs/resources/mdb_mongodb_cluster_iam_binding.md",
+    "docs/resources/mdb_mongodb_database.md",
+    "docs/resources/mdb_mongodb_user.md",
+    "docs/resources/mdb_mysql_backup_retention_policy.md",
+    "docs/resources/mdb_mysql_cluster.md",
+    "docs/resources/mdb_mysql_cluster_change_freeze.md",
+    "docs/resources/mdb_mysql_cluster_iam_binding.md",
+    "docs/resources/mdb_mysql_cluster_v2.md",
+    "docs/resources/mdb_mysql_database.md",
+    "docs/resources/mdb_mysql_database_v2.md",
+    "docs/resources/mdb_mysql_user.md",
+    "docs/resources/mdb_mysql_user_v2.md",
+    "docs/resources/mdb_opensearch_cluster.md",
+    "docs/resources/mdb_opensearch_cluster_change_freeze.md",
+    "docs/resources/mdb_opensearch_cluster_iam_binding.md",
+    "docs/resources/mdb_postgresql_backup_retention_policy.md",
+    "docs/resources/mdb_postgresql_cluster.md",
+    "docs/resources/mdb_postgresql_cluster_change_freeze.md",
+    "docs/resources/mdb_postgresql_cluster_iam_binding.md",
+    "docs/resources/mdb_postgresql_cluster_v2.md",
+    "docs/resources/mdb_postgresql_database.md",
+    "docs/resources/mdb_postgresql_user.md",
+    "docs/resources/mdb_redis_backup_retention_policy.md",
+    "docs/resources/mdb_redis_cluster.md",
+    "docs/resources/mdb_redis_cluster_change_freeze.md",
+    "docs/resources/mdb_redis_cluster_iam_binding.md",
+    "docs/resources/mdb_redis_cluster_v2.md",
+    "docs/resources/mdb_redis_user.md",
+    "docs/resources/mdb_sharded_postgresql_cluster.md",
+    "docs/resources/mdb_sharded_postgresql_cluster_change_freeze.md",
+    "docs/resources/mdb_sharded_postgresql_cluster_iam_binding.md",
+    "docs/resources/mdb_sharded_postgresql_database.md",
+    "docs/resources/mdb_sharded_postgresql_shard.md",
+    "docs/resources/mdb_sharded_postgresql_user.md",
+    "docs/resources/message_queue.md",
+    "docs/resources/metastore_cluster.md",
+    "docs/resources/metastore_cluster_change_freeze.md",
+    "docs/resources/metastore_cluster_iam_binding.md",
+    "docs/resources/monitoring_dashboard.md",
+    "docs/resources/organization_manager_organization_iam_policy_binding.md",
+    "docs/resources/organizationmanager_group.md",
+    "docs/resources/organizationmanager_group_iam_member.md",
+    "docs/resources/organizationmanager_group_mapping.md",
+    "docs/resources/organizationmanager_group_mapping_item.md",
+    "docs/resources/organizationmanager_group_membership.md",
+    "docs/resources/organizationmanager_idp_application_linked_application.md",
+    "docs/resources/organizationmanager_idp_application_oauth_application.md",
+    "docs/resources/organizationmanager_idp_application_oauth_application_assignment.md",
+    "docs/resources/organizationmanager_idp_application_saml_application.md",
+    "docs/resources/organizationmanager_idp_application_saml_application_assignment.md",
+    "docs/resources/organizationmanager_idp_application_saml_signature_certificate.md",
+    "docs/resources/organizationmanager_idp_user.md",
+    "docs/resources/organizationmanager_idp_userpool.md",
+    "docs/resources/organizationmanager_idp_userpool_domain.md",
+    "docs/resources/organizationmanager_mfa_enforcement.md",
+    "docs/resources/organizationmanager_mfa_enforcement_audience.md",
+    "docs/resources/organizationmanager_mfa_enforcement_excluded_audience.md",
+    "docs/resources/organizationmanager_organization_iam_binding.md",
+    "docs/resources/organizationmanager_organization_iam_member.md",
+    "docs/resources/organizationmanager_os_login_settings.md",
+    "docs/resources/organizationmanager_policy_authentication_policy_rule.md",
+    "docs/resources/organizationmanager_saml_federation.md",
+    "docs/resources/organizationmanager_saml_federation_user_account.md",
+    "docs/resources/organizationmanager_user_ssh_key.md",
+    "docs/resources/resource_manager_cloud_iam_policy_binding.md",
+    "docs/resources/resource_manager_folder_iam_policy_binding.md",
+    "docs/resources/resourcemanager_cloud.md",
+    "docs/resources/resourcemanager_cloud_iam_binding.md",
+    "docs/resources/resourcemanager_cloud_iam_member.md",
+    "docs/resources/resourcemanager_folder.md",
+    "docs/resources/resourcemanager_folder_iam_binding.md",
+    "docs/resources/resourcemanager_folder_iam_member.md",
+    "docs/resources/resourcemanager_folder_iam_policy.md",
+    "docs/resources/serverless_container.md",
+    "docs/resources/serverless_container_iam_binding.md",
+    "docs/resources/serverless_container_iam_member.md",
+    "docs/resources/serverless_eventrouter_bus.md",
+    "docs/resources/serverless_eventrouter_connector.md",
+    "docs/resources/serverless_eventrouter_rule.md",
+    "docs/resources/serverless_triggers.md",
+    "docs/resources/serverless_workflow.md",
+    "docs/resources/serverless_workflow_iam_binding.md",
+    "docs/resources/serverless_workflow_iam_member.md",
+    "docs/resources/smartcaptcha_captcha.md",
+    "docs/resources/spark_cluster.md",
+    "docs/resources/spark_cluster_change_freeze.md",
+    "docs/resources/spark_cluster_iam_binding.md",
+    "docs/resources/storage_bucket.md",
+    "docs/resources/storage_bucket_grant.md",
+    "docs/resources/storage_bucket_iam_binding.md",
+    "docs/resources/storage_bucket_policy.md",
+    "docs/resources/storage_object.md",
+    "docs/resources/sws_advanced_rate_limiter_profile.md",
+    "docs/resources/sws_domain.md",
+    "docs/resources/sws_load_balancer.md",
+    "docs/resources/sws_match_list.md",
+    "docs/resources/sws_security_profile.md",
+    "docs/resources/sws_security_profile_advanced_rate_limiter_profile_attachment.md",
+    "docs/resources/sws_security_profile_waf_profile_attachment.md",
+    "docs/resources/sws_waf_profile.md",
+    "docs/resources/trino_access_control.md",
+    "docs/resources/trino_catalog.md",
+    "docs/resources/trino_cluster.md",
+    "docs/resources/trino_cluster_change_freeze.md",
+    "docs/resources/trino_cluster_iam_binding.md",
+    "docs/resources/vpc_address.md",
+    "docs/resources/vpc_default_security_group.md",
+    "docs/resources/vpc_gateway.md",
+    "docs/resources/vpc_network.md",
+    "docs/resources/vpc_private_endpoint.md",
+    "docs/resources/vpc_route_table.md",
+    "docs/resources/vpc_security_group.md",
+    "docs/resources/vpc_security_group_rule.md",
+    "docs/resources/vpc_subnet.md",
+    "docs/resources/ydb_database_dedicated.md",
+    "docs/resources/ydb_database_iam_binding.md",
+    "docs/resources/ydb_database_iam_member.md",
+    "docs/resources/ydb_database_serverless.md",
+    "docs/resources/ydb_table.md",
+    "docs/resources/ydb_table_changefeed.md",
+    "docs/resources/ydb_table_index.md",
+    "docs/resources/ydb_topic.md",
+    "docs/resources/yq_monitoring_connection.md",
+    "docs/resources/yq_object_storage_binding.md",
+    "docs/resources/yq_object_storage_connection.md",
+    "docs/resources/yq_ydb_connection.md",
+    "docs/resources/yq_yds_binding.md",
+    "docs/resources/yq_yds_connection.md",
+    "docs/resources/ytsaurus_cluster.md"
+  ],
+  "examples": [
+    "examples/airflow_cluster/d_airflow_cluster_1.tf",
+    "examples/airflow_cluster/import.sh",
+    "examples/airflow_cluster/r_airflow_cluster_1.tf",
+    "examples/airflow_cluster_change_freeze/import.sh",
+    "examples/airflow_cluster_change_freeze/r_airflow_cluster_change_freeze_1.tf",
+    "examples/alb_backend_group/d_alb_backend_group_1.tf",
+    "examples/alb_backend_group/import.sh",
+    "examples/alb_backend_group/r_alb_backend_group_1.tf",
+    "examples/alb_http_router/d_alb_http_router_1.tf",
+    "examples/alb_http_router/import.sh",
+    "examples/alb_http_router/r_alb_http_router_1.tf",
+    "examples/alb_load_balancer/d_alb_load_balancer_1.tf",
+    "examples/alb_load_balancer/import.sh",
+    "examples/alb_load_balancer/r_alb_load_balancer_1.tf",
+    "examples/alb_target_group/d_alb_target_group_1.tf",
+    "examples/alb_target_group/import.sh",
+    "examples/alb_target_group/r_alb_target_group_1.tf",
+    "examples/alb_virtual_host/d_alb_virtual_host_1.tf",
+    "examples/alb_virtual_host/import.sh",
+    "examples/alb_virtual_host/r_alb_virtual_host_1.tf",
+    "examples/api_gateway/d_api_gateway_1.tf",
+    "examples/api_gateway/r_api_gateway_1.tf",
+    "examples/audit_trails_trail/d_audit_trails_trail_1.tf",
+    "examples/audit_trails_trail/import.sh",
+    "examples/audit_trails_trail/r_audit_trails_trail_1.tf",
+    "examples/audit_trails_trail/r_audit_trails_trail_2.tf",
+    "examples/audit_trails_trail/r_audit_trails_trail_3.tf",
+    "examples/audit_trails_trail/r_audit_trails_trail_4.tf",
+    "examples/audit_trails_trail/r_audit_trails_trail_5.tf",
+    "examples/audit_trails_trail/r_audit_trails_trail_6.tf",
+    "examples/backup_policy/d_backup_policy_1.tf",
+    "examples/backup_policy/import.sh",
+    "examples/backup_policy/r_backup_policy_1.tf",
+    "examples/backup_policy/r_backup_policy_2.tf",
+    "examples/backup_policy_bindings/import.sh",
+    "examples/backup_policy_bindings/r_backup_policy_bindings_1.tf",
+    "examples/billing_cloud_binding/d_billing_cloud_binding_1.tf",
+    "examples/billing_cloud_binding/import.sh",
+    "examples/billing_cloud_binding/r_billing_cloud_binding_1.tf",
+    "examples/cdn_origin_group/d_cdn_origin_group_1.tf",
+    "examples/cdn_origin_group/import.sh",
+    "examples/cdn_origin_group/r_cdn_origin_group_1.tf",
+    "examples/cdn_resource/d_cdn_resource_1.tf",
+    "examples/cdn_resource/import.sh",
+    "examples/cdn_resource/r_cdn_resource_1.tf",
+    "examples/cic_partner/d_cic_partner_1.tf",
+    "examples/cic_point_of_presence/d_cic_point_of_presence_1.tf",
+    "examples/cic_private_connection/d_cic_private_connection_1.tf",
+    "examples/cic_private_connection/import.sh",
+    "examples/cic_private_connection/r_cic_private_connection_1.tf",
+    "examples/cic_public_connection/d_cic_public_connection_1.tf",
+    "examples/cic_trunk_connection/d_cic_trunk_connection_1.tf",
+    "examples/client_config/d_client_config_1.tf",
+    "examples/cloudregistry_folder/d_cloudregistry_folder_1.tf",
+    "examples/cloudregistry_folder/import.sh",
+    "examples/cloudregistry_folder/r_cloudregistry_folder_1.tf",
+    "examples/cloudregistry_folder_iam_member/import.sh",
+    "examples/cloudregistry_registry/d_cloudregistry_registry_1.tf",
+    "examples/cloudregistry_registry/import.sh",
+    "examples/cloudregistry_registry/r_cloudregistry_registry_1.tf",
+    "examples/cloudregistry_registry_iam_binding/d_cloudregistry_registry_iam_binding_1.tf",
+    "examples/cloudregistry_registry_iam_binding/import.sh",
+    "examples/cloudregistry_registry_iam_binding/r_cloudregistry_registry_iam_binding_1.tf",
+    "examples/cloudregistry_registry_iam_member/import.sh",
+    "examples/cloudregistry_registry_ip_permission/d_cloudregistry_registry_ip_permission_1.tf",
+    "examples/cloudregistry_registry_ip_permission/import.sh",
+    "examples/cloudregistry_registry_ip_permission/r_cloudregistry_registry_ip_permission_1.tf",
+    "examples/cloudrouter_routing_instance/d_cloudrouter_routing_instance_1.tf",
+    "examples/cloudrouter_routing_instance/import.sh",
+    "examples/cloudrouter_routing_instance/r_cloudrouter_routing_instance_1.tf",
+    "examples/cloudrouter_routing_instance/r_cloudrouter_routing_instance_2.tf",
+    "examples/cm_certificate/d_cm_certificate_1.tf",
+    "examples/cm_certificate/d_cm_certificate_2.tf",
+    "examples/cm_certificate/import.sh",
+    "examples/cm_certificate/r_cm_certificate_1.tf",
+    "examples/cm_certificate/r_cm_certificate_2.tf",
+    "examples/cm_certificate/r_cm_certificate_3.tf",
+    "examples/cm_certificate/r_cm_certificate_4.tf",
+    "examples/cm_certificate_content/d_cm_certificate_content_1.tf",
+    "examples/cm_certificate_iam_binding/import.sh",
+    "examples/cm_certificate_iam_binding/r_cm_certificate_iam_binding_1.tf",
+    "examples/cm_certificate_iam_member/import.sh",
+    "examples/cm_certificate_iam_member/r_cm_certificate_iam_member_1.tf",
+    "examples/compute_disk/d_compute_disk_1.tf",
+    "examples/compute_disk/import.sh",
+    "examples/compute_disk/r_compute_disk_1.tf",
+    "examples/compute_disk/r_compute_disk_2.tf",
+    "examples/compute_disk_iam_binding/r_compute_disk_iam_binding_1.tf",
+    "examples/compute_disk_placement_group/d_compute_disk_placement_group_1.tf",
+    "examples/compute_disk_placement_group/import.sh",
+    "examples/compute_disk_placement_group/r_compute_disk_placement_group_1.tf",
+    "examples/compute_disk_placement_group_iam_binding/r_compute_disk_placement_group_iam_binding_1.tf",
+    "examples/compute_filesystem/d_compute_filesystem_1.tf",
+    "examples/compute_filesystem/import.sh",
+    "examples/compute_filesystem/r_compute_filesystem_1.tf",
+    "examples/compute_filesystem_iam_binding/r_compute_filesystem_iam_binding_1.tf",
+    "examples/compute_gpu_cluster/d_compute_gpu_cluster_1.tf",
+    "examples/compute_gpu_cluster/import.sh",
+    "examples/compute_gpu_cluster/r_compute_gpu_cluster_1.tf",
+    "examples/compute_gpu_cluster_iam_binding/r_compute_gpu_cluster_iam_binding_1.tf",
+    "examples/compute_image/d_compute_image_1.tf",
+    "examples/compute_image/import.sh",
+    "examples/compute_image/r_compute_image_1.tf",
+    "examples/compute_image_iam_binding/r_compute_image_iam_binding_1.tf",
+    "examples/compute_instance/d_compute_instance_1.tf",
+    "examples/compute_instance/import.sh",
+    "examples/compute_instance/r_compute_instance_1.tf",
+    "examples/compute_instance_group/d_compute_instance_group_1.tf",
+    "examples/compute_instance_group/import.sh",
+    "examples/compute_instance_group/r_compute_instance_group_1.tf",
+    "examples/compute_instance_iam_binding/r_compute_instance_iam_binding_1.tf",
+    "examples/compute_placement_group/d_compute_placement_group_1.tf",
+    "examples/compute_placement_group/import.sh",
+    "examples/compute_placement_group/r_compute_placement_group_1.tf",
+    "examples/compute_placement_group_iam_binding/r_compute_placement_group_iam_binding_1.tf",
+    "examples/compute_reserved_instance_pool/d_compute_reserved_instance_pool_1.tf",
+    "examples/compute_reserved_instance_pool/import.sh",
+    "examples/compute_reserved_instance_pool/r_compute_reserved_instance_pool_1.tf",
+    "examples/compute_reserved_instance_pool_iam_binding/r_compute_reserved_instance_pool_iam_binding_1.tf",
+    "examples/compute_reserved_instance_pool_iam_member/r_compute_reserved_instance_pool_iam_member_1.tf",
+    "examples/compute_snapshot/d_compute_snapshot_1.tf",
+    "examples/compute_snapshot/import.sh",
+    "examples/compute_snapshot/r_compute_snapshot_1.tf",
+    "examples/compute_snapshot_iam_binding/r_compute_snapshot_iam_binding_1.tf",
+    "examples/compute_snapshot_schedule/d_compute_snapshot_schedule_1.tf",
+    "examples/compute_snapshot_schedule/import.sh",
+    "examples/compute_snapshot_schedule/r_compute_snapshot_schedule_1.tf",
+    "examples/compute_snapshot_schedule/r_compute_snapshot_schedule_2.tf",
+    "examples/compute_snapshot_schedule_iam_binding/r_compute_snapshot_schedule_iam_binding_1.tf",
+    "examples/connection_manager/d_yandex_connectionmanager_connection_1.tf",
+    "examples/connection_manager/r_yandex_connectionmanager_connection_1.tf",
+    "examples/container_registry/d_container_registry_1.tf",
+    "examples/container_registry/import.sh",
+    "examples/container_registry/r_container_registry_1.tf",
+    "examples/container_registry_iam_binding/import.sh",
+    "examples/container_registry_iam_binding/r_container_registry_iam_binding_1.tf",
+    "examples/container_registry_ip_permission/d_container_registry_ip_permission_1.tf",
+    "examples/container_registry_ip_permission/import.sh",
+    "examples/container_registry_ip_permission/r_container_registry_ip_permission_1.tf",
+    "examples/container_repository/d_container_repository_1.tf",
+    "examples/container_repository/import.sh",
+    "examples/container_repository/r_container_repository_1.tf",
+    "examples/container_repository_iam_binding/import.sh",
+    "examples/container_repository_iam_binding/r_container_repository_iam_binding_1.tf",
+    "examples/container_repository_iam_binding/r_container_repository_iam_binding_2.tf",
+    "examples/container_repository_lifecycle_policy/d_container_repository_lifecycle_policy_1.tf",
+    "examples/container_repository_lifecycle_policy/import.sh",
+    "examples/container_repository_lifecycle_policy/r_container_repository_lifecycle_policy_1.tf",
+    "examples/datacatalog_catalog/d_datacatalog_catalog_1.tf",
+    "examples/datacatalog_catalog/r_datacatalog_catalog_1.tf",
+    "examples/dataproc_cluster/d_dataproc_cluster_1.tf",
+    "examples/dataproc_cluster/import.sh",
+    "examples/dataproc_cluster/r_dataproc_cluster_1.tf",
+    "examples/dataproc_cluster_change_freeze/import.sh",
+    "examples/dataproc_cluster_change_freeze/r_dataproc_cluster_change_freeze_1.tf",
+    "examples/datasphere_community/d_datasphere_community_1.tf",
+    "examples/datasphere_community/import.sh",
+    "examples/datasphere_community/r_datasphere_community_1.tf",
+    "examples/datasphere_community_iam_binding/r_datasphere_community_iam_binding_1.tf",
+    "examples/datasphere_project/d_datasphere_project_1.tf",
+    "examples/datasphere_project/import.sh",
+    "examples/datasphere_project/r_datasphere_project_1.tf",
+    "examples/datasphere_project_iam_binding/r_datasphere_project_iam_binding_1.tf",
+    "examples/datatransfer_endpoint/d_datatransfer_endpoint_1.tf",
+    "examples/datatransfer_endpoint/import.sh",
+    "examples/datatransfer_endpoint/r_datatransfer_endpoint_1.tf",
+    "examples/datatransfer_transfer/d_datatransfer_transfer_1.tf",
+    "examples/datatransfer_transfer/import.sh",
+    "examples/datatransfer_transfer/r_datatransfer_transfer_1.tf",
+    "examples/dns_firewall/d_dns_firewall_1.tf",
+    "examples/dns_firewall/import.sh",
+    "examples/dns_firewall/r_dns_firewall_1.tf",
+    "examples/dns_firewall_iam_binding/import.sh",
+    "examples/dns_firewall_iam_binding/r_dns_firewall_iam_binding_1.tf",
+    "examples/dns_inbound_endpoint/d_dns_inbound_endpoint_1.tf",
+    "examples/dns_inbound_endpoint/import.sh",
+    "examples/dns_inbound_endpoint/r_dns_inbound_endpoint_1.tf",
+    "examples/dns_inbound_endpoint_iam_binding/import.sh",
+    "examples/dns_inbound_endpoint_iam_binding/r_dns_inbound_endpoint_iam_binding_1.tf",
+    "examples/dns_recordset/import.sh",
+    "examples/dns_recordset/r_dns_recordset_1.tf",
+    "examples/dns_zone/d_dns_zone_1.tf",
+    "examples/dns_zone/import.sh",
+    "examples/dns_zone/r_dns_zone_1.tf",
+    "examples/dns_zone_iam_binding/import.sh",
+    "examples/dns_zone_iam_binding/r_dns_zone_iam_binding_1.tf",
+    "examples/function/d_function_1.tf",
+    "examples/function/import.sh",
+    "examples/function/r_function_1.tf",
+    "examples/function/r_function_2.tf",
+    "examples/function_iam_binding/import.sh",
+    "examples/function_iam_binding/r_function_iam_binding_1.tf",
+    "examples/function_scaling_policy/d_function_scaling_policy_1.tf",
+    "examples/function_scaling_policy/import.sh",
+    "examples/function_scaling_policy/r_function_scaling_policy_1.tf",
+    "examples/function_trigger/d_function_trigger_1.tf",
+    "examples/function_trigger/import.sh",
+    "examples/function_trigger/r_function_trigger_1.tf",
+    "examples/gitlab_instance/d_gitlab_instance_1.tf",
+    "examples/gitlab_instance/import.sh",
+    "examples/gitlab_instance/r_gitlab_instance_1.tf",
+    "examples/iam_oauth_client/d_iam_oauth_client.tf",
+    "examples/iam_oauth_client/import.sh",
+    "examples/iam_oauth_client/r_iam_oauth_client.tf",
+    "examples/iam_oauth_client_secret/r_iam_oauth_client_secret_1.tf",
+    "examples/iam_policy/d_iam_policy_1.tf",
+    "examples/iam_role/d_iam_role_1.tf",
+    "examples/iam_service_account/d_iam_service_account_1.tf",
+    "examples/iam_service_account/import.sh",
+    "examples/iam_service_account/r_iam_service_account_1.tf",
+    "examples/iam_service_account_api_key/r_iam_service_account_api_key_1.tf",
+    "examples/iam_service_account_iam_binding/import.sh",
+    "examples/iam_service_account_iam_binding/r_iam_service_account_iam_binding_1.tf",
+    "examples/iam_service_account_iam_member/import.sh",
+    "examples/iam_service_account_iam_member/r_iam_service_account_iam_member_1.tf",
+    "examples/iam_service_account_iam_policy/import.sh",
+    "examples/iam_service_account_iam_policy/r_iam_service_account_iam_policy_1.tf",
+    "examples/iam_service_account_key/r_iam_service_account_key_1.tf",
+    "examples/iam_service_account_static_access_key/r_iam_service_account_static_access_key_1.tf",
+    "examples/iam_service_agent/d_iam_service_agent_1.tf",
+    "examples/iam_user/d_iam_user_1.tf",
+    "examples/iam_workload_identity_federated_credential/d_iam_workload_identity_federated_credential_1.tf",
+    "examples/iam_workload_identity_federated_credential/import.sh",
+    "examples/iam_workload_identity_federated_credential/r_iam_workload_identity_federated_credential_1.tf",
+    "examples/iam_workload_identity_oidc_federation/d_iam_workload_identity_oidc_federation_1.tf",
+    "examples/iam_workload_identity_oidc_federation/import.sh",
+    "examples/iam_workload_identity_oidc_federation/r_iam_workload_identity_oidc_federation_1.tf",
+    "examples/iam_workload_identity_oidc_federation_iam_binding/import.sh",
+    "examples/iam_workload_identity_oidc_federation_iam_binding/r_iam_workload_identity_oidc_federation_iam_binding_1.tf",
+    "examples/kms_asymmetric_encryption_key/d_kms_asymmetric_encryption_key_1.tf",
+    "examples/kms_asymmetric_encryption_key/import.sh",
+    "examples/kms_asymmetric_encryption_key/r_kms_asymmetric_encryption_key_1.tf",
+    "examples/kms_asymmetric_encryption_key_iam_binding/import.sh",
+    "examples/kms_asymmetric_encryption_key_iam_binding/r_kms_asymmetric_encryption_key_iam_binding_1.tf",
+    "examples/kms_asymmetric_encryption_key_iam_member/import.sh",
+    "examples/kms_asymmetric_encryption_key_iam_member/r_kms_asymmetric_encryption_key_iam_member_1.tf",
+    "examples/kms_asymmetric_signature_key/d_kms_asymmetric_signature_key_1.tf",
+    "examples/kms_asymmetric_signature_key/import.sh",
+    "examples/kms_asymmetric_signature_key/r_kms_asymmetric_signature_key_1.tf",
+    "examples/kms_asymmetric_signature_key_iam_binding/import.sh",
+    "examples/kms_asymmetric_signature_key_iam_binding/r_kms_asymmetric_signature_key_iam_binding_1.tf",
+    "examples/kms_asymmetric_signature_key_iam_member/import.sh",
+    "examples/kms_asymmetric_signature_key_iam_member/r_kms_asymmetric_signature_key_iam_member_1.tf",
+    "examples/kms_secret_ciphertext/r_kms_secret_ciphertext_1.tf",
+    "examples/kms_symmetric_key/d_kms_symmetric_key_1.tf",
+    "examples/kms_symmetric_key/import.sh",
+    "examples/kms_symmetric_key/r_kms_symmetric_key_1.tf",
+    "examples/kms_symmetric_key_iam_binding/import.sh",
+    "examples/kms_symmetric_key_iam_binding/r_kms_symmetric_key_iam_binding_1.tf",
+    "examples/kms_symmetric_key_iam_member/import.sh",
+    "examples/kms_symmetric_key_iam_member/r_kms_symmetric_key_iam_member_1.tf",
+    "examples/kubernetes_cluster/d_kubernetes_cluster_1.tf",
+    "examples/kubernetes_cluster/import.sh",
+    "examples/kubernetes_cluster/r_kubernetes_cluster_1.tf",
+    "examples/kubernetes_cluster/r_kubernetes_cluster_2.tf",
+    "examples/kubernetes_cluster/r_kubernetes_cluster_3.tf",
+    "examples/kubernetes_cluster_iam_binding/import.sh",
+    "examples/kubernetes_cluster_iam_binding/r_kubernetes_cluster_iam_binding_1.tf",
+    "examples/kubernetes_cluster_iam_member/import.sh",
+    "examples/kubernetes_cluster_iam_member/r_kubernetes_cluster_iam_member_1.tf",
+    "examples/kubernetes_marketplace_helm_release/import.sh",
+    "examples/kubernetes_marketplace_helm_release/r_kubernetes_marketplace_helm_release_1.tf",
+    "examples/kubernetes_node_group/d_kubernetes_node_group_1.tf",
+    "examples/kubernetes_node_group/import.sh",
+    "examples/kubernetes_node_group/r_kubernetes_node_group_1.tf",
+    "examples/lb_network_load_balancer/d_lb_network_load_balancer_1.tf",
+    "examples/lb_network_load_balancer/import.sh",
+    "examples/lb_network_load_balancer/r_lb_network_load_balancer_1.tf",
+    "examples/lb_target_group/d_lb_target_group_1.tf",
+    "examples/lb_target_group/import.sh",
+    "examples/lb_target_group/r_lb_target_group_1.tf",
+    "examples/lockbox_secret/d_lockbox_secret_1.tf",
+    "examples/lockbox_secret/import.sh",
+    "examples/lockbox_secret/r_lockbox_secret_1.tf",
+    "examples/lockbox_secret/r_lockbox_secret_2.tf",
+    "examples/lockbox_secret_iam_binding/import.sh",
+    "examples/lockbox_secret_iam_binding/r_lockbox_secret_iam_binding_1.tf",
+    "examples/lockbox_secret_iam_member/import.sh",
+    "examples/lockbox_secret_iam_member/r_lockbox_secret_iam_member_1.tf",
+    "examples/lockbox_secret_version/d_lockbox_secret_version_1.tf",
+    "examples/lockbox_secret_version/d_lockbox_secret_version_2.tf",
+    "examples/lockbox_secret_version/r_lockbox_secret_version_1.tf",
+    "examples/lockbox_secret_version/r_lockbox_secret_version_2.tf",
+    "examples/lockbox_secret_version_entry/d_lockbox_secret_version_entry_1.tf",
+    "examples/lockbox_secret_version_entry/d_lockbox_secret_version_entry_2.tf",
+    "examples/lockbox_secret_version_hashed/r_lockbox_secret_version_hashed_1.tf",
+    "examples/logging_group/d_logging_group_1.tf",
+    "examples/logging_group/import.sh",
+    "examples/logging_group/r_logging_group_1.tf",
+    "examples/mdb_clickhouse_cluster/d_mdb_clickhouse_cluster_1.tf",
+    "examples/mdb_clickhouse_cluster/import.sh",
+    "examples/mdb_clickhouse_cluster/r_mdb_clickhouse_cluster_1.tf",
+    "examples/mdb_clickhouse_cluster/r_mdb_clickhouse_cluster_2.tf",
+    "examples/mdb_clickhouse_cluster/r_mdb_clickhouse_cluster_3.tf",
+    "examples/mdb_clickhouse_cluster_change_freeze/import.sh",
+    "examples/mdb_clickhouse_cluster_change_freeze/r_mdb_clickhouse_cluster_change_freeze_1.tf",
+    "examples/mdb_clickhouse_cluster_v2/d_mdb_clickhouse_cluster_v2_1.tf",
+    "examples/mdb_clickhouse_cluster_v2/dictionaries/postgresql/main.tf",
+    "examples/mdb_clickhouse_cluster_v2/dictionaries/ytsaurus/main.tf",
+    "examples/mdb_clickhouse_cluster_v2/import.sh",
+    "examples/mdb_clickhouse_cluster_v2/r_mdb_clickhouse_cluster_v2_1.tf",
+    "examples/mdb_clickhouse_cluster_v2/r_mdb_clickhouse_cluster_v2_2.tf",
+    "examples/mdb_clickhouse_cluster_v2/r_mdb_clickhouse_cluster_v2_3.tf",
+    "examples/mdb_clickhouse_database/d_mdb_clickhouse_database_1.tf",
+    "examples/mdb_clickhouse_database/import.sh",
+    "examples/mdb_clickhouse_database/r_mdb_clickhouse_database_1.tf",
+    "examples/mdb_clickhouse_user/d_mdb_clickhouse_user_1.tf",
+    "examples/mdb_clickhouse_user/import.sh",
+    "examples/mdb_clickhouse_user/r_mdb_clickhouse_user_1.tf",
+    "examples/mdb_greenplum_cluster/d_mdb_greenplum_cluster_1.tf",
+    "examples/mdb_greenplum_cluster/import.sh",
+    "examples/mdb_greenplum_cluster/r_mdb_greenplum_cluster_1.tf",
+    "examples/mdb_greenplum_cluster_change_freeze/import.sh",
+    "examples/mdb_greenplum_cluster_change_freeze/r_mdb_greenplum_cluster_change_freeze_1.tf",
+    "examples/mdb_greenplum_cluster_v2/d_mdb_greenplum_cluster_v2_1.tf",
+    "examples/mdb_greenplum_cluster_v2/import.sh",
+    "examples/mdb_greenplum_cluster_v2/r_mdb_greenplum_cluster_v2_1.tf",
+    "examples/mdb_greenplum_resource_group/d_mdb_greenplum_resource_group_1.tf",
+    "examples/mdb_greenplum_resource_group/import.sh",
+    "examples/mdb_greenplum_resource_group/r_mdb_greenplum_resource_group_1.tf",
+    "examples/mdb_greenplum_user/d_mdb_greenplum_user_1.tf",
+    "examples/mdb_greenplum_user/import.sh",
+    "examples/mdb_greenplum_user/r_mdb_greenplum_user_1.tf",
+    "examples/mdb_kafka_cluster/d_mdb_kafka_cluster_1.tf",
+    "examples/mdb_kafka_cluster/import.sh",
+    "examples/mdb_kafka_cluster/r_mdb_kafka_cluster_1.tf",
+    "examples/mdb_kafka_cluster/r_mdb_kafka_cluster_2.tf",
+    "examples/mdb_kafka_cluster/r_mdb_kafka_cluster_3.tf",
+    "examples/mdb_kafka_cluster/r_mdb_kafka_cluster_4.tf",
+    "examples/mdb_kafka_cluster_change_freeze/import.sh",
+    "examples/mdb_kafka_cluster_change_freeze/r_mdb_kafka_cluster_change_freeze_1.tf",
+    "examples/mdb_kafka_connector/d_mdb_kafka_connector_1.tf",
+    "examples/mdb_kafka_connector/import.sh",
+    "examples/mdb_kafka_connector/r_mdb_kafka_connector_1.tf",
+    "examples/mdb_kafka_topic/d_mdb_kafka_topic_1.tf",
+    "examples/mdb_kafka_topic/import.sh",
+    "examples/mdb_kafka_topic/r_mdb_kafka_topic_1.tf",
+    "examples/mdb_kafka_user/d_mdb_kafka_user_1.tf",
+    "examples/mdb_kafka_user/import.sh",
+    "examples/mdb_kafka_user/r_mdb_kafka_user_1.tf",
+    "examples/mdb_mongodb_backup_retention_policy/d_mdb_mongodb_backup_retention_policy_1.tf",
+    "examples/mdb_mongodb_backup_retention_policy/import.sh",
+    "examples/mdb_mongodb_backup_retention_policy/r_mdb_mongodb_backup_retention_policy_1.tf",
+    "examples/mdb_mongodb_cluster/d_mdb_mongodb_cluster_1.tf",
+    "examples/mdb_mongodb_cluster/import.sh",
+    "examples/mdb_mongodb_cluster/r_mdb_mongodb_cluster_1.tf",
+    "examples/mdb_mongodb_cluster_change_freeze/import.sh",
+    "examples/mdb_mongodb_cluster_change_freeze/r_mdb_mongodb_cluster_change_freeze_1.tf",
+    "examples/mdb_mongodb_database/d_mdb_mongodb_database_1.tf",
+    "examples/mdb_mongodb_database/import.sh",
+    "examples/mdb_mongodb_database/r_mdb_mongodb_database_1.tf",
+    "examples/mdb_mongodb_user/d_mdb_mongodb_user_1.tf",
+    "examples/mdb_mongodb_user/import.sh",
+    "examples/mdb_mongodb_user/r_mdb_mongodb_user_1.tf",
+    "examples/mdb_mongodb_user/r_mdb_mongodb_user_2.tf",
+    "examples/mdb_mysql_backup_retention_policy/d_mdb_mysql_backup_retention_policy_1.tf",
+    "examples/mdb_mysql_backup_retention_policy/import.sh",
+    "examples/mdb_mysql_backup_retention_policy/r_mdb_mysql_backup_retention_policy_1.tf",
+    "examples/mdb_mysql_cluster/d_mdb_mysql_cluster_1.tf",
+    "examples/mdb_mysql_cluster/import.sh",
+    "examples/mdb_mysql_cluster/r_mdb_mysql_cluster_1.tf",
+    "examples/mdb_mysql_cluster/r_mdb_mysql_cluster_2.tf",
+    "examples/mdb_mysql_cluster/r_mdb_mysql_cluster_3.tf",
+    "examples/mdb_mysql_cluster/r_mdb_mysql_cluster_4.tf",
+    "examples/mdb_mysql_cluster/r_mdb_mysql_cluster_5.tf",
+    "examples/mdb_mysql_cluster/r_mdb_mysql_cluster_6.tf",
+    "examples/mdb_mysql_cluster_change_freeze/import.sh",
+    "examples/mdb_mysql_cluster_change_freeze/r_mdb_mysql_cluster_change_freeze_1.tf",
+    "examples/mdb_mysql_cluster_v2/import.sh",
+    "examples/mdb_mysql_cluster_v2/r_mdb_mysql_cluster_v2_1.tf",
+    "examples/mdb_mysql_database/d_mdb_mysql_database_1.tf",
+    "examples/mdb_mysql_database/import.sh",
+    "examples/mdb_mysql_database/r_mdb_mysql_database_1.tf",
+    "examples/mdb_mysql_user/d_mdb_mysql_user_1.tf",
+    "examples/mdb_mysql_user/import.sh",
+    "examples/mdb_mysql_user/r_mdb_mysql_user_1.tf",
+    "examples/mdb_opensearch_cluster/d_mdb_opensearch_cluster_1.tf",
+    "examples/mdb_opensearch_cluster/import.sh",
+    "examples/mdb_opensearch_cluster/r_mdb_opensearch_cluster_1.tf",
+    "examples/mdb_opensearch_cluster/r_mdb_opensearch_cluster_2.tf",
+    "examples/mdb_opensearch_cluster_change_freeze/import.sh",
+    "examples/mdb_opensearch_cluster_change_freeze/r_mdb_opensearch_cluster_change_freeze_1.tf",
+    "examples/mdb_opensearch_user/d_mdb_opensearch_user_1.tf",
+    "examples/mdb_postgresql_backup_retention_policy/d_mdb_postgresql_backup_retention_policy_1.tf",
+    "examples/mdb_postgresql_backup_retention_policy/import.sh",
+    "examples/mdb_postgresql_backup_retention_policy/r_mdb_postgresql_backup_retention_policy_1.tf",
+    "examples/mdb_postgresql_cluster/d_mdb_postgresql_cluster_1.tf",
+    "examples/mdb_postgresql_cluster/import.sh",
+    "examples/mdb_postgresql_cluster/r_mdb_postgresql_cluster_1.tf",
+    "examples/mdb_postgresql_cluster/r_mdb_postgresql_cluster_2.tf",
+    "examples/mdb_postgresql_cluster/r_mdb_postgresql_cluster_3.tf",
+    "examples/mdb_postgresql_cluster/r_mdb_postgresql_cluster_4.tf",
+    "examples/mdb_postgresql_cluster/r_mdb_postgresql_cluster_maintenance_windows.tf",
+    "examples/mdb_postgresql_cluster_change_freeze/import.sh",
+    "examples/mdb_postgresql_cluster_change_freeze/r_mdb_postgresql_cluster_change_freeze_1.tf",
+    "examples/mdb_postgresql_cluster_v2/import.sh",
+    "examples/mdb_postgresql_cluster_v2/r_mdb_postgresql_cluster_v2_1.tf",
+    "examples/mdb_postgresql_cluster_v2/r_mdb_postgresql_cluster_v2_maintenance.tf",
+    "examples/mdb_postgresql_database/d_mdb_postgresql_database_1.tf",
+    "examples/mdb_postgresql_database/import.sh",
+    "examples/mdb_postgresql_database/r_mdb_postgresql_database_1.tf",
+    "examples/mdb_postgresql_user/d_mdb_postgresql_user_1.tf",
+    "examples/mdb_postgresql_user/import.sh",
+    "examples/mdb_postgresql_user/r_mdb_postgresql_user_1.tf",
+    "examples/mdb_redis_backup_retention_policy/d_mdb_redis_backup_retention_policy_1.tf",
+    "examples/mdb_redis_backup_retention_policy/import.sh",
+    "examples/mdb_redis_backup_retention_policy/r_mdb_redis_backup_retention_policy_1.tf",
+    "examples/mdb_redis_cluster/d_mdb_redis_cluster_1.tf",
+    "examples/mdb_redis_cluster/import.sh",
+    "examples/mdb_redis_cluster/r_mdb_redis_cluster_1.tf",
+    "examples/mdb_redis_cluster/r_mdb_redis_cluster_2.tf",
+    "examples/mdb_redis_cluster_change_freeze/import.sh",
+    "examples/mdb_redis_cluster_change_freeze/r_mdb_redis_cluster_change_freeze_1.tf",
+    "examples/mdb_redis_cluster_v2/d_mdb_redis_cluster_v2_1.tf",
+    "examples/mdb_redis_cluster_v2/import.sh",
+    "examples/mdb_redis_cluster_v2/r_mdb_redis_cluster_v2_1.tf",
+    "examples/mdb_redis_cluster_v2/r_mdb_redis_cluster_v2_2.tf",
+    "examples/mdb_redis_user/d_mdb_redis_user_1.tf",
+    "examples/mdb_redis_user/import.sh",
+    "examples/mdb_redis_user/r_mdb_redis_user_1.tf",
+    "examples/mdb_sharded_postgresql_cluster/import.sh",
+    "examples/mdb_sharded_postgresql_cluster/r_mdb_sharded_postgresql_cluster_1.tf",
+    "examples/mdb_sharded_postgresql_cluster/r_mdb_sharded_postgresql_cluster_full.tf",
+    "examples/mdb_sharded_postgresql_cluster_change_freeze/import.sh",
+    "examples/mdb_sharded_postgresql_cluster_change_freeze/r_mdb_sharded_postgresql_cluster_change_freeze_1.tf",
+    "examples/mdb_sharded_postgresql_database/import.sh",
+    "examples/mdb_sharded_postgresql_database/r_mdb_sharded_postgresql_database_1.tf",
+    "examples/mdb_sharded_postgresql_shard/import.sh",
+    "examples/mdb_sharded_postgresql_shard/r_mdb_sharded_postgresql_shard_1.tf",
+    "examples/mdb_sharded_postgresql_user/import.sh",
+    "examples/mdb_sharded_postgresql_user/r_mdb_sharded_postgresql_user_1.tf",
+    "examples/message_queue/d_message_queue_1.tf",
+    "examples/message_queue/import.sh",
+    "examples/message_queue/r_message_queue_1.tf",
+    "examples/message_queue/r_message_queue_2.tf",
+    "examples/metastore_cluster/d_metastore_cluster_1.tf",
+    "examples/metastore_cluster/import.sh",
+    "examples/metastore_cluster/r_metastore_cluster_1.tf",
+    "examples/metastore_cluster_change_freeze/import.sh",
+    "examples/metastore_cluster_change_freeze/r_metastore_cluster_change_freeze_1.tf",
+    "examples/monitoring_dashboard/d_monitoring_dashboard_1.tf",
+    "examples/monitoring_dashboard/import.sh",
+    "examples/monitoring_dashboard/r_monitoring_dashboard_1.tf",
+    "examples/organizationmanager_group/d_organizationmanager_group_1.tf",
+    "examples/organizationmanager_group/import.sh",
+    "examples/organizationmanager_group/r_organizationmanager_group_1.tf",
+    "examples/organizationmanager_group_iam_member/import.sh",
+    "examples/organizationmanager_group_iam_member/r_organizationmanager_group_iam_member_1.tf",
+    "examples/organizationmanager_group_mapping/import.sh",
+    "examples/organizationmanager_group_mapping/r_organizationmanager_group_mapping_1.tf",
+    "examples/organizationmanager_group_mapping_item/import.sh",
+    "examples/organizationmanager_group_mapping_item/r_organizationmanager_group_mapping_item_1.tf",
+    "examples/organizationmanager_group_membership/r_organizationmanager_group_membership_1.tf",
+    "examples/organizationmanager_idp_application_oauth_application/d_organizationmanager_idp_application_oauth_application_1.tf",
+    "examples/organizationmanager_idp_application_oauth_application/r_organizationmanager_idp_application_oauth_application_1.tf",
+    "examples/organizationmanager_idp_application_oauth_application_assignment/r_organizationmanager_idp_application_oauth_application_assignment_1.tf",
+    "examples/organizationmanager_idp_application_saml_application/d_organizationmanager_idp_application_saml_application_1.tf",
+    "examples/organizationmanager_idp_application_saml_application/r_organizationmanager_idp_application_saml_application_1.tf",
+    "examples/organizationmanager_idp_application_saml_application_assignment/r_organizationmanager_idp_application_saml_application_assignment_1.tf",
+    "examples/organizationmanager_idp_application_saml_signature_certificate/d_organizationmanager_idp_application_saml_signature_certificate_1.tf",
+    "examples/organizationmanager_idp_application_saml_signature_certificate/r_organizationmanager_idp_application_saml_signature_certificate_1.tf",
+    "examples/organizationmanager_idp_user/d_organizationmanager_idp_user_1.tf",
+    "examples/organizationmanager_idp_user/r_organizationmanager_idp_user_1.tf",
+    "examples/organizationmanager_idp_userpool/d_organizationmanager_idp_userpool_1.tf",
+    "examples/organizationmanager_idp_userpool/r_organizationmanager_idp_userpool_1.tf",
+    "examples/organizationmanager_idp_userpool_domain/r_organizationmanager_idp_userpool_domain_1.tf",
+    "examples/organizationmanager_mfa_enforcement/d_organizationmanager_mfa_enforcement_1.tf",
+    "examples/organizationmanager_mfa_enforcement/r_organizationmanager_mfa_enforcement_1.tf",
+    "examples/organizationmanager_mfa_enforcement_audience/r_organizationmanager_mfa_enforcement_audience_1.tf",
+    "examples/organizationmanager_organization_iam_binding/import.sh",
+    "examples/organizationmanager_organization_iam_binding/r_organizationmanager_organization_iam_binding_1.tf",
+    "examples/organizationmanager_organization_iam_member/import.sh",
+    "examples/organizationmanager_organization_iam_member/r_organizationmanager_organization_iam_member_1.tf",
+    "examples/organizationmanager_os_login_settings/d_organizationmanager_os_login_settings_1.tf",
+    "examples/organizationmanager_os_login_settings/import.sh",
+    "examples/organizationmanager_os_login_settings/r_organizationmanager_os_login_settings_1.tf",
+    "examples/organizationmanager_saml_federation/d_organizationmanager_saml_federation_1.tf",
+    "examples/organizationmanager_saml_federation/import.sh",
+    "examples/organizationmanager_saml_federation/r_organizationmanager_saml_federation_1.tf",
+    "examples/organizationmanager_saml_federation_user_account/d_organizationmanager_saml_federation_user_account_1.tf",
+    "examples/organizationmanager_saml_federation_user_account/import.sh",
+    "examples/organizationmanager_saml_federation_user_account/r_organizationmanager_saml_federation_user_account_1.tf",
+    "examples/organizationmanager_user_ssh_key/d_organizationmanager_user_ssh_key_1.tf",
+    "examples/organizationmanager_user_ssh_key/import.sh",
+    "examples/organizationmanager_user_ssh_key/r_organizationmanager_user_ssh_key_1.tf",
+    "examples/provider/provider_1.tf",
+    "examples/provider/provider_2.tf",
+    "examples/resourcemanager_cloud/d_resourcemanager_cloud_1.tf",
+    "examples/resourcemanager_cloud/import.sh",
+    "examples/resourcemanager_cloud/r_resourcemanager_cloud_1.tf",
+    "examples/resourcemanager_cloud_iam_binding/import.sh",
+    "examples/resourcemanager_cloud_iam_binding/r_resourcemanager_cloud_iam_binding_1.tf",
+    "examples/resourcemanager_cloud_iam_member/import.sh",
+    "examples/resourcemanager_cloud_iam_member/r_resourcemanager_cloud_iam_member_1.tf",
+    "examples/resourcemanager_folder/d_resourcemanager_folder_1.tf",
+    "examples/resourcemanager_folder/import.sh",
+    "examples/resourcemanager_folder/r_resourcemanager_folder_1.tf",
+    "examples/resourcemanager_folder_iam_binding/import.sh",
+    "examples/resourcemanager_folder_iam_binding/r_resourcemanager_folder_iam_binding_1.tf",
+    "examples/resourcemanager_folder_iam_member/import.sh",
+    "examples/resourcemanager_folder_iam_member/r_resourcemanager_folder_iam_member_1.tf",
+    "examples/resourcemanager_folder_iam_policy/import.sh",
+    "examples/resourcemanager_folder_iam_policy/r_resourcemanager_folder_iam_policy_1.tf",
+    "examples/serverless_container/d_serverless_container_1.tf",
+    "examples/serverless_container/import.sh",
+    "examples/serverless_container/r_serverless_container_1.tf",
+    "examples/serverless_container/r_serverless_container_2.tf",
+    "examples/serverless_container/r_serverless_container_3.tf",
+    "examples/serverless_container_iam_binding/import.sh",
+    "examples/serverless_container_iam_binding/r_serverless_container_iam_binding_1.tf",
+    "examples/serverless_eventrouter_bus/d_serverless_eventrouter_bus_1.tf",
+    "examples/serverless_eventrouter_bus/import.sh",
+    "examples/serverless_eventrouter_bus/r_serverless_eventrouter_bus_1.tf",
+    "examples/serverless_eventrouter_connector/d_serverless_eventrouter_connector_1.tf",
+    "examples/serverless_eventrouter_connector/import.sh",
+    "examples/serverless_eventrouter_connector/r_serverless_eventrouter_connector_1.tf",
+    "examples/serverless_eventrouter_rule/d_serverless_eventrouter_rule_1.tf",
+    "examples/serverless_eventrouter_rule/import.sh",
+    "examples/serverless_eventrouter_rule/r_serverless_eventrouter_rule_1.tf",
+    "examples/smartcaptcha_captcha/d_smartcaptcha_captcha_1.tf",
+    "examples/smartcaptcha_captcha/d_smartcaptcha_captcha_2.tf",
+    "examples/smartcaptcha_captcha/import.sh",
+    "examples/smartcaptcha_captcha/r_smartcaptcha_captcha_1.tf",
+    "examples/smartcaptcha_captcha/r_smartcaptcha_captcha_2.tf",
+    "examples/spark_cluster/d_spark_cluster_1.tf",
+    "examples/spark_cluster/import.sh",
+    "examples/spark_cluster/r_spark_cluster_1.tf",
+    "examples/spark_cluster_change_freeze/import.sh",
+    "examples/spark_cluster_change_freeze/r_spark_cluster_change_freeze_1.tf",
+    "examples/storage_bucket/import.sh",
+    "examples/storage_bucket/r_storage_bucket_1.tf",
+    "examples/storage_bucket/r_storage_bucket_11.tf",
+    "examples/storage_bucket/r_storage_bucket_12.tf",
+    "examples/storage_bucket/r_storage_bucket_13.tf",
+    "examples/storage_bucket/r_storage_bucket_14.tf",
+    "examples/storage_bucket/r_storage_bucket_15.tf",
+    "examples/storage_bucket/r_storage_bucket_16.tf",
+    "examples/storage_bucket/r_storage_bucket_17.tf",
+    "examples/storage_bucket/r_storage_bucket_18.tf",
+    "examples/storage_bucket/r_storage_bucket_2.tf",
+    "examples/storage_bucket/r_storage_bucket_3.tf",
+    "examples/storage_bucket/r_storage_bucket_4.tf",
+    "examples/storage_bucket/r_storage_bucket_5.tf",
+    "examples/storage_bucket/r_storage_bucket_6.tf",
+    "examples/storage_bucket_grant/import.sh",
+    "examples/storage_bucket_grant/r_storage_bucket_grant_0.tf",
+    "examples/storage_bucket_grant/r_storage_bucket_grant_1.tf",
+    "examples/storage_bucket_iam_binding/import.sh",
+    "examples/storage_bucket_iam_binding/r_storage_bucket_iam_binding_1.tf",
+    "examples/storage_bucket_policy/import.sh",
+    "examples/storage_bucket_policy/r_storage_bucket_policy_0.tf",
+    "examples/storage_object/r_storage_object_1.tf",
+    "examples/sws_advanced_rate_limiter_profile/d_sws_advanced_rate_limiter_profile_1.tf",
+    "examples/sws_advanced_rate_limiter_profile/import.sh",
+    "examples/sws_advanced_rate_limiter_profile/r_sws_advanced_rate_limiter_profile_1.tf",
+    "examples/sws_security_profile/d_sws_security_profile_1.tf",
+    "examples/sws_security_profile/import.sh",
+    "examples/sws_security_profile/r_sws_security_profile_1.tf",
+    "examples/sws_security_profile/r_sws_security_profile_2.tf",
+    "examples/sws_security_profile_advanced_rate_limiter_profile_attachment/import.sh",
+    "examples/sws_security_profile_advanced_rate_limiter_profile_attachment/r_sws_security_profile_advanced_rate_limiter_profile_attachment_1.tf",
+    "examples/sws_security_profile_waf_profile_attachment/import.sh",
+    "examples/sws_security_profile_waf_profile_attachment/r_sws_security_profile_waf_profile_attachment_1.tf",
+    "examples/sws_waf_profile/d_sws_waf_profile_1.tf",
+    "examples/sws_waf_profile/import.sh",
+    "examples/sws_waf_profile/r_sws_waf_profile_1.tf",
+    "examples/sws_waf_profile/r_sws_waf_profile_2.tf",
+    "examples/sws_waf_rule_set_descriptor/d_sws_waf_rule_set_descriptor_1.tf",
+    "examples/trino_access_control/d_trino_access_control.tf",
+    "examples/trino_access_control/import.sh",
+    "examples/trino_access_control/r_trino_access_control.tf",
+    "examples/trino_catalog/d_trino_catalog.tf",
+    "examples/trino_catalog/import.sh",
+    "examples/trino_catalog/r_trino_catalog.tf",
+    "examples/trino_cluster/d_trino_cluster_1.tf",
+    "examples/trino_cluster/import.sh",
+    "examples/trino_cluster/r_trino_cluster_1.tf",
+    "examples/trino_cluster_change_freeze/import.sh",
+    "examples/trino_cluster_change_freeze/r_trino_cluster_change_freeze_1.tf",
+    "examples/vpc_address/d_vpc_address_1.tf",
+    "examples/vpc_address/import.sh",
+    "examples/vpc_address/r_vpc_address_1.tf",
+    "examples/vpc_address/r_vpc_address_2.tf",
+    "examples/vpc_address/r_vpc_address_3.tf",
+    "examples/vpc_default_security_group/import.sh",
+    "examples/vpc_default_security_group/r_vpc_default_security_group_1.tf",
+    "examples/vpc_gateway/d_vpc_gateway_1.tf",
+    "examples/vpc_gateway/import.sh",
+    "examples/vpc_gateway/r_vpc_gateway_1.tf",
+    "examples/vpc_network/d_vpc_network_1.tf",
+    "examples/vpc_network/import.sh",
+    "examples/vpc_network/r_vpc_network_1.tf",
+    "examples/vpc_private_endpoint/d_vpc_private_endpoint_1.tf",
+    "examples/vpc_private_endpoint/import.sh",
+    "examples/vpc_private_endpoint/r_vpc_private_endpoint_1.tf",
+    "examples/vpc_route_table/d_vpc_route_table_1.tf",
+    "examples/vpc_route_table/import.sh",
+    "examples/vpc_route_table/r_vpc_route_table_1.tf",
+    "examples/vpc_security_group/d_vpc_security_group_1.tf",
+    "examples/vpc_security_group/import.sh",
+    "examples/vpc_security_group/r_vpc_security_group_1.tf",
+    "examples/vpc_security_group_rule/d_vpc_security_group_rule_1.tf",
+    "examples/vpc_security_group_rule/import.sh",
+    "examples/vpc_security_group_rule/r_vpc_security_group_rule_1.tf",
+    "examples/vpc_subnet/d_vpc_subnet_1.tf",
+    "examples/vpc_subnet/import.sh",
+    "examples/vpc_subnet/r_vpc_subnet_1.tf",
+    "examples/yandex_sws_security_profile/r_yandex_sws_security_profile_body.tf",
+    "examples/ydb_database_dedicated/d_ydb_database_dedicated_1.tf",
+    "examples/ydb_database_dedicated/import.sh",
+    "examples/ydb_database_dedicated/r_ydb_database_dedicated_1.tf",
+    "examples/ydb_database_dedicated/r_ydb_database_dedicated_2.tf",
+    "examples/ydb_database_iam_binding/import.sh",
+    "examples/ydb_database_iam_binding/r_ydb_database_iam_binding_1.tf",
+    "examples/ydb_database_iam_member/import.sh",
+    "examples/ydb_database_iam_member/r_ydb_database_iam_member_1.tf",
+    "examples/ydb_database_serverless/d_ydb_database_serverless_1.tf",
+    "examples/ydb_database_serverless/import.sh",
+    "examples/ydb_database_serverless/r_ydb_database_serverless_1.tf",
+    "examples/ydb_table/import.sh",
+    "examples/ydb_table/r_ydb_table_1.tf",
+    "examples/ydb_table/r_ydb_table_2.tf",
+    "examples/ydb_table_changefeed/import.sh",
+    "examples/ydb_table_changefeed/r_ydb_table_changefeed_1.tf",
+    "examples/ydb_table_index/import.sh",
+    "examples/ydb_table_index/r_ydb_table_index_1.tf",
+    "examples/ydb_topic/import.sh",
+    "examples/ydb_topic/r_ydb_topic_1.tf",
+    "examples/yq_monitoring_connection/import.sh",
+    "examples/yq_monitoring_connection/r_yq_monitoring_connection_1.tf",
+    "examples/yq_object_storage_binding/import.sh",
+    "examples/yq_object_storage_binding/r_yq_object_storage_binding_1.tf",
+    "examples/yq_object_storage_binding/r_yq_object_storage_binding_2.tf",
+    "examples/yq_object_storage_binding/r_yq_object_storage_binding_3.tf",
+    "examples/yq_object_storage_connection/import.sh",
+    "examples/yq_object_storage_connection/r_yq_object_storage_connection_1.tf",
+    "examples/yq_ydb_connection/import.sh",
+    "examples/yq_ydb_connection/r_yq_ydb_connection_1.tf",
+    "examples/yq_yds_binding/import.sh",
+    "examples/yq_yds_binding/r_yq_yds_binding_1.tf",
+    "examples/yq_yds_connection/import.sh",
+    "examples/yq_yds_connection/r_yq_yds_connection_1.tf",
+    "examples/ytsaurus_cluster/d_ytsaurus_cluster_1.tf",
+    "examples/ytsaurus_cluster/import.sh",
+    "examples/ytsaurus_cluster/r_ytsaurus_cluster_1.tf"
+  ],
+  "key": "yandex",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/yandex-cloud/yandex/0.268.0/docs",
+  "published_at": "2026-12-18T08:13:48Z",
+  "registry": "https://registry.terraform.io/v1/providers/yandex-cloud/yandex/0.268.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/airflow_cluster.md",
+      "slug": "airflow_cluster",
+      "subcategory": "Managed Service for Apache Airflow\u2122",
+      "title": "airflow_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/alb_backend_group.md",
+      "slug": "alb_backend_group",
+      "subcategory": "Application Load Balancer",
+      "title": "alb_backend_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/alb_http_router.md",
+      "slug": "alb_http_router",
+      "subcategory": "Application Load Balancer",
+      "title": "alb_http_router"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/alb_load_balancer.md",
+      "slug": "alb_load_balancer",
+      "subcategory": "Application Load Balancer",
+      "title": "alb_load_balancer"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/alb_target_group.md",
+      "slug": "alb_target_group",
+      "subcategory": "Application Load Balancer",
+      "title": "alb_target_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/alb_virtual_host.md",
+      "slug": "alb_virtual_host",
+      "subcategory": "Application Load Balancer",
+      "title": "alb_virtual_host"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/api_gateway.md",
+      "slug": "api_gateway",
+      "subcategory": "Cloud Logging",
+      "title": "api_gateway"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/audit_trails_trail.md",
+      "slug": "audit_trails_trail",
+      "subcategory": "Audit Trails",
+      "title": "audit_trails_trail"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/backup_policy.md",
+      "slug": "backup_policy",
+      "subcategory": "Cloud Backup",
+      "title": "backup_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/billing_cloud_binding.md",
+      "slug": "billing_cloud_binding",
+      "subcategory": "Billing",
+      "title": "billing_cloud_binding"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cdn_origin_group.md",
+      "slug": "cdn_origin_group",
+      "subcategory": "Cloud CDN",
+      "title": "cdn_origin_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cdn_resource.md",
+      "slug": "cdn_resource",
+      "subcategory": "Cloud CDN",
+      "title": "cdn_resource"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cic_partner.md",
+      "slug": "cic_partner",
+      "subcategory": "Cloud Interconnect",
+      "title": "cic_partner"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cic_point_of_presence.md",
+      "slug": "cic_point_of_presence",
+      "subcategory": "Cloud Interconnect",
+      "title": "cic_point_of_presence"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cic_private_connection.md",
+      "slug": "cic_private_connection",
+      "subcategory": "Cloud Interconnect",
+      "title": "cic_private_connection"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cic_public_connection.md",
+      "slug": "cic_public_connection",
+      "subcategory": "Cloud Interconnect",
+      "title": "cic_public_connection"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cic_trunk_connection.md",
+      "slug": "cic_trunk_connection",
+      "subcategory": "Cloud Interconnect",
+      "title": "cic_trunk_connection"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/client_config.md",
+      "slug": "client_config",
+      "subcategory": "Client Config",
+      "title": "client_config"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloudregistry_folder.md",
+      "slug": "cloudregistry_folder",
+      "subcategory": "Cloud Registry",
+      "title": "cloudregistry_folder"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloudregistry_lifecycle_policy.md",
+      "slug": "cloudregistry_lifecycle_policy",
+      "subcategory": "Cloud Registry",
+      "title": "cloudregistry_lifecycle_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloudregistry_registry.md",
+      "slug": "cloudregistry_registry",
+      "subcategory": "Cloud Registry",
+      "title": "cloudregistry_registry"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloudregistry_registry_ip_permission.md",
+      "slug": "cloudregistry_registry_ip_permission",
+      "subcategory": "Cloud Registry",
+      "title": "cloudregistry_registry_ip_permission"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloudregistry_scan_policy.md",
+      "slug": "cloudregistry_scan_policy",
+      "subcategory": "Cloud Registry",
+      "title": "cloudregistry_scan_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloudrouter_routing_instance.md",
+      "slug": "cloudrouter_routing_instance",
+      "subcategory": "Cloud Router",
+      "title": "cloudrouter_routing_instance"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cm_certificate.md",
+      "slug": "cm_certificate",
+      "subcategory": "Certificate Manager",
+      "title": "cm_certificate"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cm_certificate_content.md",
+      "slug": "cm_certificate_content",
+      "subcategory": "Certificate Manager",
+      "title": "cm_certificate_content"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_disk.md",
+      "slug": "compute_disk",
+      "subcategory": "Compute Cloud",
+      "title": "compute_disk"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_disk_placement_group.md",
+      "slug": "compute_disk_placement_group",
+      "subcategory": "Compute Cloud",
+      "title": "compute_disk_placement_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_filesystem.md",
+      "slug": "compute_filesystem",
+      "subcategory": "Compute Cloud",
+      "title": "compute_filesystem"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_gpu_cluster.md",
+      "slug": "compute_gpu_cluster",
+      "subcategory": "Compute Cloud",
+      "title": "compute_gpu_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_image.md",
+      "slug": "compute_image",
+      "subcategory": "Compute Cloud",
+      "title": "compute_image"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_instance.md",
+      "slug": "compute_instance",
+      "subcategory": "Compute Cloud",
+      "title": "compute_instance"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_instance_group.md",
+      "slug": "compute_instance_group",
+      "subcategory": "Compute Cloud",
+      "title": "compute_instance_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_placement_group.md",
+      "slug": "compute_placement_group",
+      "subcategory": "Compute Cloud",
+      "title": "compute_placement_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_reserved_instance_pool.md",
+      "slug": "compute_reserved_instance_pool",
+      "subcategory": "Compute Cloud",
+      "title": "compute_reserved_instance_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_snapshot.md",
+      "slug": "compute_snapshot",
+      "subcategory": "Compute Cloud",
+      "title": "compute_snapshot"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_snapshot_schedule.md",
+      "slug": "compute_snapshot_schedule",
+      "subcategory": "Compute Cloud",
+      "title": "compute_snapshot_schedule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/connectionmanager_connection.md",
+      "slug": "connectionmanager_connection",
+      "subcategory": "Connection Manager",
+      "title": "connectionmanager_connection"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/container_registry.md",
+      "slug": "container_registry",
+      "subcategory": "Container Registry",
+      "title": "container_registry"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/container_registry_ip_permission.md",
+      "slug": "container_registry_ip_permission",
+      "subcategory": "Container Registry",
+      "title": "container_registry_ip_permission"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/container_repository.md",
+      "slug": "container_repository",
+      "subcategory": "Container Registry",
+      "title": "container_repository"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/container_repository_lifecycle_policy.md",
+      "slug": "container_repository_lifecycle_policy",
+      "subcategory": "Container Registry",
+      "title": "container_repository_lifecycle_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/datacatalog_catalog.md",
+      "slug": "datacatalog_catalog",
+      "subcategory": "Datacatalog",
+      "title": "datacatalog_catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/datalens_connection.md",
+      "slug": "datalens_connection",
+      "subcategory": "DataLens",
+      "title": "datalens_connection"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dataproc_cluster.md",
+      "slug": "dataproc_cluster",
+      "subcategory": "Yandex Data Processing",
+      "title": "dataproc_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/datasphere_community.md",
+      "slug": "datasphere_community",
+      "subcategory": "DataSphere",
+      "title": "datasphere_community"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/datasphere_project.md",
+      "slug": "datasphere_project",
+      "subcategory": "DataSphere",
+      "title": "datasphere_project"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/datatransfer_endpoint.md",
+      "slug": "datatransfer_endpoint",
+      "subcategory": "Data Transfer",
+      "title": "datatransfer_endpoint"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/datatransfer_transfer.md",
+      "slug": "datatransfer_transfer",
+      "subcategory": "Data Transfer",
+      "title": "datatransfer_transfer"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_firewall.md",
+      "slug": "dns_firewall",
+      "subcategory": "Cloud DNS",
+      "title": "dns_firewall"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_inbound_endpoint.md",
+      "slug": "dns_inbound_endpoint",
+      "subcategory": "Cloud DNS",
+      "title": "dns_inbound_endpoint"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_zone.md",
+      "slug": "dns_zone",
+      "subcategory": "Cloud DNS",
+      "title": "dns_zone"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/function.md",
+      "slug": "function",
+      "subcategory": "Cloud Logging",
+      "title": "function"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/function_scaling_policy.md",
+      "slug": "function_scaling_policy",
+      "subcategory": "Serverless Cloud Functions",
+      "title": "function_scaling_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/function_trigger.md",
+      "slug": "function_trigger",
+      "subcategory": "Cloud Logging",
+      "title": "function_trigger"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/gitlab_instance.md",
+      "slug": "gitlab_instance",
+      "subcategory": "Managed Service for Gitlab",
+      "title": "gitlab_instance"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_oauth_client.md",
+      "slug": "iam_oauth_client",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_oauth_client"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_policy.md",
+      "slug": "iam_policy",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_role.md",
+      "slug": "iam_role",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_service_account.md",
+      "slug": "iam_service_account",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_service_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_service_agent.md",
+      "slug": "iam_service_agent",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_service_agent"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_user.md",
+      "slug": "iam_user",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_workload_identity_federated_credential.md",
+      "slug": "iam_workload_identity_federated_credential",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_workload_identity_federated_credential"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/iam_workload_identity_oidc_federation.md",
+      "slug": "iam_workload_identity_oidc_federation",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_workload_identity_oidc_federation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kms_asymmetric_encryption_key.md",
+      "slug": "kms_asymmetric_encryption_key",
+      "subcategory": "Key Management Service",
+      "title": "kms_asymmetric_encryption_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kms_asymmetric_signature_key.md",
+      "slug": "kms_asymmetric_signature_key",
+      "subcategory": "Key Management Service",
+      "title": "kms_asymmetric_signature_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kms_symmetric_key.md",
+      "slug": "kms_symmetric_key",
+      "subcategory": "Key Management Service",
+      "title": "kms_symmetric_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_cluster.md",
+      "slug": "kubernetes_cluster",
+      "subcategory": "Managed Services for Kubernetes",
+      "title": "kubernetes_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kubernetes_node_group.md",
+      "slug": "kubernetes_node_group",
+      "subcategory": "Managed Services for Kubernetes",
+      "title": "kubernetes_node_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/lb_network_load_balancer.md",
+      "slug": "lb_network_load_balancer",
+      "subcategory": "Network Load Balancer",
+      "title": "lb_network_load_balancer"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/lb_target_group.md",
+      "slug": "lb_target_group",
+      "subcategory": "Network Load Balancer",
+      "title": "lb_target_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/lockbox_secret.md",
+      "slug": "lockbox_secret",
+      "subcategory": "Lockbox",
+      "title": "lockbox_secret"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/lockbox_secret_version.md",
+      "slug": "lockbox_secret_version",
+      "subcategory": "Lockbox",
+      "title": "lockbox_secret_version"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/lockbox_secret_version_entry.md",
+      "slug": "lockbox_secret_version_entry",
+      "subcategory": "Lockbox",
+      "title": "lockbox_secret_version_entry"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/logging_group.md",
+      "slug": "logging_group",
+      "subcategory": "Cloud Logging",
+      "title": "logging_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_clickhouse_cluster.md",
+      "slug": "mdb_clickhouse_cluster",
+      "subcategory": "Managed Service for ClickHouse",
+      "title": "mdb_clickhouse_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_clickhouse_cluster_v2.md",
+      "slug": "mdb_clickhouse_cluster_v2",
+      "subcategory": "Managed Service for ClickHouse",
+      "title": "mdb_clickhouse_cluster_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_clickhouse_database.md",
+      "slug": "mdb_clickhouse_database",
+      "subcategory": "Managed Service for ClickHouse",
+      "title": "mdb_clickhouse_database"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_clickhouse_user.md",
+      "slug": "mdb_clickhouse_user",
+      "subcategory": "Managed Service for ClickHouse",
+      "title": "mdb_clickhouse_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_greenplum_cluster.md",
+      "slug": "mdb_greenplum_cluster",
+      "subcategory": "Managed Service for Greenplum\u00ae",
+      "title": "mdb_greenplum_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_greenplum_cluster_v2.md",
+      "slug": "mdb_greenplum_cluster_v2",
+      "subcategory": "Managed Service for Greenplum\u00ae",
+      "title": "mdb_greenplum_cluster_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_greenplum_resource_group.md",
+      "slug": "mdb_greenplum_resource_group",
+      "subcategory": "Managed Service for Greenplum\u00ae",
+      "title": "mdb_greenplum_resource_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_greenplum_user.md",
+      "slug": "mdb_greenplum_user",
+      "subcategory": "Managed Service for Greenplum\u00ae",
+      "title": "mdb_greenplum_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_kafka_cluster.md",
+      "slug": "mdb_kafka_cluster",
+      "subcategory": "Managed Service for Apache Kafka\u00ae",
+      "title": "mdb_kafka_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_kafka_connector.md",
+      "slug": "mdb_kafka_connector",
+      "subcategory": "Managed Service for Apache Kafka\u00ae",
+      "title": "mdb_kafka_connector"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_kafka_topic.md",
+      "slug": "mdb_kafka_topic",
+      "subcategory": "Managed Service for Apache Kafka\u00ae",
+      "title": "mdb_kafka_topic"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_kafka_user.md",
+      "slug": "mdb_kafka_user",
+      "subcategory": "Managed Service for Apache Kafka\u00ae",
+      "title": "mdb_kafka_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_mongodb_backup_retention_policy.md",
+      "slug": "mdb_mongodb_backup_retention_policy",
+      "subcategory": "Managed Service for MongoDB",
+      "title": "mdb_mongodb_backup_retention_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_mongodb_cluster.md",
+      "slug": "mdb_mongodb_cluster",
+      "subcategory": "Managed Service for MongoDB",
+      "title": "mdb_mongodb_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_mongodb_database.md",
+      "slug": "mdb_mongodb_database",
+      "subcategory": "Managed Service for MongoDB",
+      "title": "mdb_mongodb_database"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_mongodb_user.md",
+      "slug": "mdb_mongodb_user",
+      "subcategory": "Managed Service for MongoDB",
+      "title": "mdb_mongodb_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_mysql_backup_retention_policy.md",
+      "slug": "mdb_mysql_backup_retention_policy",
+      "subcategory": "Managed Service for MySQL",
+      "title": "mdb_mysql_backup_retention_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_mysql_cluster.md",
+      "slug": "mdb_mysql_cluster",
+      "subcategory": "Managed Service for MySQL",
+      "title": "mdb_mysql_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_mysql_database.md",
+      "slug": "mdb_mysql_database",
+      "subcategory": "Managed Service for MySQL",
+      "title": "mdb_mysql_database"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_mysql_database_v2.md",
+      "slug": "mdb_mysql_database_v2",
+      "subcategory": "Managed Service for MySQL",
+      "title": "mdb_mysql_database_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_mysql_user.md",
+      "slug": "mdb_mysql_user",
+      "subcategory": "Managed Service for MySQL",
+      "title": "mdb_mysql_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_mysql_user_v2.md",
+      "slug": "mdb_mysql_user_v2",
+      "subcategory": "Managed Service for MySQL",
+      "title": "mdb_mysql_user_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_opensearch_cluster.md",
+      "slug": "mdb_opensearch_cluster",
+      "subcategory": "Managed Service for OpenSearch",
+      "title": "mdb_opensearch_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_opensearch_user.md",
+      "slug": "mdb_opensearch_user",
+      "subcategory": "Managed Service for OpenSearch",
+      "title": "mdb_opensearch_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_postgresql_backup_retention_policy.md",
+      "slug": "mdb_postgresql_backup_retention_policy",
+      "subcategory": "Managed Service for PostgreSQL",
+      "title": "mdb_postgresql_backup_retention_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_postgresql_cluster.md",
+      "slug": "mdb_postgresql_cluster",
+      "subcategory": "Managed Service for PostgreSQL",
+      "title": "mdb_postgresql_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_postgresql_database.md",
+      "slug": "mdb_postgresql_database",
+      "subcategory": "Managed Service for PostgreSQL",
+      "title": "mdb_postgresql_database"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_postgresql_user.md",
+      "slug": "mdb_postgresql_user",
+      "subcategory": "Managed Service for PostgreSQL",
+      "title": "mdb_postgresql_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_redis_backup_retention_policy.md",
+      "slug": "mdb_redis_backup_retention_policy",
+      "subcategory": "Managed Service for ValKey",
+      "title": "mdb_redis_backup_retention_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_redis_cluster.md",
+      "slug": "mdb_redis_cluster",
+      "subcategory": "Managed Service for ValKey",
+      "title": "mdb_redis_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_redis_cluster_v2.md",
+      "slug": "mdb_redis_cluster_v2",
+      "subcategory": "Managed Service for ValKey",
+      "title": "mdb_redis_cluster_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mdb_redis_user.md",
+      "slug": "mdb_redis_user",
+      "subcategory": "Managed Service for ValKey",
+      "title": "mdb_redis_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/message_queue.md",
+      "slug": "message_queue",
+      "subcategory": "Message Queue",
+      "title": "message_queue"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/metastore_cluster.md",
+      "slug": "metastore_cluster",
+      "subcategory": "Managed Service for Hive Metastore\u2122",
+      "title": "metastore_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/monitoring_dashboard.md",
+      "slug": "monitoring_dashboard",
+      "subcategory": "Monitoring",
+      "title": "monitoring_dashboard"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organizationmanager_group.md",
+      "slug": "organizationmanager_group",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organizationmanager_idp_application_linked_application.md",
+      "slug": "organizationmanager_idp_application_linked_application",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_idp_application_linked_application"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organizationmanager_idp_application_oauth_application.md",
+      "slug": "organizationmanager_idp_application_oauth_application",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_idp_application_oauth_application"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organizationmanager_idp_application_saml_application.md",
+      "slug": "organizationmanager_idp_application_saml_application",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_idp_application_saml_application"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organizationmanager_idp_application_saml_signature_certificate.md",
+      "slug": "organizationmanager_idp_application_saml_signature_certificate",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_idp_application_saml_signature_certificate"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organizationmanager_idp_user.md",
+      "slug": "organizationmanager_idp_user",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_idp_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organizationmanager_idp_userpool.md",
+      "slug": "organizationmanager_idp_userpool",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_idp_userpool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organizationmanager_mfa_enforcement.md",
+      "slug": "organizationmanager_mfa_enforcement",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_mfa_enforcement"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organizationmanager_os_login_settings.md",
+      "slug": "organizationmanager_os_login_settings",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_os_login_settings"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organizationmanager_policy_authentication_policy_rule.md",
+      "slug": "organizationmanager_policy_authentication_policy_rule",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_policy_authentication_policy_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organizationmanager_saml_federation.md",
+      "slug": "organizationmanager_saml_federation",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_saml_federation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organizationmanager_saml_federation_user_account.md",
+      "slug": "organizationmanager_saml_federation_user_account",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_saml_federation_user_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organizationmanager_user_ssh_key.md",
+      "slug": "organizationmanager_user_ssh_key",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_user_ssh_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/resourcemanager_cloud.md",
+      "slug": "resourcemanager_cloud",
+      "subcategory": "Resource Manager",
+      "title": "resourcemanager_cloud"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/resourcemanager_folder.md",
+      "slug": "resourcemanager_folder",
+      "subcategory": "Resource Manager",
+      "title": "resourcemanager_folder"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/serverless_container.md",
+      "slug": "serverless_container",
+      "subcategory": "Serverless Containers",
+      "title": "serverless_container"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/serverless_eventrouter_bus.md",
+      "slug": "serverless_eventrouter_bus",
+      "subcategory": "Serverless Event Router",
+      "title": "serverless_eventrouter_bus"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/serverless_eventrouter_connector.md",
+      "slug": "serverless_eventrouter_connector",
+      "subcategory": "Serverless Event Router",
+      "title": "serverless_eventrouter_connector"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/serverless_eventrouter_rule.md",
+      "slug": "serverless_eventrouter_rule",
+      "subcategory": "Serverless Event Router",
+      "title": "serverless_eventrouter_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/serverless_triggers.md",
+      "slug": "serverless_triggers",
+      "subcategory": "Serverless Triggers",
+      "title": "serverless_triggers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/serverless_workflow.md",
+      "slug": "serverless_workflow",
+      "subcategory": "Serverless Workflows",
+      "title": "serverless_workflow"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/smartcaptcha_captcha.md",
+      "slug": "smartcaptcha_captcha",
+      "subcategory": "Smart Captcha",
+      "title": "smartcaptcha_captcha"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/smartcaptcha_captcha_keys.md",
+      "slug": "smartcaptcha_captcha_keys",
+      "subcategory": "Smart Captcha",
+      "title": "smartcaptcha_captcha_keys"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/spark_cluster.md",
+      "slug": "spark_cluster",
+      "subcategory": "Managed Spark",
+      "title": "spark_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sws_advanced_rate_limiter_profile.md",
+      "slug": "sws_advanced_rate_limiter_profile",
+      "subcategory": "Smart Web Security",
+      "title": "sws_advanced_rate_limiter_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sws_domain.md",
+      "slug": "sws_domain",
+      "subcategory": "Smart Web Security",
+      "title": "sws_domain"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sws_load_balancer.md",
+      "slug": "sws_load_balancer",
+      "subcategory": "Smart Web Security",
+      "title": "sws_load_balancer"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sws_match_list.md",
+      "slug": "sws_match_list",
+      "subcategory": "Smart Web Security",
+      "title": "sws_match_list"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sws_security_profile.md",
+      "slug": "sws_security_profile",
+      "subcategory": "Smart Web Security",
+      "title": "sws_security_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sws_waf_profile.md",
+      "slug": "sws_waf_profile",
+      "subcategory": "Smart Web Security",
+      "title": "sws_waf_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sws_waf_rule_set_descriptor.md",
+      "slug": "sws_waf_rule_set_descriptor",
+      "subcategory": "Smart Web Security",
+      "title": "sws_waf_rule_set_descriptor"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/trino_access_control.md",
+      "slug": "trino_access_control",
+      "subcategory": "Managed Service for Trino",
+      "title": "trino_access_control"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/trino_catalog.md",
+      "slug": "trino_catalog",
+      "subcategory": "Managed Service for Trino",
+      "title": "trino_catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/trino_cluster.md",
+      "slug": "trino_cluster",
+      "subcategory": "Managed Service for Trino",
+      "title": "trino_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_address.md",
+      "slug": "vpc_address",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_address"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_gateway.md",
+      "slug": "vpc_gateway",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_gateway"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_network.md",
+      "slug": "vpc_network",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_network"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_private_endpoint.md",
+      "slug": "vpc_private_endpoint",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_private_endpoint"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_route_table.md",
+      "slug": "vpc_route_table",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_route_table"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_security_group.md",
+      "slug": "vpc_security_group",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_security_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_security_group_rule.md",
+      "slug": "vpc_security_group_rule",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_security_group_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_subnet.md",
+      "slug": "vpc_subnet",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_subnet"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ydb_database_dedicated.md",
+      "slug": "ydb_database_dedicated",
+      "subcategory": "Managed Service for YDB",
+      "title": "ydb_database_dedicated"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ydb_database_serverless.md",
+      "slug": "ydb_database_serverless",
+      "subcategory": "Managed Service for YDB",
+      "title": "ydb_database_serverless"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ytsaurus_cluster.md",
+      "slug": "ytsaurus_cluster",
+      "subcategory": "Ytsaurus",
+      "title": "ytsaurus_cluster"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/airflow_cluster.md",
+      "slug": "airflow_cluster",
+      "subcategory": "Managed Service for Apache Airflow\u2122",
+      "title": "airflow_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/airflow_cluster_change_freeze.md",
+      "slug": "airflow_cluster_change_freeze",
+      "subcategory": "Managed Service for Apache Airflow\u2122",
+      "title": "airflow_cluster_change_freeze"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/airflow_cluster_iam_binding.md",
+      "slug": "airflow_cluster_iam_binding",
+      "subcategory": "Managed Service for Apache Airflow\u2122",
+      "title": "airflow_cluster_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/alb_backend_group.md",
+      "slug": "alb_backend_group",
+      "subcategory": "Application Load Balancer",
+      "title": "alb_backend_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/alb_http_router.md",
+      "slug": "alb_http_router",
+      "subcategory": "Application Load Balancer",
+      "title": "alb_http_router"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/alb_load_balancer.md",
+      "slug": "alb_load_balancer",
+      "subcategory": "Application Load Balancer",
+      "title": "alb_load_balancer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/alb_target_group.md",
+      "slug": "alb_target_group",
+      "subcategory": "Application Load Balancer",
+      "title": "alb_target_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/alb_virtual_host.md",
+      "slug": "alb_virtual_host",
+      "subcategory": "Application Load Balancer",
+      "title": "alb_virtual_host"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/api_gateway.md",
+      "slug": "api_gateway",
+      "subcategory": "Cloud Logging",
+      "title": "api_gateway"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/api_gateway_iam_binding.md",
+      "slug": "api_gateway_iam_binding",
+      "subcategory": "Serverless API Gateway",
+      "title": "api_gateway_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/api_gateway_iam_member.md",
+      "slug": "api_gateway_iam_member",
+      "subcategory": "Serverless API Gateway",
+      "title": "api_gateway_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/audit_trails_trail.md",
+      "slug": "audit_trails_trail",
+      "subcategory": "Audit Trails",
+      "title": "audit_trails_trail"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/backup_policy.md",
+      "slug": "backup_policy",
+      "subcategory": "Cloud Backup",
+      "title": "backup_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/backup_policy_bindings.md",
+      "slug": "backup_policy_bindings",
+      "subcategory": "Cloud Backup",
+      "title": "backup_policy_bindings"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/billing_cloud_binding.md",
+      "slug": "billing_cloud_binding",
+      "subcategory": "Billing",
+      "title": "billing_cloud_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cdn_origin_group.md",
+      "slug": "cdn_origin_group",
+      "subcategory": "Cloud CDN",
+      "title": "cdn_origin_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cdn_resource.md",
+      "slug": "cdn_resource",
+      "subcategory": "Cloud CDN",
+      "title": "cdn_resource"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cic_private_connection.md",
+      "slug": "cic_private_connection",
+      "subcategory": "Cloud Interconnect",
+      "title": "cic_private_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloudregistry_folder.md",
+      "slug": "cloudregistry_folder",
+      "subcategory": "Cloud Registry",
+      "title": "cloudregistry_folder"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloudregistry_folder_iam_binding.md",
+      "slug": "cloudregistry_folder_iam_binding",
+      "subcategory": "Cloud Registry",
+      "title": "cloudregistry_folder_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloudregistry_folder_iam_member.md",
+      "slug": "cloudregistry_folder_iam_member",
+      "subcategory": "Cloud Registry",
+      "title": "cloudregistry_folder_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloudregistry_lifecycle_policy.md",
+      "slug": "cloudregistry_lifecycle_policy",
+      "subcategory": "Cloud Registry",
+      "title": "cloudregistry_lifecycle_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloudregistry_registry.md",
+      "slug": "cloudregistry_registry",
+      "subcategory": "Cloud Registry",
+      "title": "cloudregistry_registry"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloudregistry_registry_iam_binding.md",
+      "slug": "cloudregistry_registry_iam_binding",
+      "subcategory": "Cloud Registry",
+      "title": "cloudregistry_registry_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloudregistry_registry_iam_member.md",
+      "slug": "cloudregistry_registry_iam_member",
+      "subcategory": "Cloud Registry",
+      "title": "cloudregistry_registry_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloudregistry_registry_ip_permission.md",
+      "slug": "cloudregistry_registry_ip_permission",
+      "subcategory": "Cloud Registry",
+      "title": "cloudregistry_registry_ip_permission"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloudregistry_scan_policy.md",
+      "slug": "cloudregistry_scan_policy",
+      "subcategory": "Cloud Registry",
+      "title": "cloudregistry_scan_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloudrouter_routing_instance.md",
+      "slug": "cloudrouter_routing_instance",
+      "subcategory": "Cloud Router",
+      "title": "cloudrouter_routing_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cm_certificate.md",
+      "slug": "cm_certificate",
+      "subcategory": "Certificate Manager",
+      "title": "cm_certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cm_certificate_iam_binding.md",
+      "slug": "cm_certificate_iam_binding",
+      "subcategory": "Certificate Manager",
+      "title": "cm_certificate_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cm_certificate_iam_member.md",
+      "slug": "cm_certificate_iam_member",
+      "subcategory": "Certificate Manager",
+      "title": "cm_certificate_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_disk.md",
+      "slug": "compute_disk",
+      "subcategory": "Compute Cloud",
+      "title": "compute_disk"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_disk_iam_binding.md",
+      "slug": "compute_disk_iam_binding",
+      "subcategory": "Compute Cloud",
+      "title": "compute_disk_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_disk_placement_group.md",
+      "slug": "compute_disk_placement_group",
+      "subcategory": "Compute Cloud",
+      "title": "compute_disk_placement_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_disk_placement_group_iam_binding.md",
+      "slug": "compute_disk_placement_group_iam_binding",
+      "subcategory": "Compute Cloud",
+      "title": "compute_disk_placement_group_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_filesystem.md",
+      "slug": "compute_filesystem",
+      "subcategory": "Compute Cloud",
+      "title": "compute_filesystem"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_filesystem_iam_binding.md",
+      "slug": "compute_filesystem_iam_binding",
+      "subcategory": "Compute Cloud",
+      "title": "compute_filesystem_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_gpu_cluster.md",
+      "slug": "compute_gpu_cluster",
+      "subcategory": "Compute Cloud",
+      "title": "compute_gpu_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_gpu_cluster_iam_binding.md",
+      "slug": "compute_gpu_cluster_iam_binding",
+      "subcategory": "Compute Cloud",
+      "title": "compute_gpu_cluster_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_image.md",
+      "slug": "compute_image",
+      "subcategory": "Compute Cloud",
+      "title": "compute_image"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_image_iam_binding.md",
+      "slug": "compute_image_iam_binding",
+      "subcategory": "Compute Cloud",
+      "title": "compute_image_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_instance.md",
+      "slug": "compute_instance",
+      "subcategory": "Compute Cloud",
+      "title": "compute_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_instance_group.md",
+      "slug": "compute_instance_group",
+      "subcategory": "Compute Cloud",
+      "title": "compute_instance_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_instance_iam_binding.md",
+      "slug": "compute_instance_iam_binding",
+      "subcategory": "Compute Cloud",
+      "title": "compute_instance_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_placement_group.md",
+      "slug": "compute_placement_group",
+      "subcategory": "Compute Cloud",
+      "title": "compute_placement_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_placement_group_iam_binding.md",
+      "slug": "compute_placement_group_iam_binding",
+      "subcategory": "Compute Cloud",
+      "title": "compute_placement_group_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_reserved_instance_pool.md",
+      "slug": "compute_reserved_instance_pool",
+      "subcategory": "Compute Cloud",
+      "title": "compute_reserved_instance_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_reserved_instance_pool_iam_binding.md",
+      "slug": "compute_reserved_instance_pool_iam_binding",
+      "subcategory": "Compute Cloud",
+      "title": "compute_reserved_instance_pool_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_reserved_instance_pool_iam_member.md",
+      "slug": "compute_reserved_instance_pool_iam_member",
+      "subcategory": "Compute Cloud",
+      "title": "compute_reserved_instance_pool_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_snapshot.md",
+      "slug": "compute_snapshot",
+      "subcategory": "Compute Cloud",
+      "title": "compute_snapshot"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_snapshot_iam_binding.md",
+      "slug": "compute_snapshot_iam_binding",
+      "subcategory": "Compute Cloud",
+      "title": "compute_snapshot_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_snapshot_schedule.md",
+      "slug": "compute_snapshot_schedule",
+      "subcategory": "Compute Cloud",
+      "title": "compute_snapshot_schedule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_snapshot_schedule_iam_binding.md",
+      "slug": "compute_snapshot_schedule_iam_binding",
+      "subcategory": "Compute Cloud",
+      "title": "compute_snapshot_schedule_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/connectionmanager_connection.md",
+      "slug": "connectionmanager_connection",
+      "subcategory": "Connection Manager",
+      "title": "connectionmanager_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/container_registry.md",
+      "slug": "container_registry",
+      "subcategory": "Container Registry",
+      "title": "container_registry"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/container_registry_iam_binding.md",
+      "slug": "container_registry_iam_binding",
+      "subcategory": "Container Registry",
+      "title": "container_registry_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/container_registry_ip_permission.md",
+      "slug": "container_registry_ip_permission",
+      "subcategory": "Container Registry",
+      "title": "container_registry_ip_permission"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/container_repository.md",
+      "slug": "container_repository",
+      "subcategory": "Container Registry",
+      "title": "container_repository"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/container_repository_iam_binding.md",
+      "slug": "container_repository_iam_binding",
+      "subcategory": "Container Registry",
+      "title": "container_repository_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/container_repository_lifecycle_policy.md",
+      "slug": "container_repository_lifecycle_policy",
+      "subcategory": "Container Registry",
+      "title": "container_repository_lifecycle_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/datacatalog_catalog.md",
+      "slug": "datacatalog_catalog",
+      "subcategory": "Datacatalog",
+      "title": "datacatalog_catalog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/datalens_connection.md",
+      "slug": "datalens_connection",
+      "subcategory": "DataLens",
+      "title": "datalens_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dataproc_cluster.md",
+      "slug": "dataproc_cluster",
+      "subcategory": "Yandex Data Processing",
+      "title": "dataproc_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dataproc_cluster_iam_binding.md",
+      "slug": "dataproc_cluster_iam_binding",
+      "subcategory": "Yandex Data Processing",
+      "title": "dataproc_cluster_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/datasphere_community.md",
+      "slug": "datasphere_community",
+      "subcategory": "DataSphere",
+      "title": "datasphere_community"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/datasphere_community_iam_binding.md",
+      "slug": "datasphere_community_iam_binding",
+      "subcategory": "DataSphere",
+      "title": "datasphere_community_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/datasphere_project.md",
+      "slug": "datasphere_project",
+      "subcategory": "DataSphere",
+      "title": "datasphere_project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/datasphere_project_iam_binding.md",
+      "slug": "datasphere_project_iam_binding",
+      "subcategory": "DataSphere",
+      "title": "datasphere_project_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/datatransfer_endpoint.md",
+      "slug": "datatransfer_endpoint",
+      "subcategory": "Data Transfer",
+      "title": "datatransfer_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/datatransfer_transfer.md",
+      "slug": "datatransfer_transfer",
+      "subcategory": "Data Transfer",
+      "title": "datatransfer_transfer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_firewall.md",
+      "slug": "dns_firewall",
+      "subcategory": "Cloud DNS",
+      "title": "dns_firewall"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_firewall_iam_binding.md",
+      "slug": "dns_firewall_iam_binding",
+      "subcategory": "Cloud DNS",
+      "title": "dns_firewall_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_inbound_endpoint.md",
+      "slug": "dns_inbound_endpoint",
+      "subcategory": "Cloud DNS",
+      "title": "dns_inbound_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_inbound_endpoint_iam_binding.md",
+      "slug": "dns_inbound_endpoint_iam_binding",
+      "subcategory": "Cloud DNS",
+      "title": "dns_inbound_endpoint_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_recordset.md",
+      "slug": "dns_recordset",
+      "subcategory": "Cloud DNS",
+      "title": "dns_recordset"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_zone.md",
+      "slug": "dns_zone",
+      "subcategory": "Cloud DNS",
+      "title": "dns_zone"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_zone_iam_binding.md",
+      "slug": "dns_zone_iam_binding",
+      "subcategory": "Cloud DNS",
+      "title": "dns_zone_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/function.md",
+      "slug": "function",
+      "subcategory": "Cloud Logging",
+      "title": "function"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/function_iam_binding.md",
+      "slug": "function_iam_binding",
+      "subcategory": "Serverless Cloud Functions",
+      "title": "function_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/function_iam_member.md",
+      "slug": "function_iam_member",
+      "subcategory": "Serverless Cloud Functions",
+      "title": "function_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/function_scaling_policy.md",
+      "slug": "function_scaling_policy",
+      "subcategory": "Serverless Cloud Functions",
+      "title": "function_scaling_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/function_trigger.md",
+      "slug": "function_trigger",
+      "subcategory": "Cloud Logging",
+      "title": "function_trigger"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/gitlab_instance.md",
+      "slug": "gitlab_instance",
+      "subcategory": "Managed Service for Gitlab",
+      "title": "gitlab_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_oauth_client.md",
+      "slug": "iam_oauth_client",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_oauth_client"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_oauth_client_secret.md",
+      "slug": "iam_oauth_client_secret",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_oauth_client_secret"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_service_account.md",
+      "slug": "iam_service_account",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_service_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_service_account_api_key.md",
+      "slug": "iam_service_account_api_key",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_service_account_api_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_service_account_iam_binding.md",
+      "slug": "iam_service_account_iam_binding",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_service_account_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_service_account_iam_member.md",
+      "slug": "iam_service_account_iam_member",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_service_account_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_service_account_iam_policy.md",
+      "slug": "iam_service_account_iam_policy",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_service_account_iam_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_service_account_key.md",
+      "slug": "iam_service_account_key",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_service_account_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_service_account_static_access_key.md",
+      "slug": "iam_service_account_static_access_key",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_service_account_static_access_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_workload_identity_federated_credential.md",
+      "slug": "iam_workload_identity_federated_credential",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_workload_identity_federated_credential"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_workload_identity_oidc_federation.md",
+      "slug": "iam_workload_identity_oidc_federation",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_workload_identity_oidc_federation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/iam_workload_identity_oidc_federation_iam_binding.md",
+      "slug": "iam_workload_identity_oidc_federation_iam_binding",
+      "subcategory": "Identity and Access Management",
+      "title": "iam_workload_identity_oidc_federation_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_asymmetric_encryption_key.md",
+      "slug": "kms_asymmetric_encryption_key",
+      "subcategory": "Key Management Service",
+      "title": "kms_asymmetric_encryption_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_asymmetric_encryption_key_iam_binding.md",
+      "slug": "kms_asymmetric_encryption_key_iam_binding",
+      "subcategory": "Key Management Service",
+      "title": "kms_asymmetric_encryption_key_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_asymmetric_encryption_key_iam_member.md",
+      "slug": "kms_asymmetric_encryption_key_iam_member",
+      "subcategory": "Key Management Service",
+      "title": "kms_asymmetric_encryption_key_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_asymmetric_signature_key.md",
+      "slug": "kms_asymmetric_signature_key",
+      "subcategory": "Key Management Service",
+      "title": "kms_asymmetric_signature_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_asymmetric_signature_key_iam_binding.md",
+      "slug": "kms_asymmetric_signature_key_iam_binding",
+      "subcategory": "Key Management Service",
+      "title": "kms_asymmetric_signature_key_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_asymmetric_signature_key_iam_member.md",
+      "slug": "kms_asymmetric_signature_key_iam_member",
+      "subcategory": "Key Management Service",
+      "title": "kms_asymmetric_signature_key_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_secret_ciphertext.md",
+      "slug": "kms_secret_ciphertext",
+      "subcategory": "Key Management Service",
+      "title": "kms_secret_ciphertext"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_symmetric_key.md",
+      "slug": "kms_symmetric_key",
+      "subcategory": "Key Management Service",
+      "title": "kms_symmetric_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_symmetric_key_iam_binding.md",
+      "slug": "kms_symmetric_key_iam_binding",
+      "subcategory": "Key Management Service",
+      "title": "kms_symmetric_key_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kms_symmetric_key_iam_member.md",
+      "slug": "kms_symmetric_key_iam_member",
+      "subcategory": "Key Management Service",
+      "title": "kms_symmetric_key_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_cluster.md",
+      "slug": "kubernetes_cluster",
+      "subcategory": "Managed Services for Kubernetes",
+      "title": "kubernetes_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_cluster_iam_binding.md",
+      "slug": "kubernetes_cluster_iam_binding",
+      "subcategory": "Managed Services for Kubernetes",
+      "title": "kubernetes_cluster_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_cluster_iam_member.md",
+      "slug": "kubernetes_cluster_iam_member",
+      "subcategory": "Managed Services for Kubernetes",
+      "title": "kubernetes_cluster_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_marketplace_helm_release.md",
+      "slug": "kubernetes_marketplace_helm_release",
+      "subcategory": "Kubernetes Marketplace",
+      "title": "kubernetes_marketplace_helm_release"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kubernetes_node_group.md",
+      "slug": "kubernetes_node_group",
+      "subcategory": "Managed Services for Kubernetes",
+      "title": "kubernetes_node_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_network_load_balancer.md",
+      "slug": "lb_network_load_balancer",
+      "subcategory": "Network Load Balancer",
+      "title": "lb_network_load_balancer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lb_target_group.md",
+      "slug": "lb_target_group",
+      "subcategory": "Network Load Balancer",
+      "title": "lb_target_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lockbox_secret.md",
+      "slug": "lockbox_secret",
+      "subcategory": "Lockbox",
+      "title": "lockbox_secret"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lockbox_secret_iam_binding.md",
+      "slug": "lockbox_secret_iam_binding",
+      "subcategory": "Lockbox",
+      "title": "lockbox_secret_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lockbox_secret_iam_member.md",
+      "slug": "lockbox_secret_iam_member",
+      "subcategory": "Lockbox",
+      "title": "lockbox_secret_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lockbox_secret_version.md",
+      "slug": "lockbox_secret_version",
+      "subcategory": "Lockbox",
+      "title": "lockbox_secret_version"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lockbox_secret_version_hashed.md",
+      "slug": "lockbox_secret_version_hashed",
+      "subcategory": "Lockbox",
+      "title": "lockbox_secret_version_hashed"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/logging_group.md",
+      "slug": "logging_group",
+      "subcategory": "Cloud Logging",
+      "title": "logging_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_clickhouse_cluster.md",
+      "slug": "mdb_clickhouse_cluster",
+      "subcategory": "Managed Service for ClickHouse",
+      "title": "mdb_clickhouse_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_clickhouse_cluster_change_freeze.md",
+      "slug": "mdb_clickhouse_cluster_change_freeze",
+      "subcategory": "Managed Service for ClickHouse",
+      "title": "mdb_clickhouse_cluster_change_freeze"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_clickhouse_cluster_iam_binding.md",
+      "slug": "mdb_clickhouse_cluster_iam_binding",
+      "subcategory": "Managed Service for ClickHouse",
+      "title": "mdb_clickhouse_cluster_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_clickhouse_cluster_v2.md",
+      "slug": "mdb_clickhouse_cluster_v2",
+      "subcategory": "Managed Service for ClickHouse",
+      "title": "mdb_clickhouse_cluster_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_clickhouse_database.md",
+      "slug": "mdb_clickhouse_database",
+      "subcategory": "Managed Service for ClickHouse",
+      "title": "mdb_clickhouse_database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_clickhouse_user.md",
+      "slug": "mdb_clickhouse_user",
+      "subcategory": "Managed Service for ClickHouse",
+      "title": "mdb_clickhouse_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_greenplum_cluster.md",
+      "slug": "mdb_greenplum_cluster",
+      "subcategory": "Managed Service for Greenplum\u00ae",
+      "title": "mdb_greenplum_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_greenplum_cluster_change_freeze.md",
+      "slug": "mdb_greenplum_cluster_change_freeze",
+      "subcategory": "Managed Service for Greenplum\u00ae",
+      "title": "mdb_greenplum_cluster_change_freeze"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_greenplum_cluster_iam_binding.md",
+      "slug": "mdb_greenplum_cluster_iam_binding",
+      "subcategory": "Managed Service for Greenplum\u00ae",
+      "title": "mdb_greenplum_cluster_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_greenplum_cluster_v2.md",
+      "slug": "mdb_greenplum_cluster_v2",
+      "subcategory": "Managed Service for Greenplum\u00ae",
+      "title": "mdb_greenplum_cluster_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_greenplum_resource_group.md",
+      "slug": "mdb_greenplum_resource_group",
+      "subcategory": "Managed Service for Greenplum\u00ae",
+      "title": "mdb_greenplum_resource_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_greenplum_user.md",
+      "slug": "mdb_greenplum_user",
+      "subcategory": "Managed Service for Greenplum\u00ae",
+      "title": "mdb_greenplum_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_kafka_cluster.md",
+      "slug": "mdb_kafka_cluster",
+      "subcategory": "Managed Service for Apache Kafka\u00ae",
+      "title": "mdb_kafka_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_kafka_cluster_change_freeze.md",
+      "slug": "mdb_kafka_cluster_change_freeze",
+      "subcategory": "Managed Service for Apache Kafka\u00ae",
+      "title": "mdb_kafka_cluster_change_freeze"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_kafka_cluster_iam_binding.md",
+      "slug": "mdb_kafka_cluster_iam_binding",
+      "subcategory": "Managed Service for Apache Kafka\u00ae",
+      "title": "mdb_kafka_cluster_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_kafka_connector.md",
+      "slug": "mdb_kafka_connector",
+      "subcategory": "Managed Service for Apache Kafka\u00ae",
+      "title": "mdb_kafka_connector"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_kafka_topic.md",
+      "slug": "mdb_kafka_topic",
+      "subcategory": "Managed Service for Apache Kafka\u00ae",
+      "title": "mdb_kafka_topic"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_kafka_user.md",
+      "slug": "mdb_kafka_user",
+      "subcategory": "Managed Service for Apache Kafka\u00ae",
+      "title": "mdb_kafka_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_mongodb_backup_retention_policy.md",
+      "slug": "mdb_mongodb_backup_retention_policy",
+      "subcategory": "Managed Service for MongoDB",
+      "title": "mdb_mongodb_backup_retention_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_mongodb_cluster.md",
+      "slug": "mdb_mongodb_cluster",
+      "subcategory": "Managed Service for MongoDB",
+      "title": "mdb_mongodb_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_mongodb_cluster_change_freeze.md",
+      "slug": "mdb_mongodb_cluster_change_freeze",
+      "subcategory": "Managed Service for MongoDB",
+      "title": "mdb_mongodb_cluster_change_freeze"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_mongodb_cluster_iam_binding.md",
+      "slug": "mdb_mongodb_cluster_iam_binding",
+      "subcategory": "Managed Service for MongoDB",
+      "title": "mdb_mongodb_cluster_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_mongodb_database.md",
+      "slug": "mdb_mongodb_database",
+      "subcategory": "Managed Service for MongoDB",
+      "title": "mdb_mongodb_database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_mongodb_user.md",
+      "slug": "mdb_mongodb_user",
+      "subcategory": "Managed Service for MongoDB",
+      "title": "mdb_mongodb_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_mysql_backup_retention_policy.md",
+      "slug": "mdb_mysql_backup_retention_policy",
+      "subcategory": "Managed Service for MySQL",
+      "title": "mdb_mysql_backup_retention_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_mysql_cluster.md",
+      "slug": "mdb_mysql_cluster",
+      "subcategory": "Managed Service for MySQL",
+      "title": "mdb_mysql_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_mysql_cluster_change_freeze.md",
+      "slug": "mdb_mysql_cluster_change_freeze",
+      "subcategory": "Managed Service for MySQL",
+      "title": "mdb_mysql_cluster_change_freeze"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_mysql_cluster_iam_binding.md",
+      "slug": "mdb_mysql_cluster_iam_binding",
+      "subcategory": "Managed Service for MySQL",
+      "title": "mdb_mysql_cluster_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_mysql_cluster_v2.md",
+      "slug": "mdb_mysql_cluster_v2",
+      "subcategory": "Managed Service for MySQL",
+      "title": "mdb_mysql_cluster_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_mysql_database.md",
+      "slug": "mdb_mysql_database",
+      "subcategory": "Managed Service for MySQL",
+      "title": "mdb_mysql_database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_mysql_database_v2.md",
+      "slug": "mdb_mysql_database_v2",
+      "subcategory": "Managed Service for MySQL",
+      "title": "mdb_mysql_database_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_mysql_user.md",
+      "slug": "mdb_mysql_user",
+      "subcategory": "Managed Service for MySQL",
+      "title": "mdb_mysql_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_mysql_user_v2.md",
+      "slug": "mdb_mysql_user_v2",
+      "subcategory": "Managed Service for MySQL",
+      "title": "mdb_mysql_user_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_opensearch_cluster.md",
+      "slug": "mdb_opensearch_cluster",
+      "subcategory": "Managed Service for OpenSearch",
+      "title": "mdb_opensearch_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_opensearch_cluster_change_freeze.md",
+      "slug": "mdb_opensearch_cluster_change_freeze",
+      "subcategory": "Managed Service for OpenSearch",
+      "title": "mdb_opensearch_cluster_change_freeze"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_opensearch_cluster_iam_binding.md",
+      "slug": "mdb_opensearch_cluster_iam_binding",
+      "subcategory": "Managed Service for OpenSearch",
+      "title": "mdb_opensearch_cluster_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_postgresql_backup_retention_policy.md",
+      "slug": "mdb_postgresql_backup_retention_policy",
+      "subcategory": "Managed Service for PostgreSQL",
+      "title": "mdb_postgresql_backup_retention_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_postgresql_cluster.md",
+      "slug": "mdb_postgresql_cluster",
+      "subcategory": "Managed Service for PostgreSQL",
+      "title": "mdb_postgresql_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_postgresql_cluster_change_freeze.md",
+      "slug": "mdb_postgresql_cluster_change_freeze",
+      "subcategory": "Managed Service for PostgreSQL",
+      "title": "mdb_postgresql_cluster_change_freeze"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_postgresql_cluster_iam_binding.md",
+      "slug": "mdb_postgresql_cluster_iam_binding",
+      "subcategory": "Managed Service for PostgreSQL",
+      "title": "mdb_postgresql_cluster_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_postgresql_cluster_v2.md",
+      "slug": "mdb_postgresql_cluster_v2",
+      "subcategory": "Managed Service for PostgreSQL",
+      "title": "mdb_postgresql_cluster_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_postgresql_database.md",
+      "slug": "mdb_postgresql_database",
+      "subcategory": "Managed Service for PostgreSQL",
+      "title": "mdb_postgresql_database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_postgresql_user.md",
+      "slug": "mdb_postgresql_user",
+      "subcategory": "Managed Service for PostgreSQL",
+      "title": "mdb_postgresql_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_redis_backup_retention_policy.md",
+      "slug": "mdb_redis_backup_retention_policy",
+      "subcategory": "Managed Service for ValKey",
+      "title": "mdb_redis_backup_retention_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_redis_cluster.md",
+      "slug": "mdb_redis_cluster",
+      "subcategory": "Managed Service for ValKey",
+      "title": "mdb_redis_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_redis_cluster_change_freeze.md",
+      "slug": "mdb_redis_cluster_change_freeze",
+      "subcategory": "Managed Service for ValKey",
+      "title": "mdb_redis_cluster_change_freeze"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_redis_cluster_iam_binding.md",
+      "slug": "mdb_redis_cluster_iam_binding",
+      "subcategory": "Managed Service for ValKey",
+      "title": "mdb_redis_cluster_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_redis_cluster_v2.md",
+      "slug": "mdb_redis_cluster_v2",
+      "subcategory": "Managed Service for ValKey",
+      "title": "mdb_redis_cluster_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_redis_user.md",
+      "slug": "mdb_redis_user",
+      "subcategory": "Managed Service for ValKey",
+      "title": "mdb_redis_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_sharded_postgresql_cluster.md",
+      "slug": "mdb_sharded_postgresql_cluster",
+      "subcategory": "Managed Service for SPQR",
+      "title": "mdb_sharded_postgresql_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_sharded_postgresql_cluster_change_freeze.md",
+      "slug": "mdb_sharded_postgresql_cluster_change_freeze",
+      "subcategory": "Managed Service for SPQR",
+      "title": "mdb_sharded_postgresql_cluster_change_freeze"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_sharded_postgresql_cluster_iam_binding.md",
+      "slug": "mdb_sharded_postgresql_cluster_iam_binding",
+      "subcategory": "Managed Service for SPQR",
+      "title": "mdb_sharded_postgresql_cluster_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_sharded_postgresql_database.md",
+      "slug": "mdb_sharded_postgresql_database",
+      "subcategory": "Managed Service for SPQR",
+      "title": "mdb_sharded_postgresql_database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_sharded_postgresql_shard.md",
+      "slug": "mdb_sharded_postgresql_shard",
+      "subcategory": "Managed Service for SPQR",
+      "title": "mdb_sharded_postgresql_shard"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mdb_sharded_postgresql_user.md",
+      "slug": "mdb_sharded_postgresql_user",
+      "subcategory": "Managed Service for SPQR",
+      "title": "mdb_sharded_postgresql_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/message_queue.md",
+      "slug": "message_queue",
+      "subcategory": "Message Queue",
+      "title": "message_queue"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/metastore_cluster.md",
+      "slug": "metastore_cluster",
+      "subcategory": "Managed Service for Hive Metastore\u2122",
+      "title": "metastore_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/metastore_cluster_change_freeze.md",
+      "slug": "metastore_cluster_change_freeze",
+      "subcategory": "Managed Service for Hive Metastore\u2122",
+      "title": "metastore_cluster_change_freeze"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/metastore_cluster_iam_binding.md",
+      "slug": "metastore_cluster_iam_binding",
+      "subcategory": "Managed Service for Hive Metastore\u2122",
+      "title": "metastore_cluster_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/monitoring_dashboard.md",
+      "slug": "monitoring_dashboard",
+      "subcategory": "Monitoring",
+      "title": "monitoring_dashboard"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_group.md",
+      "slug": "organizationmanager_group",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_group_iam_member.md",
+      "slug": "organizationmanager_group_iam_member",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_group_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_group_mapping.md",
+      "slug": "organizationmanager_group_mapping",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_group_mapping"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_group_mapping_item.md",
+      "slug": "organizationmanager_group_mapping_item",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_group_mapping_item"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_group_membership.md",
+      "slug": "organizationmanager_group_membership",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_group_membership"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_idp_application_linked_application.md",
+      "slug": "organizationmanager_idp_application_linked_application",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_idp_application_linked_application"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_idp_application_oauth_application.md",
+      "slug": "organizationmanager_idp_application_oauth_application",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_idp_application_oauth_application"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_idp_application_oauth_application_assignment.md",
+      "slug": "organizationmanager_idp_application_oauth_application_assignment",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_idp_application_oauth_application_assignment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_idp_application_saml_application.md",
+      "slug": "organizationmanager_idp_application_saml_application",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_idp_application_saml_application"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_idp_application_saml_application_assignment.md",
+      "slug": "organizationmanager_idp_application_saml_application_assignment",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_idp_application_saml_application_assignment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_idp_application_saml_signature_certificate.md",
+      "slug": "organizationmanager_idp_application_saml_signature_certificate",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_idp_application_saml_signature_certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_idp_user.md",
+      "slug": "organizationmanager_idp_user",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_idp_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_idp_userpool.md",
+      "slug": "organizationmanager_idp_userpool",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_idp_userpool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_idp_userpool_domain.md",
+      "slug": "organizationmanager_idp_userpool_domain",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_idp_userpool_domain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_mfa_enforcement.md",
+      "slug": "organizationmanager_mfa_enforcement",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_mfa_enforcement"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_mfa_enforcement_audience.md",
+      "slug": "organizationmanager_mfa_enforcement_audience",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_mfa_enforcement_audience"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_mfa_enforcement_excluded_audience.md",
+      "slug": "organizationmanager_mfa_enforcement_excluded_audience",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_mfa_enforcement_excluded_audience"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_organization_iam_binding.md",
+      "slug": "organizationmanager_organization_iam_binding",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_organization_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_organization_iam_member.md",
+      "slug": "organizationmanager_organization_iam_member",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_organization_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organization_manager_organization_iam_policy_binding.md",
+      "slug": "organization_manager_organization_iam_policy_binding",
+      "subcategory": "Identity Hub",
+      "title": "organization_manager_organization_iam_policy_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_os_login_settings.md",
+      "slug": "organizationmanager_os_login_settings",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_os_login_settings"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_policy_authentication_policy_rule.md",
+      "slug": "organizationmanager_policy_authentication_policy_rule",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_policy_authentication_policy_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_saml_federation.md",
+      "slug": "organizationmanager_saml_federation",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_saml_federation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_saml_federation_user_account.md",
+      "slug": "organizationmanager_saml_federation_user_account",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_saml_federation_user_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organizationmanager_user_ssh_key.md",
+      "slug": "organizationmanager_user_ssh_key",
+      "subcategory": "Identity Hub",
+      "title": "organizationmanager_user_ssh_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/resourcemanager_cloud.md",
+      "slug": "resourcemanager_cloud",
+      "subcategory": "Resource Manager",
+      "title": "resourcemanager_cloud"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/resourcemanager_cloud_iam_binding.md",
+      "slug": "resourcemanager_cloud_iam_binding",
+      "subcategory": "Resource Manager",
+      "title": "resourcemanager_cloud_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/resourcemanager_cloud_iam_member.md",
+      "slug": "resourcemanager_cloud_iam_member",
+      "subcategory": "Resource Manager",
+      "title": "resourcemanager_cloud_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/resource_manager_cloud_iam_policy_binding.md",
+      "slug": "resource_manager_cloud_iam_policy_binding",
+      "subcategory": "Resource Manager",
+      "title": "resource_manager_cloud_iam_policy_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/resourcemanager_folder.md",
+      "slug": "resourcemanager_folder",
+      "subcategory": "Resource Manager",
+      "title": "resourcemanager_folder"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/resourcemanager_folder_iam_binding.md",
+      "slug": "resourcemanager_folder_iam_binding",
+      "subcategory": "Resource Manager",
+      "title": "resourcemanager_folder_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/resourcemanager_folder_iam_member.md",
+      "slug": "resourcemanager_folder_iam_member",
+      "subcategory": "Resource Manager",
+      "title": "resourcemanager_folder_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/resourcemanager_folder_iam_policy.md",
+      "slug": "resourcemanager_folder_iam_policy",
+      "subcategory": "Resource Manager",
+      "title": "resourcemanager_folder_iam_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/resource_manager_folder_iam_policy_binding.md",
+      "slug": "resource_manager_folder_iam_policy_binding",
+      "subcategory": "Resource Manager",
+      "title": "resource_manager_folder_iam_policy_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/serverless_container.md",
+      "slug": "serverless_container",
+      "subcategory": "Serverless Containers",
+      "title": "serverless_container"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/serverless_container_iam_binding.md",
+      "slug": "serverless_container_iam_binding",
+      "subcategory": "Serverless Containers",
+      "title": "serverless_container_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/serverless_container_iam_member.md",
+      "slug": "serverless_container_iam_member",
+      "subcategory": "Serverless Containers",
+      "title": "serverless_container_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/serverless_eventrouter_bus.md",
+      "slug": "serverless_eventrouter_bus",
+      "subcategory": "Serverless Event Router",
+      "title": "serverless_eventrouter_bus"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/serverless_eventrouter_connector.md",
+      "slug": "serverless_eventrouter_connector",
+      "subcategory": "Serverless Event Router",
+      "title": "serverless_eventrouter_connector"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/serverless_eventrouter_rule.md",
+      "slug": "serverless_eventrouter_rule",
+      "subcategory": "Serverless Event Router",
+      "title": "serverless_eventrouter_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/serverless_triggers.md",
+      "slug": "serverless_triggers",
+      "subcategory": "Serverless Triggers",
+      "title": "serverless_triggers"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/serverless_workflow.md",
+      "slug": "serverless_workflow",
+      "subcategory": "Serverless Workflows",
+      "title": "serverless_workflow"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/serverless_workflow_iam_binding.md",
+      "slug": "serverless_workflow_iam_binding",
+      "subcategory": "Serverless Workflows",
+      "title": "serverless_workflow_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/serverless_workflow_iam_member.md",
+      "slug": "serverless_workflow_iam_member",
+      "subcategory": "Serverless Workflows",
+      "title": "serverless_workflow_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/smartcaptcha_captcha.md",
+      "slug": "smartcaptcha_captcha",
+      "subcategory": "Smart Captcha",
+      "title": "smartcaptcha_captcha"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/spark_cluster.md",
+      "slug": "spark_cluster",
+      "subcategory": "Managed Spark",
+      "title": "spark_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/spark_cluster_change_freeze.md",
+      "slug": "spark_cluster_change_freeze",
+      "subcategory": "Managed Spark",
+      "title": "spark_cluster_change_freeze"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/spark_cluster_iam_binding.md",
+      "slug": "spark_cluster_iam_binding",
+      "subcategory": "Managed Spark",
+      "title": "spark_cluster_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_bucket.md",
+      "slug": "storage_bucket",
+      "subcategory": "Object Storage",
+      "title": "storage_bucket"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_bucket_grant.md",
+      "slug": "storage_bucket_grant",
+      "subcategory": "Object Storage",
+      "title": "storage_bucket_grant"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_bucket_iam_binding.md",
+      "slug": "storage_bucket_iam_binding",
+      "subcategory": "Object Storage",
+      "title": "storage_bucket_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_bucket_policy.md",
+      "slug": "storage_bucket_policy",
+      "subcategory": "Object Storage",
+      "title": "storage_bucket_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_object.md",
+      "slug": "storage_object",
+      "subcategory": "Object Storage",
+      "title": "storage_object"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sws_advanced_rate_limiter_profile.md",
+      "slug": "sws_advanced_rate_limiter_profile",
+      "subcategory": "Smart Web Security",
+      "title": "sws_advanced_rate_limiter_profile"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sws_domain.md",
+      "slug": "sws_domain",
+      "subcategory": "Smart Web Security",
+      "title": "sws_domain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sws_load_balancer.md",
+      "slug": "sws_load_balancer",
+      "subcategory": "Smart Web Security",
+      "title": "sws_load_balancer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sws_match_list.md",
+      "slug": "sws_match_list",
+      "subcategory": "Smart Web Security",
+      "title": "sws_match_list"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sws_security_profile.md",
+      "slug": "sws_security_profile",
+      "subcategory": "Smart Web Security",
+      "title": "sws_security_profile"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sws_security_profile_advanced_rate_limiter_profile_attachment.md",
+      "slug": "sws_security_profile_advanced_rate_limiter_profile_attachment",
+      "subcategory": "Smart Web Security",
+      "title": "sws_security_profile_advanced_rate_limiter_profile_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sws_security_profile_waf_profile_attachment.md",
+      "slug": "sws_security_profile_waf_profile_attachment",
+      "subcategory": "Smart Web Security",
+      "title": "sws_security_profile_waf_profile_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sws_waf_profile.md",
+      "slug": "sws_waf_profile",
+      "subcategory": "Smart Web Security",
+      "title": "sws_waf_profile"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/trino_access_control.md",
+      "slug": "trino_access_control",
+      "subcategory": "Managed Service for Trino",
+      "title": "trino_access_control"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/trino_catalog.md",
+      "slug": "trino_catalog",
+      "subcategory": "Managed Service for Trino",
+      "title": "trino_catalog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/trino_cluster.md",
+      "slug": "trino_cluster",
+      "subcategory": "Managed Service for Trino",
+      "title": "trino_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/trino_cluster_change_freeze.md",
+      "slug": "trino_cluster_change_freeze",
+      "subcategory": "Managed Service for Trino",
+      "title": "trino_cluster_change_freeze"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/trino_cluster_iam_binding.md",
+      "slug": "trino_cluster_iam_binding",
+      "subcategory": "Managed Service for Trino",
+      "title": "trino_cluster_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_address.md",
+      "slug": "vpc_address",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_address"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_default_security_group.md",
+      "slug": "vpc_default_security_group",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_default_security_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_gateway.md",
+      "slug": "vpc_gateway",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_gateway"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_network.md",
+      "slug": "vpc_network",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_private_endpoint.md",
+      "slug": "vpc_private_endpoint",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_private_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_route_table.md",
+      "slug": "vpc_route_table",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_route_table"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_security_group.md",
+      "slug": "vpc_security_group",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_security_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_security_group_rule.md",
+      "slug": "vpc_security_group_rule",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_security_group_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_subnet.md",
+      "slug": "vpc_subnet",
+      "subcategory": "Virtual Private Cloud",
+      "title": "vpc_subnet"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ydb_database_dedicated.md",
+      "slug": "ydb_database_dedicated",
+      "subcategory": "Managed Service for YDB",
+      "title": "ydb_database_dedicated"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ydb_database_iam_binding.md",
+      "slug": "ydb_database_iam_binding",
+      "subcategory": "Managed Service for YDB",
+      "title": "ydb_database_iam_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ydb_database_iam_member.md",
+      "slug": "ydb_database_iam_member",
+      "subcategory": "Managed Service for YDB",
+      "title": "ydb_database_iam_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ydb_database_serverless.md",
+      "slug": "ydb_database_serverless",
+      "subcategory": "Managed Service for YDB",
+      "title": "ydb_database_serverless"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ydb_table.md",
+      "slug": "ydb_table",
+      "subcategory": "Managed Service for YDB",
+      "title": "ydb_table"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ydb_table_changefeed.md",
+      "slug": "ydb_table_changefeed",
+      "subcategory": "Managed Service for YDB",
+      "title": "ydb_table_changefeed"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ydb_table_index.md",
+      "slug": "ydb_table_index",
+      "subcategory": "Managed Service for YDB",
+      "title": "ydb_table_index"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ydb_topic.md",
+      "slug": "ydb_topic",
+      "subcategory": "Managed Service for YDB",
+      "title": "ydb_topic"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/yq_monitoring_connection.md",
+      "slug": "yq_monitoring_connection",
+      "subcategory": "Resource Manager",
+      "title": "yq_monitoring_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/yq_object_storage_binding.md",
+      "slug": "yq_object_storage_binding",
+      "subcategory": "Yandex Query",
+      "title": "yq_object_storage_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/yq_object_storage_connection.md",
+      "slug": "yq_object_storage_connection",
+      "subcategory": "Yandex Query",
+      "title": "yq_object_storage_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/yq_ydb_connection.md",
+      "slug": "yq_ydb_connection",
+      "subcategory": "Yandex Query",
+      "title": "yq_ydb_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/yq_yds_binding.md",
+      "slug": "yq_yds_binding",
+      "subcategory": "Yandex Query",
+      "title": "yq_yds_binding"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/yq_yds_connection.md",
+      "slug": "yq_yds_connection",
+      "subcategory": "Yandex Query",
+      "title": "yq_yds_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ytsaurus_cluster.md",
+      "slug": "ytsaurus_cluster",
+      "subcategory": "Ytsaurus",
+      "title": "ytsaurus_cluster"
+    }
+  ],
+  "registry_docs_count": 424,
+  "repo": "yandex-cloud/terraform-provider-yandex",
+  "revision": "v0.268.0",
+  "sdk": "https://github.com/yandex-cloud/terraform-provider-yandex",
+  "skills": [],
+  "tree_sha": "7c7346f37f22aaefb32c38f927d252db52752794",
+  "truncated": false
+}

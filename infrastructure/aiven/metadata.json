@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "8a2b7bcdd2f13a3ee486084dc620dcf8f4d139c9a0307f3631c6de731eea8cfb",
+  "category": "Managed database and streaming cloud",
+  "data_sources": 77,
+  "display_name": "Aiven",
+  "download_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.1/terraform-provider-aiven_4.68.1_linux_amd64.zip",
+  "downloads": 23111764,
+  "ephemeral_resources": 0,
+  "families": 26,
+  "functions": 0,
+  "key": "aiven",
+  "name": "Aiven",
+  "provider_required": [],
+  "published_at": "2026-12-15T10:08:59Z",
+  "registry": "https://registry.terraform.io/providers/aiven/aiven/4.68.1/docs",
+  "repo": "https://github.com/aiven/terraform-provider-aiven",
+  "resources": 85,
+  "schema_sha256": "909221b21d1e5fc1dae5af251d36c39298ea3896afefd211b46843a0b3cc6be6",
+  "source": "aiven/aiven",
+  "source_index": {
+    "documentation_paths": 179,
+    "example_paths": 401,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 179,
+    "revision": "v4.68.1",
+    "tree_sha": "4c11d05787a0c74a1cd51ccf2dc3c7a4cf010119",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "aiven_organization_vpc",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "aiven_organization_vpc",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "4.68.1"
+}

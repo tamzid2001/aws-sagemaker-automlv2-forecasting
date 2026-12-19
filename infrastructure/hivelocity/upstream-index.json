@@ -1,0 +1,139 @@
+{
+  "description": "Terraform Provider for Hivelocity Bare Metal Cloud: https://api-docs.hivelocity.net",
+  "docs": [
+    "docs/data-sources/bare_metal_device.md",
+    "docs/data-sources/device.md",
+    "docs/data-sources/device_initial_creds.md",
+    "docs/data-sources/device_port.md",
+    "docs/data-sources/effective_ignition.md",
+    "docs/data-sources/product.md",
+    "docs/data-sources/ssh_key.md",
+    "docs/index.md",
+    "docs/resources/bare_metal_device.md",
+    "docs/resources/ignition.md",
+    "docs/resources/order_group.md",
+    "docs/resources/ssh_key.md",
+    "docs/resources/vlan.md"
+  ],
+  "examples": [
+    "examples/data-sources/hivelocity_bare_metal_device/data-source.tf",
+    "examples/data-sources/hivelocity_device/data-source.tf",
+    "examples/data-sources/hivelocity_device_initial_creds/data-source.tf",
+    "examples/data-sources/hivelocity_ignition_config/data-source.tf",
+    "examples/data-sources/hivelocity_product/data-source.tf",
+    "examples/data-sources/hivelocity_ssh_key/data-source.tf",
+    "examples/provider/cloud_init_example.yaml",
+    "examples/provider/provider.tf",
+    "examples/resources/hivelocity_bare_metal_device/cloud_init_example.yaml",
+    "examples/resources/hivelocity_bare_metal_device/resource.tf",
+    "examples/resources/hivelocity_ignition_config/resource.tf",
+    "examples/resources/hivelocity_order_group/resource.tf",
+    "examples/resources/hivelocity_ssh_key/resource.tf",
+    "examples/resources/hivelocity_vlan/resource.tf"
+  ],
+  "key": "hivelocity",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/hivelocity/hivelocity/0.7.9/docs",
+  "published_at": "2023-08-21T18:21:30Z",
+  "registry": "https://registry.terraform.io/v1/providers/hivelocity/hivelocity/0.7.9",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/bare_metal_device.md",
+      "slug": "bare_metal_device",
+      "subcategory": "",
+      "title": "bare_metal_device"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/device.md",
+      "slug": "device",
+      "subcategory": "",
+      "title": "device"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/device_initial_creds.md",
+      "slug": "device_initial_creds",
+      "subcategory": "",
+      "title": "device_initial_creds"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/device_port.md",
+      "slug": "device_port",
+      "subcategory": "",
+      "title": "device_port"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/effective_ignition.md",
+      "slug": "effective_ignition",
+      "subcategory": "",
+      "title": "effective_ignition"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/product.md",
+      "slug": "product",
+      "subcategory": "",
+      "title": "product"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ssh_key.md",
+      "slug": "ssh_key",
+      "subcategory": "",
+      "title": "ssh_key"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/bare_metal_device.md",
+      "slug": "bare_metal_device",
+      "subcategory": "",
+      "title": "bare_metal_device"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ignition.md",
+      "slug": "ignition",
+      "subcategory": "",
+      "title": "ignition"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/order_group.md",
+      "slug": "order_group",
+      "subcategory": "",
+      "title": "order_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ssh_key.md",
+      "slug": "ssh_key",
+      "subcategory": "",
+      "title": "ssh_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vlan.md",
+      "slug": "vlan",
+      "subcategory": "",
+      "title": "vlan"
+    }
+  ],
+  "registry_docs_count": 13,
+  "repo": "hivelocity/terraform-provider-hivelocity",
+  "revision": "v0.7.9",
+  "sdk": "https://github.com/hivelocity/terraform-provider-hivelocity",
+  "skills": [],
+  "tree_sha": "3bd2e63f9c3390992830e5b8dd296bbdedd16c00",
+  "truncated": false
+}

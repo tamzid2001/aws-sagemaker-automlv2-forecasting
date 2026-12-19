@@ -1,0 +1,188 @@
+{
+  "description": "Terraform provider for Servers.com. Based on the Public API http://developers.servers.com",
+  "docs": [
+    "docs/data-sources/cloud_computing_instance.md",
+    "docs/data-sources/dedicated_server.md",
+    "docs/data-sources/dns_domain.md",
+    "docs/data-sources/dns_domain_record.md",
+    "docs/data-sources/dns_domain_records.md",
+    "docs/data-sources/dns_domains.md",
+    "docs/data-sources/l2_segment.md",
+    "docs/data-sources/l2_segment_members.md",
+    "docs/data-sources/network_pool.md",
+    "docs/data-sources/sbm_server.md",
+    "docs/guides/ip-management.md",
+    "docs/guides/user-data.md",
+    "docs/index.md",
+    "docs/resources/cloud_computing_instance.md",
+    "docs/resources/dedicated_server.md",
+    "docs/resources/dns_domain.md",
+    "docs/resources/dns_domain_record.md",
+    "docs/resources/l2_segment.md",
+    "docs/resources/sbm_server.md",
+    "docs/resources/ssh_key.md",
+    "docs/resources/subnetwork.md"
+  ],
+  "examples": [],
+  "key": "serverscom",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/serverscom/serverscom/0.7.0/docs",
+  "published_at": "2026-09-24T10:18:13Z",
+  "registry": "https://registry.terraform.io/v1/providers/serverscom/serverscom/0.7.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cloud_computing_instance.md",
+      "slug": "cloud_computing_instance",
+      "subcategory": "",
+      "title": "cloud_computing_instance"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dedicated_server.md",
+      "slug": "dedicated_server",
+      "subcategory": "",
+      "title": "dedicated_server"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_domain.md",
+      "slug": "dns_domain",
+      "subcategory": "",
+      "title": "dns_domain"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_domain_record.md",
+      "slug": "dns_domain_record",
+      "subcategory": "",
+      "title": "dns_domain_record"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_domain_records.md",
+      "slug": "dns_domain_records",
+      "subcategory": "",
+      "title": "dns_domain_records"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_domains.md",
+      "slug": "dns_domains",
+      "subcategory": "",
+      "title": "dns_domains"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/l2_segment.md",
+      "slug": "l2_segment",
+      "subcategory": "",
+      "title": "l2_segment"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/l2_segment_members.md",
+      "slug": "l2_segment_members",
+      "subcategory": "",
+      "title": "l2_segment_members"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/network_pool.md",
+      "slug": "network_pool",
+      "subcategory": "",
+      "title": "network_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sbm_server.md",
+      "slug": "sbm_server",
+      "subcategory": "",
+      "title": "sbm_server"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/ip-management.md",
+      "slug": "ip-management",
+      "subcategory": "",
+      "title": "IP management"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/user-data.md",
+      "slug": "user-data",
+      "subcategory": "",
+      "title": "Servers.com User data"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloud_computing_instance.md",
+      "slug": "cloud_computing_instance",
+      "subcategory": "",
+      "title": "cloud_computing_instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dedicated_server.md",
+      "slug": "dedicated_server",
+      "subcategory": "",
+      "title": "dedicated_server"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_domain.md",
+      "slug": "dns_domain",
+      "subcategory": "",
+      "title": "dns_domain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_domain_record.md",
+      "slug": "dns_domain_record",
+      "subcategory": "",
+      "title": "dns_domain_record"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/l2_segment.md",
+      "slug": "l2_segment",
+      "subcategory": "",
+      "title": "l2_segment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sbm_server.md",
+      "slug": "sbm_server",
+      "subcategory": "",
+      "title": "sbm_server"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ssh_key.md",
+      "slug": "ssh_key",
+      "subcategory": "",
+      "title": "ssh_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/subnetwork.md",
+      "slug": "subnetwork",
+      "subcategory": "",
+      "title": "subnetwork"
+    }
+  ],
+  "registry_docs_count": 21,
+  "repo": "serverscom/terraform-provider-serverscom",
+  "revision": "v0.7.0",
+  "sdk": "https://github.com/serverscom/terraform-provider-serverscom",
+  "skills": [],
+  "tree_sha": "6118891f16645ba1bf65bd5a25bb60d957b5a86b",
+  "truncated": false
+}

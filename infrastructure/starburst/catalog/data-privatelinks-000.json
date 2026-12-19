@@ -1,0 +1,1 @@
+{"galaxy_privatelinks":{"attributes":{"result":{"computed":true,"nested":{"attributes":{"cloud_region_id":{"computed":true,"type":"string"},"name":{"computed":true,"type":"string"},"privatelink_id":{"computed":true,"type":"string"}},"blocks":{},"mode":"list"}}},"blocks":{}}}

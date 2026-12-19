@@ -1,0 +1,1 @@
+{"upcloud_zone":{"attributes":{"description":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"computed":true,"deprecated":true,"optional":true,"type":"string"},"parent_zone":{"computed":true,"type":"string"},"public":{"computed":true,"type":"bool"}},"blocks":{}}}

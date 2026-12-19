@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "6b1b5371369ea7c80064efccbeb5c96f887adf2ae5ed07b1d55757ad88097be7",
+  "category": "Hybrid Kubernetes",
+  "data_sources": 4,
+  "display_name": "Red Hat OpenShift",
+  "download_url": "https://github.com/rh-mobb/terraform-provider-ocm/releases/download/v0.1.11/terraform-provider-ocm_0.1.11_linux_amd64.zip",
+  "downloads": 18088,
+  "ephemeral_resources": 0,
+  "families": 7,
+  "functions": 0,
+  "key": "redhat",
+  "name": "Red Hat OpenShift",
+  "provider_required": [],
+  "published_at": "2022-12-15T00:46:50Z",
+  "registry": "https://registry.terraform.io/providers/rh-mobb/ocm/0.1.11/docs",
+  "repo": "https://github.com/rh-mobb/terraform-provider-ocm",
+  "resources": 5,
+  "schema_sha256": "bb984e67cfd30e6504834b5a57c59c2986ba2db6cbfec570bbcad9672e420116",
+  "source": "rh-mobb/ocm",
+  "source_index": {
+    "documentation_paths": 9,
+    "example_paths": 8,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 9,
+    "revision": "v0.1.11",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "ocm_versions",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "ocm_versions",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "0.1.11"
+}

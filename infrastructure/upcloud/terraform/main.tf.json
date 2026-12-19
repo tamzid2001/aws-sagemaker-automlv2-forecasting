@@ -1,0 +1,31 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "upcloud": {
+        "source": "upcloudltd/upcloud",
+        "version": "5.50.1"
+      }
+    }
+  },
+  "resource": {
+    "upcloud_managed_object_storage_bucket": {
+      "example": {
+        "name": "${var.sandbox_name}",
+        "service_uuid": "${var.sandbox_service_uuid}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_service_uuid": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

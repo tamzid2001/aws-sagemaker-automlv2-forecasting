@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "271e5967b30c877d78873c2263c954f825e4597561ed3e27ef839713db29fd35",
+  "category": "Enterprise IaaS",
+  "data_sources": 41,
+  "display_name": "NTT Enterprise Cloud",
+  "download_url": "https://github.com/nttcom/terraform-provider-ecl/releases/download/v2.15.0/terraform-provider-ecl_2.15.0_linux_amd64.zip",
+  "downloads": 82208,
+  "ephemeral_resources": 0,
+  "families": 13,
+  "functions": 0,
+  "key": "ntt",
+  "name": "NTT Enterprise Cloud",
+  "provider_required": [],
+  "published_at": "2026-11-26T04:38:27Z",
+  "registry": "https://registry.terraform.io/providers/nttcom/ecl/2.15.0/docs",
+  "repo": "https://github.com/nttcom/terraform-provider-ecl",
+  "resources": 46,
+  "schema_sha256": "600dbb4bc3c8fdb8ba06d127d3e990d23afccf97bba0eb4fcb24d8d544f03561",
+  "source": "nttcom/ecl",
+  "source_index": {
+    "documentation_paths": 88,
+    "example_paths": 12,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 88,
+    "revision": "v2.15.0",
+    "tree_sha": "1590a736a4e06ee293873604f2c229196a50c194",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "ecl_dns_zone_v2",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "ecl_dns_zone_v2",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "2.15.0"
+}

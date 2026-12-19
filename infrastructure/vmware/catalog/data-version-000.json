@@ -1,0 +1,1 @@
+{"vcd_version":{"attributes":{"api_version":{"computed":true,"type":"string"},"condition":{"optional":true,"type":"string"},"fail_if_not_match":{"optional":true,"type":"bool"},"id":{"computed":true,"optional":true,"type":"string"},"matches_condition":{"computed":true,"type":"bool"},"vcd_version":{"computed":true,"type":"string"}},"blocks":{}}}

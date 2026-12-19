@@ -1,0 +1,102 @@
+{
+  "archive_sha256": "ae990a9114f89eccf10ba7e7adaee0219cb8e9c19e03c39aa5316d66c1df822d",
+  "description": "Terraform provider for OpenShift Cluster Manager",
+  "docs": [
+    "docs/data-sources/ocm_cloud_providers.md",
+    "docs/data-sources/ocm_groups.md",
+    "docs/data-sources/ocm_machine_types.md",
+    "docs/data-sources/ocm_versions.md",
+    "docs/index.md",
+    "docs/resources/ocm_cluster.md",
+    "docs/resources/ocm_group_membership.md",
+    "docs/resources/ocm_identity_provider.md",
+    "docs/resources/ocm_machine_pool.md"
+  ],
+  "examples": [
+    "examples/create_ccs_cluster/main.tf",
+    "examples/create_rosa_cluster/create_rosa_iam_cluster/main.tf",
+    "examples/create_rosa_cluster/create_rosa_sts_cluster/main.tf",
+    "examples/create_rosa_cluster/create_rosa_sts_custom_role/main.tf",
+    "examples/create_simple_cluster/main.tf",
+    "examples/list_cloud_providers/main.tf",
+    "examples/list_machine_types/main.tf",
+    "examples/list_versions/main.tf"
+  ],
+  "key": "redhat",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/rh-mobb/ocm/0.1.11/docs",
+  "published_at": "2022-12-15T00:46:50Z",
+  "registry": "https://registry.terraform.io/v1/providers/rh-mobb/ocm/0.1.11",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ocm_cloud_providers.md",
+      "slug": "ocm_cloud_providers",
+      "subcategory": "",
+      "title": "ocm_cloud_providers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ocm_groups.md",
+      "slug": "ocm_groups",
+      "subcategory": "",
+      "title": "ocm_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ocm_machine_types.md",
+      "slug": "ocm_machine_types",
+      "subcategory": "",
+      "title": "ocm_machine_types"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ocm_versions.md",
+      "slug": "ocm_versions",
+      "subcategory": "",
+      "title": "ocm_versions"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ocm_cluster.md",
+      "slug": "ocm_cluster",
+      "subcategory": "",
+      "title": "ocm_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ocm_group_membership.md",
+      "slug": "ocm_group_membership",
+      "subcategory": "",
+      "title": "ocm_group_membership"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ocm_identity_provider.md",
+      "slug": "ocm_identity_provider",
+      "subcategory": "",
+      "title": "ocm_identity_provider"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ocm_machine_pool.md",
+      "slug": "ocm_machine_pool",
+      "subcategory": "",
+      "title": "ocm_machine_pool"
+    }
+  ],
+  "registry_docs_count": 9,
+  "repo": "rh-mobb/terraform-provider-ocm",
+  "revision": "v0.1.11",
+  "sdk": "https://github.com/rh-mobb/terraform-provider-ocm",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

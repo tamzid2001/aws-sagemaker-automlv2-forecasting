@@ -1,0 +1,1 @@
+{"attributes":{"api_key":{"optional":true,"type":"string"},"api_url":{"optional":true,"type":"string"},"api_version":{"optional":true,"type":"string"},"installation_method":{"optional":true,"type":"string"},"skip_api_checks":{"optional":true,"type":"bool"},"tls_ca_cert_path":{"optional":true,"type":"string"},"tls_insecure_skip_verify":{"optional":true,"type":"bool"}},"blocks":{}}

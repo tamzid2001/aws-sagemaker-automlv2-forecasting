@@ -1,0 +1,1 @@
+{"ec_gcp_private_service_connect_endpoint":{"attributes":{"domain_name":{"computed":true,"type":"string"},"region":{"required":true,"type":"string"},"service_attachment_uri":{"computed":true,"type":"string"}},"blocks":{}}}

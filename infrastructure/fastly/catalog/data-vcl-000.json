@@ -1,0 +1,1 @@
+{"fastly_vcl_snippets":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"service_id":{"required":true,"type":"string"},"service_version":{"required":true,"type":"number"},"vcl_snippets":{"computed":true,"type":["set",["object",{"content":"string","id":"string","name":"string","priority":"number","type":"string"}]]}},"blocks":{}}}

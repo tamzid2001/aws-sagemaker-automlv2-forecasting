@@ -1,0 +1,1 @@
+{"proxmox_hagroups":{"attributes":{"group_ids":{"computed":true,"type":["set","string"]},"id":{"computed":true,"type":"string"}},"blocks":{}}}

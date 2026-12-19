@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "96436a717d5250cc6aa46234f141a3775164e460ab62304a0d93299e9a453931",
+  "category": "Regional IaaS",
+  "data_sources": 70,
+  "display_name": "VK Cloud",
+  "download_url": "https://github.com/vk-cs/terraform-provider-vkcs/releases/download/v0.19.1/terraform-provider-vkcs_0.19.1_linux_amd64.zip",
+  "downloads": 4312997,
+  "ephemeral_resources": 0,
+  "families": 21,
+  "functions": 0,
+  "key": "vkcloud",
+  "name": "VK Cloud",
+  "provider_required": [],
+  "published_at": "2026-11-27T14:12:00Z",
+  "registry": "https://registry.terraform.io/providers/vk-cs/vkcs/0.19.1/docs",
+  "repo": "https://github.com/vk-cs/terraform-provider-vkcs",
+  "resources": 84,
+  "schema_sha256": "68dce19766b3dd1c00b4682f91630d40cb3ca77df2145dbb7da991b77f67ce92",
+  "source": "vk-cs/vkcs",
+  "source_index": {
+    "documentation_paths": 162,
+    "example_paths": 508,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 162,
+    "revision": "v0.19.1",
+    "tree_sha": "918999f943cb06797b6ad6fcde049dfa59576212",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "vkcs_networking_network",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "vkcs_networking_network",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "0.19.1"
+}

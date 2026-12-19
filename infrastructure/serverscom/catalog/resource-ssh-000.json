@@ -1,0 +1,1 @@
+{"serverscom_ssh_key":{"attributes":{"fingerprint":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"labels":{"optional":true,"type":["map","string"]},"name":{"required":true,"type":"string"},"public_key":{"required":true,"type":"string"}},"blocks":{}}}

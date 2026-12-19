@@ -1,0 +1,1 @@
+{"pinecone_user":{"attributes":{"email":{"computed":true,"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"computed":true,"type":"string"}},"blocks":{}}}

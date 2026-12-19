@@ -1,0 +1,392 @@
+{
+  "description": "bunny.net Terraform provider",
+  "docs": [
+    "docs/actions/pullzone_cache_purge.md",
+    "docs/actions/url_cache_purge.md",
+    "docs/data-sources/compute_container_app_container.md",
+    "docs/data-sources/compute_container_app_container_endpoint.md",
+    "docs/data-sources/compute_container_imageregistry.md",
+    "docs/data-sources/dns_record.md",
+    "docs/data-sources/dns_zone.md",
+    "docs/data-sources/pullzone.md",
+    "docs/data-sources/pullzone_access_lists.md",
+    "docs/data-sources/region.md",
+    "docs/data-sources/video_language.md",
+    "docs/index.md",
+    "docs/resources/account_subuser.md",
+    "docs/resources/compute_container_app.md",
+    "docs/resources/compute_container_imageregistry.md",
+    "docs/resources/compute_script.md",
+    "docs/resources/compute_script_secret.md",
+    "docs/resources/compute_script_variable.md",
+    "docs/resources/database.md",
+    "docs/resources/dns_record.md",
+    "docs/resources/dns_script.md",
+    "docs/resources/dns_script_variable.md",
+    "docs/resources/dns_zone.md",
+    "docs/resources/loadbalancer.md",
+    "docs/resources/loadbalancer_group.md",
+    "docs/resources/loadbalancer_origin.md",
+    "docs/resources/pullzone.md",
+    "docs/resources/pullzone_access_list.md",
+    "docs/resources/pullzone_edgerule.md",
+    "docs/resources/pullzone_hostname.md",
+    "docs/resources/pullzone_optimizer_class.md",
+    "docs/resources/pullzone_ratelimit_rule.md",
+    "docs/resources/pullzone_shield.md",
+    "docs/resources/pullzone_waf_rule.md",
+    "docs/resources/storage_file.md",
+    "docs/resources/storage_zone.md",
+    "docs/resources/stream_collection.md",
+    "docs/resources/stream_library.md",
+    "docs/resources/stream_video.md"
+  ],
+  "examples": [
+    "examples/actions/bunnynet_pullzone_cache_purge/action.tf",
+    "examples/actions/bunnynet_url_cache_purge/action.tf",
+    "examples/data-sources/bunnynet_compute_container_app_container/data-source.tf",
+    "examples/data-sources/bunnynet_compute_container_app_container_endpoint/data-source.tf",
+    "examples/data-sources/bunnynet_compute_container_imageregistry/data-source.tf",
+    "examples/data-sources/bunnynet_dns_record/data-source.tf",
+    "examples/data-sources/bunnynet_dns_zone/data-source.tf",
+    "examples/data-sources/bunnynet_pullzone_access_lists/data-source.tf",
+    "examples/data-sources/bunnynet_region/data-source.tf",
+    "examples/data-sources/bunnynet_video_language/data-source.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/bunnynet_account_subuser/import.sh",
+    "examples/resources/bunnynet_account_subuser/resource.tf",
+    "examples/resources/bunnynet_compute_container_app/resource.tf",
+    "examples/resources/bunnynet_compute_container_imageregistry/resource.tf",
+    "examples/resources/bunnynet_compute_script/import.sh",
+    "examples/resources/bunnynet_compute_script/resource.tf",
+    "examples/resources/bunnynet_compute_script_secret/import.sh",
+    "examples/resources/bunnynet_compute_script_secret/resource.tf",
+    "examples/resources/bunnynet_compute_script_variable/import.sh",
+    "examples/resources/bunnynet_compute_script_variable/resource.tf",
+    "examples/resources/bunnynet_database/import.sh",
+    "examples/resources/bunnynet_database/resource.tf",
+    "examples/resources/bunnynet_dns_record/import.sh",
+    "examples/resources/bunnynet_dns_record/resource.tf",
+    "examples/resources/bunnynet_dns_zone/import.sh",
+    "examples/resources/bunnynet_dns_zone/resource.tf",
+    "examples/resources/bunnynet_loadbalancer/import.sh",
+    "examples/resources/bunnynet_loadbalancer/resource.tf",
+    "examples/resources/bunnynet_loadbalancer_group/import.sh",
+    "examples/resources/bunnynet_loadbalancer_group/resource.tf",
+    "examples/resources/bunnynet_loadbalancer_origin/import.sh",
+    "examples/resources/bunnynet_loadbalancer_origin/resource.tf",
+    "examples/resources/bunnynet_pullzone/import.sh",
+    "examples/resources/bunnynet_pullzone/resource.tf",
+    "examples/resources/bunnynet_pullzone_access_list/import.sh",
+    "examples/resources/bunnynet_pullzone_access_list/resource.tf",
+    "examples/resources/bunnynet_pullzone_edgerule/import.sh",
+    "examples/resources/bunnynet_pullzone_edgerule/resource.tf",
+    "examples/resources/bunnynet_pullzone_hostname/import.sh",
+    "examples/resources/bunnynet_pullzone_hostname/resource.tf",
+    "examples/resources/bunnynet_pullzone_optimizer_class/import.sh",
+    "examples/resources/bunnynet_pullzone_optimizer_class/resource.tf",
+    "examples/resources/bunnynet_pullzone_ratelimit_rule/import.sh",
+    "examples/resources/bunnynet_pullzone_ratelimit_rule/resource.tf",
+    "examples/resources/bunnynet_pullzone_shield/import.sh",
+    "examples/resources/bunnynet_pullzone_shield/resource.tf",
+    "examples/resources/bunnynet_pullzone_waf_rule/import.sh",
+    "examples/resources/bunnynet_pullzone_waf_rule/resource.tf",
+    "examples/resources/bunnynet_storage_file/import.sh",
+    "examples/resources/bunnynet_storage_file/resource.tf",
+    "examples/resources/bunnynet_storage_zone/import.sh",
+    "examples/resources/bunnynet_storage_zone/resource.tf",
+    "examples/resources/bunnynet_stream_collection/import.sh",
+    "examples/resources/bunnynet_stream_collection/resource.tf",
+    "examples/resources/bunnynet_stream_library/import.sh",
+    "examples/resources/bunnynet_stream_library/resource.tf",
+    "examples/resources/bunnynet_stream_video/import.sh",
+    "examples/resources/bunnynet_stream_video/resource.tf"
+  ],
+  "key": "bunny",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/bunnyway/bunnynet/0.21.1/docs",
+  "published_at": "2026-12-10T10:43:29Z",
+  "registry": "https://registry.terraform.io/v1/providers/bunnyway/bunnynet/0.21.1",
+  "registry_docs": [
+    {
+      "category": "actions",
+      "path": "docs/actions/pullzone_cache_purge.md",
+      "slug": "pullzone_cache_purge",
+      "subcategory": "",
+      "title": "pullzone_cache_purge"
+    },
+    {
+      "category": "actions",
+      "path": "docs/actions/url_cache_purge.md",
+      "slug": "url_cache_purge",
+      "subcategory": "",
+      "title": "url_cache_purge"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_container_app_container.md",
+      "slug": "compute_container_app_container",
+      "subcategory": "",
+      "title": "compute_container_app_container"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_container_app_container_endpoint.md",
+      "slug": "compute_container_app_container_endpoint",
+      "subcategory": "",
+      "title": "compute_container_app_container_endpoint"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compute_container_imageregistry.md",
+      "slug": "compute_container_imageregistry",
+      "subcategory": "",
+      "title": "compute_container_imageregistry"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_record.md",
+      "slug": "dns_record",
+      "subcategory": "",
+      "title": "dns_record"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_zone.md",
+      "slug": "dns_zone",
+      "subcategory": "",
+      "title": "dns_zone"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pullzone.md",
+      "slug": "pullzone",
+      "subcategory": "",
+      "title": "pullzone"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pullzone_access_lists.md",
+      "slug": "pullzone_access_lists",
+      "subcategory": "",
+      "title": "pullzone_access_lists"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/region.md",
+      "slug": "region",
+      "subcategory": "",
+      "title": "region"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/video_language.md",
+      "slug": "video_language",
+      "subcategory": "",
+      "title": "video_language"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/account_subuser.md",
+      "slug": "account_subuser",
+      "subcategory": "",
+      "title": "account_subuser"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_container_app.md",
+      "slug": "compute_container_app",
+      "subcategory": "",
+      "title": "compute_container_app"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_container_imageregistry.md",
+      "slug": "compute_container_imageregistry",
+      "subcategory": "",
+      "title": "compute_container_imageregistry"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_script.md",
+      "slug": "compute_script",
+      "subcategory": "",
+      "title": "compute_script"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_script_secret.md",
+      "slug": "compute_script_secret",
+      "subcategory": "",
+      "title": "compute_script_secret"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compute_script_variable.md",
+      "slug": "compute_script_variable",
+      "subcategory": "",
+      "title": "compute_script_variable"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/database.md",
+      "slug": "database",
+      "subcategory": "",
+      "title": "database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_record.md",
+      "slug": "dns_record",
+      "subcategory": "",
+      "title": "dns_record"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_script.md",
+      "slug": "dns_script",
+      "subcategory": "",
+      "title": "dns_script"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_script_variable.md",
+      "slug": "dns_script_variable",
+      "subcategory": "",
+      "title": "dns_script_variable"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_zone.md",
+      "slug": "dns_zone",
+      "subcategory": "",
+      "title": "dns_zone"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/loadbalancer.md",
+      "slug": "loadbalancer",
+      "subcategory": "",
+      "title": "loadbalancer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/loadbalancer_group.md",
+      "slug": "loadbalancer_group",
+      "subcategory": "",
+      "title": "loadbalancer_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/loadbalancer_origin.md",
+      "slug": "loadbalancer_origin",
+      "subcategory": "",
+      "title": "loadbalancer_origin"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pullzone.md",
+      "slug": "pullzone",
+      "subcategory": "",
+      "title": "pullzone"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pullzone_access_list.md",
+      "slug": "pullzone_access_list",
+      "subcategory": "",
+      "title": "pullzone_access_list"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pullzone_edgerule.md",
+      "slug": "pullzone_edgerule",
+      "subcategory": "",
+      "title": "pullzone_edgerule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pullzone_hostname.md",
+      "slug": "pullzone_hostname",
+      "subcategory": "",
+      "title": "pullzone_hostname"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pullzone_optimizer_class.md",
+      "slug": "pullzone_optimizer_class",
+      "subcategory": "",
+      "title": "pullzone_optimizer_class"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pullzone_ratelimit_rule.md",
+      "slug": "pullzone_ratelimit_rule",
+      "subcategory": "",
+      "title": "pullzone_ratelimit_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pullzone_shield.md",
+      "slug": "pullzone_shield",
+      "subcategory": "",
+      "title": "pullzone_shield"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pullzone_waf_rule.md",
+      "slug": "pullzone_waf_rule",
+      "subcategory": "",
+      "title": "pullzone_waf_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_file.md",
+      "slug": "storage_file",
+      "subcategory": "",
+      "title": "storage_file"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_zone.md",
+      "slug": "storage_zone",
+      "subcategory": "",
+      "title": "storage_zone"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/stream_collection.md",
+      "slug": "stream_collection",
+      "subcategory": "",
+      "title": "stream_collection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/stream_library.md",
+      "slug": "stream_library",
+      "subcategory": "",
+      "title": "stream_library"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/stream_video.md",
+      "slug": "stream_video",
+      "subcategory": "",
+      "title": "stream_video"
+    }
+  ],
+  "registry_docs_count": 39,
+  "repo": "BunnyWay/terraform-provider-bunnynet",
+  "revision": "v0.21.1",
+  "sdk": "https://github.com/BunnyWay/terraform-provider-bunnynet",
+  "skills": [],
+  "tree_sha": "6dec8e874b9a33a057e8c223a5a83f971f7db2e3",
+  "truncated": false
+}

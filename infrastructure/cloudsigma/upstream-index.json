@@ -1,0 +1,183 @@
+{
+  "description": "Terraform CloudSigma provider",
+  "docs": [
+    "docs/data-sources/drive.md",
+    "docs/data-sources/ip.md",
+    "docs/data-sources/library_drive.md",
+    "docs/data-sources/license.md",
+    "docs/data-sources/location.md",
+    "docs/data-sources/profile.md",
+    "docs/data-sources/subscription.md",
+    "docs/data-sources/tag.md",
+    "docs/data-sources/vlan.md",
+    "docs/guides/getting-started.md",
+    "docs/index.md",
+    "docs/resources/drive.md",
+    "docs/resources/server.md",
+    "docs/resources/snapshot.md",
+    "docs/resources/ssh_key.md",
+    "docs/resources/tag.md"
+  ],
+  "examples": [
+    "examples/data-sources/cloudsigma_drive/data-source_default.tf",
+    "examples/data-sources/cloudsigma_drive/data-source_with_filter.tf",
+    "examples/data-sources/cloudsigma_drive/data-source_with_uuid.tf",
+    "examples/data-sources/cloudsigma_ip/data-source_default.tf",
+    "examples/data-sources/cloudsigma_ip/data-source_with_filter.tf",
+    "examples/data-sources/cloudsigma_library_drive/data-source_default.tf",
+    "examples/data-sources/cloudsigma_library_drive/data-source_with_filter.tf",
+    "examples/data-sources/cloudsigma_library_drive/data-source_with_uuid.tf",
+    "examples/data-sources/cloudsigma_license/data-source_default.tf",
+    "examples/data-sources/cloudsigma_license/data-source_with_filter.tf",
+    "examples/data-sources/cloudsigma_location/data-source_default.tf",
+    "examples/data-sources/cloudsigma_location/data-source_with_filter.tf",
+    "examples/data-sources/cloudsigma_profile/data-source.tf",
+    "examples/data-sources/cloudsigma_subscription/data-source_default.tf",
+    "examples/data-sources/cloudsigma_subscription/data-source_with_filter.tf",
+    "examples/data-sources/cloudsigma_tag/data-source_default.tf",
+    "examples/data-sources/cloudsigma_tag/data-source_with_filter.tf",
+    "examples/data-sources/cloudsigma_tag/data-source_with_uuid.tf",
+    "examples/data-sources/cloudsigma_vlan/data-source_default.tf",
+    "examples/data-sources/cloudsigma_vlan/data-source_with_filter.tf",
+    "examples/data-sources/cloudsigma_vlan/data-source_with_name.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/cloudsigma_drive/resource_default.tf",
+    "examples/resources/cloudsigma_drive/resource_with_cloned_drive.tf",
+    "examples/resources/cloudsigma_drive/resource_with_storage_type.tf",
+    "examples/resources/cloudsigma_drive/resource_with_tags.tf",
+    "examples/resources/cloudsigma_remote_snapshot/resource.tf",
+    "examples/resources/cloudsigma_server/resource_default.tf",
+    "examples/resources/cloudsigma_server/resource_with_additional_drives.tf",
+    "examples/resources/cloudsigma_server/resource_with_static_ip_address.tf",
+    "examples/resources/cloudsigma_server/resource_with_static_ip_address_and_vlan.tf",
+    "examples/resources/cloudsigma_snapshot/resource.tf",
+    "examples/resources/cloudsigma_ssh_key/resource.tf",
+    "examples/resources/cloudsigma_tag/resource.tf"
+  ],
+  "key": "cloudsigma",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/cloudsigma/cloudsigma/2.9.0/docs",
+  "published_at": "2024-07-28T17:34:22Z",
+  "registry": "https://registry.terraform.io/v1/providers/cloudsigma/cloudsigma/2.9.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/drive.md",
+      "slug": "drive",
+      "subcategory": "",
+      "title": "drive"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ip.md",
+      "slug": "ip",
+      "subcategory": "",
+      "title": "ip"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/library_drive.md",
+      "slug": "library_drive",
+      "subcategory": "",
+      "title": "library_drive"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/license.md",
+      "slug": "license",
+      "subcategory": "",
+      "title": "license"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/location.md",
+      "slug": "location",
+      "subcategory": "",
+      "title": "location"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/profile.md",
+      "slug": "profile",
+      "subcategory": "",
+      "title": "profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/subscription.md",
+      "slug": "subscription",
+      "subcategory": "",
+      "title": "subscription"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tag.md",
+      "slug": "tag",
+      "subcategory": "",
+      "title": "tag"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vlan.md",
+      "slug": "vlan",
+      "subcategory": "",
+      "title": "vlan"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/getting-started.md",
+      "slug": "getting-started",
+      "subcategory": "",
+      "title": "CloudSigma: Getting Started with CloudSigma provider"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/drive.md",
+      "slug": "drive",
+      "subcategory": "",
+      "title": "drive"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server.md",
+      "slug": "server",
+      "subcategory": "",
+      "title": "server"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/snapshot.md",
+      "slug": "snapshot",
+      "subcategory": "",
+      "title": "snapshot"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ssh_key.md",
+      "slug": "ssh_key",
+      "subcategory": "",
+      "title": "ssh_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tag.md",
+      "slug": "tag",
+      "subcategory": "",
+      "title": "tag"
+    }
+  ],
+  "registry_docs_count": 16,
+  "repo": "cloudsigma/terraform-provider-cloudsigma",
+  "revision": "v2.9.0",
+  "sdk": "https://github.com/cloudsigma/terraform-provider-cloudsigma",
+  "skills": [],
+  "tree_sha": "2067a2dd976512dfd6529db9dbff53879e5d7cef",
+  "truncated": false
+}

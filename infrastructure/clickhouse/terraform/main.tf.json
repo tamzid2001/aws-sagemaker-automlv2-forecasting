@@ -1,0 +1,16 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "clickhouse": {
+        "source": "clickhouse/clickhouse",
+        "version": "3.53.0"
+      }
+    }
+  },
+  "data": {
+    "clickhouse_roles": {
+      "example": {}
+    }
+  }
+}

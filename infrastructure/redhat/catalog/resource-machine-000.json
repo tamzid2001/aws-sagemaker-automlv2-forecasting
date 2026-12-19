@@ -1,0 +1,1 @@
+{"ocm_machine_pool":{"attributes":{"cluster":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"},"machine_type":{"required":true,"type":"string"},"name":{"required":true,"type":"string"},"replicas":{"required":true,"type":"number"}},"blocks":{}}}

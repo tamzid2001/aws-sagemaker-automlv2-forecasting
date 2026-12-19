@@ -1,0 +1,1 @@
+{"minio_data_usage":{"attributes":{"buckets_count":{"computed":true,"type":"number"},"buckets_usage":{"computed":true,"type":["map","string"]},"id":{"computed":true,"optional":true,"type":"string"},"last_update":{"computed":true,"type":"string"},"total_objects":{"computed":true,"type":"string"},"total_size":{"computed":true,"type":"string"}},"blocks":{}}}

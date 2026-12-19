@@ -1,0 +1,1 @@
+{"tidbcloud_sql_user":{"attributes":{"auth_method":{"computed":true,"optional":true,"type":"string"},"builtin_role":{"optional":true,"type":"string"},"cluster_id":{"required":true,"type":"string"},"custom_roles":{"optional":true,"type":["list","string"]},"password":{"required":true,"sensitive":true,"type":"string"},"user_name":{"required":true,"type":"string"}},"blocks":{}}}

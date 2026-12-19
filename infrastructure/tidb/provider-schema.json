@@ -1,0 +1,1 @@
+{"attributes":{"private_key":{"optional":true,"sensitive":true,"type":"string"},"public_key":{"optional":true,"sensitive":true,"type":"string"},"sync":{"optional":true,"type":"bool"}},"blocks":{}}

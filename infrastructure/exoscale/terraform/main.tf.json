@@ -1,0 +1,31 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "exoscale": {
+        "source": "exoscale/exoscale",
+        "version": "0.79.1"
+      }
+    }
+  },
+  "resource": {
+    "exoscale_vpc": {
+      "example": {
+        "name": "${var.sandbox_name}",
+        "zone": "${var.sandbox_zone}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_zone": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

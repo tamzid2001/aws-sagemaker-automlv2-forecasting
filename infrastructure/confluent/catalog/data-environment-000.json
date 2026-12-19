@@ -1,0 +1,1 @@
+{"confluent_environment":{"attributes":{"display_name":{"computed":true,"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"resource_name":{"computed":true,"type":"string"},"stream_governance":{"computed":true,"type":["list",["object",{"package":"string"}]]}},"blocks":{}}}

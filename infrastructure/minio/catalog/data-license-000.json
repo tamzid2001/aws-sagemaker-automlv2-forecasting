@@ -1,0 +1,1 @@
+{"minio_license_info":{"attributes":{"expires_at":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"issued_at":{"computed":true,"type":"string"},"license_id":{"computed":true,"type":"string"},"organization":{"computed":true,"type":"string"},"plan":{"computed":true,"type":"string"},"trial":{"computed":true,"type":"bool"}},"blocks":{}}}

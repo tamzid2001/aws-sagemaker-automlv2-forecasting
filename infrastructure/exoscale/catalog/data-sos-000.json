@@ -1,0 +1,1 @@
+{"exoscale_sos_bucket_policy":{"attributes":{"bucket":{"required":true,"type":"string"},"policy":{"computed":true,"type":"string"},"zone":{"required":true,"type":"string"}},"blocks":{"timeouts":{"block":{"attributes":{"read":{"optional":true,"type":"string"}},"blocks":{}},"mode":"single"}}}}

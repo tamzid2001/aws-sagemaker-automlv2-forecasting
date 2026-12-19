@@ -1,0 +1,47 @@
+{
+  "archive_sha256": "13a4c207a1d3e5e4ab9a3fcbc1a206ffcd0d579f37aaff64477322d7827eee8a",
+  "category": "Regional IaaS",
+  "data_sources": 117,
+  "display_name": "Orange Business Flexible Engine",
+  "download_url": "https://github.com/FlexibleEngineCloud/terraform-provider-flexibleengine/releases/download/v1.46.0/terraform-provider-flexibleengine_1.46.0_linux_amd64.zip",
+  "downloads": 6460234,
+  "ephemeral_resources": 0,
+  "families": 56,
+  "functions": 0,
+  "key": "orange",
+  "name": "Orange Business Flexible Engine",
+  "provider_required": [
+    "region"
+  ],
+  "published_at": "2024-03-20T08:12:46Z",
+  "registry": "https://registry.terraform.io/providers/flexibleenginecloud/flexibleengine/1.46.0/docs",
+  "repo": "https://github.com/FlexibleEngineCloud/terraform-provider-flexibleengine",
+  "resources": 243,
+  "schema_sha256": "b88e57fc9f4249503a992cbbbe874d814dc37a3e9e2155424691279aad2046e0",
+  "source": "flexibleenginecloud/flexibleengine",
+  "source_index": {
+    "documentation_paths": 358,
+    "example_paths": 13,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 358,
+    "revision": "v1.46.0",
+    "tree_sha": "daeea5203b02b7885cf83cfdc7f597802ea453fb",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "flexibleengine_cce_namespace",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "flexibleengine_cce_namespace",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "1.46.0"
+}

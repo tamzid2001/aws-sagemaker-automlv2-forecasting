@@ -1,0 +1,1 @@
+{"civo_volume":{"attributes":{"created_at":{"computed":true,"type":"string"},"id":{"optional":true,"type":"string"},"mount_point":{"computed":true,"type":"string"},"name":{"optional":true,"type":"string"},"region":{"optional":true,"type":"string"},"size_gb":{"computed":true,"type":"number"},"volume_type":{"computed":true,"type":"string"}},"blocks":{}}}

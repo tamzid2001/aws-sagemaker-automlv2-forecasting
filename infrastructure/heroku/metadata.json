@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "a88a72cd97be2d328f1b651e6b580f0241c441e77f4cb55c09588ec085f87540",
+  "category": "Application hosting",
+  "data_sources": 7,
+  "display_name": "Heroku",
+  "download_url": "https://github.com/heroku/terraform-provider-heroku/releases/download/v5.4.2/terraform-provider-heroku_5.4.2_linux_amd64.zip",
+  "downloads": 11008510,
+  "ephemeral_resources": 0,
+  "families": 16,
+  "functions": 0,
+  "key": "heroku",
+  "name": "Heroku",
+  "provider_required": [],
+  "published_at": "2026-10-22T17:44:20.099674Z",
+  "registry": "https://registry.terraform.io/providers/heroku/heroku/5.4.2/docs",
+  "repo": "https://github.com/heroku/terraform-provider-heroku",
+  "resources": 29,
+  "schema_sha256": "aa01b32db8ae2ecd11eb60e683d40b298405dba812ee5554ee397850c13983cc",
+  "source": "heroku/heroku",
+  "source_index": {
+    "documentation_paths": 39,
+    "example_paths": 0,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 39,
+    "revision": "v5.4.2",
+    "tree_sha": "f4e8c7bdbb98c3aa29ce81b7f7f17c124167a21a",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "heroku_app",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "heroku_app",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "5.4.2"
+}

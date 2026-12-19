@@ -1,0 +1,1 @@
+{"civo_firewall":{"attributes":{"id":{"optional":true,"type":"string"},"name":{"optional":true,"type":"string"},"network_id":{"computed":true,"type":"string"},"region":{"optional":true,"type":"string"}},"blocks":{}}}

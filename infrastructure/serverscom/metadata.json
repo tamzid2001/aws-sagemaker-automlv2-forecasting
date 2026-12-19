@@ -1,0 +1,47 @@
+{
+  "archive_sha256": "57836bf3908d25a597877532ba541275500336cffefd72e90ba9c597339d17ab",
+  "category": "Bare metal and hosting",
+  "data_sources": 33,
+  "display_name": "Servers.com",
+  "download_url": "https://github.com/serverscom/terraform-provider-serverscom/releases/download/v0.7.0/terraform-provider-serverscom_0.7.0_linux_amd64.zip",
+  "downloads": 1408340,
+  "ephemeral_resources": 0,
+  "families": 17,
+  "functions": 0,
+  "key": "serverscom",
+  "name": "Servers.com",
+  "provider_required": [
+    "token"
+  ],
+  "published_at": "2026-09-24T10:18:13Z",
+  "registry": "https://registry.terraform.io/providers/serverscom/serverscom/0.7.0/docs",
+  "repo": "https://github.com/serverscom/terraform-provider-serverscom",
+  "resources": 9,
+  "schema_sha256": "d71c445400e1d3dba722041b0781f2bd4a4662fa9b963466a5a203ee5a31fa61",
+  "source": "serverscom/serverscom",
+  "source_index": {
+    "documentation_paths": 21,
+    "example_paths": 0,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 21,
+    "revision": "v0.7.0",
+    "tree_sha": "6118891f16645ba1bf65bd5a25bb60d957b5a86b",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "serverscom_locations",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "serverscom_locations",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "0.7.0"
+}

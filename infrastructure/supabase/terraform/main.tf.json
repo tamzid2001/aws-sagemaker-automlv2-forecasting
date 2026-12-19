@@ -1,0 +1,25 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "supabase": {
+        "source": "supabase/supabase",
+        "version": "1.12.1"
+      }
+    }
+  },
+  "data": {
+    "supabase_branch": {
+      "example": {
+        "parent_project_ref": "${var.sandbox_parent_project_ref}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_parent_project_ref": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

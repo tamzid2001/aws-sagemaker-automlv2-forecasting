@@ -1,0 +1,1 @@
+{"twingate_x509_certificate_authority":{"attributes":{"fingerprint":{"computed":true,"type":"string"},"id":{"required":true,"type":"string"},"name":{"computed":true,"type":"string"}},"blocks":{}}}

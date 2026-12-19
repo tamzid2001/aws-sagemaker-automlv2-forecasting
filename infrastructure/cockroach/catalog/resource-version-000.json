@@ -1,0 +1,1 @@
+{"cockroach_version_deferral":{"attributes":{"deferral_policy":{"required":true,"type":"string"},"deferred_until":{"computed":true,"type":"string"},"id":{"required":true,"type":"string"}},"blocks":{}}}

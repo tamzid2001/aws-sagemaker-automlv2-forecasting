@@ -1,0 +1,1 @@
+{"supabase_branch":{"attributes":{"branches":{"computed":true,"nested":{"attributes":{"git_branch":{"computed":true,"type":"string"},"id":{"computed":true,"type":"string"},"project_ref":{"computed":true,"type":"string"}},"blocks":{},"mode":"set"}},"parent_project_ref":{"required":true,"type":"string"}},"blocks":{}}}

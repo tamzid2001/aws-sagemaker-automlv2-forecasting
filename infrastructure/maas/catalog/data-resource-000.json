@@ -1,0 +1,1 @@
+{"maas_resource_pool":{"attributes":{"description":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"}},"blocks":{}}}

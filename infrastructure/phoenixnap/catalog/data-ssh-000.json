@@ -1,0 +1,1 @@
+{"pnap_ssh_key":{"attributes":{"default":{"computed":true,"type":"bool"},"id":{"computed":true,"optional":true,"type":"string"},"key":{"computed":true,"type":"string"},"name":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

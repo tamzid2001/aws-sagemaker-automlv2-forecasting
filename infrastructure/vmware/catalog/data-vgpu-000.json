@@ -1,0 +1,1 @@
+{"vcd_vgpu_profile":{"attributes":{"id":{"computed":true,"type":"string"},"instructions":{"computed":true,"type":"string"},"name":{"required":true,"type":"string"},"tenant_facing_name":{"computed":true,"type":"string"}},"blocks":{}}}

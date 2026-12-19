@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "cf61d5f583b89ad6e9bc03921012b175361081c1e4836c96eec2f3ca90a25762",
+  "category": "Managed database",
+  "data_sources": 43,
+  "display_name": "PlanetScale",
+  "download_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_linux_amd64.zip",
+  "downloads": 1746587,
+  "ephemeral_resources": 0,
+  "families": 7,
+  "functions": 0,
+  "key": "planetscale",
+  "name": "PlanetScale",
+  "provider_required": [],
+  "published_at": "2026-12-16T02:27:50Z",
+  "registry": "https://registry.terraform.io/providers/planetscale/planetscale/1.23.0/docs",
+  "repo": "https://github.com/planetscale/terraform-provider-planetscale",
+  "resources": 23,
+  "schema_sha256": "00f52058c9ece53c0c7a4e4898fbaba60298fd3b16f2b559df8b3697449dbb9e",
+  "source": "planetscale/planetscale",
+  "source_index": {
+    "documentation_paths": 68,
+    "example_paths": 94,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 68,
+    "revision": "v1.23.0",
+    "tree_sha": "d3943975e302564127d7004449bf5487baab33f3",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "planetscale_organizations",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "planetscale_organizations",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "1.23.0"
+}

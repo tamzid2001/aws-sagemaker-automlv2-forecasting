@@ -1,0 +1,1 @@
+{"tailscale_service":{"attributes":{"addrs":{"computed":true,"type":["list","string"]},"comment":{"computed":true,"type":"string"},"id":{"computed":true,"type":"string"},"name":{"required":true,"type":"string"},"ports":{"computed":true,"type":["list","string"]},"tags":{"computed":true,"type":["set","string"]}},"blocks":{}}}

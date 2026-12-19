@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "fa5d241dca07530765f7467c518d11e5b5d18de2a6db13e41e268783deaabc18",
+  "category": "Bare metal and IaaS",
+  "data_sources": 17,
+  "display_name": "phoenixNAP",
+  "download_url": "https://github.com/phoenixnap/terraform-provider-pnap/releases/download/v0.34.3/terraform-provider-pnap_0.34.3_linux_amd64.zip",
+  "downloads": 248812,
+  "ephemeral_resources": 0,
+  "families": 17,
+  "functions": 0,
+  "key": "phoenixnap",
+  "name": "phoenixNAP",
+  "provider_required": [],
+  "published_at": "2026-11-10T21:32:33Z",
+  "registry": "https://registry.terraform.io/providers/phoenixnap/pnap/0.34.3/docs",
+  "repo": "https://github.com/phoenixnap/terraform-provider-pnap",
+  "resources": 10,
+  "schema_sha256": "0faaceb2c040429e34a848fdc4708278ad4f8f1129a4f802e83d5a9deef4ed99",
+  "source": "phoenixnap/pnap",
+  "source_index": {
+    "documentation_paths": 28,
+    "example_paths": 0,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 28,
+    "revision": "v0.34.3",
+    "tree_sha": "df30d0a660610750f2060f9d97a70cf0629c9c75",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "pnap_private_network",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "pnap_private_network",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "0.34.3"
+}

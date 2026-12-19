@@ -1,0 +1,1 @@
+{"adaptive_traces_default_policies":{"parameters":[{"name":"sampling_percentage","type":"number"},{"name":"keep","type":["set","string"]}],"return":"dynamic"},"k6bundle":{"parameters":[{"name":"file_path","type":"string"}],"return":"dynamic"}}

@@ -1,0 +1,1 @@
+{"opentelekomcloud_as_notifications_v1":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"notifications":{"computed":true,"type":["list",["object",{"topic_name":"string","topic_scene":["set","string"],"topic_urn":"string"}]]},"region":{"computed":true,"type":"string"},"scaling_group_id":{"required":true,"type":"string"}},"blocks":{}}}

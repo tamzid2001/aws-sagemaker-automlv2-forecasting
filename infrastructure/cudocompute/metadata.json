@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "2ae706e5970a2459a39de32320b50ebba15e08df8468cd8d519524a13f4e31a2",
+  "category": "GPU cloud",
+  "data_sources": 7,
+  "display_name": "Cudo Compute",
+  "download_url": "https://github.com/cudoventures/terraform-provider-cudo/releases/download/v0.11.3/terraform-provider-cudo_0.11.3_linux_amd64.zip",
+  "downloads": 20368,
+  "ephemeral_resources": 0,
+  "families": 6,
+  "functions": 0,
+  "key": "cudocompute",
+  "name": "Cudo Compute",
+  "provider_required": [],
+  "published_at": "2026-01-05T16:08:34Z",
+  "registry": "https://registry.terraform.io/providers/cudoventures/cudo/0.11.3/docs",
+  "repo": "https://github.com/CudoVentures/terraform-provider-cudo",
+  "resources": 7,
+  "schema_sha256": "081b4a957d7ebb1edb361287de59c2b4f954d927cb9d470d11e718423066fbef",
+  "source": "cudoventures/cudo",
+  "source_index": {
+    "documentation_paths": 15,
+    "example_paths": 14,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 15,
+    "revision": "v0.11.3",
+    "tree_sha": "8dc518c123fdc2625484f4144b9b9b65bd13cbfd",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "cudo_network",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "cudo_network",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "0.11.3"
+}

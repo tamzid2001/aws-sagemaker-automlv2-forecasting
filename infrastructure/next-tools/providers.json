@@ -1,0 +1,3467 @@
+[
+  {
+    "archive_sha256": "8a2b7bcdd2f13a3ee486084dc620dcf8f4d139c9a0307f3631c6de731eea8cfb",
+    "category": "Managed database and streaming cloud",
+    "data_sources": 77,
+    "display_name": "Aiven",
+    "download_url": "https://github.com/aiven/terraform-provider-aiven/releases/download/v4.68.1/terraform-provider-aiven_4.68.1_linux_amd64.zip",
+    "downloads": 23111764,
+    "ephemeral_resources": 0,
+    "families": 26,
+    "functions": 0,
+    "key": "aiven",
+    "name": "Aiven",
+    "provider_required": [],
+    "published_at": "2026-12-15T10:08:59Z",
+    "registry": "https://registry.terraform.io/providers/aiven/aiven/4.68.1/docs",
+    "repo": "https://github.com/aiven/terraform-provider-aiven",
+    "resources": 85,
+    "schema_sha256": "909221b21d1e5fc1dae5af251d36c39298ea3896afefd211b46843a0b3cc6be6",
+    "source": "aiven/aiven",
+    "source_index": {
+      "documentation_paths": 179,
+      "example_paths": 401,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 179,
+      "revision": "v4.68.1",
+      "tree_sha": "4c11d05787a0c74a1cd51ccf2dc3c7a4cf010119",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "aiven_organization_vpc",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "aiven_organization_vpc",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "4.68.1"
+  },
+  {
+    "archive_sha256": "6104401c8f6ddab8585cce3c08a2d49c22f0d0e8214bfdf11f945c6a0b855cc7",
+    "category": "AI cloud API",
+    "data_sources": 75,
+    "display_name": "Anthropic",
+    "download_url": "https://github.com/anthropics/terraform-provider-anthropic/releases/download/v0.4.0/terraform-provider-anthropic_0.4.0_linux_amd64.zip",
+    "downloads": 20295,
+    "ephemeral_resources": 0,
+    "families": 15,
+    "functions": 0,
+    "key": "anthropic",
+    "name": "Anthropic",
+    "provider_required": [],
+    "published_at": "2026-12-18T20:12:31.884124Z",
+    "registry": "https://registry.terraform.io/providers/anthropics/anthropic/0.4.0/docs",
+    "repo": "https://github.com/anthropics/terraform-provider-anthropic",
+    "resources": 36,
+    "schema_sha256": "e7cba0363db8548a669b276b999269ed031696ab27a63122eb64e44d70a18e2b",
+    "source": "anthropics/anthropic",
+    "source_index": {
+      "documentation_paths": 112,
+      "example_paths": 83,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 112,
+      "revision": "v0.4.0",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "anthropic_beta_workspace",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "anthropic_beta_workspace",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "0.4.0"
+  },
+  {
+    "archive_sha256": "da21b1368a767fbfac21544932f1394315f729bf6b065ed3897a14e0282beb35",
+    "category": "Object storage",
+    "data_sources": 7,
+    "display_name": "Backblaze B2",
+    "download_url": "https://github.com/Backblaze/terraform-provider-b2/releases/download/v0.15.0/terraform-provider-b2_0.15.0_linux_amd64.zip",
+    "downloads": 1839190,
+    "ephemeral_resources": 0,
+    "families": 3,
+    "functions": 0,
+    "key": "backblaze",
+    "name": "Backblaze B2",
+    "provider_required": [],
+    "published_at": "2026-12-02T20:27:04Z",
+    "registry": "https://registry.terraform.io/providers/backblaze/b2/0.15.0/docs",
+    "repo": "https://github.com/Backblaze/terraform-provider-b2",
+    "resources": 4,
+    "schema_sha256": "01659e9553e959e60b497fb83b33f101ab2cdcd05df259623b36d9b61b2977f8",
+    "source": "backblaze/b2",
+    "source_index": {
+      "documentation_paths": 12,
+      "example_paths": 8,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 12,
+      "revision": "v0.15.0",
+      "tree_sha": "b01d8ee10b9eb8805857adb7eae9450859716e76",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "b2_bucket",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "b2_bucket",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "0.15.0"
+  },
+  {
+    "archive_sha256": "ea5e3767ca8ccf5a52e029de518cf30670e7e992e7eaedebdc79862c7940725e",
+    "category": "Edge and CDN",
+    "data_sources": 9,
+    "display_name": "Bunny.net",
+    "download_url": "https://github.com/BunnyWay/terraform-provider-bunnynet/releases/download/v0.21.1/terraform-provider-bunnynet_0.21.1_linux_amd64.zip",
+    "downloads": 3818823,
+    "ephemeral_resources": 0,
+    "families": 10,
+    "functions": 0,
+    "key": "bunny",
+    "name": "Bunny.net",
+    "provider_required": [],
+    "published_at": "2026-12-10T10:43:29Z",
+    "registry": "https://registry.terraform.io/providers/bunnyway/bunnynet/0.21.1/docs",
+    "repo": "https://github.com/BunnyWay/terraform-provider-bunnynet",
+    "resources": 27,
+    "schema_sha256": "2c64ef4fb9c0efcd0287904167bb641fe301d2b3097e654a349e85351db286c9",
+    "source": "bunnyway/bunnynet",
+    "source_index": {
+      "documentation_paths": 39,
+      "example_paths": 59,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 39,
+      "revision": "v0.21.1",
+      "tree_sha": "6dec8e874b9a33a057e8c223a5a83f971f7db2e3",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "bunnynet_region",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "bunnynet_region",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "0.21.1"
+  },
+  {
+    "archive_sha256": "82d9f818f0462facaec212289c7e2a94a03e738a27269a9c9ae2ac50eaba126e",
+    "category": "Bare metal and IaaS",
+    "data_sources": 9,
+    "display_name": "Cherry Servers",
+    "download_url": "https://github.com/cherryservers/terraform-provider-cherryservers/releases/download/v1.6.1/terraform-provider-cherryservers_1.6.1_linux_amd64.zip",
+    "downloads": 33451,
+    "ephemeral_resources": 0,
+    "families": 9,
+    "functions": 0,
+    "key": "cherryservers",
+    "name": "Cherry Servers",
+    "provider_required": [],
+    "published_at": "2026-10-20T15:58:02Z",
+    "registry": "https://registry.terraform.io/providers/cherryservers/cherryservers/1.6.1/docs",
+    "repo": "https://github.com/cherryservers/terraform-provider-cherryservers",
+    "resources": 4,
+    "schema_sha256": "61fdf3cf9b892de852b827088d4086c9b01f1d456792b75a6ca9849e0ee75690",
+    "source": "cherryservers/cherryservers",
+    "source_index": {
+      "documentation_paths": 14,
+      "example_paths": 18,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 14,
+      "revision": "v1.6.1",
+      "tree_sha": "64cebb4c415854655601fd62272a3de084eeec08",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "cherryservers_project",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "cherryservers_project",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "1.6.1"
+  },
+  {
+    "archive_sha256": "6386d8fa898dfcf89f9033e55ef996cbfdd843428c21307d748c6489942e7900",
+    "category": "Managed Kubernetes and IaaS",
+    "data_sources": 25,
+    "display_name": "Civo",
+    "download_url": "https://github.com/civo/terraform-provider-civo/releases/download/v1.5.0/terraform-provider-civo_1.5.0_linux_amd64.zip",
+    "downloads": 7865206,
+    "ephemeral_resources": 0,
+    "families": 16,
+    "functions": 0,
+    "key": "civo",
+    "name": "Civo",
+    "provider_required": [],
+    "published_at": "2026-12-09T15:13:50Z",
+    "registry": "https://registry.terraform.io/providers/civo/civo/1.5.0/docs",
+    "repo": "https://github.com/civo/terraform-provider-civo",
+    "resources": 20,
+    "schema_sha256": "13842bef1267c0c57d858a5308138555769d5ccaf6211889dbca333494a5c084",
+    "source": "civo/civo",
+    "source_index": {
+      "documentation_paths": 46,
+      "example_paths": 65,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 46,
+      "revision": "v1.5.0",
+      "tree_sha": "8338ec694fadcee1719d0fc82ad462c5f147cc8f",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "civo_network",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "civo_network",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "1.5.0"
+  },
+  {
+    "archive_sha256": "60ee2fc0d688cd896194b8704be77dc6b62832dfc207089081659651d2a4b8ab",
+    "category": "Regional IaaS",
+    "data_sources": 4,
+    "display_name": "Cleura",
+    "download_url": "https://github.com/cleura/terraform-provider-cleura/releases/download/v0.4.1/terraform-provider-cleura_0.4.1_linux_amd64.zip",
+    "downloads": 6323,
+    "ephemeral_resources": 0,
+    "families": 3,
+    "functions": 0,
+    "key": "cleura",
+    "name": "Cleura",
+    "provider_required": [],
+    "published_at": "2026-12-04T08:26:36.246926Z",
+    "registry": "https://registry.terraform.io/providers/cleura/cleura/0.4.1/docs",
+    "repo": "https://github.com/cleura/terraform-provider-cleura",
+    "resources": 7,
+    "schema_sha256": "adc2deaa1104b25395cb52a35f1ea4c7ff4de707cff5a20e407c48769aca85e3",
+    "source": "cleura/cleura",
+    "source_index": {
+      "documentation_paths": 15,
+      "example_paths": 21,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 15,
+      "revision": "v0.4.1",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "cleura_openstack_project",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "cleura_openstack_project",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "0.4.1"
+  },
+  {
+    "archive_sha256": "c012d98eef3db4ebdefff2c387fbbaf10b0f70b19fae8d7378b5c71a6c3fee41",
+    "category": "Analytics cloud",
+    "data_sources": 18,
+    "display_name": "ClickHouse Cloud",
+    "download_url": "https://github.com/ClickHouse/terraform-provider-clickhouse/releases/download/v3.53.0/terraform-provider-clickhouse_3.53.0_linux_amd64.zip",
+    "downloads": 15676744,
+    "ephemeral_resources": 0,
+    "families": 18,
+    "functions": 0,
+    "key": "clickhouse",
+    "name": "ClickHouse Cloud",
+    "provider_required": [],
+    "published_at": "2026-12-18T11:06:57Z",
+    "registry": "https://registry.terraform.io/providers/clickhouse/clickhouse/3.53.0/docs",
+    "repo": "https://github.com/ClickHouse/terraform-provider-clickhouse",
+    "resources": 40,
+    "schema_sha256": "5afbe115b347d8c5cd4d5baa8e7a23419434cb8c7f8e3200dfc7766e0d13ed23",
+    "source": "clickhouse/clickhouse",
+    "source_index": {
+      "documentation_paths": 60,
+      "example_paths": 222,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 59,
+      "revision": "v3.53.0",
+      "tree_sha": "f3dcb9564c62d5dc3ca17f79a586cfe38d9b12f1",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [
+            {
+              "severity": "error",
+              "summary": "Invalid Attribute Combination"
+            },
+            {
+              "severity": "error",
+              "summary": "Invalid Attribute Combination"
+            }
+          ],
+          "kind": "data",
+          "name": "clickhouse_role",
+          "valid": false
+        },
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "clickhouse_roles",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "clickhouse_roles",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "3.53.0"
+  },
+  {
+    "archive_sha256": "06ea58692ef8102784d333cd265c7d25d084c9b53c304ccff43d1be5f912fe66",
+    "category": "Managed messaging",
+    "data_sources": 14,
+    "display_name": "CloudAMQP",
+    "download_url": "https://github.com/cloudamqp/terraform-provider-cloudamqp/releases/download/v1.53.0/terraform-provider-cloudamqp_1.53.0_linux_amd64.zip",
+    "downloads": 8673334,
+    "ephemeral_resources": 0,
+    "families": 25,
+    "functions": 0,
+    "key": "cloudamqp",
+    "name": "CloudAMQP",
+    "provider_required": [],
+    "published_at": "2026-11-13T09:56:39.02892Z",
+    "registry": "https://registry.terraform.io/providers/cloudamqp/cloudamqp/1.53.0/docs",
+    "repo": "https://github.com/cloudamqp/terraform-provider-cloudamqp",
+    "resources": 31,
+    "schema_sha256": "d27228f06d1dedcf396c2817909c141887fc48cf6aad0849723293728c21a806",
+    "source": "cloudamqp/cloudamqp",
+    "source_index": {
+      "documentation_paths": 53,
+      "example_paths": 26,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 53,
+      "revision": "v1.53.0",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "cloudamqp_vpc",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "cloudamqp_vpc",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "1.53.0"
+  },
+  {
+    "archive_sha256": "f8bfefd2d043900033f13642ed3ee7306b2fea1dd9d31ac0a62a7c79259edf84",
+    "category": "Regional IaaS",
+    "data_sources": 9,
+    "display_name": "CloudSigma",
+    "download_url": "https://github.com/cloudsigma/terraform-provider-cloudsigma/releases/download/v2.9.0/terraform-provider-cloudsigma_2.9.0_linux_amd64.zip",
+    "downloads": 106989,
+    "ephemeral_resources": 0,
+    "families": 12,
+    "functions": 0,
+    "key": "cloudsigma",
+    "name": "CloudSigma",
+    "provider_required": [],
+    "published_at": "2024-07-28T17:34:22Z",
+    "registry": "https://registry.terraform.io/providers/cloudsigma/cloudsigma/2.9.0/docs",
+    "repo": "https://github.com/cloudsigma/terraform-provider-cloudsigma",
+    "resources": 5,
+    "schema_sha256": "a859d767eff59bb059e6374c249f1e0f6331611f0df3b9b8a7a31d99ba6e1b28",
+    "source": "cloudsigma/cloudsigma",
+    "source_index": {
+      "documentation_paths": 16,
+      "example_paths": 34,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 16,
+      "revision": "v2.9.0",
+      "tree_sha": "2067a2dd976512dfd6529db9dbff53879e5d7cef",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "cloudsigma_tag",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "cloudsigma_tag",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "2.9.0"
+  },
+  {
+    "archive_sha256": "c6f163f47417031866513538ff95cec2a4295f848988a258c8c448c361048e2a",
+    "category": "Managed database",
+    "data_sources": 9,
+    "display_name": "CockroachDB Cloud",
+    "download_url": "https://github.com/cockroachdb/terraform-provider-cockroach/releases/download/v1.27.0/terraform-provider-cockroach_1.27.0_linux_amd64.zip",
+    "downloads": 4226619,
+    "ephemeral_resources": 0,
+    "families": 26,
+    "functions": 0,
+    "key": "cockroach",
+    "name": "CockroachDB Cloud",
+    "provider_required": [],
+    "published_at": "2026-12-18T16:49:30Z",
+    "registry": "https://registry.terraform.io/providers/cockroachdb/cockroach/1.27.0/docs",
+    "repo": "https://github.com/cockroachdb/terraform-provider-cockroach",
+    "resources": 32,
+    "schema_sha256": "9e29098bd8971084129f5b7bcb00e05493d7d58e9ed1f51cce4fdfb1091e7f50",
+    "source": "cockroachdb/cockroach",
+    "source_index": {
+      "documentation_paths": 45,
+      "example_paths": 90,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 45,
+      "revision": "v1.27.0",
+      "tree_sha": "10da799299ccd9df6d7cbe1ddd55b0f522d19571",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "cockroach_folder",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "cockroach_folder",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "1.27.0"
+  },
+  {
+    "archive_sha256": "8b362d0157f5574880f9f1a65afa7082ca67c3853a0c4187845b65870ce7a9f7",
+    "category": "Streaming cloud",
+    "data_sources": 74,
+    "display_name": "Confluent Cloud",
+    "download_url": "https://github.com/confluentinc/terraform-provider-confluent/releases/download/v2.97.0/terraform-provider-confluent_2.97.0_linux_amd64.zip",
+    "downloads": 669902400,
+    "ephemeral_resources": 0,
+    "families": 44,
+    "functions": 0,
+    "key": "confluent",
+    "name": "Confluent Cloud",
+    "provider_required": [],
+    "published_at": "2026-12-18T02:38:25Z",
+    "registry": "https://registry.terraform.io/providers/confluentinc/confluent/2.97.0/docs",
+    "repo": "https://github.com/confluentinc/terraform-provider-confluent",
+    "resources": 70,
+    "schema_sha256": "cf87b334027f278a967e7959f4ecfef61a4b46ce5dd8d98d860ab15ceec27636",
+    "source": "confluentinc/confluent",
+    "source_index": {
+      "documentation_paths": 158,
+      "example_paths": 285,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 154,
+      "revision": "v2.97.0",
+      "tree_sha": "d499bb164ef4e2d93e01692bd42f20bc0097d4b0",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "confluent_tag",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "confluent_tag",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "2.97.0"
+  },
+  {
+    "archive_sha256": "9a04561ac972b035f98cf5a895043bd3c645a2beffac54b76993028edfbf46a4",
+    "category": "GPU cloud",
+    "data_sources": 22,
+    "display_name": "Crusoe Cloud",
+    "download_url": "https://github.com/crusoecloud/terraform-provider-crusoe/releases/download/v1.9.2/terraform-provider-crusoe_1.9.2_linux_amd64.zip",
+    "downloads": 463025,
+    "ephemeral_resources": 0,
+    "families": 12,
+    "functions": 0,
+    "key": "crusoe",
+    "name": "Crusoe Cloud",
+    "provider_required": [],
+    "published_at": "2026-12-11T20:16:29Z",
+    "registry": "https://registry.terraform.io/providers/crusoecloud/crusoe/1.9.2/docs",
+    "repo": "https://github.com/crusoecloud/terraform-provider-crusoe",
+    "resources": 20,
+    "schema_sha256": "910fa0cbace1e60a147141fcb1cf6e2f9556e9f8ec81bf22fe01485e879854d5",
+    "source": "crusoecloud/crusoe",
+    "source_index": {
+      "documentation_paths": 44,
+      "example_paths": 94,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 44,
+      "revision": "v1.9.2",
+      "tree_sha": "494ba4121fd4459f86aea8ff1721d261e65127a8",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "crusoe_vpc_network",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "crusoe_vpc_network",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "1.9.2"
+  },
+  {
+    "archive_sha256": "2ae706e5970a2459a39de32320b50ebba15e08df8468cd8d519524a13f4e31a2",
+    "category": "GPU cloud",
+    "data_sources": 7,
+    "display_name": "Cudo Compute",
+    "download_url": "https://github.com/cudoventures/terraform-provider-cudo/releases/download/v0.11.3/terraform-provider-cudo_0.11.3_linux_amd64.zip",
+    "downloads": 20368,
+    "ephemeral_resources": 0,
+    "families": 6,
+    "functions": 0,
+    "key": "cudocompute",
+    "name": "Cudo Compute",
+    "provider_required": [],
+    "published_at": "2026-01-05T16:08:34Z",
+    "registry": "https://registry.terraform.io/providers/cudoventures/cudo/0.11.3/docs",
+    "repo": "https://github.com/CudoVentures/terraform-provider-cudo",
+    "resources": 7,
+    "schema_sha256": "081b4a957d7ebb1edb361287de59c2b4f954d927cb9d470d11e718423066fbef",
+    "source": "cudoventures/cudo",
+    "source_index": {
+      "documentation_paths": 15,
+      "example_paths": 14,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 15,
+      "revision": "v0.11.3",
+      "tree_sha": "8dc518c123fdc2625484f4144b9b9b65bd13cbfd",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "cudo_network",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "cudo_network",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "0.11.3"
+  },
+  {
+    "archive_sha256": "9b4d541136707496d7dc805b9f64ee5dc3638f291d44a5b27b6e0a9dd3391e60",
+    "category": "Observability cloud",
+    "data_sources": 100,
+    "display_name": "Datadog",
+    "download_url": "https://github.com/DataDog/terraform-provider-datadog/releases/download/v4.34.0/terraform-provider-datadog_4.34.0_linux_amd64.zip",
+    "downloads": 684366105,
+    "ephemeral_resources": 0,
+    "families": 71,
+    "functions": 0,
+    "key": "datadog",
+    "name": "Datadog",
+    "provider_required": [],
+    "published_at": "2026-12-16T15:29:57Z",
+    "registry": "https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs",
+    "repo": "https://github.com/DataDog/terraform-provider-datadog",
+    "resources": 205,
+    "schema_sha256": "4c3b05f5177f77146f8169831080a1ba4bf05f443fbf0d678db73361fbf8a62a",
+    "source": "datadog/datadog",
+    "source_index": {
+      "documentation_paths": 312,
+      "example_paths": 435,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 311,
+      "revision": "v4.34.0",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "datadog_synthetics_locations",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "datadog_synthetics_locations",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "4.34.0"
+  },
+  {
+    "archive_sha256": "08d50e7de62fb9fc578290393e3d0d2b11690b456a8e660c249caa8fb41d112a",
+    "category": "Hybrid cloud",
+    "data_sources": 20,
+    "display_name": "Dell Infrastructure",
+    "download_url": "https://github.com/dell/terraform-provider-powerstore/releases/download/v1.3.1/terraform-provider-powerstore_1.3.1_linux_amd64.zip",
+    "downloads": 13118,
+    "ephemeral_resources": 0,
+    "families": 18,
+    "functions": 0,
+    "key": "dell",
+    "name": "Dell Infrastructure",
+    "provider_required": [],
+    "published_at": "2026-09-28T15:06:05Z",
+    "registry": "https://registry.terraform.io/providers/dell/powerstore/1.3.1/docs",
+    "repo": "https://github.com/dell/terraform-provider-powerstore",
+    "resources": 22,
+    "schema_sha256": "841018bc392d9a5c6b1bba4330e48fb8443456e8fc3f3b3db862c6104ac4d548",
+    "source": "dell/powerstore",
+    "source_index": {
+      "documentation_paths": 45,
+      "example_paths": 140,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 45,
+      "revision": "v1.3.1",
+      "tree_sha": "9f977bd23c55b47495b466bec94da5c46935c746",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "powerstore_host",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "powerstore_host",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "1.3.1"
+  },
+  {
+    "archive_sha256": "e40ccbffa6ea162db1fdac46a7696c4f2b54ecd5c8ccd9d80e123bc1ab7fe24e",
+    "category": "Search and analytics cloud",
+    "data_sources": 8,
+    "display_name": "Elastic Cloud",
+    "download_url": "https://github.com/elastic/terraform-provider-ec/releases/download/v0.15.0/terraform-provider-ec_0.15.0_linux_amd64.zip",
+    "downloads": 28318940,
+    "ephemeral_resources": 0,
+    "families": 13,
+    "functions": 0,
+    "key": "elastic",
+    "name": "Elastic Cloud",
+    "provider_required": [],
+    "published_at": "2026-11-19T17:41:32Z",
+    "registry": "https://registry.terraform.io/providers/elastic/ec/0.15.0/docs",
+    "repo": "https://github.com/elastic/terraform-provider-ec",
+    "resources": 11,
+    "schema_sha256": "5fd21ab5456034095cd721e3daef2e21ab79f8e3055f6e91d6fa9c650bd04eeb",
+    "source": "elastic/ec",
+    "source_index": {
+      "documentation_paths": 21,
+      "example_paths": 58,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 21,
+      "revision": "v0.15.0",
+      "tree_sha": "27cbe776af6044ce4053ed7a14d2d066e4a3288a",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "ec_elasticsearch_project",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "ec_elasticsearch_project",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "0.15.0"
+  },
+  {
+    "archive_sha256": "19bb60e8fbb75a77c78f7be3fad7bafa9f53684a66dfec201ed4d815381170f2",
+    "category": "Colocation and interconnection",
+    "data_sources": 51,
+    "display_name": "Equinix",
+    "download_url": "https://github.com/equinix/terraform-provider-equinix/releases/download/v5.4.1/terraform-provider-equinix_5.4.1_linux_amd64.zip",
+    "downloads": 7947093,
+    "ephemeral_resources": 0,
+    "families": 2,
+    "functions": 0,
+    "key": "equinix",
+    "name": "Equinix",
+    "provider_required": [],
+    "published_at": "2026-12-02T22:00:20.060412Z",
+    "registry": "https://registry.terraform.io/providers/equinix/equinix/5.4.1/docs",
+    "repo": "https://github.com/equinix/terraform-provider-equinix",
+    "resources": 28,
+    "schema_sha256": "86110de8c6c86f23cf5a246494a02a9d01a48f77458a741b05d6de356866e1a6",
+    "source": "equinix/equinix",
+    "source_index": {
+      "documentation_paths": 82,
+      "example_paths": 130,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 82,
+      "revision": "v5.4.1",
+      "tree_sha": "a34ef10db0e3575b49e5e3f9ba4a19d50e230e95",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "equinix_fabric_network",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "equinix_fabric_network",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "5.4.1"
+  },
+  {
+    "archive_sha256": "9c7e091e949bdb49f2930b896a1d0685276201b0dc9fccb573bf96d8fb58ed51",
+    "category": "Regional IaaS",
+    "data_sources": 28,
+    "display_name": "Exoscale",
+    "download_url": "https://github.com/exoscale/terraform-provider-exoscale/releases/download/v0.79.1/terraform-provider-exoscale_0.79.1_linux_amd64.zip",
+    "downloads": 5912604,
+    "ephemeral_resources": 0,
+    "families": 20,
+    "functions": 0,
+    "key": "exoscale",
+    "name": "Exoscale",
+    "provider_required": [],
+    "published_at": "2026-12-18T12:45:40.417033Z",
+    "registry": "https://registry.terraform.io/providers/exoscale/exoscale/0.79.1/docs",
+    "repo": "https://github.com/exoscale/terraform-provider-exoscale",
+    "resources": 49,
+    "schema_sha256": "ce363107138e947bef4d5c09fbff33db772cb8acb8c64fb0d06a631d261267d4",
+    "source": "exoscale/exoscale",
+    "source_index": {
+      "documentation_paths": 89,
+      "example_paths": 105,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 89,
+      "revision": "v0.79.1",
+      "tree_sha": "82cfd891290c9882c8cffdd6bcbdf0ac21667101",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "exoscale_vpc",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "exoscale_vpc",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "0.79.1"
+  },
+  {
+    "archive_sha256": "357e54c50d280f064cdccc92953d997130aa27314c7b8a6094a702654069603c",
+    "category": "Edge and CDN",
+    "data_sources": 56,
+    "display_name": "Fastly",
+    "download_url": "https://github.com/fastly/terraform-provider-fastly/releases/download/v10.6.0/terraform-provider-fastly_10.6.0_linux_amd64.zip",
+    "downloads": 26161639,
+    "ephemeral_resources": 0,
+    "families": 31,
+    "functions": 0,
+    "key": "fastly",
+    "name": "Fastly",
+    "provider_required": [],
+    "published_at": "2026-12-16T17:01:02Z",
+    "registry": "https://registry.terraform.io/providers/fastly/fastly/10.6.0/docs",
+    "repo": "https://github.com/fastly/terraform-provider-fastly",
+    "resources": 59,
+    "schema_sha256": "743b122be5207537dd4f1407a8d1d823f95408665a5bfd0aa039cde7d4be050c",
+    "source": "fastly/fastly",
+    "source_index": {
+      "documentation_paths": 130,
+      "example_paths": 134,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 128,
+      "revision": "v10.6.0",
+      "tree_sha": "5996b3b31b8f8daa2b76c5d016c13be5a5f49d21",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "fastly_bot_management_workspace",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "fastly_bot_management_workspace",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "10.6.0"
+  },
+  {
+    "archive_sha256": "a82abfd4795eebd27972ef2a7a56318ff406e1ed3fce2bcd95c64aa96e070333",
+    "category": "Application hosting",
+    "data_sources": 4,
+    "display_name": "Fly.io",
+    "download_url": "https://github.com/fly-apps/terraform-provider-fly/releases/download/v0.0.23/terraform-provider-fly_0.0.23_linux_amd64.zip",
+    "downloads": 158977,
+    "ephemeral_resources": 0,
+    "families": 5,
+    "functions": 0,
+    "key": "fly",
+    "name": "Fly.io",
+    "provider_required": [],
+    "published_at": "2023-06-22T19:14:37Z",
+    "registry": "https://registry.terraform.io/providers/fly-apps/fly/0.0.23/docs",
+    "repo": "https://github.com/fly-apps/terraform-provider-fly",
+    "resources": 5,
+    "schema_sha256": "15f48cffb521df8010bf51b9ca77ca87f93182cd5b68473c9cb95343a7a72942",
+    "source": "fly-apps/fly",
+    "source_index": {
+      "documentation_paths": 10,
+      "example_paths": 13,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 10,
+      "revision": "v0.0.23",
+      "tree_sha": "195a1a6a4a59a393140a7c070c2a909284f25d56",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "fly_app",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "fly_app",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "0.0.23"
+  },
+  {
+    "archive_sha256": "8d4ba475fd8e33801aab4572c8bef0afd5eab7074c8f83b01f217a4142a33b9d",
+    "category": "Observability cloud",
+    "data_sources": 50,
+    "display_name": "Grafana Cloud",
+    "download_url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v5.3.0/terraform-provider-grafana_5.3.0_linux_amd64.zip",
+    "downloads": 267104099,
+    "ephemeral_resources": 0,
+    "families": 40,
+    "functions": 2,
+    "key": "grafana",
+    "name": "Grafana Cloud",
+    "provider_required": [],
+    "published_at": "2026-12-15T00:16:31Z",
+    "registry": "https://registry.terraform.io/providers/grafana/grafana/5.3.0/docs",
+    "repo": "https://github.com/grafana/terraform-provider-grafana",
+    "resources": 137,
+    "schema_sha256": "866e4038b392a5569fd99e7cb49c87307a537fdfff9b16b1c6582519abb0c8c4",
+    "source": "grafana/grafana",
+    "source_index": {
+      "documentation_paths": 190,
+      "example_paths": 398,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 190,
+      "revision": "v5.3.0",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "grafana_cloud_private_data_source_connect_network",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "grafana_cloud_private_data_source_connect_network",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "5.3.0"
+  },
+  {
+    "archive_sha256": "a88a72cd97be2d328f1b651e6b580f0241c441e77f4cb55c09588ec085f87540",
+    "category": "Application hosting",
+    "data_sources": 7,
+    "display_name": "Heroku",
+    "download_url": "https://github.com/heroku/terraform-provider-heroku/releases/download/v5.4.2/terraform-provider-heroku_5.4.2_linux_amd64.zip",
+    "downloads": 11008510,
+    "ephemeral_resources": 0,
+    "families": 16,
+    "functions": 0,
+    "key": "heroku",
+    "name": "Heroku",
+    "provider_required": [],
+    "published_at": "2026-10-22T17:44:20.099674Z",
+    "registry": "https://registry.terraform.io/providers/heroku/heroku/5.4.2/docs",
+    "repo": "https://github.com/heroku/terraform-provider-heroku",
+    "resources": 29,
+    "schema_sha256": "aa01b32db8ae2ecd11eb60e683d40b298405dba812ee5554ee397850c13983cc",
+    "source": "heroku/heroku",
+    "source_index": {
+      "documentation_paths": 39,
+      "example_paths": 0,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 39,
+      "revision": "v5.4.2",
+      "tree_sha": "f4e8c7bdbb98c3aa29ce81b7f7f17c124167a21a",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "heroku_app",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "heroku_app",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "5.4.2"
+  },
+  {
+    "archive_sha256": "c07db00fc961cd507b19df74ea53b43f8a1ac82f2ca349919deca844507f2537",
+    "category": "Bare metal and IaaS",
+    "data_sources": 7,
+    "display_name": "Hivelocity",
+    "download_url": "https://github.com/hivelocity/terraform-provider-hivelocity/releases/download/v0.7.9/terraform-provider-hivelocity_0.7.9_linux_amd64.zip",
+    "downloads": 39114,
+    "ephemeral_resources": 0,
+    "families": 8,
+    "functions": 0,
+    "key": "hivelocity",
+    "name": "Hivelocity",
+    "provider_required": [
+      "api_key"
+    ],
+    "published_at": "2023-08-21T18:21:30Z",
+    "registry": "https://registry.terraform.io/providers/hivelocity/hivelocity/0.7.9/docs",
+    "repo": "https://github.com/hivelocity/terraform-provider-hivelocity",
+    "resources": 5,
+    "schema_sha256": "77e68f2a2487f01c85f6685c148550eeed8358d5c07dcb4ed90d0de875e36201",
+    "source": "hivelocity/hivelocity",
+    "source_index": {
+      "documentation_paths": 13,
+      "example_paths": 14,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 13,
+      "revision": "v0.7.9",
+      "tree_sha": "3bd2e63f9c3390992830e5b8dd296bbdedd16c00",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "hivelocity_device",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "hivelocity_device",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "0.7.9"
+  },
+  {
+    "archive_sha256": "20dfe412137bf451ffbfe95595adaf97742f0e5a8d8e4b7087dacd0ce343ac3c",
+    "category": "Regional IaaS",
+    "data_sources": 5,
+    "display_name": "Infomaniak",
+    "download_url": "https://github.com/Infomaniak/terraform-provider-infomaniak/releases/download/v1.4.1/terraform-provider-infomaniak_1.4.1_linux_amd64.zip",
+    "downloads": 104877,
+    "ephemeral_resources": 0,
+    "families": 4,
+    "functions": 0,
+    "key": "infomaniak",
+    "name": "Infomaniak",
+    "provider_required": [
+      "token"
+    ],
+    "published_at": "2026-04-16T10:12:53Z",
+    "registry": "https://registry.terraform.io/providers/infomaniak/infomaniak/1.4.1/docs",
+    "repo": "https://github.com/Infomaniak/terraform-provider-infomaniak",
+    "resources": 6,
+    "schema_sha256": "bb5e504a3b7d0ea8d48c1ec8c0c5d3816a0ac212bad1f380b92e33e338ed38d7",
+    "source": "infomaniak/infomaniak",
+    "source_index": {
+      "documentation_paths": 12,
+      "example_paths": 15,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 12,
+      "revision": "v1.4.1",
+      "tree_sha": "c97bb9a822bb7e9f435f71c832863c882d5d7e78",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "infomaniak_dbaas_constants",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "infomaniak_dbaas_constants",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "1.4.1"
+  },
+  {
+    "archive_sha256": "f89b8be17b4e05d5b0c1e1d7ee57464ac1d9c33f24014c857dfb5cc99769ea92",
+    "category": "Regional IaaS",
+    "data_sources": 105,
+    "display_name": "IONOS Cloud",
+    "download_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_linux_amd64.zip",
+    "downloads": 7005033,
+    "ephemeral_resources": 1,
+    "families": 48,
+    "functions": 0,
+    "key": "ionos",
+    "name": "IONOS Cloud",
+    "provider_required": [],
+    "published_at": "2026-12-02T09:37:43Z",
+    "registry": "https://registry.terraform.io/providers/ionos-cloud/ionoscloud/6.7.44/docs",
+    "repo": "https://github.com/ionos-cloud/terraform-provider-ionoscloud",
+    "resources": 77,
+    "schema_sha256": "211eabcf3ecf67be373066cbe10df6c0907567e8e74866da0fb0e7fa37bcab6f",
+    "source": "ionos-cloud/ionoscloud",
+    "source_index": {
+      "documentation_paths": 196,
+      "example_paths": 9,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 195,
+      "revision": "v6.7.44",
+      "tree_sha": "111752ea922271ab34fa1fd8013437f551ad9cf2",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "ionoscloud_s3_bucket",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "ionoscloud_s3_bucket",
+      "validated": true
+    },
+    "tier": "partner-premier",
+    "verified": true,
+    "version": "6.7.44"
+  },
+  {
+    "archive_sha256": "aaf95f6086303bee7b3db1a86ee0104ca2ac1e15d813497e5fc936e21f37df90",
+    "category": "Regional IaaS",
+    "data_sources": 82,
+    "display_name": "KakaoCloud",
+    "download_url": "https://github.com/kakaoenterprise/terraform-provider-kakaocloud/releases/download/v0.5.2/terraform-provider-kakaocloud_0.5.2_linux_amd64.zip",
+    "downloads": 35898,
+    "ephemeral_resources": 0,
+    "families": 23,
+    "functions": 0,
+    "key": "kakaocloud",
+    "name": "KakaoCloud",
+    "provider_required": [],
+    "published_at": "2026-10-23T05:32:56.428125Z",
+    "registry": "https://registry.terraform.io/providers/kakaoenterprise/kakaocloud/0.5.2/docs",
+    "repo": "https://github.com/kakaoenterprise/terraform-provider-kakaocloud",
+    "resources": 37,
+    "schema_sha256": "d43b238e40f6fe1a958640977b6e90726cc2bbef4494d299c91823e983bb62d5",
+    "source": "kakaoenterprise/kakaocloud",
+    "source_index": {
+      "documentation_paths": 128,
+      "example_paths": 0,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 128,
+      "revision": "v0.5.2",
+      "tree_sha": "f5b03eb219e0962cf6ad541e7ab2de5e28754ab4",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "kakaocloud_vpc",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "kakaocloud_vpc",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "0.5.2"
+  },
+  {
+    "archive_sha256": "cf1d7c2a0f2b4219d824e9be1d5486e84bb923d4047e29125a01ab0a6dc9a991",
+    "category": "Regional IaaS",
+    "data_sources": 100,
+    "display_name": "Kingsoft Cloud",
+    "download_url": "https://github.com/kingsoftcloud/terraform-provider-ksyun/releases/download/v1.27.5/terraform-provider-ksyun_1.27.5_linux_amd64.zip",
+    "downloads": 187322,
+    "ephemeral_resources": 0,
+    "families": 75,
+    "functions": 0,
+    "key": "kingsoft",
+    "name": "Kingsoft Cloud",
+    "provider_required": [],
+    "published_at": "2026-12-16T06:33:41Z",
+    "registry": "https://registry.terraform.io/providers/kingsoftcloud/ksyun/1.27.5/docs",
+    "repo": "https://github.com/kingsoftcloud/terraform-provider-ksyun",
+    "resources": 122,
+    "schema_sha256": "1e4c3460c702e27749ece22b0ff946ffda64676078114425bd82fca1f2680679",
+    "source": "kingsoftcloud/ksyun",
+    "source_index": {
+      "documentation_paths": 216,
+      "example_paths": 147,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 216,
+      "revision": "v1.27.5",
+      "tree_sha": "b9621d582a855bb3737b09a79baf645f7da046be",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "ksyun_vpc",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "ksyun_vpc",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "1.27.5"
+  },
+  {
+    "archive_sha256": "8bc15b083be0941caf905deb1ef19bce01e8fe135d203ebd7dd8ff29b3203b68",
+    "category": "Application hosting",
+    "data_sources": 5,
+    "display_name": "Koyeb",
+    "download_url": "https://github.com/koyeb/terraform-provider-koyeb/releases/download/v0.2.0/terraform-provider-koyeb_0.2.0_linux_amd64.zip",
+    "downloads": 33974,
+    "ephemeral_resources": 0,
+    "families": 5,
+    "functions": 0,
+    "key": "koyeb",
+    "name": "Koyeb",
+    "provider_required": [],
+    "published_at": "2026-09-24T07:13:35Z",
+    "registry": "https://registry.terraform.io/providers/koyeb/koyeb/0.2.0/docs",
+    "repo": "https://github.com/koyeb/terraform-provider-koyeb",
+    "resources": 7,
+    "schema_sha256": "6d7863c017ca9b7955131847a2227f510944014516f201d7eeff50ce7768a131",
+    "source": "koyeb/koyeb",
+    "source_index": {
+      "documentation_paths": 13,
+      "example_paths": 14,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 13,
+      "revision": "v0.2.0",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "koyeb_app",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "koyeb_app",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "0.2.0"
+  },
+  {
+    "archive_sha256": "446c07bd886eb41fa55541bcb7c33271a379f17131155ab07a3be2e126f75f04",
+    "category": "Hosting and IaaS",
+    "data_sources": 15,
+    "display_name": "Leaseweb",
+    "download_url": "https://github.com/leaseweb/terraform-provider-leaseweb/releases/download/v1.32.1/terraform-provider-leaseweb_1.32.1_linux_amd64.zip",
+    "downloads": 42606,
+    "ephemeral_resources": 0,
+    "families": 4,
+    "functions": 0,
+    "key": "leaseweb",
+    "name": "Leaseweb",
+    "provider_required": [],
+    "published_at": "2026-10-23T11:43:47Z",
+    "registry": "https://registry.terraform.io/providers/leaseweb/leaseweb/1.32.1/docs",
+    "repo": "https://github.com/LeaseWeb/terraform-provider-leaseweb",
+    "resources": 16,
+    "schema_sha256": "37aec4f057fa237b57c6959ed78bb148004858c4cb392292f773bc091beb94ff",
+    "source": "leaseweb/leaseweb",
+    "source_index": {
+      "documentation_paths": 32,
+      "example_paths": 44,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 32,
+      "revision": "v1.32.1",
+      "tree_sha": "508ef21812c25306035d396e26246a58cdc7b3d4",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "leaseweb_public_cloud_images",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "leaseweb_public_cloud_images",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "1.32.1"
+  },
+  {
+    "archive_sha256": "39504dbb4fbe9cddd8a4768889210e7953c529533a90408635f013faeb7e4cea",
+    "category": "Bare-metal infrastructure",
+    "data_sources": 18,
+    "display_name": "Canonical MAAS",
+    "download_url": "https://github.com/canonical/terraform-provider-maas/releases/download/v2.10.0/terraform-provider-maas_2.10.0_linux_amd64.zip",
+    "downloads": 1204183,
+    "ephemeral_resources": 0,
+    "families": 28,
+    "functions": 0,
+    "key": "maas",
+    "name": "Canonical MAAS",
+    "provider_required": [],
+    "published_at": "2026-09-09T10:48:37Z",
+    "registry": "https://registry.terraform.io/providers/canonical/maas/2.10.0/docs",
+    "repo": "https://github.com/canonical/terraform-provider-maas",
+    "resources": 36,
+    "schema_sha256": "154bdb534c60729e7caf87030dd9dca081667a7ffb98104b39bdf42c9ccec8f5",
+    "source": "canonical/maas",
+    "source_index": {
+      "documentation_paths": 56,
+      "example_paths": 92,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 56,
+      "revision": "v2.10.0",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "maas_tag",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "maas_tag",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "2.10.0"
+  },
+  {
+    "archive_sha256": "1cb7975e7dd4184c3334778a3211d35d4b7ba1618fdeab584e118200bfe8eea4",
+    "category": "Interconnection",
+    "data_sources": 12,
+    "display_name": "Megaport",
+    "download_url": "https://github.com/megaport/terraform-provider-megaport/releases/download/v1.29.3/terraform-provider-megaport_1.29.3_linux_amd64.zip",
+    "downloads": 3958138,
+    "ephemeral_resources": 0,
+    "families": 18,
+    "functions": 0,
+    "key": "megaport",
+    "name": "Megaport",
+    "provider_required": [],
+    "published_at": "2026-12-10T19:06:25Z",
+    "registry": "https://registry.terraform.io/providers/megaport/megaport/1.29.3/docs",
+    "repo": "https://github.com/megaport/terraform-provider-megaport",
+    "resources": 14,
+    "schema_sha256": "be2b65e96f7508f12545633d327b07e0ad8c24efb54e4ac88fdb0fa416aae81c",
+    "source": "megaport/megaport",
+    "source_index": {
+      "documentation_paths": 42,
+      "example_paths": 74,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 42,
+      "revision": "v1.29.3",
+      "tree_sha": "a975a9bc628cc6ecbff9bafee7ac1ae02e033f7c",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "megaport_location",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "megaport_location",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "1.29.3"
+  },
+  {
+    "archive_sha256": "d34b69ced15067ac66f08e8d6ba03c4f0f9fe9084f2d9049c86050d5bedfd90e",
+    "category": "Private object storage",
+    "data_sources": 56,
+    "display_name": "MinIO",
+    "download_url": "https://github.com/aminueza/terraform-provider-minio/releases/download/v3.49.0/terraform-provider-minio_3.49.0_linux_amd64.zip",
+    "downloads": 23095993,
+    "ephemeral_resources": 1,
+    "families": 24,
+    "functions": 0,
+    "key": "minio",
+    "name": "MinIO",
+    "provider_required": [
+      "minio_server"
+    ],
+    "published_at": "2026-12-19T00:26:13Z",
+    "registry": "https://registry.terraform.io/providers/aminueza/minio/3.49.0/docs",
+    "repo": "https://github.com/aminueza/terraform-provider-minio",
+    "resources": 75,
+    "schema_sha256": "77d04bb057b96228df423cf7df1f9c4dd4f1bbafb678d332e10d1d9cbd9b72e0",
+    "source": "aminueza/minio",
+    "source_index": {
+      "documentation_paths": 146,
+      "example_paths": 203,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 142,
+      "revision": "v3.49.0",
+      "tree_sha": "2a6f65763afde61e5caf0f3ef98ac10cde30ccf0",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "minio_s3_bucket",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "minio_s3_bucket",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "3.49.0"
+  },
+  {
+    "archive_sha256": "6535f77bf248aa1ec0b96039549557c9cd9c2c15c01149a655e82971ab5ce088",
+    "category": "Database cloud",
+    "data_sources": 163,
+    "display_name": "MongoDB Atlas",
+    "download_url": "https://github.com/mongodb/terraform-provider-mongodbatlas/releases/download/v2.23.0/terraform-provider-mongodbatlas_2.23.0_linux_amd64.zip",
+    "downloads": 110068002,
+    "ephemeral_resources": 1,
+    "families": 45,
+    "functions": 0,
+    "key": "mongodb",
+    "name": "MongoDB Atlas",
+    "provider_required": [],
+    "published_at": "2026-12-03T14:10:55.354598Z",
+    "registry": "https://registry.terraform.io/providers/mongodb/mongodbatlas/2.23.0/docs",
+    "repo": "https://github.com/mongodb/terraform-provider-mongodbatlas",
+    "resources": 86,
+    "schema_sha256": "90bab88d7df649b8da1d98bb8d09c88c312d9e24771993bb5d8a17da251a4e6b",
+    "source": "mongodb/mongodbatlas",
+    "source_index": {
+      "documentation_paths": 312,
+      "example_paths": 901,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 312,
+      "revision": "v2.23.0",
+      "tree_sha": "d2f8e3ff1a0f45634b136182137aeb0ff07f9293",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "mongodbatlas_project",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "mongodbatlas_project",
+      "validated": true
+    },
+    "tier": "partner-premier",
+    "verified": true,
+    "version": "2.23.0"
+  },
+  {
+    "archive_sha256": "2e11ed0b26d06aea73f5c1c9290d6e6620d7c00dbc8c74bd91da96eaa3a6ee70",
+    "category": "GPU cloud",
+    "data_sources": 67,
+    "display_name": "Nebius AI Cloud",
+    "download_url": "https://github.com/nebius/terraform-provider-nebius/releases/download/v0.6.99/terraform-provider-nebius_0.6.99_linux_amd64.zip",
+    "downloads": 838633,
+    "ephemeral_resources": 6,
+    "families": 20,
+    "functions": 0,
+    "key": "nebius",
+    "name": "Nebius AI Cloud",
+    "provider_required": [],
+    "published_at": "2026-12-17T09:43:47.979551Z",
+    "registry": "https://registry.terraform.io/providers/nebius/nebius/0.6.99/docs",
+    "repo": "https://github.com/nebius/terraform-provider-nebius",
+    "resources": 54,
+    "schema_sha256": "f670f16406e990394e39fe71cf58088a050c215b5f47831e709fe65b25641665",
+    "source": "nebius/nebius",
+    "source_index": {
+      "documentation_paths": 133,
+      "example_paths": 24,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 133,
+      "revision": "v0.6.99",
+      "tree_sha": "414fe1922f0283e75150ae77018ae7773f4275cb",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "nebius_vpc_v1_network",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "nebius_vpc_v1_network",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "0.6.99"
+  },
+  {
+    "archive_sha256": "136ad6984a8823f36f4cac32d7e46a567a06dc08d097d086e8c8849914007cb4",
+    "category": "Managed Postgres",
+    "data_sources": 5,
+    "display_name": "Neon",
+    "download_url": "https://github.com/kislerdm/terraform-provider-neon/releases/download/v0.18.0/terraform-provider-neon_0.18.0_linux_amd64.zip",
+    "downloads": 2489346,
+    "ephemeral_resources": 0,
+    "families": 10,
+    "functions": 0,
+    "key": "neon",
+    "name": "Neon",
+    "provider_required": [],
+    "published_at": "2026-09-11T23:27:05Z",
+    "registry": "https://registry.terraform.io/providers/kislerdm/neon/0.18.0/docs",
+    "repo": "https://github.com/kislerdm/terraform-provider-neon",
+    "resources": 12,
+    "schema_sha256": "e5f30f85bea232ebabd635bc5bd77b80ddfb8a0f679da0e6e38e7d5dc2fbe5b0",
+    "source": "kislerdm/neon",
+    "source_index": {
+      "documentation_paths": 19,
+      "example_paths": 14,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 19,
+      "revision": "v0.18.0",
+      "tree_sha": "9df0b432cab0f0ef8752d68477256ebb5df09e2f",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "neon_project",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "neon_project",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "0.18.0"
+  },
+  {
+    "archive_sha256": "45ddd814bef13852016fb5ed38a5cc65ff8744aeca3384410855abbfd1ab3bf0",
+    "category": "Application hosting",
+    "data_sources": 5,
+    "display_name": "Netlify",
+    "download_url": "https://github.com/netlify/terraform-provider-netlify/releases/download/v0.4.4/terraform-provider-netlify_0.4.4_linux_amd64.zip",
+    "downloads": 131888,
+    "ephemeral_resources": 0,
+    "families": 9,
+    "functions": 0,
+    "key": "netlify",
+    "name": "Netlify",
+    "provider_required": [],
+    "published_at": "2026-06-18T15:31:51Z",
+    "registry": "https://registry.terraform.io/providers/netlify/netlify/0.4.4/docs",
+    "repo": "https://github.com/netlify/terraform-provider-netlify",
+    "resources": 12,
+    "schema_sha256": "b3c44e66e653a4562b3d53459081c06df634bd05b939157e464a29e47fa5f09d",
+    "source": "netlify/netlify",
+    "source_index": {
+      "documentation_paths": 18,
+      "example_paths": 37,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 18,
+      "revision": "v0.4.4",
+      "tree_sha": "96104f1b26d4e4b2f543c0597ed6f9818f9e2781",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [
+            {
+              "severity": "error",
+              "summary": "Invalid Attribute Combination"
+            }
+          ],
+          "kind": "data",
+          "name": "netlify_dns_zone",
+          "valid": false
+        },
+        {
+          "diagnostics": [
+            {
+              "severity": "error",
+              "summary": "Invalid Attribute Combination"
+            }
+          ],
+          "kind": "data",
+          "name": "netlify_site",
+          "valid": false
+        },
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "netlify_team",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "netlify_team",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "0.4.4"
+  },
+  {
+    "archive_sha256": "8c1f7f82925d9b26c54438e15ab7c8d9922672b61ae537954a9ec30b0e0c5ed6",
+    "category": "Regional IaaS",
+    "data_sources": 54,
+    "display_name": "NHN Cloud",
+    "download_url": "https://github.com/nhn-cloud/terraform-provider-nhncloud/releases/download/v1.0.10/terraform-provider-nhncloud_1.0.10_linux_amd64.zip",
+    "downloads": 51001,
+    "ephemeral_resources": 0,
+    "families": 16,
+    "functions": 0,
+    "key": "nhn",
+    "name": "NHN Cloud",
+    "provider_required": [],
+    "published_at": "2026-08-25T00:47:09Z",
+    "registry": "https://registry.terraform.io/providers/nhn-cloud/nhncloud/1.0.10/docs",
+    "repo": "https://github.com/nhn-cloud/terraform-provider-nhncloud",
+    "resources": 111,
+    "schema_sha256": "9892af382db2eadbbac24e813c164f2282df6c2131c77ec3b7440c3c0bd34144",
+    "source": "nhn-cloud/nhncloud",
+    "source_index": {
+      "documentation_paths": 43,
+      "example_paths": 11,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 43,
+      "revision": "v1.0.10",
+      "tree_sha": "60dfdf570e5363f4da99ad47185e826a810e61bb",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "nhncloud_dns_zone_v2",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "nhncloud_dns_zone_v2",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "1.0.10"
+  },
+  {
+    "archive_sha256": "271e5967b30c877d78873c2263c954f825e4597561ed3e27ef839713db29fd35",
+    "category": "Enterprise IaaS",
+    "data_sources": 41,
+    "display_name": "NTT Enterprise Cloud",
+    "download_url": "https://github.com/nttcom/terraform-provider-ecl/releases/download/v2.15.0/terraform-provider-ecl_2.15.0_linux_amd64.zip",
+    "downloads": 82208,
+    "ephemeral_resources": 0,
+    "families": 13,
+    "functions": 0,
+    "key": "ntt",
+    "name": "NTT Enterprise Cloud",
+    "provider_required": [],
+    "published_at": "2026-11-26T04:38:27Z",
+    "registry": "https://registry.terraform.io/providers/nttcom/ecl/2.15.0/docs",
+    "repo": "https://github.com/nttcom/terraform-provider-ecl",
+    "resources": 46,
+    "schema_sha256": "600dbb4bc3c8fdb8ba06d127d3e990d23afccf97bba0eb4fcb24d8d544f03561",
+    "source": "nttcom/ecl",
+    "source_index": {
+      "documentation_paths": 88,
+      "example_paths": 12,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 88,
+      "revision": "v2.15.0",
+      "tree_sha": "1590a736a4e06ee293873604f2c229196a50c194",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "ecl_dns_zone_v2",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "ecl_dns_zone_v2",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "2.15.0"
+  },
+  {
+    "archive_sha256": "831bebcbb43e41773ea92b339a4f8a2d11f9e8992bd566b9dd1988bf2d31f7d1",
+    "category": "Private cloud",
+    "data_sources": 232,
+    "display_name": "Nutanix",
+    "download_url": "https://github.com/nutanix/terraform-provider-nutanix/releases/download/v2.5.1/terraform-provider-nutanix_2.5.1_linux_amd64.zip",
+    "downloads": 5649078,
+    "ephemeral_resources": 0,
+    "families": 83,
+    "functions": 0,
+    "key": "nutanix",
+    "name": "Nutanix",
+    "provider_required": [],
+    "published_at": "2026-11-12T22:09:38Z",
+    "registry": "https://registry.terraform.io/providers/nutanix/nutanix/2.5.1/docs",
+    "repo": "https://github.com/nutanix/terraform-provider-nutanix",
+    "resources": 152,
+    "schema_sha256": "29cd335e6870a625c9984f10d39a6593246a0ba95451481b1c228c411943324a",
+    "source": "nutanix/nutanix",
+    "source_index": {
+      "documentation_paths": 383,
+      "example_paths": 322,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 383,
+      "revision": "v2.5.1",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "nutanix_vpc",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "nutanix_vpc",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "2.5.1"
+  },
+  {
+    "archive_sha256": "e051a66a8427658a6031c28221795b696461ce2d23a157864f4159a023edb34b",
+    "category": "AI cloud API",
+    "data_sources": 69,
+    "display_name": "OpenAI",
+    "download_url": "https://github.com/openai/terraform-provider-openai/releases/download/v2.4.0/terraform-provider-openai_2.4.0_linux_amd64.zip",
+    "downloads": 239848,
+    "ephemeral_resources": 0,
+    "families": 18,
+    "functions": 0,
+    "key": "openai",
+    "name": "OpenAI",
+    "provider_required": [],
+    "published_at": "2026-12-16T16:12:08.717087Z",
+    "registry": "https://registry.terraform.io/providers/openai/openai/2.4.0/docs",
+    "repo": "https://github.com/openai/terraform-provider-openai",
+    "resources": 44,
+    "schema_sha256": "2fb7fb5b3d8ee34a9c7514e509d4f0690bb0edc21f088e8c5753e1bb0879172d",
+    "source": "openai/openai",
+    "source_index": {
+      "documentation_paths": 118,
+      "example_paths": 159,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 117,
+      "revision": "v2.4.0",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "openai_project",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "openai_project",
+      "validated": true
+    },
+    "tier": "partner-premier",
+    "verified": true,
+    "version": "2.4.0"
+  },
+  {
+    "archive_sha256": "31eb3dbacc001274d6e83bb4a28759cee0ff44391b804a3b0b994e8856eff32d",
+    "category": "Private cloud software",
+    "data_sources": 69,
+    "display_name": "OpenStack",
+    "download_url": "https://github.com/terraform-provider-openstack/terraform-provider-openstack/releases/download/v3.6.0/terraform-provider-openstack_3.6.0_linux_amd64.zip",
+    "downloads": 137736771,
+    "ephemeral_resources": 0,
+    "families": 19,
+    "functions": 0,
+    "key": "openstack",
+    "name": "OpenStack",
+    "provider_required": [],
+    "published_at": "2026-12-15T14:07:12Z",
+    "registry": "https://registry.terraform.io/providers/terraform-provider-openstack/openstack/3.6.0/docs",
+    "repo": "https://github.com/terraform-provider-openstack/terraform-provider-openstack",
+    "resources": 112,
+    "schema_sha256": "9896cd7d3f8f45b172e849cca4e66d676be0becb34ac2554049c1ddd7c5f83f2",
+    "source": "terraform-provider-openstack/openstack",
+    "source_index": {
+      "documentation_paths": 184,
+      "example_paths": 11,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 184,
+      "revision": "v3.6.0",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "openstack_fw_rule_v2",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "openstack_fw_rule_v2",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "3.6.0"
+  },
+  {
+    "archive_sha256": "84072b2a43bdb03812bdc58cdb0d66cd5c120056debbb1a4121a52f13eed94c8",
+    "category": "Regional IaaS",
+    "data_sources": 215,
+    "display_name": "Open Telekom Cloud",
+    "download_url": "https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud/releases/download/v1.37.16/terraform-provider-opentelekomcloud_1.37.16_linux_amd64.zip",
+    "downloads": 8645495,
+    "ephemeral_resources": 0,
+    "families": 63,
+    "functions": 0,
+    "key": "opentelekom",
+    "name": "Open Telekom Cloud",
+    "provider_required": [],
+    "published_at": "2026-12-17T11:54:40.829197Z",
+    "registry": "https://registry.terraform.io/providers/opentelekomcloud/opentelekomcloud/1.37.16/docs",
+    "repo": "https://github.com/opentelekomcloud/terraform-provider-opentelekomcloud",
+    "resources": 358,
+    "schema_sha256": "17e32b5e8ae76da8f9b71ef04827750e63c8596170305197d08cd9529002b6ff",
+    "source": "opentelekomcloud/opentelekomcloud",
+    "source_index": {
+      "documentation_paths": 574,
+      "example_paths": 36,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 574,
+      "revision": "v1.37.16",
+      "tree_sha": "8f02bcdfd54ec94daeea0e912cc1d5338e5e02c9",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "opentelekomcloud_s3_bucket",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "opentelekomcloud_s3_bucket",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "1.37.16"
+  },
+  {
+    "archive_sha256": "13a4c207a1d3e5e4ab9a3fcbc1a206ffcd0d579f37aaff64477322d7827eee8a",
+    "category": "Regional IaaS",
+    "data_sources": 117,
+    "display_name": "Orange Business Flexible Engine",
+    "download_url": "https://github.com/FlexibleEngineCloud/terraform-provider-flexibleengine/releases/download/v1.46.0/terraform-provider-flexibleengine_1.46.0_linux_amd64.zip",
+    "downloads": 6460234,
+    "ephemeral_resources": 0,
+    "families": 56,
+    "functions": 0,
+    "key": "orange",
+    "name": "Orange Business Flexible Engine",
+    "provider_required": [
+      "region"
+    ],
+    "published_at": "2024-03-20T08:12:46Z",
+    "registry": "https://registry.terraform.io/providers/flexibleenginecloud/flexibleengine/1.46.0/docs",
+    "repo": "https://github.com/FlexibleEngineCloud/terraform-provider-flexibleengine",
+    "resources": 243,
+    "schema_sha256": "b88e57fc9f4249503a992cbbbe874d814dc37a3e9e2155424691279aad2046e0",
+    "source": "flexibleenginecloud/flexibleengine",
+    "source_index": {
+      "documentation_paths": 358,
+      "example_paths": 13,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 358,
+      "revision": "v1.46.0",
+      "tree_sha": "daeea5203b02b7885cf83cfdc7f597802ea453fb",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "flexibleengine_cce_namespace",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "flexibleengine_cce_namespace",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "1.46.0"
+  },
+  {
+    "archive_sha256": "2944a02505486416e416b38874f7dcbe8b8ea13073f369b21b7199dc0e5297f3",
+    "category": "Interconnection",
+    "data_sources": 31,
+    "display_name": "PacketFabric",
+    "download_url": "https://github.com/PacketFabric/terraform-provider-packetfabric/releases/download/v1.9.3/terraform-provider-packetfabric_1.9.3_linux_amd64.zip",
+    "downloads": 100495,
+    "ephemeral_resources": 0,
+    "families": 20,
+    "functions": 0,
+    "key": "packetfabric",
+    "name": "PacketFabric",
+    "provider_required": [],
+    "published_at": "2024-11-27T13:28:39Z",
+    "registry": "https://registry.terraform.io/providers/packetfabric/packetfabric/1.9.3/docs",
+    "repo": "https://github.com/PacketFabric/terraform-provider-packetfabric",
+    "resources": 42,
+    "schema_sha256": "e334ea3167d0d81f049d81be29bf4527fe8e8bcff044c0516685db2805fe4442",
+    "source": "packetfabric/packetfabric",
+    "source_index": {
+      "documentation_paths": 78,
+      "example_paths": 224,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 78,
+      "revision": "v1.9.3",
+      "tree_sha": "cc0909da22f98827ddea76562f8a9718298d0236",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "packetfabric_locations",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "packetfabric_locations",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "1.9.3"
+  },
+  {
+    "archive_sha256": "fa5d241dca07530765f7467c518d11e5b5d18de2a6db13e41e268783deaabc18",
+    "category": "Bare metal and IaaS",
+    "data_sources": 17,
+    "display_name": "phoenixNAP",
+    "download_url": "https://github.com/phoenixnap/terraform-provider-pnap/releases/download/v0.34.3/terraform-provider-pnap_0.34.3_linux_amd64.zip",
+    "downloads": 248812,
+    "ephemeral_resources": 0,
+    "families": 17,
+    "functions": 0,
+    "key": "phoenixnap",
+    "name": "phoenixNAP",
+    "provider_required": [],
+    "published_at": "2026-11-10T21:32:33Z",
+    "registry": "https://registry.terraform.io/providers/phoenixnap/pnap/0.34.3/docs",
+    "repo": "https://github.com/phoenixnap/terraform-provider-pnap",
+    "resources": 10,
+    "schema_sha256": "0faaceb2c040429e34a848fdc4708278ad4f8f1129a4f802e83d5a9deef4ed99",
+    "source": "phoenixnap/pnap",
+    "source_index": {
+      "documentation_paths": 28,
+      "example_paths": 0,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 28,
+      "revision": "v0.34.3",
+      "tree_sha": "df30d0a660610750f2060f9d97a70cf0629c9c75",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "pnap_private_network",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "pnap_private_network",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "0.34.3"
+  },
+  {
+    "archive_sha256": "bcf575a999d81a18f11bb2a9e956d6e1f8e6071a332e325a3005cb8972b07b91",
+    "category": "Vector database cloud",
+    "data_sources": 14,
+    "display_name": "Pinecone",
+    "download_url": "https://github.com/pinecone-io/terraform-provider-pinecone/releases/download/v5.1.1/terraform-provider-pinecone_5.1.1_linux_amd64.zip",
+    "downloads": 292143,
+    "ephemeral_resources": 0,
+    "families": 13,
+    "functions": 0,
+    "key": "pinecone",
+    "name": "Pinecone",
+    "provider_required": [],
+    "published_at": "2026-10-23T20:54:49.403476Z",
+    "registry": "https://registry.terraform.io/providers/pinecone-io/pinecone/5.1.1/docs",
+    "repo": "https://github.com/pinecone-io/terraform-provider-pinecone",
+    "resources": 8,
+    "schema_sha256": "8aa89226f0dd64dcc5c4393016da22a58cda796b9ec81e3a2c44d7ef46d045a3",
+    "source": "pinecone-io/pinecone",
+    "source_index": {
+      "documentation_paths": 24,
+      "example_paths": 30,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 24,
+      "revision": "v5.1.1",
+      "tree_sha": "b38af8cd014ad36d67b429550425325ccce95e56",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "pinecone_project",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "pinecone_project",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "5.1.1"
+  },
+  {
+    "archive_sha256": "cf61d5f583b89ad6e9bc03921012b175361081c1e4836c96eec2f3ca90a25762",
+    "category": "Managed database",
+    "data_sources": 43,
+    "display_name": "PlanetScale",
+    "download_url": "https://github.com/planetscale/terraform-provider-planetscale/releases/download/v1.23.0/terraform-provider-planetscale_1.23.0_linux_amd64.zip",
+    "downloads": 1746587,
+    "ephemeral_resources": 0,
+    "families": 7,
+    "functions": 0,
+    "key": "planetscale",
+    "name": "PlanetScale",
+    "provider_required": [],
+    "published_at": "2026-12-16T02:27:50Z",
+    "registry": "https://registry.terraform.io/providers/planetscale/planetscale/1.23.0/docs",
+    "repo": "https://github.com/planetscale/terraform-provider-planetscale",
+    "resources": 23,
+    "schema_sha256": "00f52058c9ece53c0c7a4e4898fbaba60298fd3b16f2b559df8b3697449dbb9e",
+    "source": "planetscale/planetscale",
+    "source_index": {
+      "documentation_paths": 68,
+      "example_paths": 94,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 68,
+      "revision": "v1.23.0",
+      "tree_sha": "d3943975e302564127d7004449bf5487baab33f3",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "planetscale_organizations",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "planetscale_organizations",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "1.23.0"
+  },
+  {
+    "archive_sha256": "1759dc3a2a1531fb9676b7fbd1f2f5744203ef77d841c46bf5cecdcf9cb90d54",
+    "category": "Private cloud",
+    "data_sources": 92,
+    "display_name": "Proxmox VE",
+    "download_url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.126.0/terraform-provider-proxmox_0.126.0_linux_amd64.zip",
+    "downloads": 21215117,
+    "ephemeral_resources": 0,
+    "families": 33,
+    "functions": 0,
+    "key": "proxmox",
+    "name": "Proxmox VE",
+    "provider_required": [],
+    "published_at": "2026-12-13T21:41:45Z",
+    "registry": "https://registry.terraform.io/providers/bpg/proxmox/0.126.0/docs",
+    "repo": "https://github.com/bpg/terraform-provider-proxmox",
+    "resources": 123,
+    "schema_sha256": "7d8c54bafe8e77e72739587cc5bde7450b8e4a23e7d5c34f93f1788d86bf6f79",
+    "source": "bpg/proxmox",
+    "source_index": {
+      "documentation_paths": 238,
+      "example_paths": 336,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 228,
+      "revision": "v0.126.0",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "proxmox_sdn_zones",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "proxmox_sdn_zones",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "0.126.0"
+  },
+  {
+    "archive_sha256": "6659d2ccdfcd11036a387a20be8656a24ac0ca7c4739cbc16684e8963a87089e",
+    "category": "Streaming cloud",
+    "data_sources": 15,
+    "display_name": "StreamNative Cloud",
+    "download_url": "https://github.com/streamnative/terraform-provider-streamnative/releases/download/v0.14.1/terraform-provider-streamnative_0.14.1_linux_amd64.zip",
+    "downloads": 62478,
+    "ephemeral_resources": 0,
+    "families": 10,
+    "functions": 0,
+    "key": "pulsar",
+    "name": "StreamNative Cloud",
+    "provider_required": [],
+    "published_at": "2026-04-07T03:17:04Z",
+    "registry": "https://registry.terraform.io/providers/streamnative/streamnative/0.14.1/docs",
+    "repo": "https://github.com/streamnative/terraform-provider-streamnative",
+    "resources": 12,
+    "schema_sha256": "e85386a8fe777bd59b09f492d83713c20ee1590de4c61fd773f3952dd5d718e1",
+    "source": "streamnative/streamnative",
+    "source_index": {
+      "documentation_paths": 28,
+      "example_paths": 19,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 28,
+      "revision": "v0.14.1",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "streamnative_pool",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "streamnative_pool",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "0.14.1"
+  },
+  {
+    "archive_sha256": "17cae4e7a9deb5b2547aba937cc96b73f49f63e587d0c24e5f98388baa36ebc8",
+    "category": "Managed Kubernetes",
+    "data_sources": 24,
+    "display_name": "SUSE Rancher",
+    "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v15.3.0/terraform-provider-rancher2_15.3.0_linux_amd64.zip",
+    "downloads": 61239781,
+    "ephemeral_resources": 0,
+    "families": 25,
+    "functions": 0,
+    "key": "rancher",
+    "name": "SUSE Rancher",
+    "provider_required": [],
+    "published_at": "2026-11-12T20:26:49Z",
+    "registry": "https://registry.terraform.io/providers/rancher/rancher2/15.3.0/docs",
+    "repo": "https://github.com/rancher/terraform-provider-rancher2",
+    "resources": 44,
+    "schema_sha256": "c334374a3355c3af96f9f467ab81b939eab296a52893628581a31fd997b175de",
+    "source": "rancher/rancher2",
+    "source_index": {
+      "documentation_paths": 77,
+      "example_paths": 24,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 73,
+      "revision": "v15.3.0",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "rancher2_namespace",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "rancher2_namespace",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "15.3.0"
+  },
+  {
+    "archive_sha256": "6b1b5371369ea7c80064efccbeb5c96f887adf2ae5ed07b1d55757ad88097be7",
+    "category": "Hybrid Kubernetes",
+    "data_sources": 4,
+    "display_name": "Red Hat OpenShift",
+    "download_url": "https://github.com/rh-mobb/terraform-provider-ocm/releases/download/v0.1.11/terraform-provider-ocm_0.1.11_linux_amd64.zip",
+    "downloads": 18088,
+    "ephemeral_resources": 0,
+    "families": 7,
+    "functions": 0,
+    "key": "redhat",
+    "name": "Red Hat OpenShift",
+    "provider_required": [],
+    "published_at": "2022-12-15T00:46:50Z",
+    "registry": "https://registry.terraform.io/providers/rh-mobb/ocm/0.1.11/docs",
+    "repo": "https://github.com/rh-mobb/terraform-provider-ocm",
+    "resources": 5,
+    "schema_sha256": "bb984e67cfd30e6504834b5a57c59c2986ba2db6cbfec570bbcad9672e420116",
+    "source": "rh-mobb/ocm",
+    "source_index": {
+      "documentation_paths": 9,
+      "example_paths": 8,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 9,
+      "revision": "v0.1.11",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "ocm_versions",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "ocm_versions",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "0.1.11"
+  },
+  {
+    "archive_sha256": "66d484cbe53a50b4fbf9b95ff1c0caf24a8253856fb58ec3eb9d53e971b31812",
+    "category": "Managed database",
+    "data_sources": 30,
+    "display_name": "Redis Cloud",
+    "download_url": "https://github.com/RedisLabs/terraform-provider-rediscloud/releases/download/v2.21.0/terraform-provider-rediscloud_2.21.0_linux_amd64.zip",
+    "downloads": 10072751,
+    "ephemeral_resources": 0,
+    "families": 14,
+    "functions": 0,
+    "key": "redis",
+    "name": "Redis Cloud",
+    "provider_required": [],
+    "published_at": "2026-12-14T18:56:07Z",
+    "registry": "https://registry.terraform.io/providers/redislabs/rediscloud/2.21.0/docs",
+    "repo": "https://github.com/RedisLabs/terraform-provider-rediscloud",
+    "resources": 32,
+    "schema_sha256": "7aff439f1bc5267865eba03ed7064cd2f8df8000bd7de9a27d488460f5fa8949",
+    "source": "redislabs/rediscloud",
+    "source_index": {
+      "documentation_paths": 69,
+      "example_paths": 5,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 67,
+      "revision": "v2.21.0",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "rediscloud_regions",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "rediscloud_regions",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "2.21.0"
+  },
+  {
+    "archive_sha256": "40a23a62f80273ae5aed293b5ac00858ac4a1867d06c1fd64887999c535cdcd1",
+    "category": "Application hosting",
+    "data_sources": 17,
+    "display_name": "Render",
+    "download_url": "https://github.com/render-oss/terraform-provider-render/releases/download/v1.9.2/terraform-provider-render_1.9.2_linux_amd64.zip",
+    "downloads": 767545,
+    "ephemeral_resources": 0,
+    "families": 16,
+    "functions": 0,
+    "key": "render",
+    "name": "Render",
+    "provider_required": [],
+    "published_at": "2026-12-07T21:52:51Z",
+    "registry": "https://registry.terraform.io/providers/render-oss/render/1.9.2/docs",
+    "repo": "https://github.com/render-oss/terraform-provider-render",
+    "resources": 17,
+    "schema_sha256": "21d6365ada56630dede7739987fc0559dbcb446603299b1edb489547425696cd",
+    "source": "render-oss/render",
+    "source_index": {
+      "documentation_paths": 36,
+      "example_paths": 25,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 35,
+      "revision": "v1.9.2",
+      "tree_sha": "49d7c48f05108ce6adc213e08370b561ba6a193e",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "render_project",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "render_project",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "1.9.2"
+  },
+  {
+    "archive_sha256": "7f1916e6524d60de87a7e9659af72fa672d96e8f8fdee9b4b5c12ee5cb616d6d",
+    "category": "GPU cloud",
+    "data_sources": 37,
+    "display_name": "RunPod",
+    "download_url": "https://github.com/runpod/terraform-provider-runpod/releases/download/v2.0.0/terraform-provider-runpod_2.0.0_linux_amd64.zip",
+    "downloads": 42201,
+    "ephemeral_resources": 0,
+    "families": 21,
+    "functions": 0,
+    "key": "runpod",
+    "name": "RunPod",
+    "provider_required": [],
+    "published_at": "2026-10-27T19:50:31.823456Z",
+    "registry": "https://registry.terraform.io/providers/runpod/runpod/2.0.0/docs",
+    "repo": "https://github.com/runpod/terraform-provider-runpod",
+    "resources": 11,
+    "schema_sha256": "c844185757a78146fefadac0de82bb9e99d20abaad640345c2230b3ccb73aaaa",
+    "source": "runpod/runpod",
+    "source_index": {
+      "documentation_paths": 66,
+      "example_paths": 0,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 66,
+      "revision": "v2.0.0",
+      "tree_sha": "1b31519314e48fb452e21d458bebb96aa301194f",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "runpod_pods",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "runpod_pods",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "2.0.0"
+  },
+  {
+    "archive_sha256": "90955f2c3b5d23dec5e0c773eccfd1677f5e4cf2b2d3c1fa0636793dacbdec27",
+    "category": "Regional IaaS",
+    "data_sources": 35,
+    "display_name": "Sakura Cloud",
+    "download_url": "https://github.com/sacloud/terraform-provider-sakuracloud/releases/download/v2.36.2/terraform-provider-sakuracloud_2.36.2_linux_amd64.zip",
+    "downloads": 471233,
+    "ephemeral_resources": 0,
+    "families": 35,
+    "functions": 0,
+    "key": "sakura",
+    "name": "Sakura Cloud",
+    "provider_required": [],
+    "published_at": "2026-11-10T07:06:35Z",
+    "registry": "https://registry.terraform.io/providers/sacloud/sakuracloud/2.36.2/docs",
+    "repo": "https://github.com/sacloud/terraform-provider-sakuracloud",
+    "resources": 45,
+    "schema_sha256": "bce92c2d3fa8c3583eef8e52f71db08c36de107bb32d28ca83a8bb0062cf3f3c",
+    "source": "sacloud/sakuracloud",
+    "source_index": {
+      "documentation_paths": 83,
+      "example_paths": 83,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 83,
+      "revision": "v2.36.2",
+      "tree_sha": "7f6847add051a37cca734aa591b181f85dbc9e51",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "sakuracloud_zone",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "sakuracloud_zone",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "2.36.2"
+  },
+  {
+    "archive_sha256": "1a675a30bff7068fbf090ad6ceae30714ed7b4642c044e187ee62317fdf01563",
+    "category": "Regional IaaS",
+    "data_sources": 46,
+    "display_name": "Selectel",
+    "download_url": "https://github.com/selectel/terraform-provider-selectel/releases/download/v9.11.0/terraform-provider-selectel_9.11.0_linux_amd64.zip",
+    "downloads": 4379253,
+    "ephemeral_resources": 0,
+    "families": 13,
+    "functions": 0,
+    "key": "selectel",
+    "name": "Selectel",
+    "provider_required": [
+      "auth_region",
+      "auth_url",
+      "domain_name",
+      "password",
+      "username"
+    ],
+    "published_at": "2026-12-18T08:30:06Z",
+    "registry": "https://registry.terraform.io/providers/selectel/selectel/9.11.0/docs",
+    "repo": "https://github.com/selectel/terraform-provider-selectel",
+    "resources": 86,
+    "schema_sha256": "a1f487eb364222e1b59d7157ec7eaa5879a86830cee515c8dcd91b5f71adab6f",
+    "source": "selectel/selectel",
+    "source_index": {
+      "documentation_paths": 138,
+      "example_paths": 279,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 137,
+      "revision": "v9.11.0",
+      "tree_sha": "4b1ca6394667922161eeef64a82773a3b678ee82",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "selectel_dedicated_os_v1",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "selectel_dedicated_os_v1",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "9.11.0"
+  },
+  {
+    "archive_sha256": "57836bf3908d25a597877532ba541275500336cffefd72e90ba9c597339d17ab",
+    "category": "Bare metal and hosting",
+    "data_sources": 33,
+    "display_name": "Servers.com",
+    "download_url": "https://github.com/serverscom/terraform-provider-serverscom/releases/download/v0.7.0/terraform-provider-serverscom_0.7.0_linux_amd64.zip",
+    "downloads": 1408340,
+    "ephemeral_resources": 0,
+    "families": 17,
+    "functions": 0,
+    "key": "serverscom",
+    "name": "Servers.com",
+    "provider_required": [
+      "token"
+    ],
+    "published_at": "2026-09-24T10:18:13Z",
+    "registry": "https://registry.terraform.io/providers/serverscom/serverscom/0.7.0/docs",
+    "repo": "https://github.com/serverscom/terraform-provider-serverscom",
+    "resources": 9,
+    "schema_sha256": "d71c445400e1d3dba722041b0781f2bd4a4662fa9b963466a5a203ee5a31fa61",
+    "source": "serverscom/serverscom",
+    "source_index": {
+      "documentation_paths": 21,
+      "example_paths": 0,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 21,
+      "revision": "v0.7.0",
+      "tree_sha": "6118891f16645ba1bf65bd5a25bb60d957b5a86b",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "serverscom_locations",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "serverscom_locations",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "0.7.0"
+  },
+  {
+    "archive_sha256": "9d1a2130324a9be2ed413e848f66c1157d3e1bd1eb2b8e526c95f46408684015",
+    "category": "Analytics cloud",
+    "data_sources": 86,
+    "display_name": "Starburst Galaxy",
+    "download_url": "https://github.com/starburstdata/terraform-provider-galaxy/releases/download/v0.44.0/terraform-provider-galaxy_0.44.0_linux_amd64.zip",
+    "downloads": 58882,
+    "ephemeral_resources": 0,
+    "families": 44,
+    "functions": 0,
+    "key": "starburst",
+    "name": "Starburst Galaxy",
+    "provider_required": [],
+    "published_at": "2026-12-18T21:43:47.908864Z",
+    "registry": "https://registry.terraform.io/providers/starburstdata/galaxy/0.44.0/docs",
+    "repo": "https://github.com/starburstdata/terraform-provider-galaxy",
+    "resources": 31,
+    "schema_sha256": "5b481815c652ee6005169386024aae020944d9fe08547c50409b71563ca6e80e",
+    "source": "starburstdata/galaxy",
+    "source_index": {
+      "documentation_paths": 118,
+      "example_paths": 112,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 118,
+      "revision": "v0.44.0",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "galaxy_tag",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "galaxy_tag",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "0.44.0"
+  },
+  {
+    "archive_sha256": "600f6462fc973629d33a78fea32ab7ff7b401a86d42fd8afa325fbaded17e85c",
+    "category": "Database platform",
+    "data_sources": 4,
+    "display_name": "Supabase",
+    "download_url": "https://github.com/supabase/terraform-provider-supabase/releases/download/v1.12.1/terraform-provider-supabase_1.12.1_linux_amd64.zip",
+    "downloads": 2059374,
+    "ephemeral_resources": 0,
+    "families": 9,
+    "functions": 0,
+    "key": "supabase",
+    "name": "Supabase",
+    "provider_required": [],
+    "published_at": "2026-12-08T21:06:07.912502Z",
+    "registry": "https://registry.terraform.io/providers/supabase/supabase/1.12.1/docs",
+    "repo": "https://github.com/supabase/terraform-provider-supabase",
+    "resources": 7,
+    "schema_sha256": "3e1e8cc3fa40eec62c52edd0eba0126a82eea82430605b5b8bbd1065ccec4d2e",
+    "source": "supabase/supabase",
+    "source_index": {
+      "documentation_paths": 13,
+      "example_paths": 33,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 13,
+      "revision": "v1.12.1",
+      "tree_sha": "7620d58cfff2f6ff3f6c0524c372d845388e4fba",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [
+            {
+              "severity": "error",
+              "summary": "Invalid Attribute Combination"
+            }
+          ],
+          "kind": "resource",
+          "name": "supabase_project",
+          "valid": false
+        },
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "supabase_branch",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "supabase_branch",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "1.12.1"
+  },
+  {
+    "archive_sha256": "678c2917203f140ac76d79245d46835317122c5ad5abf78aac463496ac0799f7",
+    "category": "Cloud network access",
+    "data_sources": 7,
+    "display_name": "Tailscale",
+    "download_url": "https://github.com/tailscale/terraform-provider-tailscale/releases/download/v0.30.0/terraform-provider-tailscale_0.30.0_linux_amd64.zip",
+    "downloads": 19758959,
+    "ephemeral_resources": 0,
+    "families": 16,
+    "functions": 0,
+    "key": "tailscale",
+    "name": "Tailscale",
+    "provider_required": [],
+    "published_at": "2026-11-13T22:11:18Z",
+    "registry": "https://registry.terraform.io/providers/tailscale/tailscale/0.30.0/docs",
+    "repo": "https://github.com/tailscale/terraform-provider-tailscale",
+    "resources": 20,
+    "schema_sha256": "018016f79477194fb8379ab85f570e7b055d54070953a9ebdda592ae9844bc08",
+    "source": "tailscale/tailscale",
+    "source_index": {
+      "documentation_paths": 28,
+      "example_paths": 44,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 28,
+      "revision": "v0.30.0",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "tailscale_service",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "tailscale_service",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "0.30.0"
+  },
+  {
+    "archive_sha256": "660bcfa306d9ed0c3b56bd5c1df248308c0395d63e6e317ad0cb183a4adc08d1",
+    "category": "Workflow cloud",
+    "data_sources": 12,
+    "display_name": "Temporal Cloud",
+    "download_url": "https://github.com/temporalio/terraform-provider-temporalcloud/releases/download/v1.13.0/terraform-provider-temporalcloud_1.13.0_linux_amd64.zip",
+    "downloads": 10371229,
+    "ephemeral_resources": 0,
+    "families": 16,
+    "functions": 0,
+    "key": "temporal",
+    "name": "Temporal Cloud",
+    "provider_required": [],
+    "published_at": "2026-11-17T18:40:07Z",
+    "registry": "https://registry.terraform.io/providers/temporalio/temporalcloud/1.13.0/docs",
+    "repo": "https://github.com/temporalio/terraform-provider-temporalcloud",
+    "resources": 17,
+    "schema_sha256": "20662fc8c4b5afc150bca783c9f99d39266b6e8815784e030217fb9984561770",
+    "source": "temporalio/temporalcloud",
+    "source_index": {
+      "documentation_paths": 30,
+      "example_paths": 37,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 30,
+      "revision": "v1.13.0",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "temporalcloud_namespace",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "temporalcloud_namespace",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "1.13.0"
+  },
+  {
+    "archive_sha256": "8310cfb4d8d84963b6f0d9fe36432f606b7808b9c39d05d60aeced6e5a16188a",
+    "category": "Regional IaaS",
+    "data_sources": 146,
+    "display_name": "China Telecom eSurfing Cloud",
+    "download_url": "https://github.com/ctyun-it/terraform-provider-ctyun/releases/download/v2.3.2/terraform-provider-ctyun_2.3.2_linux_amd64.zip",
+    "downloads": 8645,
+    "ephemeral_resources": 0,
+    "families": 63,
+    "functions": 0,
+    "key": "tianyi",
+    "name": "China Telecom eSurfing Cloud",
+    "provider_required": [],
+    "published_at": "2026-09-10T14:54:26Z",
+    "registry": "https://registry.terraform.io/providers/ctyun-it/ctyun/2.3.2/docs",
+    "repo": "https://github.com/ctyun-it/terraform-provider-ctyun",
+    "resources": 170,
+    "schema_sha256": "e14ac29e76998b33e3b2d2b29c0e9c7fa784e1ff2e8dea09687f546a118cb276",
+    "source": "ctyun-it/ctyun",
+    "source_index": {
+      "documentation_paths": 317,
+      "example_paths": 458,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 317,
+      "revision": "v2.3.2",
+      "tree_sha": "16835f5c358a87cb6dcd35d8ccfb6ca330899bc5",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "ctyun_vpc",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "ctyun_vpc",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "2.3.2"
+  },
+  {
+    "archive_sha256": "db8bed07d1a24fc364d503663d3a9457cf9a131f1ee80483039ea085ff34ca9a",
+    "category": "Managed database",
+    "data_sources": 28,
+    "display_name": "TiDB Cloud",
+    "download_url": "https://github.com/tidbcloud/terraform-provider-tidbcloud/releases/download/v0.4.11/terraform-provider-tidbcloud_0.4.11_linux_amd64.zip",
+    "downloads": 153639,
+    "ephemeral_resources": 0,
+    "families": 11,
+    "functions": 0,
+    "key": "tidb",
+    "name": "TiDB Cloud",
+    "provider_required": [],
+    "published_at": "2026-07-03T03:34:13Z",
+    "registry": "https://registry.terraform.io/providers/tidbcloud/tidbcloud/0.4.11/docs",
+    "repo": "https://github.com/tidbcloud/terraform-provider-tidbcloud",
+    "resources": 13,
+    "schema_sha256": "3f968f3c6873b6c0ce7cdb1ae68f0efc2940accfecf5144c506752ee8b5dd782",
+    "source": "tidbcloud/tidbcloud",
+    "source_index": {
+      "documentation_paths": 42,
+      "example_paths": 45,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 42,
+      "revision": "v0.4.11",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "tidbcloud_dedicated_regions",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "tidbcloud_dedicated_regions",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "0.4.11"
+  },
+  {
+    "archive_sha256": "5b7af2abd5183192500e58eed92b8945e147fac8270dfcec048f2b486bea5baf",
+    "category": "Managed database",
+    "data_sources": 3,
+    "display_name": "TigerData (Timescale)",
+    "download_url": "https://github.com/timescale/terraform-provider-timescale/releases/download/v2.17.0/terraform-provider-timescale_2.17.0_linux_amd64.zip",
+    "downloads": 3194561,
+    "ephemeral_resources": 0,
+    "families": 8,
+    "functions": 0,
+    "key": "timescale",
+    "name": "TigerData (Timescale)",
+    "provider_required": [
+      "project_id"
+    ],
+    "published_at": "2026-12-09T12:38:58.087275Z",
+    "registry": "https://registry.terraform.io/providers/timescale/timescale/2.17.0/docs",
+    "repo": "https://github.com/timescale/terraform-provider-timescale",
+    "resources": 8,
+    "schema_sha256": "1e63e260983a1768cf8dd564dd67fadf3eadbee806227928874f848a971cc0bc",
+    "source": "timescale/timescale",
+    "source_index": {
+      "documentation_paths": 12,
+      "example_paths": 11,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 12,
+      "revision": "v2.17.0",
+      "tree_sha": "cef8bf620a2f7d87a0e8a1dbece43cea4d4f0b66",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "data",
+          "name": "timescale_vpcs",
+          "valid": true
+        }
+      ],
+      "kind": "data",
+      "name": "timescale_vpcs",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "2.17.0"
+  },
+  {
+    "archive_sha256": "b86fbe1cda613c7c7076b2e379463f4ff1bf154bbafb5e85880517a6471d8868",
+    "category": "Cloud network access",
+    "data_sources": 18,
+    "display_name": "Twingate",
+    "download_url": "https://github.com/Twingate/terraform-provider-twingate/releases/download/v5.3.1/terraform-provider-twingate_5.3.1_linux_amd64.zip",
+    "downloads": 16452279,
+    "ephemeral_resources": 1,
+    "families": 18,
+    "functions": 0,
+    "key": "twingate",
+    "name": "Twingate",
+    "provider_required": [],
+    "published_at": "2026-12-14T22:22:00Z",
+    "registry": "https://registry.terraform.io/providers/twingate/twingate/5.3.1/docs",
+    "repo": "https://github.com/Twingate/terraform-provider-twingate",
+    "resources": 16,
+    "schema_sha256": "c42c0c6339598b81475e363cd15eaa6dee763603a759b7e1c9ada3ee62fd1b7e",
+    "source": "twingate/twingate",
+    "source_index": {
+      "documentation_paths": 48,
+      "example_paths": 111,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 48,
+      "revision": "v5.3.1",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "twingate_remote_network",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "twingate_remote_network",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "5.3.1"
+  },
+  {
+    "archive_sha256": "0a517c984dba992f8572a1f6bfd3942a06dc06ebd0befe3117eb540507fd8cac",
+    "category": "Regional IaaS",
+    "data_sources": 44,
+    "display_name": "UCloud",
+    "download_url": "https://github.com/ucloud/terraform-provider-ucloud/releases/download/v1.54.0/terraform-provider-ucloud_1.54.0_linux_amd64.zip",
+    "downloads": 3296991,
+    "ephemeral_resources": 0,
+    "families": 38,
+    "functions": 0,
+    "key": "ucloud",
+    "name": "UCloud",
+    "provider_required": [
+      "project_id",
+      "region"
+    ],
+    "published_at": "2026-12-18T04:18:45Z",
+    "registry": "https://registry.terraform.io/providers/ucloud/ucloud/1.54.0/docs",
+    "repo": "https://github.com/ucloud/terraform-provider-ucloud",
+    "resources": 61,
+    "schema_sha256": "c015173a3a3da57e4b4f70796cad71594c5ef3465a7fb5fedb7d6954dc4023a7",
+    "source": "ucloud/ucloud",
+    "source_index": {
+      "documentation_paths": 110,
+      "example_paths": 88,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 106,
+      "revision": "v1.54.0",
+      "tree_sha": "4fddb3a773a1837a4dce24eb79fb54fb77ceb785",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "ucloud_vpc",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "ucloud_vpc",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "1.54.0"
+  },
+  {
+    "archive_sha256": "ed5f142a8b0627bcc2ae1d47bb750146701aed3b21485c3cf2bcc80fcf93deab",
+    "category": "Regional IaaS",
+    "data_sources": 17,
+    "display_name": "UpCloud",
+    "download_url": "https://github.com/UpCloudLtd/terraform-provider-upcloud/releases/download/v5.50.1/terraform-provider-upcloud_5.50.1_linux_amd64.zip",
+    "downloads": 6305613,
+    "ephemeral_resources": 2,
+    "families": 19,
+    "functions": 0,
+    "key": "upcloud",
+    "name": "UpCloud",
+    "provider_required": [],
+    "published_at": "2026-12-07T09:51:25Z",
+    "registry": "https://registry.terraform.io/providers/upcloudltd/upcloud/5.50.1/docs",
+    "repo": "https://github.com/UpCloudLtd/terraform-provider-upcloud",
+    "resources": 48,
+    "schema_sha256": "3f61b116e1c536cf034aa1285cb6aaf3578b123b525e69ae7a100993135cfc81",
+    "source": "upcloudltd/upcloud",
+    "source_index": {
+      "documentation_paths": 71,
+      "example_paths": 74,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 71,
+      "revision": "v5.50.1",
+      "tree_sha": "60861a8c16477742a6001526e098409b63ecd910",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [
+            {
+              "severity": "error",
+              "summary": "Invalid Block"
+            }
+          ],
+          "kind": "resource",
+          "name": "upcloud_network",
+          "valid": false
+        },
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "upcloud_managed_object_storage_bucket",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "upcloud_managed_object_storage_bucket",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "5.50.1"
+  },
+  {
+    "archive_sha256": "ecd33b80a5679b23222d720cab967e2f110fc939fd890f1ba0681062606f52e7",
+    "category": "Application hosting",
+    "data_sources": 55,
+    "display_name": "Vercel",
+    "download_url": "https://github.com/vercel/terraform-provider-vercel/releases/download/v5.33.3/terraform-provider-vercel_5.33.3_linux_amd64.zip",
+    "downloads": 13001271,
+    "ephemeral_resources": 0,
+    "families": 41,
+    "functions": 0,
+    "key": "vercel",
+    "name": "Vercel",
+    "provider_required": [],
+    "published_at": "2026-12-18T10:52:58Z",
+    "registry": "https://registry.terraform.io/providers/vercel/vercel/5.33.3/docs",
+    "repo": "https://github.com/vercel/terraform-provider-vercel",
+    "resources": 83,
+    "schema_sha256": "4ea7db2f9199d43f8dfbc2a427422538c3064d8f1ec4c9f22331a41e150f8053",
+    "source": "vercel/vercel",
+    "source_index": {
+      "documentation_paths": 141,
+      "example_paths": 213,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 141,
+      "revision": "v5.33.3",
+      "tree_sha": "9970b698f333652acda7dc7962e2e5ddd7d3a8db",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "vercel_network",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "vercel_network",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "5.33.3"
+  },
+  {
+    "archive_sha256": "96436a717d5250cc6aa46234f141a3775164e460ab62304a0d93299e9a453931",
+    "category": "Regional IaaS",
+    "data_sources": 70,
+    "display_name": "VK Cloud",
+    "download_url": "https://github.com/vk-cs/terraform-provider-vkcs/releases/download/v0.19.1/terraform-provider-vkcs_0.19.1_linux_amd64.zip",
+    "downloads": 4312997,
+    "ephemeral_resources": 0,
+    "families": 21,
+    "functions": 0,
+    "key": "vkcloud",
+    "name": "VK Cloud",
+    "provider_required": [],
+    "published_at": "2026-11-27T14:12:00Z",
+    "registry": "https://registry.terraform.io/providers/vk-cs/vkcs/0.19.1/docs",
+    "repo": "https://github.com/vk-cs/terraform-provider-vkcs",
+    "resources": 84,
+    "schema_sha256": "68dce19766b3dd1c00b4682f91630d40cb3ca77df2145dbb7da991b77f67ce92",
+    "source": "vk-cs/vkcs",
+    "source_index": {
+      "documentation_paths": 162,
+      "example_paths": 508,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 162,
+      "revision": "v0.19.1",
+      "tree_sha": "918999f943cb06797b6ad6fcde049dfa59576212",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "vkcs_networking_network",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "vkcs_networking_network",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "0.19.1"
+  },
+  {
+    "archive_sha256": "6e598346cbe66a7b1037842d74dba8efe701297d12d16f3cf2d33452c933df1d",
+    "category": "Private cloud",
+    "data_sources": 141,
+    "display_name": "VMware Cloud Director",
+    "download_url": "https://github.com/vmware/terraform-provider-vcd/releases/download/v3.14.2/terraform-provider-vcd_3.14.2_linux_amd64.zip",
+    "downloads": 15587010,
+    "ephemeral_resources": 0,
+    "families": 38,
+    "functions": 0,
+    "key": "vmware",
+    "name": "VMware Cloud Director",
+    "provider_required": [
+      "org",
+      "url"
+    ],
+    "published_at": "2026-07-10T18:36:37Z",
+    "registry": "https://registry.terraform.io/providers/vmware/vcd/3.14.2/docs",
+    "repo": "https://github.com/vmware/terraform-provider-vcd",
+    "resources": 123,
+    "schema_sha256": "d3fc519fa7b358447cc11a058795897b06bb2fd0151f2bf3d048c68e11b1e46a",
+    "source": "vmware/vcd",
+    "source_index": {
+      "documentation_paths": 278,
+      "example_paths": 68,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 278,
+      "revision": "v3.14.2",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "vcd_vapp_org_network",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "vcd_vapp_org_network",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "3.14.2"
+  },
+  {
+    "archive_sha256": "3547d86cc57e6cf34742bc0966f0a367f4e351780dbc11f84444afb3ff76e3cb",
+    "category": "Regional IaaS",
+    "data_sources": 408,
+    "display_name": "Volcengine",
+    "download_url": "https://github.com/volcengine/terraform-provider-volcengine/releases/download/v0.0.196/terraform-provider-volcengine_0.0.196_linux_amd64.zip",
+    "downloads": 326604,
+    "ephemeral_resources": 0,
+    "families": 78,
+    "functions": 0,
+    "key": "volcengine",
+    "name": "Volcengine",
+    "provider_required": [
+      "region"
+    ],
+    "published_at": "2026-04-10T07:13:28Z",
+    "registry": "https://registry.terraform.io/providers/volcengine/volcengine/0.0.196/docs",
+    "repo": "https://github.com/volcengine/terraform-provider-volcengine",
+    "resources": 408,
+    "schema_sha256": "ac4e289591c8697c07b21629df6096a5728a1e4bd1505299bffedf6397cff2f7",
+    "source": "volcengine/volcengine",
+    "source_index": {
+      "documentation_paths": 804,
+      "example_paths": 818,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 804,
+      "revision": "v0.0.196",
+      "tree_sha": "8cff1813fa4e48937d4ae3a5ac26e86096f2d398",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "volcengine_vpc",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "volcengine_vpc",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "0.0.196"
+  },
+  {
+    "archive_sha256": "7c8c4e263480d2df45e716d88b465bd2abe86f06a838ec95838c3f378ccba812",
+    "category": "Regional IaaS",
+    "data_sources": 155,
+    "display_name": "Yandex Cloud",
+    "download_url": "https://github.com/yandex-cloud/terraform-provider-yandex/releases/download/v0.268.0/terraform-provider-yandex_0.268.0_linux_amd64.zip",
+    "downloads": 32146704,
+    "ephemeral_resources": 0,
+    "families": 47,
+    "functions": 0,
+    "key": "yandex",
+    "name": "Yandex Cloud",
+    "provider_required": [],
+    "published_at": "2026-12-18T08:13:48Z",
+    "registry": "https://registry.terraform.io/providers/yandex-cloud/yandex/0.268.0/docs",
+    "repo": "https://github.com/yandex-cloud/terraform-provider-yandex",
+    "resources": 268,
+    "schema_sha256": "6086a5e6316080e051f7b9716bdac3bb850af3cfbeb7caee58164f64a45c3e55",
+    "source": "yandex-cloud/yandex",
+    "source_index": {
+      "documentation_paths": 424,
+      "example_paths": 645,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 424,
+      "revision": "v0.268.0",
+      "tree_sha": "7c7346f37f22aaefb32c38f927d252db52752794",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "yandex_vpc_network",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "yandex_vpc_network",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "0.268.0"
+  },
+  {
+    "archive_sha256": "c248bfd66729f67c2eab3609f4258c0de80a3de3e44b17c2b7c63d1bc6ebc610",
+    "category": "Managed database",
+    "data_sources": 6,
+    "display_name": "YugabyteDB Aeon",
+    "download_url": "https://github.com/yugabyte/terraform-provider-ybm/releases/download/v1.0.38/terraform-provider-ybm_1.0.38_linux_amd64.zip",
+    "downloads": 192822,
+    "ephemeral_resources": 0,
+    "families": 14,
+    "functions": 0,
+    "key": "yugabyte",
+    "name": "YugabyteDB Aeon",
+    "provider_required": [
+      "auth_token",
+      "host"
+    ],
+    "published_at": "2026-11-26T17:54:51Z",
+    "registry": "https://registry.terraform.io/providers/yugabyte/ybm/1.0.38/docs",
+    "repo": "https://github.com/yugabyte/terraform-provider-ybm",
+    "resources": 18,
+    "schema_sha256": "6059ee3a1dd8ed14ee4e3ae9f68601c2596d2bf7d126abc9627ff83c99ac9fa3",
+    "source": "yugabyte/ybm",
+    "source_index": {
+      "documentation_paths": 28,
+      "example_paths": 83,
+      "method": "registry release metadata and upstream Git tree path index",
+      "registry_docs_count": 28,
+      "revision": "v1.0.38",
+      "tree_sha": "2358d74f0a528ecedc4250c7dfe2a2439a43ef49",
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "ybm_vpc",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "ybm_vpc",
+      "validated": true
+    },
+    "tier": "community",
+    "verified": true,
+    "version": "1.0.38"
+  },
+  {
+    "archive_sha256": "4d02468b5537c682eb4c58c0a5daa69aeda246293d1493a5118f0059e04b764a",
+    "category": "Cloud network access",
+    "data_sources": 2,
+    "display_name": "ZeroTier",
+    "download_url": "https://github.com/zerotier/terraform-provider-zerotier/releases/download/v1.6.0/terraform-provider-zerotier_1.6.0_linux_amd64.zip",
+    "downloads": 524604,
+    "ephemeral_resources": 0,
+    "families": 5,
+    "functions": 0,
+    "key": "zerotier",
+    "name": "ZeroTier",
+    "provider_required": [
+      "zerotier_central_token"
+    ],
+    "published_at": "2024-08-16T18:06:08Z",
+    "registry": "https://registry.terraform.io/providers/zerotier/zerotier/1.6.0/docs",
+    "repo": "https://github.com/zerotier/terraform-provider-zerotier",
+    "resources": 4,
+    "schema_sha256": "6c494165575c4c792e26bfb178a7d3af08843899e31587daa6fe26edfbc508ce",
+    "source": "zerotier/zerotier",
+    "source_index": {
+      "documentation_paths": 7,
+      "example_paths": 10,
+      "method": "registry release metadata and exact version source archive path index",
+      "registry_docs_count": 7,
+      "revision": "v1.6.0",
+      "tree_sha": null,
+      "truncated": false
+    },
+    "starter": {
+      "attempts": [
+        {
+          "diagnostics": [],
+          "kind": "resource",
+          "name": "zerotier_network",
+          "valid": true
+        }
+      ],
+      "kind": "resource",
+      "name": "zerotier_network",
+      "validated": true
+    },
+    "tier": "partner",
+    "verified": true,
+    "version": "1.6.0"
+  }
+]

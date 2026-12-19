@@ -1,0 +1,1 @@
+{"ocm_groups":{"attributes":{"cluster":{"required":true,"type":"string"},"items":{"computed":true,"nested":{"attributes":{"id":{"computed":true,"type":"string"},"name":{"computed":true,"type":"string"}},"blocks":{},"mode":"list"}}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"twingate_group":{"attributes":{"id":{"computed":true,"type":"string"},"is_authoritative":{"computed":true,"optional":true,"type":"bool"},"name":{"required":true,"type":"string"},"user_ids":{"optional":true,"type":["set","string"]}},"blocks":{}}}

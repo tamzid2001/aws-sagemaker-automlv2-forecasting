@@ -1,0 +1,1 @@
+{"maas_user":{"attributes":{"email":{"required":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"is_admin":{"optional":true,"type":"bool"},"name":{"required":true,"type":"string"},"password":{"required":true,"sensitive":true,"type":"string"},"transfer_to_user":{"optional":true,"type":"string"}},"blocks":{}}}

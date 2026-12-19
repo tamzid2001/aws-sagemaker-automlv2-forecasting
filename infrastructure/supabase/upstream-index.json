@@ -1,0 +1,158 @@
+{
+  "description": "",
+  "docs": [
+    "docs/data-sources/apikeys.md",
+    "docs/data-sources/branch.md",
+    "docs/data-sources/network_bans.md",
+    "docs/data-sources/pooler.md",
+    "docs/guides/tutorial.md",
+    "docs/index.md",
+    "docs/resources/apikey.md",
+    "docs/resources/branch.md",
+    "docs/resources/edge_function.md",
+    "docs/resources/edge_function_secrets.md",
+    "docs/resources/project.md",
+    "docs/resources/settings.md",
+    "docs/resources/third_party_auth.md"
+  ],
+  "examples": [
+    "examples/data-sources/supabase_apikeys/data-source.tf",
+    "examples/data-sources/supabase_branch/data-source.tf",
+    "examples/data-sources/supabase_network_bans/data-source.tf",
+    "examples/data-sources/supabase_pooler/data-source.tf",
+    "examples/examples.go",
+    "examples/guides/getting-started/branches.tf",
+    "examples/guides/getting-started/main-import.tf",
+    "examples/guides/getting-started/main.tf",
+    "examples/guides/getting-started/provider.tf",
+    "examples/guides/getting-started/settings.tf",
+    "examples/guides/getting-started/variables.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/supabase_apikey/import.sh",
+    "examples/resources/supabase_apikey/resource.tf",
+    "examples/resources/supabase_branch/import.sh",
+    "examples/resources/supabase_branch/resource.tf",
+    "examples/resources/supabase_edge_function/import.sh",
+    "examples/resources/supabase_edge_function/resource.tf",
+    "examples/resources/supabase_edge_function_secrets/import.sh",
+    "examples/resources/supabase_edge_function_secrets/resource.tf",
+    "examples/resources/supabase_project/import.sh",
+    "examples/resources/supabase_project/resource.tf",
+    "examples/resources/supabase_project/write-only.tf",
+    "examples/resources/supabase_settings/import.sh",
+    "examples/resources/supabase_settings/resource.tf",
+    "examples/resources/supabase_third_party_auth/auth0.tf",
+    "examples/resources/supabase_third_party_auth/aws-cognito.tf",
+    "examples/resources/supabase_third_party_auth/clerk.tf",
+    "examples/resources/supabase_third_party_auth/firebase.tf",
+    "examples/resources/supabase_third_party_auth/import.sh",
+    "examples/resources/supabase_third_party_auth/jwks-url.tf",
+    "examples/resources/supabase_third_party_auth/resource.tf",
+    "examples/resources/supabase_third_party_auth/workos.tf"
+  ],
+  "key": "supabase",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/supabase/supabase/1.12.1/docs",
+  "published_at": "2026-12-08T21:06:07.912502Z",
+  "registry": "https://registry.terraform.io/v1/providers/supabase/supabase/1.12.1",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/apikeys.md",
+      "slug": "apikeys",
+      "subcategory": "",
+      "title": "apikeys"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/branch.md",
+      "slug": "branch",
+      "subcategory": "",
+      "title": "branch"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/network_bans.md",
+      "slug": "network_bans",
+      "subcategory": "",
+      "title": "network_bans"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pooler.md",
+      "slug": "pooler",
+      "subcategory": "",
+      "title": "pooler"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/tutorial.md",
+      "slug": "tutorial",
+      "subcategory": "",
+      "title": "Getting started with the Supabase provider"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apikey.md",
+      "slug": "apikey",
+      "subcategory": "",
+      "title": "apikey"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/branch.md",
+      "slug": "branch",
+      "subcategory": "",
+      "title": "branch"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/edge_function.md",
+      "slug": "edge_function",
+      "subcategory": "",
+      "title": "edge_function"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/edge_function_secrets.md",
+      "slug": "edge_function_secrets",
+      "subcategory": "",
+      "title": "edge_function_secrets"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/settings.md",
+      "slug": "settings",
+      "subcategory": "",
+      "title": "settings"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/third_party_auth.md",
+      "slug": "third_party_auth",
+      "subcategory": "",
+      "title": "third_party_auth"
+    }
+  ],
+  "registry_docs_count": 13,
+  "repo": "supabase/terraform-provider-supabase",
+  "revision": "v1.12.1",
+  "sdk": "https://github.com/supabase/terraform-provider-supabase",
+  "skills": [],
+  "tree_sha": "7620d58cfff2f6ff3f6c0524c372d845388e4fba",
+  "truncated": false
+}

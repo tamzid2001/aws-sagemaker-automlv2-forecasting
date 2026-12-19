@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "f89b8be17b4e05d5b0c1e1d7ee57464ac1d9c33f24014c857dfb5cc99769ea92",
+  "category": "Regional IaaS",
+  "data_sources": 105,
+  "display_name": "IONOS Cloud",
+  "download_url": "https://github.com/ionos-cloud/terraform-provider-ionoscloud/releases/download/v6.7.44/terraform-provider-ionoscloud_6.7.44_linux_amd64.zip",
+  "downloads": 7005033,
+  "ephemeral_resources": 1,
+  "families": 48,
+  "functions": 0,
+  "key": "ionos",
+  "name": "IONOS Cloud",
+  "provider_required": [],
+  "published_at": "2026-12-02T09:37:43Z",
+  "registry": "https://registry.terraform.io/providers/ionos-cloud/ionoscloud/6.7.44/docs",
+  "repo": "https://github.com/ionos-cloud/terraform-provider-ionoscloud",
+  "resources": 77,
+  "schema_sha256": "211eabcf3ecf67be373066cbe10df6c0907567e8e74866da0fb0e7fa37bcab6f",
+  "source": "ionos-cloud/ionoscloud",
+  "source_index": {
+    "documentation_paths": 196,
+    "example_paths": 9,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 195,
+    "revision": "v6.7.44",
+    "tree_sha": "111752ea922271ab34fa1fd8013437f551ad9cf2",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "ionoscloud_s3_bucket",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "ionoscloud_s3_bucket",
+    "validated": true
+  },
+  "tier": "partner-premier",
+  "verified": true,
+  "version": "6.7.44"
+}

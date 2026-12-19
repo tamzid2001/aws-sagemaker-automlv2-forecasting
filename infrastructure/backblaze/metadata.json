@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "da21b1368a767fbfac21544932f1394315f729bf6b065ed3897a14e0282beb35",
+  "category": "Object storage",
+  "data_sources": 7,
+  "display_name": "Backblaze B2",
+  "download_url": "https://github.com/Backblaze/terraform-provider-b2/releases/download/v0.15.0/terraform-provider-b2_0.15.0_linux_amd64.zip",
+  "downloads": 1839190,
+  "ephemeral_resources": 0,
+  "families": 3,
+  "functions": 0,
+  "key": "backblaze",
+  "name": "Backblaze B2",
+  "provider_required": [],
+  "published_at": "2026-12-02T20:27:04Z",
+  "registry": "https://registry.terraform.io/providers/backblaze/b2/0.15.0/docs",
+  "repo": "https://github.com/Backblaze/terraform-provider-b2",
+  "resources": 4,
+  "schema_sha256": "01659e9553e959e60b497fb83b33f101ab2cdcd05df259623b36d9b61b2977f8",
+  "source": "backblaze/b2",
+  "source_index": {
+    "documentation_paths": 12,
+    "example_paths": 8,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 12,
+    "revision": "v0.15.0",
+    "tree_sha": "b01d8ee10b9eb8805857adb7eae9450859716e76",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "b2_bucket",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "b2_bucket",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "0.15.0"
+}

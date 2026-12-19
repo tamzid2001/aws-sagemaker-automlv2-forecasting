@@ -1,0 +1,1 @@
+{"grafana_user":{"attributes":{"email":{"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"is_admin":{"computed":true,"type":"bool"},"login":{"optional":true,"type":"string"},"name":{"computed":true,"type":"string"},"user_id":{"optional":true,"type":"number"}},"blocks":{}}}

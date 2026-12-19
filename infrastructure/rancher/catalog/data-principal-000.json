@@ -1,0 +1,1 @@
+{"rancher2_principal":{"attributes":{"exact_match":{"optional":true,"type":"bool"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"},"type":{"optional":true,"type":"string"}},"blocks":{}}}

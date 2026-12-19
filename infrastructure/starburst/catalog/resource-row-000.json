@@ -1,0 +1,1 @@
+{"galaxy_row_filter":{"attributes":{"created":{"computed":true,"type":"string"},"description":{"required":true,"type":"string"},"expression":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"},"modified":{"computed":true,"type":"string"},"name":{"required":true,"type":"string"},"row_filter_id":{"computed":true,"type":"string"}},"blocks":{}}}

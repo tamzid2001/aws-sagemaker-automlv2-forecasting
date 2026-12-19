@@ -1,0 +1,48 @@
+{
+  "archive_sha256": "6e598346cbe66a7b1037842d74dba8efe701297d12d16f3cf2d33452c933df1d",
+  "category": "Private cloud",
+  "data_sources": 141,
+  "display_name": "VMware Cloud Director",
+  "download_url": "https://github.com/vmware/terraform-provider-vcd/releases/download/v3.14.2/terraform-provider-vcd_3.14.2_linux_amd64.zip",
+  "downloads": 15587010,
+  "ephemeral_resources": 0,
+  "families": 38,
+  "functions": 0,
+  "key": "vmware",
+  "name": "VMware Cloud Director",
+  "provider_required": [
+    "org",
+    "url"
+  ],
+  "published_at": "2026-07-10T18:36:37Z",
+  "registry": "https://registry.terraform.io/providers/vmware/vcd/3.14.2/docs",
+  "repo": "https://github.com/vmware/terraform-provider-vcd",
+  "resources": 123,
+  "schema_sha256": "d3fc519fa7b358447cc11a058795897b06bb2fd0151f2bf3d048c68e11b1e46a",
+  "source": "vmware/vcd",
+  "source_index": {
+    "documentation_paths": 278,
+    "example_paths": 68,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 278,
+    "revision": "v3.14.2",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "vcd_vapp_org_network",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "vcd_vapp_org_network",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "3.14.2"
+}

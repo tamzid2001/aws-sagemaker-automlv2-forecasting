@@ -1,0 +1,1 @@
+{"temporalcloud_scim_group":{"attributes":{"id":{"computed":true,"type":"string"},"idp_id":{"required":true,"type":"string"},"name":{"computed":true,"type":"string"}},"blocks":{}}}

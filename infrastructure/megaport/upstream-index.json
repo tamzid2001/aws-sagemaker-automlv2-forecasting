@@ -1,0 +1,431 @@
+{
+  "description": "Terraform Provider for Megaport Network",
+  "docs": [
+    "docs/data-sources/ixs.md",
+    "docs/data-sources/location.md",
+    "docs/data-sources/mcr_prefix_filter_lists.md",
+    "docs/data-sources/mcrs.md",
+    "docs/data-sources/mve_images.md",
+    "docs/data-sources/mve_sizes.md",
+    "docs/data-sources/mves.md",
+    "docs/data-sources/nat_gateway_sessions.md",
+    "docs/data-sources/partner.md",
+    "docs/data-sources/ports.md",
+    "docs/data-sources/product_availability.md",
+    "docs/data-sources/vxcs.md",
+    "docs/guides/full_ecosystem.md",
+    "docs/guides/lag_port.md",
+    "docs/guides/mcr.md",
+    "docs/guides/moving_vxc.md",
+    "docs/guides/mve_aruba.md",
+    "docs/guides/mve_sixwind.md",
+    "docs/guides/mve_versa.md",
+    "docs/guides/single_port.md",
+    "docs/guides/terraform-mcp.md",
+    "docs/guides/vxc_basic.md",
+    "docs/guides/vxc_change_vlan.md",
+    "docs/guides/vxc_mcr_csps.md",
+    "docs/guides/vxc_mve_aws.md",
+    "docs/guides/vxc_transit.md",
+    "docs/guides/vxc_vrouter.md",
+    "docs/index.md",
+    "docs/resources/dci.md",
+    "docs/resources/ip_address.md",
+    "docs/resources/ix.md",
+    "docs/resources/lag_port.md",
+    "docs/resources/mcr.md",
+    "docs/resources/mcr_ipsec_addon.md",
+    "docs/resources/mcr_prefix_filter_list.md",
+    "docs/resources/mve.md",
+    "docs/resources/nat_gateway.md",
+    "docs/resources/nat_gateway_packet_filter.md",
+    "docs/resources/nat_gateway_prefix_list.md",
+    "docs/resources/port.md",
+    "docs/resources/service_key.md",
+    "docs/resources/vxc.md"
+  ],
+  "examples": [
+    "examples/data-sources/megaport_location/data-source.tf",
+    "examples/data-sources/megaport_mve_image/data-source.tf",
+    "examples/data-sources/megaport_mve_sizes/data-source.tf",
+    "examples/data-sources/megaport_nat_gateway_sessions/data-source.tf",
+    "examples/data-sources/megaport_partner/data-source.tf",
+    "examples/data-sources/megaport_product_availability/data-source.tf",
+    "examples/full_ecosystem/full_ecosystem.tf",
+    "examples/lag_port/lag_port.tf",
+    "examples/mcr/mcr.tf",
+    "examples/mcr_cloud_end_to_end/aws.tf",
+    "examples/mcr_cloud_end_to_end/azure.tf",
+    "examples/mcr_cloud_end_to_end/google.tf",
+    "examples/mcr_cloud_end_to_end/megaport.tf",
+    "examples/mcr_cloud_end_to_end/provider.tf",
+    "examples/mcr_cloud_end_to_end/variables.tf",
+    "examples/moving_vxc/moving_vxc_a.tf",
+    "examples/moving_vxc/moving_vxc_b.tf",
+    "examples/moving_vxc/moving_vxc_c.tf",
+    "examples/moving_vxc/moving_vxc_d.tf",
+    "examples/multicloud-scenarios/scenario-1/scenario.tf",
+    "examples/multicloud-scenarios/scenario-10/scenario.tf",
+    "examples/multicloud-scenarios/scenario-11/scenario.tf",
+    "examples/multicloud-scenarios/scenario-12/scenario.tf",
+    "examples/multicloud-scenarios/scenario-13/scenario.tf",
+    "examples/multicloud-scenarios/scenario-2/scenario.tf",
+    "examples/multicloud-scenarios/scenario-3/scenario.tf",
+    "examples/multicloud-scenarios/scenario-4/scenario.tf",
+    "examples/multicloud-scenarios/scenario-5/scenario.tf",
+    "examples/multicloud-scenarios/scenario-6/scenario.tf",
+    "examples/multicloud-scenarios/scenario-7/scenario.tf",
+    "examples/multicloud-scenarios/scenario-8/scenario.tf",
+    "examples/multicloud-scenarios/scenario-9/scenario.tf",
+    "examples/mve_aruba/mve_aruba.tf",
+    "examples/mve_aviatrix/mve_aviatrix.tf",
+    "examples/mve_fortinet_transit_vxc/mve_fortinet_transit_vxc.tf",
+    "examples/mve_sixwind/mve_sixwind.tf",
+    "examples/mve_versa/mve_versa.tf",
+    "examples/prevent_destroy/prevent_destroy.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/megaport_dci/import.sh",
+    "examples/resources/megaport_dci/resource.tf",
+    "examples/resources/megaport_ip_address/import.sh",
+    "examples/resources/megaport_ip_address/resource.tf",
+    "examples/resources/megaport_ix/import.sh",
+    "examples/resources/megaport_ix/resource.tf",
+    "examples/resources/megaport_lag_port/import.sh",
+    "examples/resources/megaport_lag_port/resource.tf",
+    "examples/resources/megaport_mcr/import.sh",
+    "examples/resources/megaport_mcr/resource.tf",
+    "examples/resources/megaport_mcr_ipsec_addon/resource.tf",
+    "examples/resources/megaport_mcr_prefix_filter_list/import.sh",
+    "examples/resources/megaport_mcr_prefix_filter_list/resource.tf",
+    "examples/resources/megaport_mve/import.sh",
+    "examples/resources/megaport_mve/resource.tf",
+    "examples/resources/megaport_nat_gateway/import.sh",
+    "examples/resources/megaport_nat_gateway/resource.tf",
+    "examples/resources/megaport_nat_gateway_packet_filter/import.sh",
+    "examples/resources/megaport_nat_gateway_packet_filter/resource.tf",
+    "examples/resources/megaport_nat_gateway_prefix_list/import.sh",
+    "examples/resources/megaport_nat_gateway_prefix_list/resource.tf",
+    "examples/resources/megaport_port/import.sh",
+    "examples/resources/megaport_port/resource.tf",
+    "examples/resources/megaport_service_key/import.sh",
+    "examples/resources/megaport_service_key/resource.tf",
+    "examples/resources/megaport_vxc/import.sh",
+    "examples/resources/megaport_vxc/resource.tf",
+    "examples/single_port/single_port.tf",
+    "examples/vxc_basic/vxc_basic.tf",
+    "examples/vxc_mcr_bgp/vxc_mcr_bgp.tf",
+    "examples/vxc_mcr_csps/vxc_mcr_csps.tf",
+    "examples/vxc_mve_aws/vxc_mve_aws.tf",
+    "examples/vxc_mve_transit/vxc_mve_transit.tf",
+    "examples/vxc_vlan_change/vxc_vlan_change_a.tf",
+    "examples/vxc_vlan_change/vxc_vlan_change_b.tf"
+  ],
+  "key": "megaport",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/megaport/megaport/1.29.3/docs",
+  "published_at": "2026-12-10T19:06:25Z",
+  "registry": "https://registry.terraform.io/v1/providers/megaport/megaport/1.29.3",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ixs.md",
+      "slug": "ixs",
+      "subcategory": "",
+      "title": "ixs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/location.md",
+      "slug": "location",
+      "subcategory": "",
+      "title": "location"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mcr_prefix_filter_lists.md",
+      "slug": "mcr_prefix_filter_lists",
+      "subcategory": "",
+      "title": "mcr_prefix_filter_lists"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mcrs.md",
+      "slug": "mcrs",
+      "subcategory": "",
+      "title": "mcrs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mve_images.md",
+      "slug": "mve_images",
+      "subcategory": "",
+      "title": "mve_images"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mves.md",
+      "slug": "mves",
+      "subcategory": "",
+      "title": "mves"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mve_sizes.md",
+      "slug": "mve_sizes",
+      "subcategory": "",
+      "title": "mve_sizes"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nat_gateway_sessions.md",
+      "slug": "nat_gateway_sessions",
+      "subcategory": "",
+      "title": "nat_gateway_sessions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/partner.md",
+      "slug": "partner",
+      "subcategory": "",
+      "title": "partner"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ports.md",
+      "slug": "ports",
+      "subcategory": "",
+      "title": "ports"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/product_availability.md",
+      "slug": "product_availability",
+      "subcategory": "",
+      "title": "product_availability"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vxcs.md",
+      "slug": "vxcs",
+      "subcategory": "",
+      "title": "vxcs"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/full_ecosystem.md",
+      "slug": "full_ecosystem",
+      "subcategory": "",
+      "title": "Full Ecosystem"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/lag_port.md",
+      "slug": "lag_port",
+      "subcategory": "",
+      "title": "LAG Port"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/mcr.md",
+      "slug": "mcr",
+      "subcategory": "",
+      "title": "Megaport Cloud Router (MCR)"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/moving_vxc.md",
+      "slug": "moving_vxc",
+      "subcategory": "",
+      "title": "Moving VXC End Configurations"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/mve_aruba.md",
+      "slug": "mve_aruba",
+      "subcategory": "",
+      "title": "Aruba Megaport Virtual Edge (MVE)"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/mve_sixwind.md",
+      "slug": "mve_sixwind",
+      "subcategory": "",
+      "title": "6WIND Megaport Virtual Edge (MVE)"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/mve_versa.md",
+      "slug": "mve_versa",
+      "subcategory": "",
+      "title": "Versa Megaport Virtual Edge (MVE)"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/single_port.md",
+      "slug": "single_port",
+      "subcategory": "",
+      "title": "Megaport Single Port"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/terraform-mcp.md",
+      "slug": "terraform-mcp",
+      "subcategory": "",
+      "title": "terraform-mcp"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/vxc_basic.md",
+      "slug": "vxc_basic",
+      "subcategory": "",
+      "title": "Megaport Virtual Cross Connect (VXC)"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/vxc_change_vlan.md",
+      "slug": "vxc_change_vlan",
+      "subcategory": "",
+      "title": "Changing VLAN for a Virtual Cross Connect End Configuration"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/vxc_mcr_csps.md",
+      "slug": "vxc_mcr_csps",
+      "subcategory": "",
+      "title": "Megaport Virtual Cross Connect (VXC) with Megaport Cloud Router and Cloud Service Providers"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/vxc_mve_aws.md",
+      "slug": "vxc_mve_aws",
+      "subcategory": "",
+      "title": "Megaport Virtual Cross Connect (VXC) with Megaport Virtual Edge (MVE) and AWS"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/vxc_transit.md",
+      "slug": "vxc_transit",
+      "subcategory": "",
+      "title": "Megaport Internet Virtual Cross Connect (VXC)"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/vxc_vrouter.md",
+      "slug": "vxc_vrouter",
+      "subcategory": "",
+      "title": "Megaport MCR BGP VXC with AWS"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dci.md",
+      "slug": "dci",
+      "subcategory": "",
+      "title": "dci"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ip_address.md",
+      "slug": "ip_address",
+      "subcategory": "",
+      "title": "ip_address"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ix.md",
+      "slug": "ix",
+      "subcategory": "",
+      "title": "ix"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lag_port.md",
+      "slug": "lag_port",
+      "subcategory": "",
+      "title": "lag_port"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mcr.md",
+      "slug": "mcr",
+      "subcategory": "",
+      "title": "mcr"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mcr_ipsec_addon.md",
+      "slug": "mcr_ipsec_addon",
+      "subcategory": "",
+      "title": "mcr_ipsec_addon"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mcr_prefix_filter_list.md",
+      "slug": "mcr_prefix_filter_list",
+      "subcategory": "",
+      "title": "mcr_prefix_filter_list"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mve.md",
+      "slug": "mve",
+      "subcategory": "",
+      "title": "mve"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nat_gateway.md",
+      "slug": "nat_gateway",
+      "subcategory": "",
+      "title": "nat_gateway"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nat_gateway_packet_filter.md",
+      "slug": "nat_gateway_packet_filter",
+      "subcategory": "",
+      "title": "nat_gateway_packet_filter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nat_gateway_prefix_list.md",
+      "slug": "nat_gateway_prefix_list",
+      "subcategory": "",
+      "title": "nat_gateway_prefix_list"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/port.md",
+      "slug": "port",
+      "subcategory": "",
+      "title": "port"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_key.md",
+      "slug": "service_key",
+      "subcategory": "",
+      "title": "service_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vxc.md",
+      "slug": "vxc",
+      "subcategory": "",
+      "title": "vxc"
+    }
+  ],
+  "registry_docs_count": 42,
+  "repo": "megaport/terraform-provider-megaport",
+  "revision": "v1.29.3",
+  "sdk": "https://github.com/megaport/terraform-provider-megaport",
+  "skills": [],
+  "tree_sha": "a975a9bc628cc6ecbff9bafee7ac1ae02e033f7c",
+  "truncated": false
+}

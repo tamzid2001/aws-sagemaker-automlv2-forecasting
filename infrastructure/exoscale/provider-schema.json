@@ -1,0 +1,1 @@
+{"attributes":{"environment":{"optional":true,"type":"string"},"key":{"optional":true,"type":"string"},"secret":{"optional":true,"sensitive":true,"type":"string"},"sos_endpoint":{"optional":true,"type":"string"},"timeout":{"optional":true,"type":"number"}},"blocks":{}}

@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "6659d2ccdfcd11036a387a20be8656a24ac0ca7c4739cbc16684e8963a87089e",
+  "category": "Streaming cloud",
+  "data_sources": 15,
+  "display_name": "StreamNative Cloud",
+  "download_url": "https://github.com/streamnative/terraform-provider-streamnative/releases/download/v0.14.1/terraform-provider-streamnative_0.14.1_linux_amd64.zip",
+  "downloads": 62478,
+  "ephemeral_resources": 0,
+  "families": 10,
+  "functions": 0,
+  "key": "pulsar",
+  "name": "StreamNative Cloud",
+  "provider_required": [],
+  "published_at": "2026-04-07T03:17:04Z",
+  "registry": "https://registry.terraform.io/providers/streamnative/streamnative/0.14.1/docs",
+  "repo": "https://github.com/streamnative/terraform-provider-streamnative",
+  "resources": 12,
+  "schema_sha256": "e85386a8fe777bd59b09f492d83713c20ee1590de4c61fd773f3952dd5d718e1",
+  "source": "streamnative/streamnative",
+  "source_index": {
+    "documentation_paths": 28,
+    "example_paths": 19,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 28,
+    "revision": "v0.14.1",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "streamnative_pool",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "streamnative_pool",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "0.14.1"
+}

@@ -1,0 +1,1 @@
+{"maas_configuration":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"key":{"required":true,"type":"string"},"value":{"required":true,"type":"string"}},"blocks":{}}}

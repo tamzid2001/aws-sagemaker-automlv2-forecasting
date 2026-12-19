@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "b86fbe1cda613c7c7076b2e379463f4ff1bf154bbafb5e85880517a6471d8868",
+  "category": "Cloud network access",
+  "data_sources": 18,
+  "display_name": "Twingate",
+  "download_url": "https://github.com/Twingate/terraform-provider-twingate/releases/download/v5.3.1/terraform-provider-twingate_5.3.1_linux_amd64.zip",
+  "downloads": 16452279,
+  "ephemeral_resources": 1,
+  "families": 18,
+  "functions": 0,
+  "key": "twingate",
+  "name": "Twingate",
+  "provider_required": [],
+  "published_at": "2026-12-14T22:22:00Z",
+  "registry": "https://registry.terraform.io/providers/twingate/twingate/5.3.1/docs",
+  "repo": "https://github.com/Twingate/terraform-provider-twingate",
+  "resources": 16,
+  "schema_sha256": "c42c0c6339598b81475e363cd15eaa6dee763603a759b7e1c9ada3ee62fd1b7e",
+  "source": "twingate/twingate",
+  "source_index": {
+    "documentation_paths": 48,
+    "example_paths": 111,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 48,
+    "revision": "v5.3.1",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "twingate_remote_network",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "twingate_remote_network",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "5.3.1"
+}

@@ -1,0 +1,1 @@
+{"maas_machines":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"machines":{"computed":true,"type":["set",["object",{"hostname":"string","system_id":"string"}]]}},"blocks":{}}}

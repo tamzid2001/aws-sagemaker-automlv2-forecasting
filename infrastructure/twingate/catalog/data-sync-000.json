@@ -1,0 +1,1 @@
+{"twingate_sync_to_s3":{"attributes":{"id":{"computed":true,"type":"string"},"oidc_prefix":{"computed":true,"type":"string"},"oidc_url":{"computed":true,"type":"string"},"type":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

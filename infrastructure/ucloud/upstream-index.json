@@ -1,0 +1,961 @@
+{
+  "description": "Terraform is an awesome tool to implement Infrastructure as Code and GitOps",
+  "docs": [
+    "website/docs/appendix/db_instance_type.html.markdown",
+    "website/docs/appendix/instance_type.html.markdown",
+    "website/docs/appendix/memcache_instance_type.html.markdown",
+    "website/docs/appendix/redis_instance_type.html.markdown",
+    "website/docs/d/anti_ddos_instances.html.markdown",
+    "website/docs/d/anti_ddos_ips.html.markdown",
+    "website/docs/d/baremetal_images.html.markdown",
+    "website/docs/d/db_backups.html.markdown",
+    "website/docs/d/db_instances.html.markdown",
+    "website/docs/d/db_parameter_groups.html.markdown",
+    "website/docs/d/disk_snapshots.html.markdown",
+    "website/docs/d/disks.html.markdown",
+    "website/docs/d/eips.html.markdown",
+    "website/docs/d/iam_groups.markdown",
+    "website/docs/d/iam_policy.html.markdown",
+    "website/docs/d/iam_policy_document.html.markdown",
+    "website/docs/d/iam_projects.markdown",
+    "website/docs/d/iam_users.markdown",
+    "website/docs/d/images.html.markdown",
+    "website/docs/d/instances.html.markdown",
+    "website/docs/d/label_resources.markdown",
+    "website/docs/d/labels.markdown",
+    "website/docs/d/lb_attachments.html.markdown",
+    "website/docs/d/lb_listeners.html.markdown",
+    "website/docs/d/lb_rules.html.markdown",
+    "website/docs/d/lb_ssls.html.markdown",
+    "website/docs/d/lbs.html.markdown",
+    "website/docs/d/nat_gateways.html.markdown",
+    "website/docs/d/projects.html.markdown",
+    "website/docs/d/sec_groups.html.markdown",
+    "website/docs/d/security_groups.html.markdown",
+    "website/docs/d/sqlserver_instances.html.markdown",
+    "website/docs/d/subnets.html.markdown",
+    "website/docs/d/udb_mysql_instances.html.markdown",
+    "website/docs/d/udb_mysql_machine_types.html.markdown",
+    "website/docs/d/udb_mysql_parameter_templates.html.markdown",
+    "website/docs/d/udb_postgresql_instances.html.markdown",
+    "website/docs/d/udb_postgresql_machine_types.html.markdown",
+    "website/docs/d/udb_postgresql_parameter_templates.html.markdown",
+    "website/docs/d/ufs_volumes.html.markdown",
+    "website/docs/d/umongodb_instance.html.markdown",
+    "website/docs/d/umongodb_instances.html.markdown",
+    "website/docs/d/us3_bucket.html.markdown",
+    "website/docs/d/vpcs.html.markdown",
+    "website/docs/d/vpn_connections.html.markdown",
+    "website/docs/d/vpn_customer_gateways.html.markdown",
+    "website/docs/d/vpn_gateways.html.markdown",
+    "website/docs/d/zones.html.markdown",
+    "website/docs/index.html.markdown",
+    "website/docs/r/anti_ddos_allowed_domain.html.markdown",
+    "website/docs/r/anti_ddos_instance.html.markdown",
+    "website/docs/r/anti_ddos_ip.html.markdown",
+    "website/docs/r/anti_ddos_rule.html.markdown",
+    "website/docs/r/baremetal_instance.html.markdown",
+    "website/docs/r/db_instance.html.markdown",
+    "website/docs/r/disk.html.markdown",
+    "website/docs/r/disk_attachment.html.markdown",
+    "website/docs/r/disk_snapshot.html.markdown",
+    "website/docs/r/eip.html.markdown",
+    "website/docs/r/eip_association.html.markdown",
+    "website/docs/r/iam_access_key.html.markdown",
+    "website/docs/r/iam_group.html.markdown",
+    "website/docs/r/iam_group_membership.html.markdown",
+    "website/docs/r/iam_group_policy_attachment.html.markdown",
+    "website/docs/r/iam_policy.html.markdown",
+    "website/docs/r/iam_project.html.markdown",
+    "website/docs/r/iam_user.html.markdown",
+    "website/docs/r/iam_user_policy_attachment.html.markdown",
+    "website/docs/r/instance.html.markdown",
+    "website/docs/r/instance_state.html.markdown",
+    "website/docs/r/isolation_group.html.markdown",
+    "website/docs/r/label.html.markdown",
+    "website/docs/r/label_attachment.html.markdown",
+    "website/docs/r/lb.html.markdown",
+    "website/docs/r/lb_attachment.html.markdown",
+    "website/docs/r/lb_listener.html.markdown",
+    "website/docs/r/lb_rule.html.markdown",
+    "website/docs/r/lb_ssl.html.markdown",
+    "website/docs/r/lb_ssl_attachment.html.markdown",
+    "website/docs/r/memcache_instance.markdown",
+    "website/docs/r/nat_gateway.html.markdown",
+    "website/docs/r/nat_gateway_rule.html.markdown",
+    "website/docs/r/network_interface.html.markdown",
+    "website/docs/r/redis_instance.markdown",
+    "website/docs/r/route_table.html.markdown",
+    "website/docs/r/route_table_association.html.markdown",
+    "website/docs/r/route_table_rule.html.markdown",
+    "website/docs/r/sec_group.html.markdown",
+    "website/docs/r/sec_group_rule.html.markdown",
+    "website/docs/r/security_group.html.markdown",
+    "website/docs/r/sqlserver_instance.html.markdown",
+    "website/docs/r/subnet.html.markdown",
+    "website/docs/r/udb_mysql_instance.html.markdown",
+    "website/docs/r/udb_postgresql_instance.html.markdown",
+    "website/docs/r/udpn_connection.html.markdown",
+    "website/docs/r/ufs_volume.html.markdown",
+    "website/docs/r/ufs_volume_mount_point.html.markdown",
+    "website/docs/r/uk8s_cluster.html.markdown",
+    "website/docs/r/uk8s_node.html.markdown",
+    "website/docs/r/uk8s_node_group.html.markdown",
+    "website/docs/r/umongodb_backup.html.markdown",
+    "website/docs/r/umongodb_replicaset.html.markdown",
+    "website/docs/r/umongodb_sharded_cluster.html.markdown",
+    "website/docs/r/us3_bucket.html.markdown",
+    "website/docs/r/vip.html.markdown",
+    "website/docs/r/vpc.html.markdown",
+    "website/docs/r/vpc_peering_connection.html.markdown",
+    "website/docs/r/vpn_connection.html.markdown",
+    "website/docs/r/vpn_customer_gateway.html.markdown",
+    "website/docs/r/vpn_gateway.html.markdown"
+  ],
+  "examples": [
+    "examples/db/main.tf",
+    "examples/db/outputs.tf",
+    "examples/db/variables.tf",
+    "examples/db/versions.tf",
+    "examples/disk_snapshot/main.tf",
+    "examples/disk_snapshot/variables.tf",
+    "examples/intranet-cluster/main.tf",
+    "examples/intranet-cluster/outputs.tf",
+    "examples/intranet-cluster/variables.tf",
+    "examples/intranet-cluster/versions.tf",
+    "examples/intranet-lb/main.tf",
+    "examples/intranet-lb/outputs.tf",
+    "examples/intranet-lb/variables.tf",
+    "examples/intranet-lb/versions.tf",
+    "examples/k8s/main.tf",
+    "examples/k8s/outputs.tf",
+    "examples/k8s/variables.tf",
+    "examples/k8s/versions.tf",
+    "examples/lb/main.tf",
+    "examples/lb/outputs.tf",
+    "examples/lb/variables.tf",
+    "examples/lb/versions.tf",
+    "examples/memcache/main.tf",
+    "examples/memcache/outputs.tf",
+    "examples/memcache/variables.tf",
+    "examples/memcache/versions.tf",
+    "examples/nat_gateway/main.tf",
+    "examples/nat_gateway/outputs.tf",
+    "examples/nat_gateway/variables.tf",
+    "examples/nat_gateway/versions.tf",
+    "examples/network_interface/main.tf",
+    "examples/network_interface/variables.tf",
+    "examples/network_interface/versions.tf",
+    "examples/outstanding-instance/main.tf",
+    "examples/outstanding-instance/outputs.tf",
+    "examples/outstanding-instance/variables.tf",
+    "examples/outstanding-instance/versions.tf",
+    "examples/redis/main.tf",
+    "examples/redis/outputs.tf",
+    "examples/redis/variables.tf",
+    "examples/redis/versions.tf",
+    "examples/route_table/main.tf",
+    "examples/route_table/variables.tf",
+    "examples/route_table/versions.tf",
+    "examples/rssd/main.tf",
+    "examples/rssd/variables.tf",
+    "examples/sec_group/main.tf",
+    "examples/sec_group/outputs.tf",
+    "examples/sec_group/variables.tf",
+    "examples/sec_group/versions.tf",
+    "examples/sqlserver/main.tf",
+    "examples/sqlserver/outputs.tf",
+    "examples/sqlserver/variables.tf",
+    "examples/sqlserver/versions.tf",
+    "examples/two-tier/main.tf",
+    "examples/two-tier/outputs.tf",
+    "examples/two-tier/variables.tf",
+    "examples/two-tier/versions.tf",
+    "examples/udb_mysql/main.tf",
+    "examples/udb_mysql/outputs.tf",
+    "examples/udb_mysql/variables.tf",
+    "examples/udb_mysql/versions.tf",
+    "examples/udb_postgresql/main.tf",
+    "examples/udb_postgresql/outputs.tf",
+    "examples/udb_postgresql/variables.tf",
+    "examples/ufs/main.tf",
+    "examples/ufs/outputs.tf",
+    "examples/ufs/variables.tf",
+    "examples/ufs/versions.tf",
+    "examples/umongodb/main.tf",
+    "examples/umongodb/outputs.tf",
+    "examples/umongodb/variables.tf",
+    "examples/umongodb/versions.tf",
+    "examples/us3/main.tf",
+    "examples/us3/outputs.tf",
+    "examples/us3/variables.tf",
+    "examples/us3/versions.tf",
+    "examples/vpc/main.tf",
+    "examples/vpc/variables.tf",
+    "examples/vpc/versions.tf",
+    "examples/vpn_gateway/main.tf",
+    "examples/vpn_gateway/outputs.tf",
+    "examples/vpn_gateway/variables.tf",
+    "examples/vpn_gateway/versions.tf",
+    "examples/web-server/main.tf",
+    "examples/web-server/outputs.tf",
+    "examples/web-server/variables.tf",
+    "examples/web-server/versions.tf"
+  ],
+  "key": "ucloud",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/ucloud/ucloud/1.54.0/docs",
+  "published_at": "2026-12-18T04:18:45Z",
+  "registry": "https://registry.terraform.io/v1/providers/ucloud/ucloud/1.54.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/anti_ddos_instances.html.markdown",
+      "slug": "anti_ddos_instances",
+      "subcategory": "Anti-DDoS",
+      "title": "anti_ddos_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/anti_ddos_ips.html.markdown",
+      "slug": "anti_ddos_ips",
+      "subcategory": "Anti-DDoS",
+      "title": "anti_ddos_ips"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/baremetal_images.html.markdown",
+      "slug": "baremetal_images",
+      "subcategory": "Bare Metal (UPhost)",
+      "title": "baremetal_images"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/db_backups.html.markdown",
+      "slug": "db_backups",
+      "subcategory": "UDB",
+      "title": "db_backups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/db_instances.html.markdown",
+      "slug": "db_instances",
+      "subcategory": "UDB",
+      "title": "db_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/db_parameter_groups.html.markdown",
+      "slug": "db_parameter_groups",
+      "subcategory": "UDB",
+      "title": "db_parameter_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/disks.html.markdown",
+      "slug": "disks",
+      "subcategory": "UHost",
+      "title": "disks"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/disk_snapshots.html.markdown",
+      "slug": "disk_snapshots",
+      "subcategory": "UHost",
+      "title": "disk_snapshots"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/eips.html.markdown",
+      "slug": "eips",
+      "subcategory": "UNet",
+      "title": "eips"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/iam_groups.markdown",
+      "slug": "iam_groups",
+      "subcategory": "IAM",
+      "title": "iam_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/iam_policy.html.markdown",
+      "slug": "iam_policy",
+      "subcategory": "IAM",
+      "title": "iam_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/iam_policy_document.html.markdown",
+      "slug": "iam_policy_document",
+      "subcategory": "IAM",
+      "title": "iam_policy_document"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/iam_projects.markdown",
+      "slug": "iam_projects",
+      "subcategory": "IAM",
+      "title": "iam_projects"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/iam_users.markdown",
+      "slug": "iam_users",
+      "subcategory": "IAM",
+      "title": "iam_users"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/images.html.markdown",
+      "slug": "images",
+      "subcategory": "UHost",
+      "title": "images"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/instances.html.markdown",
+      "slug": "instances",
+      "subcategory": "UHost",
+      "title": "instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/label_resources.markdown",
+      "slug": "label_resources",
+      "subcategory": "Label",
+      "title": "label_resources"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/labels.markdown",
+      "slug": "labels",
+      "subcategory": "Label",
+      "title": "labels"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lb_attachments.html.markdown",
+      "slug": "lb_attachments",
+      "subcategory": "ULB",
+      "title": "lb_attachments"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lb_listeners.html.markdown",
+      "slug": "lb_listeners",
+      "subcategory": "ULB",
+      "title": "lb_listeners"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lb_rules.html.markdown",
+      "slug": "lb_rules",
+      "subcategory": "ULB",
+      "title": "lb_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lbs.html.markdown",
+      "slug": "lbs",
+      "subcategory": "ULB",
+      "title": "lbs"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/lb_ssls.html.markdown",
+      "slug": "lb_ssls",
+      "subcategory": "ULB",
+      "title": "lb_ssls"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nat_gateways.html.markdown",
+      "slug": "nat_gateways",
+      "subcategory": "VPC",
+      "title": "nat_gateways"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/projects.html.markdown",
+      "slug": "projects",
+      "subcategory": "Provider Data Sources",
+      "title": "projects"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/sec_groups.html.markdown",
+      "slug": "sec_groups",
+      "subcategory": "VPC",
+      "title": "sec_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/security_groups.html.markdown",
+      "slug": "security_groups",
+      "subcategory": "UNet",
+      "title": "security_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/sqlserver_instances.html.markdown",
+      "slug": "sqlserver_instances",
+      "subcategory": "UDB",
+      "title": "sqlserver_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/subnets.html.markdown",
+      "slug": "subnets",
+      "subcategory": "VPC",
+      "title": "subnets"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/udb_mysql_instances.html.markdown",
+      "slug": "udb_mysql_instances",
+      "subcategory": "UDB",
+      "title": "udb_mysql_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/udb_mysql_machine_types.html.markdown",
+      "slug": "udb_mysql_machine_types",
+      "subcategory": "UDB",
+      "title": "udb_mysql_machine_types"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/udb_mysql_parameter_templates.html.markdown",
+      "slug": "udb_mysql_parameter_templates",
+      "subcategory": "UDB",
+      "title": "udb_mysql_parameter_templates"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/udb_postgresql_instances.html.markdown",
+      "slug": "udb_postgresql_instances",
+      "subcategory": "UDB",
+      "title": "udb_postgresql_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/udb_postgresql_machine_types.html.markdown",
+      "slug": "udb_postgresql_machine_types",
+      "subcategory": "UDB",
+      "title": "udb_postgresql_machine_types"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/udb_postgresql_parameter_templates.html.markdown",
+      "slug": "udb_postgresql_parameter_templates",
+      "subcategory": "UDB",
+      "title": "udb_postgresql_parameter_templates"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ufs_volumes.html.markdown",
+      "slug": "ufs_volumes",
+      "subcategory": "UFS",
+      "title": "ufs_volumes"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/umongodb_instance.html.markdown",
+      "slug": "umongodb_instance",
+      "subcategory": "UMongoDB",
+      "title": "umongodb_instance"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/umongodb_instances.html.markdown",
+      "slug": "umongodb_instances",
+      "subcategory": "UMongoDB",
+      "title": "umongodb_instances"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/us3_bucket.html.markdown",
+      "slug": "us3_bucket",
+      "subcategory": "US3",
+      "title": "us3_bucket"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vpcs.html.markdown",
+      "slug": "vpcs",
+      "subcategory": "VPC",
+      "title": "vpcs"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vpn_connections.html.markdown",
+      "slug": "vpn_connections",
+      "subcategory": "IPSec VPN",
+      "title": "vpn_connections"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vpn_customer_gateways.html.markdown",
+      "slug": "vpn_customer_gateways",
+      "subcategory": "IPSec VPN",
+      "title": "vpn_customer_gateways"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vpn_gateways.html.markdown",
+      "slug": "vpn_gateways",
+      "subcategory": "IPSec VPN",
+      "title": "vpn_gateways"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/zones.html.markdown",
+      "slug": "zones",
+      "subcategory": "Provider Data Sources",
+      "title": "zones"
+    },
+    {
+      "category": "overview",
+      "path": "website/docs/index.html.markdown",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/anti_ddos_allowed_domain.html.markdown",
+      "slug": "anti_ddos_allowed_domain",
+      "subcategory": "Anti-DDoS",
+      "title": "anti_ddos_allowed_domain"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/anti_ddos_instance.html.markdown",
+      "slug": "anti_ddos_instance",
+      "subcategory": "Anti-DDoS",
+      "title": "anti_ddos_instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/anti_ddos_ip.html.markdown",
+      "slug": "anti_ddos_ip",
+      "subcategory": "Anti-DDoS",
+      "title": "anti_ddos_ip"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/anti_ddos_rule.html.markdown",
+      "slug": "anti_ddos_rule",
+      "subcategory": "Anti-DDoS",
+      "title": "anti_ddos_rule"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/baremetal_instance.html.markdown",
+      "slug": "baremetal_instance",
+      "subcategory": "Bare Metal (UPhost)",
+      "title": "baremetal_instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/db_instance.html.markdown",
+      "slug": "db_instance",
+      "subcategory": "UDB",
+      "title": "db_instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/disk.html.markdown",
+      "slug": "disk",
+      "subcategory": "UHost",
+      "title": "disk"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/disk_attachment.html.markdown",
+      "slug": "disk_attachment",
+      "subcategory": "UHost",
+      "title": "disk_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/disk_snapshot.html.markdown",
+      "slug": "disk_snapshot",
+      "subcategory": "UHost",
+      "title": "disk_snapshot"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/eip.html.markdown",
+      "slug": "eip",
+      "subcategory": "UNet",
+      "title": "eip"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/eip_association.html.markdown",
+      "slug": "eip_association",
+      "subcategory": "UNet",
+      "title": "eip_association"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/iam_access_key.html.markdown",
+      "slug": "iam_access_key",
+      "subcategory": "IAM",
+      "title": "iam_access_key"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/iam_group.html.markdown",
+      "slug": "iam_group",
+      "subcategory": "IAM",
+      "title": "iam_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/iam_group_membership.html.markdown",
+      "slug": "iam_group_membership",
+      "subcategory": "IAM",
+      "title": "iam_group_membership"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/iam_group_policy_attachment.html.markdown",
+      "slug": "iam_group_policy_attachment",
+      "subcategory": "IAM",
+      "title": "iam_group_policy_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/iam_policy.html.markdown",
+      "slug": "iam_policy",
+      "subcategory": "IAM",
+      "title": "iam_policy"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/iam_project.html.markdown",
+      "slug": "iam_project",
+      "subcategory": "IAM",
+      "title": "iam_project"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/iam_user.html.markdown",
+      "slug": "iam_user",
+      "subcategory": "IAM",
+      "title": "iam_user"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/iam_user_policy_attachment.html.markdown",
+      "slug": "iam_user_policy_attachment",
+      "subcategory": "IAM",
+      "title": "iam_user_policy_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/instance.html.markdown",
+      "slug": "instance",
+      "subcategory": "UHost",
+      "title": "instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/instance_state.html.markdown",
+      "slug": "instance_state",
+      "subcategory": "UHost",
+      "title": "instance_state"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/isolation_group.html.markdown",
+      "slug": "isolation_group",
+      "subcategory": "UHost",
+      "title": "isolation_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/label.html.markdown",
+      "slug": "label",
+      "subcategory": "Label",
+      "title": "label"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/label_attachment.html.markdown",
+      "slug": "label_attachment",
+      "subcategory": "Label",
+      "title": "label_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb.html.markdown",
+      "slug": "lb",
+      "subcategory": "ULB",
+      "title": "lb"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_attachment.html.markdown",
+      "slug": "lb_attachment",
+      "subcategory": "ULB",
+      "title": "lb_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_listener.html.markdown",
+      "slug": "lb_listener",
+      "subcategory": "ULB",
+      "title": "lb_listener"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_rule.html.markdown",
+      "slug": "lb_rule",
+      "subcategory": "ULB",
+      "title": "lb_rule"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_ssl.html.markdown",
+      "slug": "lb_ssl",
+      "subcategory": "ULB",
+      "title": "lb_ssl"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/lb_ssl_attachment.html.markdown",
+      "slug": "lb_ssl_attachment",
+      "subcategory": "ULB",
+      "title": "lb_ssl_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/memcache_instance.markdown",
+      "slug": "memcache_instance",
+      "subcategory": "UMem",
+      "title": "memcache_instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nat_gateway.html.markdown",
+      "slug": "nat_gateway",
+      "subcategory": "VPC",
+      "title": "nat_gateway"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nat_gateway_rule.html.markdown",
+      "slug": "nat_gateway_rule",
+      "subcategory": "VPC",
+      "title": "nat_gateway_rule"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/network_interface.html.markdown",
+      "slug": "network_interface",
+      "subcategory": "VPC",
+      "title": "network_interface"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/redis_instance.markdown",
+      "slug": "redis_instance",
+      "subcategory": "UMem",
+      "title": "redis_instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/route_table.html.markdown",
+      "slug": "route_table",
+      "subcategory": "VPC",
+      "title": "route_table"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/route_table_association.html.markdown",
+      "slug": "route_table_association",
+      "subcategory": "VPC",
+      "title": "route_table_association"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/route_table_rule.html.markdown",
+      "slug": "route_table_rule",
+      "subcategory": "VPC",
+      "title": "route_table_rule"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/sec_group.html.markdown",
+      "slug": "sec_group",
+      "subcategory": "VPC",
+      "title": "sec_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/sec_group_rule.html.markdown",
+      "slug": "sec_group_rule",
+      "subcategory": "VPC",
+      "title": "sec_group_rule"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/security_group.html.markdown",
+      "slug": "security_group",
+      "subcategory": "UNet",
+      "title": "security_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/sqlserver_instance.html.markdown",
+      "slug": "sqlserver_instance",
+      "subcategory": "UDB",
+      "title": "sqlserver_instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/subnet.html.markdown",
+      "slug": "subnet",
+      "subcategory": "VPC",
+      "title": "subnet"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/udb_mysql_instance.html.markdown",
+      "slug": "udb_mysql_instance",
+      "subcategory": "UDB",
+      "title": "udb_mysql_instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/udb_postgresql_instance.html.markdown",
+      "slug": "udb_postgresql_instance",
+      "subcategory": "UDB",
+      "title": "udb_postgresql_instance"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/udpn_connection.html.markdown",
+      "slug": "udpn_connection",
+      "subcategory": "UDPN",
+      "title": "udpn_connection"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ufs_volume.html.markdown",
+      "slug": "ufs_volume",
+      "subcategory": "UFS",
+      "title": "ufs_volume"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ufs_volume_mount_point.html.markdown",
+      "slug": "ufs_volume_mount_point",
+      "subcategory": "UFS",
+      "title": "ufs_volume_mount_point"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/uk8s_cluster.html.markdown",
+      "slug": "uk8s_cluster",
+      "subcategory": "UK8S",
+      "title": "uk8s_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/uk8s_node.html.markdown",
+      "slug": "uk8s_node",
+      "subcategory": "UK8S",
+      "title": "uk8s_node"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/uk8s_node_group.html.markdown",
+      "slug": "uk8s_node_group",
+      "subcategory": "UK8S",
+      "title": "uk8s_node_group"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/umongodb_backup.html.markdown",
+      "slug": "umongodb_backup",
+      "subcategory": "UMongoDB",
+      "title": "umongodb_backup"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/umongodb_replicaset.html.markdown",
+      "slug": "umongodb_replicaset",
+      "subcategory": "UMongoDB",
+      "title": "umongodb_replicaset"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/umongodb_sharded_cluster.html.markdown",
+      "slug": "umongodb_sharded_cluster",
+      "subcategory": "UMongoDB",
+      "title": "umongodb_sharded_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/us3_bucket.html.markdown",
+      "slug": "us3_bucket",
+      "subcategory": "US3",
+      "title": "us3_bucket"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vip.html.markdown",
+      "slug": "vip",
+      "subcategory": "VPC",
+      "title": "vip"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vpc.html.markdown",
+      "slug": "vpc",
+      "subcategory": "VPC",
+      "title": "vpc"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vpc_peering_connection.html.markdown",
+      "slug": "vpc_peering_connection",
+      "subcategory": "VPC",
+      "title": "vpc_peering_connection"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vpn_connection.html.markdown",
+      "slug": "vpn_connection",
+      "subcategory": "IPSec VPN",
+      "title": "vpn_connection"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vpn_customer_gateway.html.markdown",
+      "slug": "vpn_customer_gateway",
+      "subcategory": "IPSec VPN",
+      "title": "vpn_customer_gateway"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vpn_gateway.html.markdown",
+      "slug": "vpn_gateway",
+      "subcategory": "IPSec VPN",
+      "title": "vpn_gateway"
+    }
+  ],
+  "registry_docs_count": 106,
+  "repo": "ucloud/terraform-provider-ucloud",
+  "revision": "v1.54.0",
+  "sdk": "https://github.com/ucloud/terraform-provider-ucloud",
+  "skills": [],
+  "tree_sha": "4fddb3a773a1837a4dce24eb79fb54fb77ceb785",
+  "truncated": false
+}

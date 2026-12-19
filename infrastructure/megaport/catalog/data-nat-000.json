@@ -1,0 +1,1 @@
+{"megaport_nat_gateway_sessions":{"attributes":{"sessions":{"computed":true,"nested":{"attributes":{"session_count":{"computed":true,"type":["list","number"]},"speed_mbps":{"computed":true,"type":"number"}},"blocks":{},"mode":"list"}}},"blocks":{}}}

@@ -1,0 +1,25 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "ionoscloud": {
+        "source": "ionos-cloud/ionoscloud",
+        "version": "6.7.44"
+      }
+    }
+  },
+  "resource": {
+    "ionoscloud_s3_bucket": {
+      "example": {
+        "name": "${var.sandbox_name}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

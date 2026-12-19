@@ -1,0 +1,1 @@
+{"vercel_endpoint_verification":{"attributes":{"id":{"computed":true,"type":"string"},"team_id":{"computed":true,"optional":true,"type":"string"},"verification_code":{"computed":true,"sensitive":true,"type":"string"}},"blocks":{}}}

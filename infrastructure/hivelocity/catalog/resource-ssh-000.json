@@ -1,0 +1,1 @@
+{"hivelocity_ssh_key":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"},"public_key":{"required":true,"type":"string"},"ssh_key_id":{"computed":true,"optional":true,"type":"number"}},"blocks":{"timeouts":{"block":{"attributes":{"create":{"optional":true,"type":"string"}},"blocks":{}},"mode":"single"}}}}

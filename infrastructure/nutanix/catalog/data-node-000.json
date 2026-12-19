@@ -1,0 +1,1 @@
+{"nutanix_node_schedulable_statuses_v2":{"attributes":{"cluster_id":{"required":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"node_schedulable_statuses":{"computed":true,"type":["list",["object",{"ext_id":"string","is_never_schedulable":"bool","links":["list",["object",{"href":"string","rel":"string"}]],"tenant_id":"string"}]]}},"blocks":{}}}

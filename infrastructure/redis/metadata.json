@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "66d484cbe53a50b4fbf9b95ff1c0caf24a8253856fb58ec3eb9d53e971b31812",
+  "category": "Managed database",
+  "data_sources": 30,
+  "display_name": "Redis Cloud",
+  "download_url": "https://github.com/RedisLabs/terraform-provider-rediscloud/releases/download/v2.21.0/terraform-provider-rediscloud_2.21.0_linux_amd64.zip",
+  "downloads": 10072751,
+  "ephemeral_resources": 0,
+  "families": 14,
+  "functions": 0,
+  "key": "redis",
+  "name": "Redis Cloud",
+  "provider_required": [],
+  "published_at": "2026-12-14T18:56:07Z",
+  "registry": "https://registry.terraform.io/providers/redislabs/rediscloud/2.21.0/docs",
+  "repo": "https://github.com/RedisLabs/terraform-provider-rediscloud",
+  "resources": 32,
+  "schema_sha256": "7aff439f1bc5267865eba03ed7064cd2f8df8000bd7de9a27d488460f5fa8949",
+  "source": "redislabs/rediscloud",
+  "source_index": {
+    "documentation_paths": 69,
+    "example_paths": 5,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 67,
+    "revision": "v2.21.0",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "rediscloud_regions",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "rediscloud_regions",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "2.21.0"
+}

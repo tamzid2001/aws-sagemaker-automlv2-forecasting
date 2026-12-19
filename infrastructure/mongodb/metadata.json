@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "6535f77bf248aa1ec0b96039549557c9cd9c2c15c01149a655e82971ab5ce088",
+  "category": "Database cloud",
+  "data_sources": 163,
+  "display_name": "MongoDB Atlas",
+  "download_url": "https://github.com/mongodb/terraform-provider-mongodbatlas/releases/download/v2.23.0/terraform-provider-mongodbatlas_2.23.0_linux_amd64.zip",
+  "downloads": 110068002,
+  "ephemeral_resources": 1,
+  "families": 45,
+  "functions": 0,
+  "key": "mongodb",
+  "name": "MongoDB Atlas",
+  "provider_required": [],
+  "published_at": "2026-12-03T14:10:55.354598Z",
+  "registry": "https://registry.terraform.io/providers/mongodb/mongodbatlas/2.23.0/docs",
+  "repo": "https://github.com/mongodb/terraform-provider-mongodbatlas",
+  "resources": 86,
+  "schema_sha256": "90bab88d7df649b8da1d98bb8d09c88c312d9e24771993bb5d8a17da251a4e6b",
+  "source": "mongodb/mongodbatlas",
+  "source_index": {
+    "documentation_paths": 312,
+    "example_paths": 901,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 312,
+    "revision": "v2.23.0",
+    "tree_sha": "d2f8e3ff1a0f45634b136182137aeb0ff07f9293",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "mongodbatlas_project",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "mongodbatlas_project",
+    "validated": true
+  },
+  "tier": "partner-premier",
+  "verified": true,
+  "version": "2.23.0"
+}

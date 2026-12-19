@@ -1,0 +1,1 @@
+{"fastly_user":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"login":{"required":true,"type":"string"},"name":{"required":true,"type":"string"},"role":{"optional":true,"type":"string"}},"blocks":{}}}

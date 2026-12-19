@@ -1,0 +1,25 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "anthropic": {
+        "source": "anthropics/anthropic",
+        "version": "0.4.0"
+      }
+    }
+  },
+  "resource": {
+    "anthropic_beta_workspace": {
+      "example": {
+        "name": "${var.sandbox_name}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

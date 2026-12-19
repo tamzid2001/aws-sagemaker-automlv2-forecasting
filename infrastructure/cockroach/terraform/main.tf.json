@@ -1,0 +1,31 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "cockroach": {
+        "source": "cockroachdb/cockroach",
+        "version": "1.27.0"
+      }
+    }
+  },
+  "resource": {
+    "cockroach_folder": {
+      "example": {
+        "name": "${var.sandbox_name}",
+        "parent_id": "${var.sandbox_parent_id}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_parent_id": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

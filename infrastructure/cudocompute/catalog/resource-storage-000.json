@@ -1,0 +1,1 @@
+{"cudo_storage_disk":{"attributes":{"data_center_id":{"required":true,"type":"string"},"id":{"required":true,"type":"string"},"project_id":{"computed":true,"optional":true,"type":"string"},"size_gib":{"required":true,"type":"number"}},"blocks":{}}}

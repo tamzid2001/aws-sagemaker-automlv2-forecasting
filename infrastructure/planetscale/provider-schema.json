@@ -1,0 +1,1 @@
+{"attributes":{"server_url":{"optional":true,"type":"string"},"service_token":{"optional":true,"sensitive":true,"type":"string"},"service_token_id":{"optional":true,"sensitive":true,"type":"string"}},"blocks":{}}

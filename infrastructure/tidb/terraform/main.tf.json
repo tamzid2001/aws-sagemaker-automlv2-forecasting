@@ -1,0 +1,16 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "tidbcloud": {
+        "source": "tidbcloud/tidbcloud",
+        "version": "0.4.11"
+      }
+    }
+  },
+  "data": {
+    "tidbcloud_dedicated_regions": {
+      "example": {}
+    }
+  }
+}

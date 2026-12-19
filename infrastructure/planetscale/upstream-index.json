@@ -1,0 +1,659 @@
+{
+  "description": "Terraform provider for PlanetScale",
+  "docs": [
+    "docs/data-sources/database_postgres.md",
+    "docs/data-sources/database_vitess.md",
+    "docs/data-sources/databases.md",
+    "docs/data-sources/neki_admin.md",
+    "docs/data-sources/neki_backup_policies.md",
+    "docs/data-sources/neki_backup_policy.md",
+    "docs/data-sources/neki_branch.md",
+    "docs/data-sources/neki_configuration_profile.md",
+    "docs/data-sources/neki_configuration_profiles.md",
+    "docs/data-sources/neki_role.md",
+    "docs/data-sources/neki_roles.md",
+    "docs/data-sources/neki_router.md",
+    "docs/data-sources/neki_routers.md",
+    "docs/data-sources/neki_shard.md",
+    "docs/data-sources/neki_shards.md",
+    "docs/data-sources/organization.md",
+    "docs/data-sources/organizations.md",
+    "docs/data-sources/postgres_backup_policies.md",
+    "docs/data-sources/postgres_backup_policy.md",
+    "docs/data-sources/postgres_bouncer.md",
+    "docs/data-sources/postgres_bouncers.md",
+    "docs/data-sources/postgres_branch.md",
+    "docs/data-sources/postgres_branch_backup.md",
+    "docs/data-sources/postgres_branch_backups.md",
+    "docs/data-sources/postgres_branch_maintenance_window.md",
+    "docs/data-sources/postgres_branch_role.md",
+    "docs/data-sources/postgres_branch_roles.md",
+    "docs/data-sources/postgres_dedicated_read_replica.md",
+    "docs/data-sources/postgres_dedicated_read_replicas.md",
+    "docs/data-sources/postgres_ip_restriction.md",
+    "docs/data-sources/postgres_ip_restrictions.md",
+    "docs/data-sources/postgres_read_only_replica.md",
+    "docs/data-sources/postgres_read_only_replicas.md",
+    "docs/data-sources/postgres_redacted_branch_role.md",
+    "docs/data-sources/vitess_backup_policies.md",
+    "docs/data-sources/vitess_backup_policy.md",
+    "docs/data-sources/vitess_branch.md",
+    "docs/data-sources/vitess_branch_backup.md",
+    "docs/data-sources/vitess_branch_backups.md",
+    "docs/data-sources/vitess_branch_password.md",
+    "docs/data-sources/vitess_branch_passwords.md",
+    "docs/data-sources/vitess_keyspace.md",
+    "docs/data-sources/vitess_keyspaces.md",
+    "docs/guides/migrate-neki-sidecars.md",
+    "docs/index.md",
+    "docs/resources/neki_admin.md",
+    "docs/resources/neki_backup_policy.md",
+    "docs/resources/neki_branch.md",
+    "docs/resources/neki_configuration_profile.md",
+    "docs/resources/neki_role.md",
+    "docs/resources/neki_router.md",
+    "docs/resources/neki_shard.md",
+    "docs/resources/postgres_backup_policy.md",
+    "docs/resources/postgres_bouncer.md",
+    "docs/resources/postgres_branch.md",
+    "docs/resources/postgres_branch_backup.md",
+    "docs/resources/postgres_branch_maintenance_window.md",
+    "docs/resources/postgres_branch_role.md",
+    "docs/resources/postgres_dedicated_read_replica.md",
+    "docs/resources/postgres_dedicated_read_replica_upgrade.md",
+    "docs/resources/postgres_ip_restriction.md",
+    "docs/resources/postgres_read_only_replica.md",
+    "docs/resources/postgres_redacted_branch_role.md",
+    "docs/resources/vitess_backup_policy.md",
+    "docs/resources/vitess_branch.md",
+    "docs/resources/vitess_branch_backup.md",
+    "docs/resources/vitess_branch_password.md",
+    "docs/resources/vitess_keyspace.md"
+  ],
+  "examples": [
+    "examples/data-sources/planetscale_database_postgres/data-source.tf",
+    "examples/data-sources/planetscale_database_vitess/data-source.tf",
+    "examples/data-sources/planetscale_databases/data-source.tf",
+    "examples/data-sources/planetscale_neki_admin/data-source.tf",
+    "examples/data-sources/planetscale_neki_backup_policies/data-source.tf",
+    "examples/data-sources/planetscale_neki_backup_policy/data-source.tf",
+    "examples/data-sources/planetscale_neki_branch/data-source.tf",
+    "examples/data-sources/planetscale_neki_configuration_profile/data-source.tf",
+    "examples/data-sources/planetscale_neki_configuration_profiles/data-source.tf",
+    "examples/data-sources/planetscale_neki_role/data-source.tf",
+    "examples/data-sources/planetscale_neki_roles/data-source.tf",
+    "examples/data-sources/planetscale_neki_router/data-source.tf",
+    "examples/data-sources/planetscale_neki_routers/data-source.tf",
+    "examples/data-sources/planetscale_neki_shard/data-source.tf",
+    "examples/data-sources/planetscale_neki_shards/data-source.tf",
+    "examples/data-sources/planetscale_organization/data-source.tf",
+    "examples/data-sources/planetscale_organizations/data-source.tf",
+    "examples/data-sources/planetscale_postgres_backup_policies/data-source.tf",
+    "examples/data-sources/planetscale_postgres_backup_policy/data-source.tf",
+    "examples/data-sources/planetscale_postgres_bouncer/data-source.tf",
+    "examples/data-sources/planetscale_postgres_bouncers/data-source.tf",
+    "examples/data-sources/planetscale_postgres_branch/data-source.tf",
+    "examples/data-sources/planetscale_postgres_branch_backup/data-source.tf",
+    "examples/data-sources/planetscale_postgres_branch_backups/data-source.tf",
+    "examples/data-sources/planetscale_postgres_branch_maintenance_window/data-source.tf",
+    "examples/data-sources/planetscale_postgres_branch_role/data-source.tf",
+    "examples/data-sources/planetscale_postgres_branch_roles/data-source.tf",
+    "examples/data-sources/planetscale_postgres_dedicated_read_replica/data-source.tf",
+    "examples/data-sources/planetscale_postgres_dedicated_read_replicas/data-source.tf",
+    "examples/data-sources/planetscale_postgres_ip_restriction/data-source.tf",
+    "examples/data-sources/planetscale_postgres_ip_restrictions/data-source.tf",
+    "examples/data-sources/planetscale_postgres_redacted_branch_role/data-source.tf",
+    "examples/data-sources/planetscale_vitess_backup_policies/data-source.tf",
+    "examples/data-sources/planetscale_vitess_backup_policy/data-source.tf",
+    "examples/data-sources/planetscale_vitess_branch/data-source.tf",
+    "examples/data-sources/planetscale_vitess_branch_backup/data-source.tf",
+    "examples/data-sources/planetscale_vitess_branch_backups/data-source.tf",
+    "examples/data-sources/planetscale_vitess_branch_password/data-source.tf",
+    "examples/data-sources/planetscale_vitess_branch_passwords/data-source.tf",
+    "examples/data-sources/planetscale_vitess_keyspace/data-source.tf",
+    "examples/data-sources/planetscale_vitess_keyspaces/data-source.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/planetscale_neki_admin/import-by-string-id.tf",
+    "examples/resources/planetscale_neki_admin/import.sh",
+    "examples/resources/planetscale_neki_backup_policy/import-by-string-id.tf",
+    "examples/resources/planetscale_neki_backup_policy/import.sh",
+    "examples/resources/planetscale_neki_branch/import-by-string-id.tf",
+    "examples/resources/planetscale_neki_branch/import.sh",
+    "examples/resources/planetscale_neki_branch/resource.tf",
+    "examples/resources/planetscale_neki_configuration_profile/import-by-string-id.tf",
+    "examples/resources/planetscale_neki_configuration_profile/import.sh",
+    "examples/resources/planetscale_neki_role/import-by-string-id.tf",
+    "examples/resources/planetscale_neki_role/import.sh",
+    "examples/resources/planetscale_neki_router/import-by-string-id.tf",
+    "examples/resources/planetscale_neki_router/import.sh",
+    "examples/resources/planetscale_neki_shard/import-by-string-id.tf",
+    "examples/resources/planetscale_neki_shard/import.sh",
+    "examples/resources/planetscale_postgres_backup_policy/import-by-string-id.tf",
+    "examples/resources/planetscale_postgres_backup_policy/import.sh",
+    "examples/resources/planetscale_postgres_bouncer/import-by-string-id.tf",
+    "examples/resources/planetscale_postgres_bouncer/import.sh",
+    "examples/resources/planetscale_postgres_bouncer/resource.tf",
+    "examples/resources/planetscale_postgres_branch/import-by-string-id.tf",
+    "examples/resources/planetscale_postgres_branch/import.sh",
+    "examples/resources/planetscale_postgres_branch/resource.tf",
+    "examples/resources/planetscale_postgres_branch_backup/import-by-string-id.tf",
+    "examples/resources/planetscale_postgres_branch_backup/import.sh",
+    "examples/resources/planetscale_postgres_branch_maintenance_window/import-by-string-id.tf",
+    "examples/resources/planetscale_postgres_branch_maintenance_window/import.sh",
+    "examples/resources/planetscale_postgres_branch_maintenance_window/resource.tf",
+    "examples/resources/planetscale_postgres_branch_role/import-by-string-id.tf",
+    "examples/resources/planetscale_postgres_branch_role/import.sh",
+    "examples/resources/planetscale_postgres_branch_role/resource.tf",
+    "examples/resources/planetscale_postgres_dedicated_read_replica/import-by-string-id.tf",
+    "examples/resources/planetscale_postgres_dedicated_read_replica/import.sh",
+    "examples/resources/planetscale_postgres_dedicated_read_replica_upgrade/resource.tf",
+    "examples/resources/planetscale_postgres_ip_restriction/import-by-string-id.tf",
+    "examples/resources/planetscale_postgres_ip_restriction/import.sh",
+    "examples/resources/planetscale_postgres_ip_restriction/resource.tf",
+    "examples/resources/planetscale_postgres_redacted_branch_role/import-by-string-id.tf",
+    "examples/resources/planetscale_postgres_redacted_branch_role/import.sh",
+    "examples/resources/planetscale_vitess_backup_policy/import-by-string-id.tf",
+    "examples/resources/planetscale_vitess_backup_policy/import.sh",
+    "examples/resources/planetscale_vitess_branch/import-by-string-id.tf",
+    "examples/resources/planetscale_vitess_branch/import.sh",
+    "examples/resources/planetscale_vitess_branch/resource.tf",
+    "examples/resources/planetscale_vitess_branch_backup/import-by-string-id.tf",
+    "examples/resources/planetscale_vitess_branch_backup/import.sh",
+    "examples/resources/planetscale_vitess_branch_password/import-by-string-id.tf",
+    "examples/resources/planetscale_vitess_branch_password/import.sh",
+    "examples/resources/planetscale_vitess_branch_password/resource.tf",
+    "examples/resources/planetscale_vitess_keyspace/import-by-string-id.tf",
+    "examples/resources/planetscale_vitess_keyspace/import.sh",
+    "examples/resources/planetscale_vitess_keyspace/resource.tf"
+  ],
+  "key": "planetscale",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/planetscale/planetscale/1.23.0/docs",
+  "published_at": "2026-12-16T02:27:50Z",
+  "registry": "https://registry.terraform.io/v1/providers/planetscale/planetscale/1.23.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/database_postgres.md",
+      "slug": "database_postgres",
+      "subcategory": "",
+      "title": "database_postgres"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/databases.md",
+      "slug": "databases",
+      "subcategory": "",
+      "title": "databases"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/database_vitess.md",
+      "slug": "database_vitess",
+      "subcategory": "",
+      "title": "database_vitess"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/neki_admin.md",
+      "slug": "neki_admin",
+      "subcategory": "",
+      "title": "neki_admin"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/neki_backup_policies.md",
+      "slug": "neki_backup_policies",
+      "subcategory": "",
+      "title": "neki_backup_policies"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/neki_backup_policy.md",
+      "slug": "neki_backup_policy",
+      "subcategory": "",
+      "title": "neki_backup_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/neki_branch.md",
+      "slug": "neki_branch",
+      "subcategory": "",
+      "title": "neki_branch"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/neki_configuration_profile.md",
+      "slug": "neki_configuration_profile",
+      "subcategory": "",
+      "title": "neki_configuration_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/neki_configuration_profiles.md",
+      "slug": "neki_configuration_profiles",
+      "subcategory": "",
+      "title": "neki_configuration_profiles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/neki_role.md",
+      "slug": "neki_role",
+      "subcategory": "",
+      "title": "neki_role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/neki_roles.md",
+      "slug": "neki_roles",
+      "subcategory": "",
+      "title": "neki_roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/neki_router.md",
+      "slug": "neki_router",
+      "subcategory": "",
+      "title": "neki_router"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/neki_routers.md",
+      "slug": "neki_routers",
+      "subcategory": "",
+      "title": "neki_routers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/neki_shard.md",
+      "slug": "neki_shard",
+      "subcategory": "",
+      "title": "neki_shard"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/neki_shards.md",
+      "slug": "neki_shards",
+      "subcategory": "",
+      "title": "neki_shards"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization.md",
+      "slug": "organization",
+      "subcategory": "",
+      "title": "organization"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organizations.md",
+      "slug": "organizations",
+      "subcategory": "",
+      "title": "organizations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_backup_policies.md",
+      "slug": "postgres_backup_policies",
+      "subcategory": "",
+      "title": "postgres_backup_policies"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_backup_policy.md",
+      "slug": "postgres_backup_policy",
+      "subcategory": "",
+      "title": "postgres_backup_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_bouncer.md",
+      "slug": "postgres_bouncer",
+      "subcategory": "",
+      "title": "postgres_bouncer"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_bouncers.md",
+      "slug": "postgres_bouncers",
+      "subcategory": "",
+      "title": "postgres_bouncers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_branch.md",
+      "slug": "postgres_branch",
+      "subcategory": "",
+      "title": "postgres_branch"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_branch_backup.md",
+      "slug": "postgres_branch_backup",
+      "subcategory": "",
+      "title": "postgres_branch_backup"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_branch_backups.md",
+      "slug": "postgres_branch_backups",
+      "subcategory": "",
+      "title": "postgres_branch_backups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_branch_maintenance_window.md",
+      "slug": "postgres_branch_maintenance_window",
+      "subcategory": "",
+      "title": "postgres_branch_maintenance_window"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_branch_role.md",
+      "slug": "postgres_branch_role",
+      "subcategory": "",
+      "title": "postgres_branch_role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_branch_roles.md",
+      "slug": "postgres_branch_roles",
+      "subcategory": "",
+      "title": "postgres_branch_roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_dedicated_read_replica.md",
+      "slug": "postgres_dedicated_read_replica",
+      "subcategory": "",
+      "title": "postgres_dedicated_read_replica"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_dedicated_read_replicas.md",
+      "slug": "postgres_dedicated_read_replicas",
+      "subcategory": "",
+      "title": "postgres_dedicated_read_replicas"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_ip_restriction.md",
+      "slug": "postgres_ip_restriction",
+      "subcategory": "",
+      "title": "postgres_ip_restriction"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_ip_restrictions.md",
+      "slug": "postgres_ip_restrictions",
+      "subcategory": "",
+      "title": "postgres_ip_restrictions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_read_only_replica.md",
+      "slug": "postgres_read_only_replica",
+      "subcategory": "",
+      "title": "postgres_read_only_replica"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_read_only_replicas.md",
+      "slug": "postgres_read_only_replicas",
+      "subcategory": "",
+      "title": "postgres_read_only_replicas"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgres_redacted_branch_role.md",
+      "slug": "postgres_redacted_branch_role",
+      "subcategory": "",
+      "title": "postgres_redacted_branch_role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vitess_backup_policies.md",
+      "slug": "vitess_backup_policies",
+      "subcategory": "",
+      "title": "vitess_backup_policies"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vitess_backup_policy.md",
+      "slug": "vitess_backup_policy",
+      "subcategory": "",
+      "title": "vitess_backup_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vitess_branch.md",
+      "slug": "vitess_branch",
+      "subcategory": "",
+      "title": "vitess_branch"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vitess_branch_backup.md",
+      "slug": "vitess_branch_backup",
+      "subcategory": "",
+      "title": "vitess_branch_backup"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vitess_branch_backups.md",
+      "slug": "vitess_branch_backups",
+      "subcategory": "",
+      "title": "vitess_branch_backups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vitess_branch_password.md",
+      "slug": "vitess_branch_password",
+      "subcategory": "",
+      "title": "vitess_branch_password"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vitess_branch_passwords.md",
+      "slug": "vitess_branch_passwords",
+      "subcategory": "",
+      "title": "vitess_branch_passwords"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vitess_keyspace.md",
+      "slug": "vitess_keyspace",
+      "subcategory": "",
+      "title": "vitess_keyspace"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vitess_keyspaces.md",
+      "slug": "vitess_keyspaces",
+      "subcategory": "",
+      "title": "vitess_keyspaces"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migrate-neki-sidecars.md",
+      "slug": "migrate-neki-sidecars",
+      "subcategory": "",
+      "title": "Move Neki sidecar parameters to configuration profiles"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/neki_admin.md",
+      "slug": "neki_admin",
+      "subcategory": "",
+      "title": "neki_admin"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/neki_backup_policy.md",
+      "slug": "neki_backup_policy",
+      "subcategory": "",
+      "title": "neki_backup_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/neki_branch.md",
+      "slug": "neki_branch",
+      "subcategory": "",
+      "title": "neki_branch"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/neki_configuration_profile.md",
+      "slug": "neki_configuration_profile",
+      "subcategory": "",
+      "title": "neki_configuration_profile"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/neki_role.md",
+      "slug": "neki_role",
+      "subcategory": "",
+      "title": "neki_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/neki_router.md",
+      "slug": "neki_router",
+      "subcategory": "",
+      "title": "neki_router"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/neki_shard.md",
+      "slug": "neki_shard",
+      "subcategory": "",
+      "title": "neki_shard"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/postgres_backup_policy.md",
+      "slug": "postgres_backup_policy",
+      "subcategory": "",
+      "title": "postgres_backup_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/postgres_bouncer.md",
+      "slug": "postgres_bouncer",
+      "subcategory": "",
+      "title": "postgres_bouncer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/postgres_branch.md",
+      "slug": "postgres_branch",
+      "subcategory": "",
+      "title": "postgres_branch"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/postgres_branch_backup.md",
+      "slug": "postgres_branch_backup",
+      "subcategory": "",
+      "title": "postgres_branch_backup"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/postgres_branch_maintenance_window.md",
+      "slug": "postgres_branch_maintenance_window",
+      "subcategory": "",
+      "title": "postgres_branch_maintenance_window"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/postgres_branch_role.md",
+      "slug": "postgres_branch_role",
+      "subcategory": "",
+      "title": "postgres_branch_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/postgres_dedicated_read_replica.md",
+      "slug": "postgres_dedicated_read_replica",
+      "subcategory": "",
+      "title": "postgres_dedicated_read_replica"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/postgres_dedicated_read_replica_upgrade.md",
+      "slug": "postgres_dedicated_read_replica_upgrade",
+      "subcategory": "",
+      "title": "postgres_dedicated_read_replica_upgrade"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/postgres_ip_restriction.md",
+      "slug": "postgres_ip_restriction",
+      "subcategory": "",
+      "title": "postgres_ip_restriction"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/postgres_read_only_replica.md",
+      "slug": "postgres_read_only_replica",
+      "subcategory": "",
+      "title": "postgres_read_only_replica"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/postgres_redacted_branch_role.md",
+      "slug": "postgres_redacted_branch_role",
+      "subcategory": "",
+      "title": "postgres_redacted_branch_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vitess_backup_policy.md",
+      "slug": "vitess_backup_policy",
+      "subcategory": "",
+      "title": "vitess_backup_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vitess_branch.md",
+      "slug": "vitess_branch",
+      "subcategory": "",
+      "title": "vitess_branch"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vitess_branch_backup.md",
+      "slug": "vitess_branch_backup",
+      "subcategory": "",
+      "title": "vitess_branch_backup"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vitess_branch_password.md",
+      "slug": "vitess_branch_password",
+      "subcategory": "",
+      "title": "vitess_branch_password"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vitess_keyspace.md",
+      "slug": "vitess_keyspace",
+      "subcategory": "",
+      "title": "vitess_keyspace"
+    }
+  ],
+  "registry_docs_count": 68,
+  "repo": "planetscale/terraform-provider-planetscale",
+  "revision": "v1.23.0",
+  "sdk": "https://github.com/planetscale/terraform-provider-planetscale",
+  "skills": [],
+  "tree_sha": "d3943975e302564127d7004449bf5487baab33f3",
+  "truncated": false
+}

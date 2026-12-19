@@ -1,0 +1,1 @@
+{"twingate_gateway":{"attributes":{"address":{"computed":true,"type":"string"},"id":{"required":true,"type":"string"},"remote_network_id":{"computed":true,"type":"string"},"ssh_ca_id":{"computed":true,"type":"string"},"x509_ca_id":{"computed":true,"type":"string"}},"blocks":{}}}

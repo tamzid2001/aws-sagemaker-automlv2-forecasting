@@ -1,0 +1,1 @@
+{"heroku_config":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"sensitive_vars":{"optional":true,"sensitive":true,"type":["map","string"]},"vars":{"optional":true,"type":["map","string"]}},"blocks":{}}}

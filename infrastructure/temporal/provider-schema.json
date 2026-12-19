@@ -1,0 +1,1 @@
+{"attributes":{"allow_insecure":{"optional":true,"type":"bool"},"allowed_account_id":{"optional":true,"type":"string"},"api_key":{"optional":true,"sensitive":true,"type":"string"},"endpoint":{"optional":true,"type":"string"}},"blocks":{}}

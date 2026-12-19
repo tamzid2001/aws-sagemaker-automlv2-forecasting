@@ -1,0 +1,202 @@
+{
+  "description": "",
+  "docs": [
+    "docs/data-sources/dns_zone.md",
+    "docs/data-sources/managed_waf_rules.md",
+    "docs/data-sources/site.md",
+    "docs/data-sources/sites.md",
+    "docs/data-sources/team.md",
+    "docs/index.md",
+    "docs/resources/deploy_key.md",
+    "docs/resources/dns_record.md",
+    "docs/resources/dns_zone.md",
+    "docs/resources/environment_variable.md",
+    "docs/resources/log_drain.md",
+    "docs/resources/site_build_settings.md",
+    "docs/resources/site_collaboration_settings.md",
+    "docs/resources/site_domain_settings.md",
+    "docs/resources/site_firewall_traffic_rules.md",
+    "docs/resources/site_metrics_settings.md",
+    "docs/resources/team_firewall_traffic_rules.md",
+    "docs/resources/waf_policy.md"
+  ],
+  "examples": [
+    "examples/data-sources/netlify_dns_zone/data-source.tf",
+    "examples/data-sources/netlify_managed_waf_rules/data-source.tf",
+    "examples/data-sources/netlify_site/data-source.tf",
+    "examples/data-sources/netlify_sites/data-source.tf",
+    "examples/data-sources/netlify_team/data-source.tf",
+    "examples/misc/dns/main.tf",
+    "examples/misc/env_vars/main.tf",
+    "examples/misc/firewall_traffic_rules/main.tf",
+    "examples/misc/log_drains/main.tf",
+    "examples/misc/site_data_sources/main.tf",
+    "examples/misc/site_settings/main.tf",
+    "examples/misc/team_firewall_traffic_rules/main.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/netlify_deploy_key/import.sh",
+    "examples/resources/netlify_deploy_key/resource.tf",
+    "examples/resources/netlify_dns_record/import.sh",
+    "examples/resources/netlify_dns_record/resource.tf",
+    "examples/resources/netlify_dns_zone/import.sh",
+    "examples/resources/netlify_dns_zone/resource.tf",
+    "examples/resources/netlify_environment_variable/import.sh",
+    "examples/resources/netlify_environment_variable/resource.tf",
+    "examples/resources/netlify_log_drain/import.sh",
+    "examples/resources/netlify_log_drain/resource.tf",
+    "examples/resources/netlify_site_build_settings/import.sh",
+    "examples/resources/netlify_site_build_settings/resource.tf",
+    "examples/resources/netlify_site_collaboration_settings/import.sh",
+    "examples/resources/netlify_site_collaboration_settings/resource.tf",
+    "examples/resources/netlify_site_domain_settings/import.sh",
+    "examples/resources/netlify_site_domain_settings/resource.tf",
+    "examples/resources/netlify_site_firewall_traffic_rules/import.sh",
+    "examples/resources/netlify_site_firewall_traffic_rules/resource.tf",
+    "examples/resources/netlify_site_metrics_settings/import.sh",
+    "examples/resources/netlify_site_metrics_settings/resource.tf",
+    "examples/resources/netlify_team_firewall_traffic_rules/import.sh",
+    "examples/resources/netlify_team_firewall_traffic_rules/resource.tf",
+    "examples/resources/netlify_waf_policy/import.sh",
+    "examples/resources/netlify_waf_policy/resource.tf"
+  ],
+  "key": "netlify",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/netlify/netlify/0.4.4/docs",
+  "published_at": "2026-06-18T15:31:51Z",
+  "registry": "https://registry.terraform.io/v1/providers/netlify/netlify/0.4.4",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_zone.md",
+      "slug": "dns_zone",
+      "subcategory": "",
+      "title": "dns_zone"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/managed_waf_rules.md",
+      "slug": "managed_waf_rules",
+      "subcategory": "",
+      "title": "managed_waf_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/site.md",
+      "slug": "site",
+      "subcategory": "",
+      "title": "site"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sites.md",
+      "slug": "sites",
+      "subcategory": "",
+      "title": "sites"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/team.md",
+      "slug": "team",
+      "subcategory": "",
+      "title": "team"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/deploy_key.md",
+      "slug": "deploy_key",
+      "subcategory": "",
+      "title": "deploy_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_record.md",
+      "slug": "dns_record",
+      "subcategory": "",
+      "title": "dns_record"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_zone.md",
+      "slug": "dns_zone",
+      "subcategory": "",
+      "title": "dns_zone"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/environment_variable.md",
+      "slug": "environment_variable",
+      "subcategory": "",
+      "title": "environment_variable"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/log_drain.md",
+      "slug": "log_drain",
+      "subcategory": "",
+      "title": "log_drain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/site_build_settings.md",
+      "slug": "site_build_settings",
+      "subcategory": "",
+      "title": "site_build_settings"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/site_collaboration_settings.md",
+      "slug": "site_collaboration_settings",
+      "subcategory": "",
+      "title": "site_collaboration_settings"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/site_domain_settings.md",
+      "slug": "site_domain_settings",
+      "subcategory": "",
+      "title": "site_domain_settings"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/site_firewall_traffic_rules.md",
+      "slug": "site_firewall_traffic_rules",
+      "subcategory": "",
+      "title": "site_firewall_traffic_rules"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/site_metrics_settings.md",
+      "slug": "site_metrics_settings",
+      "subcategory": "",
+      "title": "site_metrics_settings"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/team_firewall_traffic_rules.md",
+      "slug": "team_firewall_traffic_rules",
+      "subcategory": "",
+      "title": "team_firewall_traffic_rules"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/waf_policy.md",
+      "slug": "waf_policy",
+      "subcategory": "",
+      "title": "waf_policy"
+    }
+  ],
+  "registry_docs_count": 18,
+  "repo": "netlify/terraform-provider-netlify",
+  "revision": "v0.4.4",
+  "sdk": "https://github.com/netlify/terraform-provider-netlify",
+  "skills": [],
+  "tree_sha": "96104f1b26d4e4b2f543c0597ed6f9818f9e2781",
+  "truncated": false
+}

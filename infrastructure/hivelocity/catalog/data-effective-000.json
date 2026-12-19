@@ -1,0 +1,1 @@
+{"hivelocity_effective_ignition":{"attributes":{"contents":{"computed":true,"type":"string"},"device_id":{"required":true,"type":"number"},"id":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

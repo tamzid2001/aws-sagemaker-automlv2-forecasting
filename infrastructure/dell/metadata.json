@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "08d50e7de62fb9fc578290393e3d0d2b11690b456a8e660c249caa8fb41d112a",
+  "category": "Hybrid cloud",
+  "data_sources": 20,
+  "display_name": "Dell Infrastructure",
+  "download_url": "https://github.com/dell/terraform-provider-powerstore/releases/download/v1.3.1/terraform-provider-powerstore_1.3.1_linux_amd64.zip",
+  "downloads": 13118,
+  "ephemeral_resources": 0,
+  "families": 18,
+  "functions": 0,
+  "key": "dell",
+  "name": "Dell Infrastructure",
+  "provider_required": [],
+  "published_at": "2026-09-28T15:06:05Z",
+  "registry": "https://registry.terraform.io/providers/dell/powerstore/1.3.1/docs",
+  "repo": "https://github.com/dell/terraform-provider-powerstore",
+  "resources": 22,
+  "schema_sha256": "841018bc392d9a5c6b1bba4330e48fb8443456e8fc3f3b3db862c6104ac4d548",
+  "source": "dell/powerstore",
+  "source_index": {
+    "documentation_paths": 45,
+    "example_paths": 140,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 45,
+    "revision": "v1.3.1",
+    "tree_sha": "9f977bd23c55b47495b466bec94da5c46935c746",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "powerstore_host",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "powerstore_host",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "1.3.1"
+}

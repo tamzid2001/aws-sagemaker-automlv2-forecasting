@@ -1,0 +1,1 @@
+{"minio_config_history":{"attributes":{"entries":{"computed":true,"type":["list",["object",{"create_time":"string","data":"string","restore_id":"string"}]]},"id":{"computed":true,"optional":true,"type":"string"},"limit":{"optional":true,"type":"number"}},"blocks":{}}}

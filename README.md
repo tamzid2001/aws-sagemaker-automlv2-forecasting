@@ -135,3 +135,7 @@ Explore the [infrastructure catalog](infrastructure/README.md): 1,166 runnable p
 ## Expanded infrastructure catalog — 20 cloud platforms
 
 The [15-provider expansion](infrastructure/EXPANSION.md) adds 13,597 independently runnable Terraform object entry points, 1,126 service-family launchers, 6,342 additional REST API operation records, 546 indexed upstream skills, and 15 validated Terraform starters. See the [validation report](infrastructure/EXPANSION_VALIDATION.md). The original SDK-based five-provider catalog and forecasting notebooks remain available. No infrastructure is applied automatically.
+
+## Expanded infrastructure catalog — 95 cloud and data-infrastructure platforms
+
+The [75-platform extension](infrastructure/EXPANSION_75.md) adds 8,183 Terraform object entry points, 1,764 naming-family launchers, 2,552 REST operation records, 199 inspected upstream skills, and 75 individually validated starter templates. [Validation details](infrastructure/EXPANSION_75_VALIDATION.md). Together with the existing 20 platforms, this yields 95 catalog entries; providers include IaaS, GPU cloud, managed data, edge, application hosting and private cloud software. These are not 95 independent physical data-center operators or an exact market-share rank. The previous catalogs and forecasting notebooks remain unchanged.

@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "446c07bd886eb41fa55541bcb7c33271a379f17131155ab07a3be2e126f75f04",
+  "category": "Hosting and IaaS",
+  "data_sources": 15,
+  "display_name": "Leaseweb",
+  "download_url": "https://github.com/leaseweb/terraform-provider-leaseweb/releases/download/v1.32.1/terraform-provider-leaseweb_1.32.1_linux_amd64.zip",
+  "downloads": 42606,
+  "ephemeral_resources": 0,
+  "families": 4,
+  "functions": 0,
+  "key": "leaseweb",
+  "name": "Leaseweb",
+  "provider_required": [],
+  "published_at": "2026-10-23T11:43:47Z",
+  "registry": "https://registry.terraform.io/providers/leaseweb/leaseweb/1.32.1/docs",
+  "repo": "https://github.com/LeaseWeb/terraform-provider-leaseweb",
+  "resources": 16,
+  "schema_sha256": "37aec4f057fa237b57c6959ed78bb148004858c4cb392292f773bc091beb94ff",
+  "source": "leaseweb/leaseweb",
+  "source_index": {
+    "documentation_paths": 32,
+    "example_paths": 44,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 32,
+    "revision": "v1.32.1",
+    "tree_sha": "508ef21812c25306035d396e26246a58cdc7b3d4",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "leaseweb_public_cloud_images",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "leaseweb_public_cloud_images",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "1.32.1"
+}

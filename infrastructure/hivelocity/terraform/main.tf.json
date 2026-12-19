@@ -1,0 +1,28 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "hivelocity": {
+        "source": "hivelocity/hivelocity",
+        "version": "0.7.9"
+      }
+    }
+  },
+  "provider": {
+    "hivelocity": {
+      "api_key": "${var.provider_api_key}"
+    }
+  },
+  "data": {
+    "hivelocity_device": {
+      "example": {}
+    }
+  },
+  "variable": {
+    "provider_api_key": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

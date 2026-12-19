@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "8310cfb4d8d84963b6f0d9fe36432f606b7808b9c39d05d60aeced6e5a16188a",
+  "category": "Regional IaaS",
+  "data_sources": 146,
+  "display_name": "China Telecom eSurfing Cloud",
+  "download_url": "https://github.com/ctyun-it/terraform-provider-ctyun/releases/download/v2.3.2/terraform-provider-ctyun_2.3.2_linux_amd64.zip",
+  "downloads": 8645,
+  "ephemeral_resources": 0,
+  "families": 63,
+  "functions": 0,
+  "key": "tianyi",
+  "name": "China Telecom eSurfing Cloud",
+  "provider_required": [],
+  "published_at": "2026-09-10T14:54:26Z",
+  "registry": "https://registry.terraform.io/providers/ctyun-it/ctyun/2.3.2/docs",
+  "repo": "https://github.com/ctyun-it/terraform-provider-ctyun",
+  "resources": 170,
+  "schema_sha256": "e14ac29e76998b33e3b2d2b29c0e9c7fa784e1ff2e8dea09687f546a118cb276",
+  "source": "ctyun-it/ctyun",
+  "source_index": {
+    "documentation_paths": 317,
+    "example_paths": 458,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 317,
+    "revision": "v2.3.2",
+    "tree_sha": "16835f5c358a87cb6dcd35d8ccfb6ca330899bc5",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "ctyun_vpc",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "ctyun_vpc",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "2.3.2"
+}

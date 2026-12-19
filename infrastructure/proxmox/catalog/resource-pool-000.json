@@ -1,0 +1,1 @@
+{"proxmox_pool_membership":{"attributes":{"id":{"computed":true,"type":"string"},"pool_id":{"required":true,"type":"string"},"storage_id":{"optional":true,"type":"string"},"type":{"computed":true,"type":"string"},"vm_id":{"optional":true,"type":"number"}},"blocks":{}}}

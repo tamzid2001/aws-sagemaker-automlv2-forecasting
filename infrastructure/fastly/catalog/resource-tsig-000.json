@@ -1,0 +1,1 @@
+{"fastly_tsig_key":{"attributes":{"algorithm":{"required":true,"type":"string"},"description":{"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"},"secret":{"required":true,"sensitive":true,"type":"string"}},"blocks":{}}}

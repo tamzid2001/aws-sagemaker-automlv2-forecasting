@@ -1,0 +1,1593 @@
+{
+  "description": "The IONOS Cloud Terraform provider gives the ability to deploy and configure resources using the IONOS Cloud APIs.",
+  "docs": [
+    "docs/data-sources/application_loadbalancer.md",
+    "docs/data-sources/application_loadbalancer_forwardingrule.md",
+    "docs/data-sources/autoscaling_group.md",
+    "docs/data-sources/autoscaling_group_servers.md",
+    "docs/data-sources/backup_unit.md",
+    "docs/data-sources/cdn_distribution.md",
+    "docs/data-sources/certificate_manager_auto_certificate.md",
+    "docs/data-sources/certificate_manager_certificate.md",
+    "docs/data-sources/certificate_manager_provider.md",
+    "docs/data-sources/container_registry.md",
+    "docs/data-sources/container_registry_locations.md",
+    "docs/data-sources/container_registry_token.md",
+    "docs/data-sources/contracts.md",
+    "docs/data-sources/cube_server.md",
+    "docs/data-sources/datacenter.md",
+    "docs/data-sources/dbaas_inmemorydb_replica_set.md",
+    "docs/data-sources/dbaas_inmemorydb_snapshot.md",
+    "docs/data-sources/dbaas_mariadb_backups.md",
+    "docs/data-sources/dbaas_mariadb_cluster.md",
+    "docs/data-sources/dbaas_mongo_cluster.md",
+    "docs/data-sources/dbaas_mongo_template.md",
+    "docs/data-sources/dbaas_mongo_user.md",
+    "docs/data-sources/dbaas_pgsql_backups.md",
+    "docs/data-sources/dbaas_pgsql_cluster.md",
+    "docs/data-sources/dbaas_pgsql_database.md",
+    "docs/data-sources/dbaas_pgsql_databases.md",
+    "docs/data-sources/dbaas_pgsql_user.md",
+    "docs/data-sources/dbaas_pgsql_versions.md",
+    "docs/data-sources/dns_record.md",
+    "docs/data-sources/dns_reverse_record.md",
+    "docs/data-sources/dns_reverse_records.md",
+    "docs/data-sources/dns_zone.md",
+    "docs/data-sources/dns_zone_dnssec.md",
+    "docs/data-sources/firewall.md",
+    "docs/data-sources/gpu.md",
+    "docs/data-sources/gpu_server.md",
+    "docs/data-sources/gpus.md",
+    "docs/data-sources/group.md",
+    "docs/data-sources/image.md",
+    "docs/data-sources/inmemorydb_cluster_v2.md",
+    "docs/data-sources/inmemorydb_clusters_v2.md",
+    "docs/data-sources/inmemorydb_snapshot_locations_v2.md",
+    "docs/data-sources/inmemorydb_snapshots_v2.md",
+    "docs/data-sources/inmemorydb_versions_v2.md",
+    "docs/data-sources/ipblock.md",
+    "docs/data-sources/ipfailover.md",
+    "docs/data-sources/k8s_cluster.md",
+    "docs/data-sources/k8s_clusters.md",
+    "docs/data-sources/k8s_node_pool.md",
+    "docs/data-sources/k8s_nodepool_nodes.md",
+    "docs/data-sources/kafka_cluster.md",
+    "docs/data-sources/kafka_topic.md",
+    "docs/data-sources/kafka_user_credentials.md",
+    "docs/data-sources/kafka_users.md",
+    "docs/data-sources/lan.md",
+    "docs/data-sources/location.md",
+    "docs/data-sources/logging_pipeline.md",
+    "docs/data-sources/mariadb_backup_locations_v2.md",
+    "docs/data-sources/mariadb_backups_v2.md",
+    "docs/data-sources/mariadb_cluster_v2.md",
+    "docs/data-sources/mariadb_clusters_v2.md",
+    "docs/data-sources/mariadb_versions_v2.md",
+    "docs/data-sources/mongo_cluster_v2.md",
+    "docs/data-sources/mongo_clusters_v2.md",
+    "docs/data-sources/mongo_snapshot_locations_v2.md",
+    "docs/data-sources/mongo_snapshots_v2.md",
+    "docs/data-sources/mongo_templates_v2.md",
+    "docs/data-sources/mongo_versions_v2.md",
+    "docs/data-sources/monitoring_pipeline.md",
+    "docs/data-sources/natgateway.md",
+    "docs/data-sources/natgateway_rule.md",
+    "docs/data-sources/networkloadbalancer.md",
+    "docs/data-sources/networkloadbalancer_forwardingrule.md",
+    "docs/data-sources/nfs_cluster.md",
+    "docs/data-sources/nfs_share.md",
+    "docs/data-sources/nic.md",
+    "docs/data-sources/nsg.md",
+    "docs/data-sources/object_storage_accesskey.md",
+    "docs/data-sources/object_storage_region.md",
+    "docs/data-sources/pg_backup_location.md",
+    "docs/data-sources/pg_backups_v2.md",
+    "docs/data-sources/pg_cluster_v2.md",
+    "docs/data-sources/pg_clusters_v2.md",
+    "docs/data-sources/pg_versions_v2.md",
+    "docs/data-sources/private_crossconnect.md",
+    "docs/data-sources/resource.md",
+    "docs/data-sources/s3_bucket.md",
+    "docs/data-sources/s3_bucket_policy.md",
+    "docs/data-sources/s3_key.md",
+    "docs/data-sources/s3_object.md",
+    "docs/data-sources/s3_objects.md",
+    "docs/data-sources/server.md",
+    "docs/data-sources/servers.md",
+    "docs/data-sources/share.md",
+    "docs/data-sources/snapshot.md",
+    "docs/data-sources/target_group.md",
+    "docs/data-sources/template.md",
+    "docs/data-sources/user.md",
+    "docs/data-sources/user_object_storage_bucket.md",
+    "docs/data-sources/vcpu_server.md",
+    "docs/data-sources/volume.md",
+    "docs/data-sources/vpn_ipsec_gateway.md",
+    "docs/data-sources/vpn_ipsec_tunnel.md",
+    "docs/data-sources/vpn_wireguard_gateway.md",
+    "docs/data-sources/vpn_wireguard_peer.md",
+    "docs/ephemerals/kafka_user_credentials.md",
+    "docs/guides/migrating_inmemorydb_v1_to_v2.md",
+    "docs/guides/migrating_mariadb_v1_to_v2.md",
+    "docs/guides/migrating_pgsql_v1_to_v2.md",
+    "docs/index.md",
+    "docs/list-resources/datacenter.md",
+    "docs/list-resources/dns_zone.md",
+    "docs/list-resources/inmemorydb_cluster_v2.md",
+    "docs/list-resources/ipblock.md",
+    "docs/list-resources/mariadb_cluster_v2.md",
+    "docs/list-resources/mongo_cluster_v2.md",
+    "docs/list-resources/object_storage_accesskey.md",
+    "docs/list-resources/pg_cluster_v2.md",
+    "docs/list-resources/s3_bucket.md",
+    "docs/resources/application_loadbalancer.md",
+    "docs/resources/application_loadbalancer_forwardingrule.md",
+    "docs/resources/autoscaling_group.md",
+    "docs/resources/backup_unit.md",
+    "docs/resources/cdn_distribution.md",
+    "docs/resources/certificate_manager_auto_certificate.md",
+    "docs/resources/certificate_manager_certificate.md",
+    "docs/resources/certificate_manager_provider.md",
+    "docs/resources/container_registry.md",
+    "docs/resources/container_registry_token.md",
+    "docs/resources/cube_server.md",
+    "docs/resources/datacenter.md",
+    "docs/resources/datacenter_nsg_selection.md",
+    "docs/resources/dbaas_inmemorydb_replica_set.md",
+    "docs/resources/dbaas_mariadb_cluster.md",
+    "docs/resources/dbaas_mongo_cluster.md",
+    "docs/resources/dbaas_mongo_user.md",
+    "docs/resources/dbaas_pgsql_cluster.md",
+    "docs/resources/dbaas_pgsql_database.md",
+    "docs/resources/dbaas_pgsql_user.md",
+    "docs/resources/dns_record.md",
+    "docs/resources/dns_reverse_record.md",
+    "docs/resources/dns_zone.md",
+    "docs/resources/dns_zone_dnssec.md",
+    "docs/resources/firewall.md",
+    "docs/resources/gpu_server.md",
+    "docs/resources/group.md",
+    "docs/resources/inmemorydb_cluster_v2.md",
+    "docs/resources/ipblock.md",
+    "docs/resources/ipfailover.md",
+    "docs/resources/k8s_cluster.md",
+    "docs/resources/k8s_node_pool.md",
+    "docs/resources/kafka_cluster.md",
+    "docs/resources/kafka_topic.md",
+    "docs/resources/lan.md",
+    "docs/resources/loadbalancer.md",
+    "docs/resources/logging_pipeline.md",
+    "docs/resources/mariadb_cluster_v2.md",
+    "docs/resources/mongo_cluster_v2.md",
+    "docs/resources/monitoring_pipeline.md",
+    "docs/resources/natgateway.md",
+    "docs/resources/natgateway_rule.md",
+    "docs/resources/networkloadbalancer.md",
+    "docs/resources/networkloadbalancer_forwardingrule.md",
+    "docs/resources/nfs_cluster.md",
+    "docs/resources/nfs_share.md",
+    "docs/resources/nic.md",
+    "docs/resources/nsg.md",
+    "docs/resources/nsg_firewallrule.md",
+    "docs/resources/object_storage_accesskey.md",
+    "docs/resources/pg_cluster_v2.md",
+    "docs/resources/private_crossconnect.md",
+    "docs/resources/s3_bucket.md",
+    "docs/resources/s3_bucket_cors_configuration.md",
+    "docs/resources/s3_bucket_lifecycle_configuration.md",
+    "docs/resources/s3_bucket_object_lock_configuration.md",
+    "docs/resources/s3_bucket_policy.md",
+    "docs/resources/s3_bucket_public_access_block.md",
+    "docs/resources/s3_bucket_server_side_encryption_configuration.md",
+    "docs/resources/s3_bucket_versioning.md",
+    "docs/resources/s3_bucket_website_configuration.md",
+    "docs/resources/s3_key.md",
+    "docs/resources/s3_object.md",
+    "docs/resources/s3_object_copy.md",
+    "docs/resources/server.md",
+    "docs/resources/server_boot_device_selection.md",
+    "docs/resources/share.md",
+    "docs/resources/snapshot.md",
+    "docs/resources/target_group.md",
+    "docs/resources/user.md",
+    "docs/resources/user_object_storage_bucket.md",
+    "docs/resources/vcpu_server.md",
+    "docs/resources/volume.md",
+    "docs/resources/vpn_ipsec_gateway.md",
+    "docs/resources/vpn_ipsec_tunnel.md",
+    "docs/resources/vpn_wireguard_gateway.md",
+    "docs/resources/vpn_wireguard_peer.md"
+  ],
+  "examples": [
+    "examples/ip_failover/main.tf",
+    "examples/kubernetes_postgres/kubernetes.tf",
+    "examples/kubernetes_postgres/main.tf",
+    "examples/kubernetes_postgres/outputs.tf",
+    "examples/kubernetes_postgres/postgresql.tf",
+    "examples/kubernetes_postgres/variables.tf",
+    "examples/static_website_hosting/main.tf",
+    "examples/static_website_hosting/outputs.tf",
+    "examples/static_website_hosting/variables.tf"
+  ],
+  "key": "ionos",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/ionos-cloud/ionoscloud/6.7.44/docs",
+  "published_at": "2026-12-02T09:37:43Z",
+  "registry": "https://registry.terraform.io/v1/providers/ionos-cloud/ionoscloud/6.7.44",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/application_loadbalancer.md",
+      "slug": "application_loadbalancer",
+      "subcategory": "Application Load Balancer",
+      "title": "application_loadbalancer"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/application_loadbalancer_forwardingrule.md",
+      "slug": "application_loadbalancer_forwardingrule",
+      "subcategory": "Application Load Balancer",
+      "title": "application_loadbalancer_forwardingrule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/autoscaling_group.md",
+      "slug": "autoscaling_group",
+      "subcategory": "Autoscaling",
+      "title": "autoscaling_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/autoscaling_group_servers.md",
+      "slug": "autoscaling_group_servers",
+      "subcategory": "Autoscaling",
+      "title": "autoscaling_group_servers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/backup_unit.md",
+      "slug": "backup_unit",
+      "subcategory": "Managed Backup",
+      "title": "backup_unit"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cdn_distribution.md",
+      "slug": "cdn_distribution",
+      "subcategory": "CDN",
+      "title": "cdn_distribution"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/certificate_manager_auto_certificate.md",
+      "slug": "certificate_manager_auto_certificate",
+      "subcategory": "Certificate Manager Service",
+      "title": "certificate_manager_auto_certificate"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/certificate_manager_certificate.md",
+      "slug": "certificate_manager_certificate",
+      "subcategory": "Certificate Manager Service",
+      "title": "certificate_manager_certificate"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/certificate_manager_provider.md",
+      "slug": "certificate_manager_provider",
+      "subcategory": "Certificate Manager Service",
+      "title": "certificate_manager_provider"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/container_registry.md",
+      "slug": "container_registry",
+      "subcategory": "Container Registry",
+      "title": "container_registry"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/container_registry_locations.md",
+      "slug": "container_registry_locations",
+      "subcategory": "Container Registry",
+      "title": "container_registry_locations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/container_registry_token.md",
+      "slug": "container_registry_token",
+      "subcategory": "Container Registry",
+      "title": "container_registry_token"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/contracts.md",
+      "slug": "contracts",
+      "subcategory": "Compute Engine",
+      "title": "contracts"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cube_server.md",
+      "slug": "cube_server",
+      "subcategory": "Compute Engine",
+      "title": "cube_server"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/datacenter.md",
+      "slug": "datacenter",
+      "subcategory": "Compute Engine",
+      "title": "datacenter"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_inmemorydb_replica_set.md",
+      "slug": "dbaas_inmemorydb_replica_set",
+      "subcategory": "Database as a Service - InMemoryDB",
+      "title": "dbaas_inmemorydb_replica_set"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_inmemorydb_snapshot.md",
+      "slug": "dbaas_inmemorydb_snapshot",
+      "subcategory": "Database as a Service - InMemoryDB",
+      "title": "dbaas_inmemorydb_snapshot"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_mariadb_backups.md",
+      "slug": "dbaas_mariadb_backups",
+      "subcategory": "Database as a Service - MariaDB",
+      "title": "dbaas_mariadb_backups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_mariadb_cluster.md",
+      "slug": "dbaas_mariadb_cluster",
+      "subcategory": "Database as a Service - MariaDB",
+      "title": "dbaas_mariadb_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_mongo_cluster.md",
+      "slug": "dbaas_mongo_cluster",
+      "subcategory": "Database as a Service - MongoDB",
+      "title": "dbaas_mongo_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_mongo_template.md",
+      "slug": "dbaas_mongo_template",
+      "subcategory": "Database as a Service - MongoDB",
+      "title": "dbaas_mongo_template"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_mongo_user.md",
+      "slug": "dbaas_mongo_user",
+      "subcategory": "Database as a Service - MongoDB",
+      "title": "dbaas_mongo_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_pgsql_backups.md",
+      "slug": "dbaas_pgsql_backups",
+      "subcategory": "Database as a Service - Postgres",
+      "title": "dbaas_pgsql_backups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_pgsql_cluster.md",
+      "slug": "dbaas_pgsql_cluster",
+      "subcategory": "Database as a Service - Postgres",
+      "title": "dbaas_pgsql_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_pgsql_database.md",
+      "slug": "dbaas_pgsql_database",
+      "subcategory": "Database as a Service - Postgres",
+      "title": "dbaas_pgsql_database"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_pgsql_databases.md",
+      "slug": "dbaas_pgsql_databases",
+      "subcategory": "Database as a Service - Postgres",
+      "title": "dbaas_pgsql_databases"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_pgsql_user.md",
+      "slug": "dbaas_pgsql_user",
+      "subcategory": "Database as a Service - Postgres",
+      "title": "dbaas_pgsql_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_pgsql_versions.md",
+      "slug": "dbaas_pgsql_versions",
+      "subcategory": "Database as a Service - Postgres",
+      "title": "dbaas_pgsql_versions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_record.md",
+      "slug": "dns_record",
+      "subcategory": "Cloud DNS",
+      "title": "dns_record"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_reverse_record.md",
+      "slug": "dns_reverse_record",
+      "subcategory": "Cloud DNS",
+      "title": "dns_reverse_record"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_reverse_records.md",
+      "slug": "dns_reverse_records",
+      "subcategory": "Cloud DNS",
+      "title": "dns_reverse_records"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_zone.md",
+      "slug": "dns_zone",
+      "subcategory": "Cloud DNS",
+      "title": "dns_zone"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dns_zone_dnssec.md",
+      "slug": "dns_zone_dnssec",
+      "subcategory": "Cloud DNS",
+      "title": "dns_zone_dnssec"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/firewall.md",
+      "slug": "firewall",
+      "subcategory": "Compute Engine",
+      "title": "firewall"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/gpu.md",
+      "slug": "gpu",
+      "subcategory": "Compute Engine",
+      "title": "gpu"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/gpus.md",
+      "slug": "gpus",
+      "subcategory": "Compute Engine",
+      "title": "gpus"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/gpu_server.md",
+      "slug": "gpu_server",
+      "subcategory": "Compute Engine",
+      "title": "gpu_server"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/group.md",
+      "slug": "group",
+      "subcategory": "User Management",
+      "title": "group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/image.md",
+      "slug": "image",
+      "subcategory": "Compute Engine",
+      "title": "image"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/inmemorydb_clusters_v2.md",
+      "slug": "inmemorydb_clusters_v2",
+      "subcategory": "Database as a Service - InMemoryDB V2",
+      "title": "inmemorydb_clusters_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/inmemorydb_cluster_v2.md",
+      "slug": "inmemorydb_cluster_v2",
+      "subcategory": "Database as a Service - InMemoryDB V2",
+      "title": "inmemorydb_cluster_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/inmemorydb_snapshot_locations_v2.md",
+      "slug": "inmemorydb_snapshot_locations_v2",
+      "subcategory": "Database as a Service - InMemoryDB V2",
+      "title": "inmemorydb_snapshot_locations_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/inmemorydb_snapshots_v2.md",
+      "slug": "inmemorydb_snapshots_v2",
+      "subcategory": "Database as a Service - InMemoryDB V2",
+      "title": "inmemorydb_snapshots_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/inmemorydb_versions_v2.md",
+      "slug": "inmemorydb_versions_v2",
+      "subcategory": "Database as a Service - InMemoryDB V2",
+      "title": "inmemorydb_versions_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ipblock.md",
+      "slug": "ipblock",
+      "subcategory": "Compute Engine",
+      "title": "ipblock"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ipfailover.md",
+      "slug": "ipfailover",
+      "subcategory": "Compute Engine",
+      "title": "ipfailover"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/k8s_cluster.md",
+      "slug": "k8s_cluster",
+      "subcategory": "Managed Kubernetes",
+      "title": "k8s_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/k8s_clusters.md",
+      "slug": "k8s_clusters",
+      "subcategory": "Managed Kubernetes",
+      "title": "k8s_clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/k8s_node_pool.md",
+      "slug": "k8s_node_pool",
+      "subcategory": "Managed Kubernetes",
+      "title": "k8s_node_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/k8s_nodepool_nodes.md",
+      "slug": "k8s_nodepool_nodes",
+      "subcategory": "Managed Kubernetes",
+      "title": "k8s_nodepool_nodes"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kafka_cluster.md",
+      "slug": "kafka_cluster",
+      "subcategory": "Event Streams for Apache Kafka",
+      "title": "kafka_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kafka_topic.md",
+      "slug": "kafka_topic",
+      "subcategory": "Event Streams for Apache Kafka",
+      "title": "kafka_topic"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kafka_user_credentials.md",
+      "slug": "kafka_user_credentials",
+      "subcategory": "Event Streams for Apache Kafka",
+      "title": "kafka_user_credentials"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kafka_users.md",
+      "slug": "kafka_users",
+      "subcategory": "Event Streams for Apache Kafka",
+      "title": "kafka_users"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/lan.md",
+      "slug": "lan",
+      "subcategory": "Compute Engine",
+      "title": "lan"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/location.md",
+      "slug": "location",
+      "subcategory": "Compute Engine",
+      "title": "location"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/logging_pipeline.md",
+      "slug": "logging_pipeline",
+      "subcategory": "Logging Service",
+      "title": "logging_pipeline"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mariadb_backup_locations_v2.md",
+      "slug": "mariadb_backup_locations_v2",
+      "subcategory": "Database as a Service - MariaDB v2",
+      "title": "mariadb_backup_locations_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mariadb_backups_v2.md",
+      "slug": "mariadb_backups_v2",
+      "subcategory": "Database as a Service - MariaDB v2",
+      "title": "mariadb_backups_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mariadb_clusters_v2.md",
+      "slug": "mariadb_clusters_v2",
+      "subcategory": "Database as a Service - MariaDB v2",
+      "title": "mariadb_clusters_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mariadb_cluster_v2.md",
+      "slug": "mariadb_cluster_v2",
+      "subcategory": "Database as a Service - MariaDB v2",
+      "title": "mariadb_cluster_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mariadb_versions_v2.md",
+      "slug": "mariadb_versions_v2",
+      "subcategory": "Database as a Service - MariaDB v2",
+      "title": "mariadb_versions_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mongo_clusters_v2.md",
+      "slug": "mongo_clusters_v2",
+      "subcategory": "Database as a Service - MongoDB v2",
+      "title": "mongo_clusters_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mongo_cluster_v2.md",
+      "slug": "mongo_cluster_v2",
+      "subcategory": "Database as a Service - MongoDB v2",
+      "title": "mongo_cluster_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mongo_snapshot_locations_v2.md",
+      "slug": "mongo_snapshot_locations_v2",
+      "subcategory": "Database as a Service - MongoDB v2",
+      "title": "mongo_snapshot_locations_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mongo_snapshots_v2.md",
+      "slug": "mongo_snapshots_v2",
+      "subcategory": "Database as a Service - MongoDB v2",
+      "title": "mongo_snapshots_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mongo_templates_v2.md",
+      "slug": "mongo_templates_v2",
+      "subcategory": "Database as a Service - MongoDB v2",
+      "title": "mongo_templates_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mongo_versions_v2.md",
+      "slug": "mongo_versions_v2",
+      "subcategory": "Database as a Service - MongoDB v2",
+      "title": "mongo_versions_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/monitoring_pipeline.md",
+      "slug": "monitoring_pipeline",
+      "subcategory": "Monitoring Service",
+      "title": "monitoring_pipeline"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/natgateway.md",
+      "slug": "natgateway",
+      "subcategory": "NAT Gateway",
+      "title": "natgateway"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/natgateway_rule.md",
+      "slug": "natgateway_rule",
+      "subcategory": "NAT Gateway",
+      "title": "natgateway_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networkloadbalancer.md",
+      "slug": "networkloadbalancer",
+      "subcategory": "Network Load Balancer",
+      "title": "networkloadbalancer"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/networkloadbalancer_forwardingrule.md",
+      "slug": "networkloadbalancer_forwardingrule",
+      "subcategory": "Network Load Balancer",
+      "title": "networkloadbalancer_forwardingrule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nfs_cluster.md",
+      "slug": "nfs_cluster",
+      "subcategory": "Network File Storage",
+      "title": "nfs_cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nfs_share.md",
+      "slug": "nfs_share",
+      "subcategory": "Network File Storage",
+      "title": "nfs_share"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nic.md",
+      "slug": "nic",
+      "subcategory": "Compute Engine",
+      "title": "nic"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nsg.md",
+      "slug": "nsg",
+      "subcategory": "Compute Engine",
+      "title": "nsg"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/object_storage_accesskey.md",
+      "slug": "object_storage_accesskey",
+      "subcategory": "Object storage management",
+      "title": "object_storage_accesskey"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/object_storage_region.md",
+      "slug": "object_storage_region",
+      "subcategory": "Object storage management",
+      "title": "object_storage_region"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pg_backup_location.md",
+      "slug": "pg_backup_location",
+      "subcategory": "Database as a Service - PostgreSQL v2",
+      "title": "pg_backup_location"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pg_backups_v2.md",
+      "slug": "pg_backups_v2",
+      "subcategory": "Database as a Service - PostgreSQL v2",
+      "title": "pg_backups_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pg_clusters_v2.md",
+      "slug": "pg_clusters_v2",
+      "subcategory": "Database as a Service - PostgreSQL v2",
+      "title": "pg_clusters_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pg_cluster_v2.md",
+      "slug": "pg_cluster_v2",
+      "subcategory": "Database as a Service - PostgreSQL v2",
+      "title": "pg_cluster_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/pg_versions_v2.md",
+      "slug": "pg_versions_v2",
+      "subcategory": "Database as a Service - PostgreSQL v2",
+      "title": "pg_versions_v2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/private_crossconnect.md",
+      "slug": "private_crossconnect",
+      "subcategory": "Compute Engine",
+      "title": "private_crossconnect"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/resource.md",
+      "slug": "resource",
+      "subcategory": "User Management",
+      "title": "resource"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket.md",
+      "slug": "s3_bucket",
+      "subcategory": "Object Storage",
+      "title": "s3_bucket"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_bucket_policy.md",
+      "slug": "s3_bucket_policy",
+      "subcategory": "Object Storage",
+      "title": "s3_bucket_policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_key.md",
+      "slug": "s3_key",
+      "subcategory": "User Management",
+      "title": "s3_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_object.md",
+      "slug": "s3_object",
+      "subcategory": "Object Storage",
+      "title": "s3_object"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_objects.md",
+      "slug": "s3_objects",
+      "subcategory": "Object Storage",
+      "title": "s3_objects"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/server.md",
+      "slug": "server",
+      "subcategory": "Compute Engine",
+      "title": "server"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/servers.md",
+      "slug": "servers",
+      "subcategory": "Compute Engine",
+      "title": "servers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/share.md",
+      "slug": "share",
+      "subcategory": "User Management",
+      "title": "share"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/snapshot.md",
+      "slug": "snapshot",
+      "subcategory": "Compute Engine",
+      "title": "snapshot"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/target_group.md",
+      "slug": "target_group",
+      "subcategory": "Application Load Balancer",
+      "title": "target_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/template.md",
+      "slug": "template",
+      "subcategory": "Compute Engine",
+      "title": "template"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/user.md",
+      "slug": "user",
+      "subcategory": "User Management",
+      "title": "user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/user_object_storage_bucket.md",
+      "slug": "user_object_storage_bucket",
+      "subcategory": "Object Storage",
+      "title": "user_object_storage_bucket"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vcpu_server.md",
+      "slug": "vcpu_server",
+      "subcategory": "Compute Engine",
+      "title": "vcpu_server"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/volume.md",
+      "slug": "volume",
+      "subcategory": "Compute Engine",
+      "title": "volume"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpn_ipsec_gateway.md",
+      "slug": "vpn_ipsec_gateway",
+      "subcategory": "VPN",
+      "title": "vpn_ipsec_gateway"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpn_ipsec_tunnel.md",
+      "slug": "vpn_ipsec_tunnel",
+      "subcategory": "VPN",
+      "title": "vpn_ipsec_tunnel"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpn_wireguard_gateway.md",
+      "slug": "vpn_wireguard_gateway",
+      "subcategory": "VPN",
+      "title": "vpn_wireguard_gateway"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpn_wireguard_peer.md",
+      "slug": "vpn_wireguard_peer",
+      "subcategory": "VPN",
+      "title": "vpn_wireguard_peer"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migrating_inmemorydb_v1_to_v2.md",
+      "slug": "migrating_inmemorydb_v1_to_v2",
+      "subcategory": "Database as a Service - InMemoryDB V2",
+      "title": "Migrating from ionoscloud_dbaas_inmemorydb_replica_set to ionoscloud_inmemorydb_cluster_v2"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migrating_mariadb_v1_to_v2.md",
+      "slug": "migrating_mariadb_v1_to_v2",
+      "subcategory": "Database as a Service - MariaDB v2",
+      "title": "Migrating from ionoscloud_mariadb_cluster to ionoscloud_mariadb_cluster_v2"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migrating_pgsql_v1_to_v2.md",
+      "slug": "migrating_pgsql_v1_to_v2",
+      "subcategory": "Database as a Service - PostgreSQL v2",
+      "title": "Migrating from ionoscloud_pg_cluster to ionoscloud_pg_cluster_v2"
+    },
+    {
+      "category": "list-resources",
+      "path": "docs/list-resources/datacenter.md",
+      "slug": "datacenter",
+      "subcategory": "Compute Engine",
+      "title": "datacenter"
+    },
+    {
+      "category": "list-resources",
+      "path": "docs/list-resources/dns_zone.md",
+      "slug": "dns_zone",
+      "subcategory": "Cloud DNS",
+      "title": "dns_zone"
+    },
+    {
+      "category": "list-resources",
+      "path": "docs/list-resources/inmemorydb_cluster_v2.md",
+      "slug": "inmemorydb_cluster_v2",
+      "subcategory": "Database as a Service - InMemoryDB V2",
+      "title": "inmemorydb_cluster_v2"
+    },
+    {
+      "category": "list-resources",
+      "path": "docs/list-resources/ipblock.md",
+      "slug": "ipblock",
+      "subcategory": "Compute Engine",
+      "title": "ipblock"
+    },
+    {
+      "category": "list-resources",
+      "path": "docs/list-resources/mariadb_cluster_v2.md",
+      "slug": "mariadb_cluster_v2",
+      "subcategory": "Database as a Service - MariaDB v2",
+      "title": "mariadb_cluster_v2"
+    },
+    {
+      "category": "list-resources",
+      "path": "docs/list-resources/mongo_cluster_v2.md",
+      "slug": "mongo_cluster_v2",
+      "subcategory": "Database as a Service - MongoDB v2",
+      "title": "mongo_cluster_v2"
+    },
+    {
+      "category": "list-resources",
+      "path": "docs/list-resources/object_storage_accesskey.md",
+      "slug": "object_storage_accesskey",
+      "subcategory": "Object storage management",
+      "title": "object_storage_accesskey"
+    },
+    {
+      "category": "list-resources",
+      "path": "docs/list-resources/pg_cluster_v2.md",
+      "slug": "pg_cluster_v2",
+      "subcategory": "Database as a Service - PostgreSQL v2",
+      "title": "pg_cluster_v2"
+    },
+    {
+      "category": "list-resources",
+      "path": "docs/list-resources/s3_bucket.md",
+      "slug": "s3_bucket",
+      "subcategory": "Object Storage",
+      "title": "s3_bucket"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/application_loadbalancer.md",
+      "slug": "application_loadbalancer",
+      "subcategory": "Application Load Balancer",
+      "title": "application_loadbalancer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/application_loadbalancer_forwardingrule.md",
+      "slug": "application_loadbalancer_forwardingrule",
+      "subcategory": "Application Load Balancer",
+      "title": "application_loadbalancer_forwardingrule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/autoscaling_group.md",
+      "slug": "autoscaling_group",
+      "subcategory": "Autoscaling",
+      "title": "autoscaling_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/backup_unit.md",
+      "slug": "backup_unit",
+      "subcategory": "Managed Backup",
+      "title": "backup_unit"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cdn_distribution.md",
+      "slug": "cdn_distribution",
+      "subcategory": "CDN",
+      "title": "cdn_distribution"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/certificate_manager_auto_certificate.md",
+      "slug": "certificate_manager_auto_certificate",
+      "subcategory": "Certificate Manager Service",
+      "title": "certificate_manager_auto_certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/certificate_manager_certificate.md",
+      "slug": "certificate_manager_certificate",
+      "subcategory": "Certificate Manager Service",
+      "title": "certificate_manager_certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/certificate_manager_provider.md",
+      "slug": "certificate_manager_provider",
+      "subcategory": "Certificate Manager Service",
+      "title": "certificate_manager_provider"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/container_registry.md",
+      "slug": "container_registry",
+      "subcategory": "Container Registry",
+      "title": "container_registry"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/container_registry_token.md",
+      "slug": "container_registry_token",
+      "subcategory": "Container Registry Token",
+      "title": "container_registry_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cube_server.md",
+      "slug": "cube_server",
+      "subcategory": "Compute Engine",
+      "title": "cube_server"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/datacenter.md",
+      "slug": "datacenter",
+      "subcategory": "Compute Engine",
+      "title": "datacenter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/datacenter_nsg_selection.md",
+      "slug": "datacenter_nsg_selection",
+      "subcategory": "Compute Engine",
+      "title": "datacenter_nsg_selection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_inmemorydb_replica_set.md",
+      "slug": "dbaas_inmemorydb_replica_set",
+      "subcategory": "Database as a Service - InMemoryDB",
+      "title": "dbaas_inmemorydb_replica_set"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_mariadb_cluster.md",
+      "slug": "dbaas_mariadb_cluster",
+      "subcategory": "Database as a Service - MariaDB",
+      "title": "dbaas_mariadb_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_mongo_cluster.md",
+      "slug": "dbaas_mongo_cluster",
+      "subcategory": "Database as a Service - MongoDB",
+      "title": "dbaas_mongo_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_mongo_user.md",
+      "slug": "dbaas_mongo_user",
+      "subcategory": "Database as a Service - MongoDB",
+      "title": "dbaas_mongo_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_pgsql_cluster.md",
+      "slug": "dbaas_pgsql_cluster",
+      "subcategory": "Database as a Service - Postgres",
+      "title": "dbaas_pgsql_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_pgsql_database.md",
+      "slug": "dbaas_pgsql_database",
+      "subcategory": "Database as a Service - Postgres",
+      "title": "dbaas_pgsql_database"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_pgsql_user.md",
+      "slug": "dbaas_pgsql_user",
+      "subcategory": "Database as a Service - Postgres",
+      "title": "dbaas_pgsql_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_record.md",
+      "slug": "dns_record",
+      "subcategory": "Cloud DNS",
+      "title": "dns_record"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_reverse_record.md",
+      "slug": "dns_reverse_record",
+      "subcategory": "Cloud DNS",
+      "title": "dns_reverse_record"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_zone.md",
+      "slug": "dns_zone",
+      "subcategory": "Cloud DNS",
+      "title": "dns_zone"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_zone_dnssec.md",
+      "slug": "dns_zone_dnssec",
+      "subcategory": "Cloud DNS",
+      "title": "dns_zone_dnssec"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/firewall.md",
+      "slug": "firewall",
+      "subcategory": "Compute Engine",
+      "title": "firewall"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/gpu_server.md",
+      "slug": "gpu_server",
+      "subcategory": "Compute Engine",
+      "title": "gpu_server"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/group.md",
+      "slug": "group",
+      "subcategory": "User Management",
+      "title": "group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/inmemorydb_cluster_v2.md",
+      "slug": "inmemorydb_cluster_v2",
+      "subcategory": "Database as a Service - InMemoryDB V2",
+      "title": "inmemorydb_cluster_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ipblock.md",
+      "slug": "ipblock",
+      "subcategory": "Compute Engine",
+      "title": "ipblock"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ipfailover.md",
+      "slug": "ipfailover",
+      "subcategory": "Compute Engine",
+      "title": "ipfailover"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/k8s_cluster.md",
+      "slug": "k8s_cluster",
+      "subcategory": "Managed Kubernetes",
+      "title": "k8s_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/k8s_node_pool.md",
+      "slug": "k8s_node_pool",
+      "subcategory": "Managed Kubernetes",
+      "title": "k8s_node_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kafka_cluster.md",
+      "slug": "kafka_cluster",
+      "subcategory": "Event Streams for Apache Kafka",
+      "title": "kafka_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kafka_topic.md",
+      "slug": "kafka_topic",
+      "subcategory": "Event Streams for Apache Kafka",
+      "title": "kafka_topic"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/lan.md",
+      "slug": "lan",
+      "subcategory": "Compute Engine",
+      "title": "lan"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/loadbalancer.md",
+      "slug": "loadbalancer",
+      "subcategory": "Compute Engine",
+      "title": "loadbalancer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/logging_pipeline.md",
+      "slug": "logging_pipeline",
+      "subcategory": "Logging Service",
+      "title": "logging_pipeline"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mariadb_cluster_v2.md",
+      "slug": "mariadb_cluster_v2",
+      "subcategory": "Database as a Service - MariaDB v2",
+      "title": "mariadb_cluster_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mongo_cluster_v2.md",
+      "slug": "mongo_cluster_v2",
+      "subcategory": "Database as a Service - MongoDB v2",
+      "title": "mongo_cluster_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/monitoring_pipeline.md",
+      "slug": "monitoring_pipeline",
+      "subcategory": "Monitoring Service",
+      "title": "monitoring_pipeline"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/natgateway.md",
+      "slug": "natgateway",
+      "subcategory": "NAT Gateway",
+      "title": "natgateway"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/natgateway_rule.md",
+      "slug": "natgateway_rule",
+      "subcategory": "NAT Gateway",
+      "title": "natgateway_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networkloadbalancer.md",
+      "slug": "networkloadbalancer",
+      "subcategory": "Network Load Balancer",
+      "title": "networkloadbalancer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/networkloadbalancer_forwardingrule.md",
+      "slug": "networkloadbalancer_forwardingrule",
+      "subcategory": "Network Load Balancer",
+      "title": "networkloadbalancer_forwardingrule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nfs_cluster.md",
+      "slug": "nfs_cluster",
+      "subcategory": "Network File Storage",
+      "title": "nfs_cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nfs_share.md",
+      "slug": "nfs_share",
+      "subcategory": "Network File Storage",
+      "title": "nfs_share"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nic.md",
+      "slug": "nic",
+      "subcategory": "Compute Engine",
+      "title": "nic"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nsg.md",
+      "slug": "nsg",
+      "subcategory": "Compute Engine",
+      "title": "nsg"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/nsg_firewallrule.md",
+      "slug": "nsg_firewallrule",
+      "subcategory": "Compute Engine",
+      "title": "nsg_firewallrule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/object_storage_accesskey.md",
+      "slug": "object_storage_accesskey",
+      "subcategory": "Object storage management",
+      "title": "object_storage_accesskey"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pg_cluster_v2.md",
+      "slug": "pg_cluster_v2",
+      "subcategory": "Database as a Service - PostgreSQL v2",
+      "title": "pg_cluster_v2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/private_crossconnect.md",
+      "slug": "private_crossconnect",
+      "subcategory": "Compute Engine",
+      "title": "private_crossconnect"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket.md",
+      "slug": "s3_bucket",
+      "subcategory": "Object Storage",
+      "title": "s3_bucket"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_cors_configuration.md",
+      "slug": "s3_bucket_cors_configuration",
+      "subcategory": "Object Storage",
+      "title": "s3_bucket_cors_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_lifecycle_configuration.md",
+      "slug": "s3_bucket_lifecycle_configuration",
+      "subcategory": "Object Storage",
+      "title": "s3_bucket_lifecycle_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_object_lock_configuration.md",
+      "slug": "s3_bucket_object_lock_configuration",
+      "subcategory": "Object Storage",
+      "title": "s3_bucket_object_lock_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_policy.md",
+      "slug": "s3_bucket_policy",
+      "subcategory": "Object Storage",
+      "title": "s3_bucket_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_public_access_block.md",
+      "slug": "s3_bucket_public_access_block",
+      "subcategory": "Object Storage",
+      "title": "s3_bucket_public_access_block"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_server_side_encryption_configuration.md",
+      "slug": "s3_bucket_server_side_encryption_configuration",
+      "subcategory": "Object Storage",
+      "title": "s3_bucket_server_side_encryption_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_versioning.md",
+      "slug": "s3_bucket_versioning",
+      "subcategory": "Object Storage",
+      "title": "s3_bucket_versioning"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_bucket_website_configuration.md",
+      "slug": "s3_bucket_website_configuration",
+      "subcategory": "Object Storage",
+      "title": "s3_bucket_website_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_key.md",
+      "slug": "s3_key",
+      "subcategory": "User Management",
+      "title": "s3_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_object.md",
+      "slug": "s3_object",
+      "subcategory": "Object Storage",
+      "title": "s3_object"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_object_copy.md",
+      "slug": "s3_object_copy",
+      "subcategory": "Object Storage",
+      "title": "s3_object_copy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server.md",
+      "slug": "server",
+      "subcategory": "Compute Engine",
+      "title": "server"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/server_boot_device_selection.md",
+      "slug": "server_boot_device_selection",
+      "subcategory": "Compute Engine",
+      "title": "server_boot_device_selection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/share.md",
+      "slug": "share",
+      "subcategory": "User Management",
+      "title": "share"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/snapshot.md",
+      "slug": "snapshot",
+      "subcategory": "Compute Engine",
+      "title": "snapshot"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/target_group.md",
+      "slug": "target_group",
+      "subcategory": "Application Load Balancer",
+      "title": "target_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user.md",
+      "slug": "user",
+      "subcategory": "User Management",
+      "title": "user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user_object_storage_bucket.md",
+      "slug": "user_object_storage_bucket",
+      "subcategory": "Object Storage",
+      "title": "user_object_storage_bucket"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vcpu_server.md",
+      "slug": "vcpu_server",
+      "subcategory": "Compute Engine",
+      "title": "vcpu_server"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/volume.md",
+      "slug": "volume",
+      "subcategory": "Compute Engine",
+      "title": "volume"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpn_ipsec_gateway.md",
+      "slug": "vpn_ipsec_gateway",
+      "subcategory": "VPN",
+      "title": "vpn_ipsec_gateway"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpn_ipsec_tunnel.md",
+      "slug": "vpn_ipsec_tunnel",
+      "subcategory": "VPN",
+      "title": "vpn_ipsec_tunnel"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpn_wireguard_gateway.md",
+      "slug": "vpn_wireguard_gateway",
+      "subcategory": "VPN",
+      "title": "vpn_wireguard_gateway"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpn_wireguard_peer.md",
+      "slug": "vpn_wireguard_peer",
+      "subcategory": "VPN",
+      "title": "vpn_wireguard_peer"
+    }
+  ],
+  "registry_docs_count": 195,
+  "repo": "ionos-cloud/terraform-provider-ionoscloud",
+  "revision": "v6.7.44",
+  "sdk": "https://github.com/ionos-cloud/terraform-provider-ionoscloud",
+  "skills": [
+    ".claude/skills/add-list-resource/SKILL.md"
+  ],
+  "tree_sha": "111752ea922271ab34fa1fd8013437f551ad9cf2",
+  "truncated": false
+}

@@ -1,0 +1,1 @@
+{"cockroach_finalize_version_upgrade":{"attributes":{"cockroach_version":{"required":true,"type":"string"},"id":{"required":true,"type":"string"}},"blocks":{}}}

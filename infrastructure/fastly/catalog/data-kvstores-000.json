@@ -1,0 +1,1 @@
+{"fastly_kvstores":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"stores":{"computed":true,"type":["set",["object",{"id":"string","name":"string"}]]}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"volcengine_regions":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"ids":{"optional":true,"type":["set","string"]},"output_file":{"optional":true,"type":"string"},"regions":{"computed":true,"type":["list",["object",{"id":"string","region_id":"string"}]]},"total_count":{"computed":true,"type":"number"}},"blocks":{}}}

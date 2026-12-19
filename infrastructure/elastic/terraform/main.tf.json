@@ -1,0 +1,31 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "ec": {
+        "source": "elastic/ec",
+        "version": "0.15.0"
+      }
+    }
+  },
+  "resource": {
+    "ec_elasticsearch_project": {
+      "example": {
+        "name": "${var.sandbox_name}",
+        "region_id": "${var.sandbox_region_id}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_region_id": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

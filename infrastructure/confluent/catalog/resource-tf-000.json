@@ -1,0 +1,1 @@
+{"confluent_tf_importer":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"output_path":{"optional":true,"type":"string"},"resources":{"optional":true,"type":["list","string"]}},"blocks":{"timeouts":{"block":{"attributes":{"create":{"optional":true,"type":"string"}},"blocks":{}},"mode":"single"}}}}

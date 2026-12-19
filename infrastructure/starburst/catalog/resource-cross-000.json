@@ -1,0 +1,1 @@
+{"galaxy_cross_account_iam_role":{"attributes":{"alias_name":{"required":true,"type":"string"},"aws_iam_arn":{"required":true,"type":"string"},"dependants":{"computed":true,"type":["list","string"]},"id":{"computed":true,"type":"string"}},"blocks":{}}}

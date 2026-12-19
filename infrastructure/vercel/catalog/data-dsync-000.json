@@ -1,0 +1,1 @@
+{"vercel_dsync_groups":{"attributes":{"list":{"computed":true,"nested":{"attributes":{"id":{"computed":true,"type":"string"},"name":{"computed":true,"type":"string"}},"blocks":{},"mode":"list"}},"map":{"computed":true,"type":["map","string"]},"team_id":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

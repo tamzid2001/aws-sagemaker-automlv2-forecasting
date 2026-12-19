@@ -1,0 +1,1 @@
+{"cockroach_allow_list":{"attributes":{"cidr_ip":{"required":true,"type":"string"},"cidr_mask":{"required":true,"type":"number"},"cluster_id":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"},"name":{"computed":true,"optional":true,"type":"string"},"sql":{"required":true,"type":"bool"},"ui":{"required":true,"type":"bool"}},"blocks":{}}}

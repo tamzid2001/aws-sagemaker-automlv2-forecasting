@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "6104401c8f6ddab8585cce3c08a2d49c22f0d0e8214bfdf11f945c6a0b855cc7",
+  "category": "AI cloud API",
+  "data_sources": 75,
+  "display_name": "Anthropic",
+  "download_url": "https://github.com/anthropics/terraform-provider-anthropic/releases/download/v0.4.0/terraform-provider-anthropic_0.4.0_linux_amd64.zip",
+  "downloads": 20295,
+  "ephemeral_resources": 0,
+  "families": 15,
+  "functions": 0,
+  "key": "anthropic",
+  "name": "Anthropic",
+  "provider_required": [],
+  "published_at": "2026-12-18T20:12:31.884124Z",
+  "registry": "https://registry.terraform.io/providers/anthropics/anthropic/0.4.0/docs",
+  "repo": "https://github.com/anthropics/terraform-provider-anthropic",
+  "resources": 36,
+  "schema_sha256": "e7cba0363db8548a669b276b999269ed031696ab27a63122eb64e44d70a18e2b",
+  "source": "anthropics/anthropic",
+  "source_index": {
+    "documentation_paths": 112,
+    "example_paths": 83,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 112,
+    "revision": "v0.4.0",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "anthropic_beta_workspace",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "anthropic_beta_workspace",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "0.4.0"
+}

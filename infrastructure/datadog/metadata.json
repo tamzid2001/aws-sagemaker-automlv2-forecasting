@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "9b4d541136707496d7dc805b9f64ee5dc3638f291d44a5b27b6e0a9dd3391e60",
+  "category": "Observability cloud",
+  "data_sources": 100,
+  "display_name": "Datadog",
+  "download_url": "https://github.com/DataDog/terraform-provider-datadog/releases/download/v4.34.0/terraform-provider-datadog_4.34.0_linux_amd64.zip",
+  "downloads": 684366105,
+  "ephemeral_resources": 0,
+  "families": 71,
+  "functions": 0,
+  "key": "datadog",
+  "name": "Datadog",
+  "provider_required": [],
+  "published_at": "2026-12-16T15:29:57Z",
+  "registry": "https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs",
+  "repo": "https://github.com/DataDog/terraform-provider-datadog",
+  "resources": 205,
+  "schema_sha256": "4c3b05f5177f77146f8169831080a1ba4bf05f443fbf0d678db73361fbf8a62a",
+  "source": "datadog/datadog",
+  "source_index": {
+    "documentation_paths": 312,
+    "example_paths": 435,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 311,
+    "revision": "v4.34.0",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "datadog_synthetics_locations",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "datadog_synthetics_locations",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "4.34.0"
+}

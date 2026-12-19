@@ -1,0 +1,1003 @@
+{
+  "archive_sha256": "55a13cbf67533ff90a0f5288f6a0e66ed1c072e7ec7ef768d227266630182676",
+  "description": "",
+  "docs": [
+    "docs/data-sources/beta_agent.md",
+    "docs/data-sources/beta_agents.md",
+    "docs/data-sources/beta_bedrock_agent.md",
+    "docs/data-sources/beta_bedrock_agents.md",
+    "docs/data-sources/beta_bedrock_memories.md",
+    "docs/data-sources/beta_bedrock_memory.md",
+    "docs/data-sources/beta_bedrock_memory_store.md",
+    "docs/data-sources/beta_bedrock_memory_stores.md",
+    "docs/data-sources/beta_claude_tag_bundle.md",
+    "docs/data-sources/beta_claude_tag_bundle_target.md",
+    "docs/data-sources/beta_claude_tag_bundle_targets.md",
+    "docs/data-sources/beta_claude_tag_bundles.md",
+    "docs/data-sources/beta_claude_tag_slack_channel.md",
+    "docs/data-sources/beta_claude_tag_slack_channels.md",
+    "docs/data-sources/beta_claude_tag_slack_workspace.md",
+    "docs/data-sources/beta_claude_tag_slack_workspaces.md",
+    "docs/data-sources/beta_deployment.md",
+    "docs/data-sources/beta_deployments.md",
+    "docs/data-sources/beta_effective_spend_limits.md",
+    "docs/data-sources/beta_environment.md",
+    "docs/data-sources/beta_environments.md",
+    "docs/data-sources/beta_external_storage.md",
+    "docs/data-sources/beta_external_storages.md",
+    "docs/data-sources/beta_memories.md",
+    "docs/data-sources/beta_memory.md",
+    "docs/data-sources/beta_memory_store.md",
+    "docs/data-sources/beta_memory_stores.md",
+    "docs/data-sources/beta_organization_webhook.md",
+    "docs/data-sources/beta_organization_webhooks.md",
+    "docs/data-sources/beta_plugin_marketplace.md",
+    "docs/data-sources/beta_plugin_marketplaces.md",
+    "docs/data-sources/beta_rbac_group.md",
+    "docs/data-sources/beta_rbac_groups.md",
+    "docs/data-sources/beta_rbac_role.md",
+    "docs/data-sources/beta_rbac_role_permissions.md",
+    "docs/data-sources/beta_rbac_roles.md",
+    "docs/data-sources/beta_skill.md",
+    "docs/data-sources/beta_skills.md",
+    "docs/data-sources/beta_telemetry_destination.md",
+    "docs/data-sources/beta_telemetry_destinations.md",
+    "docs/data-sources/beta_tunnel.md",
+    "docs/data-sources/beta_tunnel_certificate.md",
+    "docs/data-sources/beta_tunnel_certificates.md",
+    "docs/data-sources/beta_tunnels.md",
+    "docs/data-sources/beta_vault.md",
+    "docs/data-sources/beta_vault_credential.md",
+    "docs/data-sources/beta_vault_credentials.md",
+    "docs/data-sources/beta_vaults.md",
+    "docs/data-sources/beta_workspace.md",
+    "docs/data-sources/beta_workspaces.md",
+    "docs/data-sources/compliance_settings.md",
+    "docs/data-sources/effective_spend_limits.md",
+    "docs/data-sources/federation_issuer.md",
+    "docs/data-sources/federation_issuers.md",
+    "docs/data-sources/federation_rule.md",
+    "docs/data-sources/federation_rules.md",
+    "docs/data-sources/models.md",
+    "docs/data-sources/organization.md",
+    "docs/data-sources/organization_user.md",
+    "docs/data-sources/organization_users.md",
+    "docs/data-sources/rate_limits.md",
+    "docs/data-sources/rbac_group.md",
+    "docs/data-sources/rbac_groups.md",
+    "docs/data-sources/rbac_role.md",
+    "docs/data-sources/rbac_role_permissions.md",
+    "docs/data-sources/rbac_roles.md",
+    "docs/data-sources/service_account.md",
+    "docs/data-sources/service_accounts.md",
+    "docs/data-sources/skill.md",
+    "docs/data-sources/skills.md",
+    "docs/data-sources/telemetry_destination.md",
+    "docs/data-sources/telemetry_destinations.md",
+    "docs/data-sources/workspace.md",
+    "docs/data-sources/workspace_rate_limits.md",
+    "docs/data-sources/workspaces.md",
+    "docs/index.md",
+    "docs/resources/beta_agent.md",
+    "docs/resources/beta_bedrock_agent.md",
+    "docs/resources/beta_bedrock_memory.md",
+    "docs/resources/beta_bedrock_memory_store.md",
+    "docs/resources/beta_claude_tag_bundle_target.md",
+    "docs/resources/beta_claude_tag_slack_channel.md",
+    "docs/resources/beta_claude_tag_slack_workspace.md",
+    "docs/resources/beta_deployment.md",
+    "docs/resources/beta_environment.md",
+    "docs/resources/beta_external_storage.md",
+    "docs/resources/beta_memory.md",
+    "docs/resources/beta_memory_store.md",
+    "docs/resources/beta_organization_webhook.md",
+    "docs/resources/beta_rbac_group.md",
+    "docs/resources/beta_rbac_group_member.md",
+    "docs/resources/beta_skill.md",
+    "docs/resources/beta_spend_limit.md",
+    "docs/resources/beta_telemetry_destination.md",
+    "docs/resources/beta_tunnel.md",
+    "docs/resources/beta_tunnel_certificate.md",
+    "docs/resources/beta_vault.md",
+    "docs/resources/beta_vault_credential.md",
+    "docs/resources/beta_workspace.md",
+    "docs/resources/compliance_settings.md",
+    "docs/resources/external_key.md",
+    "docs/resources/federation_issuer.md",
+    "docs/resources/federation_rule.md",
+    "docs/resources/federation_rule_workspace.md",
+    "docs/resources/rbac_group.md",
+    "docs/resources/rbac_group_member.md",
+    "docs/resources/service_account.md",
+    "docs/resources/skill.md",
+    "docs/resources/telemetry_destination.md",
+    "docs/resources/workspace.md",
+    "docs/resources/workspace_member.md",
+    "docs/resources/workspace_service_account.md"
+  ],
+  "examples": [
+    "examples/managed-agents/bedrock/main.tf",
+    "examples/managed-agents/coding-agent/main.tf",
+    "examples/managed-agents/multi-agent-team/main.tf",
+    "examples/managed-agents/multiple-identities/main.tf",
+    "examples/managed-agents/multiple-identities/modules/agent-stack/main.tf",
+    "examples/managed-agents/quickstart/main.tf",
+    "examples/managed-agents/scheduled-deployment/main.tf",
+    "examples/organization/federated-ci-gitlab/main.tf",
+    "examples/organization/federated-ci-hcp-terraform/main.tf",
+    "examples/organization/federated-ci/main.tf",
+    "examples/organization/quickstart/main.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/anthropic_beta_agent/import.sh",
+    "examples/resources/anthropic_beta_agent/resource.tf",
+    "examples/resources/anthropic_beta_bedrock_agent/import.sh",
+    "examples/resources/anthropic_beta_bedrock_agent/resource.tf",
+    "examples/resources/anthropic_beta_bedrock_memory/import.sh",
+    "examples/resources/anthropic_beta_bedrock_memory/resource.tf",
+    "examples/resources/anthropic_beta_bedrock_memory_store/import.sh",
+    "examples/resources/anthropic_beta_bedrock_memory_store/resource.tf",
+    "examples/resources/anthropic_beta_claude_tag_bundle_target/import.sh",
+    "examples/resources/anthropic_beta_claude_tag_bundle_target/resource.tf",
+    "examples/resources/anthropic_beta_claude_tag_slack_channel/import.sh",
+    "examples/resources/anthropic_beta_claude_tag_slack_channel/resource.tf",
+    "examples/resources/anthropic_beta_claude_tag_slack_workspace/import.sh",
+    "examples/resources/anthropic_beta_claude_tag_slack_workspace/resource.tf",
+    "examples/resources/anthropic_beta_deployment/import.sh",
+    "examples/resources/anthropic_beta_deployment/resource.tf",
+    "examples/resources/anthropic_beta_environment/import.sh",
+    "examples/resources/anthropic_beta_environment/resource.tf",
+    "examples/resources/anthropic_beta_external_storage/import.sh",
+    "examples/resources/anthropic_beta_external_storage/resource.tf",
+    "examples/resources/anthropic_beta_memory/import.sh",
+    "examples/resources/anthropic_beta_memory/resource.tf",
+    "examples/resources/anthropic_beta_memory_store/import.sh",
+    "examples/resources/anthropic_beta_memory_store/resource.tf",
+    "examples/resources/anthropic_beta_organization_webhook/import.sh",
+    "examples/resources/anthropic_beta_organization_webhook/resource.tf",
+    "examples/resources/anthropic_beta_rbac_group/import.sh",
+    "examples/resources/anthropic_beta_rbac_group/resource.tf",
+    "examples/resources/anthropic_beta_rbac_group_member/import.sh",
+    "examples/resources/anthropic_beta_rbac_group_member/resource.tf",
+    "examples/resources/anthropic_beta_skill/import.sh",
+    "examples/resources/anthropic_beta_skill/resource.tf",
+    "examples/resources/anthropic_beta_spend_limit/import.sh",
+    "examples/resources/anthropic_beta_spend_limit/resource.tf",
+    "examples/resources/anthropic_beta_telemetry_destination/import.sh",
+    "examples/resources/anthropic_beta_telemetry_destination/resource.tf",
+    "examples/resources/anthropic_beta_tunnel/import.sh",
+    "examples/resources/anthropic_beta_tunnel/resource.tf",
+    "examples/resources/anthropic_beta_tunnel_certificate/import.sh",
+    "examples/resources/anthropic_beta_tunnel_certificate/resource.tf",
+    "examples/resources/anthropic_beta_vault/import.sh",
+    "examples/resources/anthropic_beta_vault/resource.tf",
+    "examples/resources/anthropic_beta_vault_credential/import.sh",
+    "examples/resources/anthropic_beta_vault_credential/resource.tf",
+    "examples/resources/anthropic_beta_workspace/import.sh",
+    "examples/resources/anthropic_beta_workspace/resource.tf",
+    "examples/resources/anthropic_compliance_settings/resource.tf",
+    "examples/resources/anthropic_external_key/import.sh",
+    "examples/resources/anthropic_external_key/resource.tf",
+    "examples/resources/anthropic_federation_issuer/import.sh",
+    "examples/resources/anthropic_federation_issuer/resource.tf",
+    "examples/resources/anthropic_federation_rule/import.sh",
+    "examples/resources/anthropic_federation_rule/resource.tf",
+    "examples/resources/anthropic_federation_rule_workspace/import.sh",
+    "examples/resources/anthropic_federation_rule_workspace/resource.tf",
+    "examples/resources/anthropic_rbac_group/import.sh",
+    "examples/resources/anthropic_rbac_group/resource.tf",
+    "examples/resources/anthropic_rbac_group_member/import.sh",
+    "examples/resources/anthropic_rbac_group_member/resource.tf",
+    "examples/resources/anthropic_service_account/import.sh",
+    "examples/resources/anthropic_service_account/resource.tf",
+    "examples/resources/anthropic_skill/import.sh",
+    "examples/resources/anthropic_skill/resource.tf",
+    "examples/resources/anthropic_telemetry_destination/import.sh",
+    "examples/resources/anthropic_telemetry_destination/resource.tf",
+    "examples/resources/anthropic_workspace/import.sh",
+    "examples/resources/anthropic_workspace/resource.tf",
+    "examples/resources/anthropic_workspace_member/import.sh",
+    "examples/resources/anthropic_workspace_member/resource.tf",
+    "examples/resources/anthropic_workspace_service_account/import.sh",
+    "examples/resources/anthropic_workspace_service_account/resource.tf"
+  ],
+  "key": "anthropic",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/anthropics/anthropic/0.4.0/docs",
+  "published_at": "2026-12-18T20:12:31.884124Z",
+  "registry": "https://registry.terraform.io/v1/providers/anthropics/anthropic/0.4.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_agent.md",
+      "slug": "beta_agent",
+      "subcategory": "",
+      "title": "beta_agent"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_agents.md",
+      "slug": "beta_agents",
+      "subcategory": "",
+      "title": "beta_agents"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_bedrock_agent.md",
+      "slug": "beta_bedrock_agent",
+      "subcategory": "",
+      "title": "beta_bedrock_agent"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_bedrock_agents.md",
+      "slug": "beta_bedrock_agents",
+      "subcategory": "",
+      "title": "beta_bedrock_agents"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_bedrock_memories.md",
+      "slug": "beta_bedrock_memories",
+      "subcategory": "",
+      "title": "beta_bedrock_memories"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_bedrock_memory.md",
+      "slug": "beta_bedrock_memory",
+      "subcategory": "",
+      "title": "beta_bedrock_memory"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_bedrock_memory_store.md",
+      "slug": "beta_bedrock_memory_store",
+      "subcategory": "",
+      "title": "beta_bedrock_memory_store"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_bedrock_memory_stores.md",
+      "slug": "beta_bedrock_memory_stores",
+      "subcategory": "",
+      "title": "beta_bedrock_memory_stores"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_claude_tag_bundle.md",
+      "slug": "beta_claude_tag_bundle",
+      "subcategory": "",
+      "title": "beta_claude_tag_bundle"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_claude_tag_bundles.md",
+      "slug": "beta_claude_tag_bundles",
+      "subcategory": "",
+      "title": "beta_claude_tag_bundles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_claude_tag_bundle_target.md",
+      "slug": "beta_claude_tag_bundle_target",
+      "subcategory": "",
+      "title": "beta_claude_tag_bundle_target"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_claude_tag_bundle_targets.md",
+      "slug": "beta_claude_tag_bundle_targets",
+      "subcategory": "",
+      "title": "beta_claude_tag_bundle_targets"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_claude_tag_slack_channel.md",
+      "slug": "beta_claude_tag_slack_channel",
+      "subcategory": "",
+      "title": "beta_claude_tag_slack_channel"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_claude_tag_slack_channels.md",
+      "slug": "beta_claude_tag_slack_channels",
+      "subcategory": "",
+      "title": "beta_claude_tag_slack_channels"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_claude_tag_slack_workspace.md",
+      "slug": "beta_claude_tag_slack_workspace",
+      "subcategory": "",
+      "title": "beta_claude_tag_slack_workspace"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_claude_tag_slack_workspaces.md",
+      "slug": "beta_claude_tag_slack_workspaces",
+      "subcategory": "",
+      "title": "beta_claude_tag_slack_workspaces"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_deployment.md",
+      "slug": "beta_deployment",
+      "subcategory": "",
+      "title": "beta_deployment"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_deployments.md",
+      "slug": "beta_deployments",
+      "subcategory": "",
+      "title": "beta_deployments"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_effective_spend_limits.md",
+      "slug": "beta_effective_spend_limits",
+      "subcategory": "",
+      "title": "beta_effective_spend_limits"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_environment.md",
+      "slug": "beta_environment",
+      "subcategory": "",
+      "title": "beta_environment"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_environments.md",
+      "slug": "beta_environments",
+      "subcategory": "",
+      "title": "beta_environments"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_external_storage.md",
+      "slug": "beta_external_storage",
+      "subcategory": "",
+      "title": "beta_external_storage"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_external_storages.md",
+      "slug": "beta_external_storages",
+      "subcategory": "",
+      "title": "beta_external_storages"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_memories.md",
+      "slug": "beta_memories",
+      "subcategory": "",
+      "title": "beta_memories"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_memory.md",
+      "slug": "beta_memory",
+      "subcategory": "",
+      "title": "beta_memory"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_memory_store.md",
+      "slug": "beta_memory_store",
+      "subcategory": "",
+      "title": "beta_memory_store"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_memory_stores.md",
+      "slug": "beta_memory_stores",
+      "subcategory": "",
+      "title": "beta_memory_stores"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_organization_webhook.md",
+      "slug": "beta_organization_webhook",
+      "subcategory": "",
+      "title": "beta_organization_webhook"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_organization_webhooks.md",
+      "slug": "beta_organization_webhooks",
+      "subcategory": "",
+      "title": "beta_organization_webhooks"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_plugin_marketplace.md",
+      "slug": "beta_plugin_marketplace",
+      "subcategory": "",
+      "title": "beta_plugin_marketplace"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_plugin_marketplaces.md",
+      "slug": "beta_plugin_marketplaces",
+      "subcategory": "",
+      "title": "beta_plugin_marketplaces"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_rbac_group.md",
+      "slug": "beta_rbac_group",
+      "subcategory": "",
+      "title": "beta_rbac_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_rbac_groups.md",
+      "slug": "beta_rbac_groups",
+      "subcategory": "",
+      "title": "beta_rbac_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_rbac_role.md",
+      "slug": "beta_rbac_role",
+      "subcategory": "",
+      "title": "beta_rbac_role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_rbac_role_permissions.md",
+      "slug": "beta_rbac_role_permissions",
+      "subcategory": "",
+      "title": "beta_rbac_role_permissions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_rbac_roles.md",
+      "slug": "beta_rbac_roles",
+      "subcategory": "",
+      "title": "beta_rbac_roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_skill.md",
+      "slug": "beta_skill",
+      "subcategory": "",
+      "title": "beta_skill"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_skills.md",
+      "slug": "beta_skills",
+      "subcategory": "",
+      "title": "beta_skills"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_telemetry_destination.md",
+      "slug": "beta_telemetry_destination",
+      "subcategory": "",
+      "title": "beta_telemetry_destination"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_telemetry_destinations.md",
+      "slug": "beta_telemetry_destinations",
+      "subcategory": "",
+      "title": "beta_telemetry_destinations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_tunnel.md",
+      "slug": "beta_tunnel",
+      "subcategory": "",
+      "title": "beta_tunnel"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_tunnel_certificate.md",
+      "slug": "beta_tunnel_certificate",
+      "subcategory": "",
+      "title": "beta_tunnel_certificate"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_tunnel_certificates.md",
+      "slug": "beta_tunnel_certificates",
+      "subcategory": "",
+      "title": "beta_tunnel_certificates"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_tunnels.md",
+      "slug": "beta_tunnels",
+      "subcategory": "",
+      "title": "beta_tunnels"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_vault.md",
+      "slug": "beta_vault",
+      "subcategory": "",
+      "title": "beta_vault"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_vault_credential.md",
+      "slug": "beta_vault_credential",
+      "subcategory": "",
+      "title": "beta_vault_credential"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_vault_credentials.md",
+      "slug": "beta_vault_credentials",
+      "subcategory": "",
+      "title": "beta_vault_credentials"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_vaults.md",
+      "slug": "beta_vaults",
+      "subcategory": "",
+      "title": "beta_vaults"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_workspace.md",
+      "slug": "beta_workspace",
+      "subcategory": "",
+      "title": "beta_workspace"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/beta_workspaces.md",
+      "slug": "beta_workspaces",
+      "subcategory": "",
+      "title": "beta_workspaces"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/compliance_settings.md",
+      "slug": "compliance_settings",
+      "subcategory": "",
+      "title": "compliance_settings"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/effective_spend_limits.md",
+      "slug": "effective_spend_limits",
+      "subcategory": "",
+      "title": "effective_spend_limits"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/federation_issuer.md",
+      "slug": "federation_issuer",
+      "subcategory": "",
+      "title": "federation_issuer"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/federation_issuers.md",
+      "slug": "federation_issuers",
+      "subcategory": "",
+      "title": "federation_issuers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/federation_rule.md",
+      "slug": "federation_rule",
+      "subcategory": "",
+      "title": "federation_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/federation_rules.md",
+      "slug": "federation_rules",
+      "subcategory": "",
+      "title": "federation_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/models.md",
+      "slug": "models",
+      "subcategory": "",
+      "title": "models"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization.md",
+      "slug": "organization",
+      "subcategory": "",
+      "title": "organization"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_user.md",
+      "slug": "organization_user",
+      "subcategory": "",
+      "title": "organization_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_users.md",
+      "slug": "organization_users",
+      "subcategory": "",
+      "title": "organization_users"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rate_limits.md",
+      "slug": "rate_limits",
+      "subcategory": "",
+      "title": "rate_limits"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rbac_group.md",
+      "slug": "rbac_group",
+      "subcategory": "",
+      "title": "rbac_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rbac_groups.md",
+      "slug": "rbac_groups",
+      "subcategory": "",
+      "title": "rbac_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rbac_role.md",
+      "slug": "rbac_role",
+      "subcategory": "",
+      "title": "rbac_role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rbac_role_permissions.md",
+      "slug": "rbac_role_permissions",
+      "subcategory": "",
+      "title": "rbac_role_permissions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rbac_roles.md",
+      "slug": "rbac_roles",
+      "subcategory": "",
+      "title": "rbac_roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service_account.md",
+      "slug": "service_account",
+      "subcategory": "",
+      "title": "service_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service_accounts.md",
+      "slug": "service_accounts",
+      "subcategory": "",
+      "title": "service_accounts"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/skill.md",
+      "slug": "skill",
+      "subcategory": "",
+      "title": "skill"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/skills.md",
+      "slug": "skills",
+      "subcategory": "",
+      "title": "skills"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/telemetry_destination.md",
+      "slug": "telemetry_destination",
+      "subcategory": "",
+      "title": "telemetry_destination"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/telemetry_destinations.md",
+      "slug": "telemetry_destinations",
+      "subcategory": "",
+      "title": "telemetry_destinations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/workspace.md",
+      "slug": "workspace",
+      "subcategory": "",
+      "title": "workspace"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/workspace_rate_limits.md",
+      "slug": "workspace_rate_limits",
+      "subcategory": "",
+      "title": "workspace_rate_limits"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/workspaces.md",
+      "slug": "workspaces",
+      "subcategory": "",
+      "title": "workspaces"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_agent.md",
+      "slug": "beta_agent",
+      "subcategory": "",
+      "title": "beta_agent"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_bedrock_agent.md",
+      "slug": "beta_bedrock_agent",
+      "subcategory": "",
+      "title": "beta_bedrock_agent"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_bedrock_memory.md",
+      "slug": "beta_bedrock_memory",
+      "subcategory": "",
+      "title": "beta_bedrock_memory"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_bedrock_memory_store.md",
+      "slug": "beta_bedrock_memory_store",
+      "subcategory": "",
+      "title": "beta_bedrock_memory_store"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_claude_tag_bundle_target.md",
+      "slug": "beta_claude_tag_bundle_target",
+      "subcategory": "",
+      "title": "beta_claude_tag_bundle_target"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_claude_tag_slack_channel.md",
+      "slug": "beta_claude_tag_slack_channel",
+      "subcategory": "",
+      "title": "beta_claude_tag_slack_channel"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_claude_tag_slack_workspace.md",
+      "slug": "beta_claude_tag_slack_workspace",
+      "subcategory": "",
+      "title": "beta_claude_tag_slack_workspace"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_deployment.md",
+      "slug": "beta_deployment",
+      "subcategory": "",
+      "title": "beta_deployment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_environment.md",
+      "slug": "beta_environment",
+      "subcategory": "",
+      "title": "beta_environment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_external_storage.md",
+      "slug": "beta_external_storage",
+      "subcategory": "",
+      "title": "beta_external_storage"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_memory.md",
+      "slug": "beta_memory",
+      "subcategory": "",
+      "title": "beta_memory"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_memory_store.md",
+      "slug": "beta_memory_store",
+      "subcategory": "",
+      "title": "beta_memory_store"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_organization_webhook.md",
+      "slug": "beta_organization_webhook",
+      "subcategory": "",
+      "title": "beta_organization_webhook"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_rbac_group.md",
+      "slug": "beta_rbac_group",
+      "subcategory": "",
+      "title": "beta_rbac_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_rbac_group_member.md",
+      "slug": "beta_rbac_group_member",
+      "subcategory": "",
+      "title": "beta_rbac_group_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_skill.md",
+      "slug": "beta_skill",
+      "subcategory": "",
+      "title": "beta_skill"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_spend_limit.md",
+      "slug": "beta_spend_limit",
+      "subcategory": "",
+      "title": "beta_spend_limit"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_telemetry_destination.md",
+      "slug": "beta_telemetry_destination",
+      "subcategory": "",
+      "title": "beta_telemetry_destination"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_tunnel.md",
+      "slug": "beta_tunnel",
+      "subcategory": "",
+      "title": "beta_tunnel"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_tunnel_certificate.md",
+      "slug": "beta_tunnel_certificate",
+      "subcategory": "",
+      "title": "beta_tunnel_certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_vault.md",
+      "slug": "beta_vault",
+      "subcategory": "",
+      "title": "beta_vault"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_vault_credential.md",
+      "slug": "beta_vault_credential",
+      "subcategory": "",
+      "title": "beta_vault_credential"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/beta_workspace.md",
+      "slug": "beta_workspace",
+      "subcategory": "",
+      "title": "beta_workspace"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/compliance_settings.md",
+      "slug": "compliance_settings",
+      "subcategory": "",
+      "title": "compliance_settings"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/external_key.md",
+      "slug": "external_key",
+      "subcategory": "",
+      "title": "external_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/federation_issuer.md",
+      "slug": "federation_issuer",
+      "subcategory": "",
+      "title": "federation_issuer"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/federation_rule.md",
+      "slug": "federation_rule",
+      "subcategory": "",
+      "title": "federation_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/federation_rule_workspace.md",
+      "slug": "federation_rule_workspace",
+      "subcategory": "",
+      "title": "federation_rule_workspace"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rbac_group.md",
+      "slug": "rbac_group",
+      "subcategory": "",
+      "title": "rbac_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rbac_group_member.md",
+      "slug": "rbac_group_member",
+      "subcategory": "",
+      "title": "rbac_group_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account.md",
+      "slug": "service_account",
+      "subcategory": "",
+      "title": "service_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/skill.md",
+      "slug": "skill",
+      "subcategory": "",
+      "title": "skill"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/telemetry_destination.md",
+      "slug": "telemetry_destination",
+      "subcategory": "",
+      "title": "telemetry_destination"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/workspace.md",
+      "slug": "workspace",
+      "subcategory": "",
+      "title": "workspace"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/workspace_member.md",
+      "slug": "workspace_member",
+      "subcategory": "",
+      "title": "workspace_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/workspace_service_account.md",
+      "slug": "workspace_service_account",
+      "subcategory": "",
+      "title": "workspace_service_account"
+    }
+  ],
+  "registry_docs_count": 112,
+  "repo": "anthropics/terraform-provider-anthropic",
+  "revision": "v0.4.0",
+  "sdk": "https://github.com/anthropics/terraform-provider-anthropic",
+  "skills": [
+    "examples/managed-agents/coding-agent/backend-conventions/SKILL.md"
+  ],
+  "tree_sha": null,
+  "truncated": false
+}

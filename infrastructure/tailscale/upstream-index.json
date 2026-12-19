@@ -1,0 +1,290 @@
+{
+  "archive_sha256": "bdfd1828dd2123bfa8f0ee3828be5a3d7851fb08dac2bc04276dabd4531fcd5b",
+  "description": "Terraform provider for Tailscale",
+  "docs": [
+    "docs/data-sources/4via6.md",
+    "docs/data-sources/acl.md",
+    "docs/data-sources/device.md",
+    "docs/data-sources/devices.md",
+    "docs/data-sources/service.md",
+    "docs/data-sources/user.md",
+    "docs/data-sources/users.md",
+    "docs/index.md",
+    "docs/resources/acl.md",
+    "docs/resources/aws_external_id.md",
+    "docs/resources/contacts.md",
+    "docs/resources/device_authorization.md",
+    "docs/resources/device_key.md",
+    "docs/resources/device_subnet_routes.md",
+    "docs/resources/device_tags.md",
+    "docs/resources/dns_configuration.md",
+    "docs/resources/dns_nameservers.md",
+    "docs/resources/dns_preferences.md",
+    "docs/resources/dns_search_paths.md",
+    "docs/resources/dns_split_nameservers.md",
+    "docs/resources/federated_identity.md",
+    "docs/resources/logstream_configuration.md",
+    "docs/resources/oauth_client.md",
+    "docs/resources/posture_integration.md",
+    "docs/resources/service.md",
+    "docs/resources/tailnet_key.md",
+    "docs/resources/tailnet_settings.md",
+    "docs/resources/webhook.md"
+  ],
+  "examples": [
+    "examples/data-sources/tailscale_4via6/data-source.tf",
+    "examples/data-sources/tailscale_acl/data-source.tf",
+    "examples/data-sources/tailscale_device/data-source.tf",
+    "examples/data-sources/tailscale_devices/data-source.tf",
+    "examples/data-sources/tailscale_service/data-source.tf",
+    "examples/data-sources/tailscale_user/data-source.tf",
+    "examples/data-sources/tailscale_users/data-source.tf",
+    "examples/resources/tailscale_acl/import.sh",
+    "examples/resources/tailscale_acl/resource.tf",
+    "examples/resources/tailscale_aws_external_id/resource.tf",
+    "examples/resources/tailscale_contacts/import.sh",
+    "examples/resources/tailscale_contacts/resource.tf",
+    "examples/resources/tailscale_device_authorization/import.sh",
+    "examples/resources/tailscale_device_authorization/resource.tf",
+    "examples/resources/tailscale_device_key/import.sh",
+    "examples/resources/tailscale_device_key/resource.tf",
+    "examples/resources/tailscale_device_subnet_routes/import.sh",
+    "examples/resources/tailscale_device_subnet_routes/resource.tf",
+    "examples/resources/tailscale_device_tags/import.sh",
+    "examples/resources/tailscale_device_tags/resource.tf",
+    "examples/resources/tailscale_dns_configuration/import.sh",
+    "examples/resources/tailscale_dns_configuration/resource.tf",
+    "examples/resources/tailscale_dns_nameservers/import.sh",
+    "examples/resources/tailscale_dns_nameservers/resource.tf",
+    "examples/resources/tailscale_dns_preferences/import.sh",
+    "examples/resources/tailscale_dns_preferences/resource.tf",
+    "examples/resources/tailscale_dns_search_paths/import.sh",
+    "examples/resources/tailscale_dns_search_paths/resource.tf",
+    "examples/resources/tailscale_dns_split_nameservers/import.sh",
+    "examples/resources/tailscale_dns_split_nameservers/resource.tf",
+    "examples/resources/tailscale_federated_identity/import.sh",
+    "examples/resources/tailscale_federated_identity/resource.tf",
+    "examples/resources/tailscale_logstream_configuration/import.sh",
+    "examples/resources/tailscale_logstream_configuration/resource.tf",
+    "examples/resources/tailscale_oauth_client/import.sh",
+    "examples/resources/tailscale_oauth_client/resource.tf",
+    "examples/resources/tailscale_posture_integration/import.sh",
+    "examples/resources/tailscale_posture_integration/resource.tf",
+    "examples/resources/tailscale_service/resource.tf",
+    "examples/resources/tailscale_tailnet_key/resource.tf",
+    "examples/resources/tailscale_tailnet_settings/import.sh",
+    "examples/resources/tailscale_tailnet_settings/resource.tf",
+    "examples/resources/tailscale_webhook/import.sh",
+    "examples/resources/tailscale_webhook/resource.tf"
+  ],
+  "key": "tailscale",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/tailscale/tailscale/0.30.0/docs",
+  "published_at": "2026-11-13T22:11:18Z",
+  "registry": "https://registry.terraform.io/v1/providers/tailscale/tailscale/0.30.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/4via6.md",
+      "slug": "4via6",
+      "subcategory": "",
+      "title": "4via6"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/acl.md",
+      "slug": "acl",
+      "subcategory": "",
+      "title": "acl"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/device.md",
+      "slug": "device",
+      "subcategory": "",
+      "title": "device"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/devices.md",
+      "slug": "devices",
+      "subcategory": "",
+      "title": "devices"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service.md",
+      "slug": "service",
+      "subcategory": "",
+      "title": "service"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/user.md",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/users.md",
+      "slug": "users",
+      "subcategory": "",
+      "title": "users"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/acl.md",
+      "slug": "acl",
+      "subcategory": "",
+      "title": "acl"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/aws_external_id.md",
+      "slug": "aws_external_id",
+      "subcategory": "",
+      "title": "aws_external_id"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/contacts.md",
+      "slug": "contacts",
+      "subcategory": "",
+      "title": "contacts"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/device_authorization.md",
+      "slug": "device_authorization",
+      "subcategory": "",
+      "title": "device_authorization"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/device_key.md",
+      "slug": "device_key",
+      "subcategory": "",
+      "title": "device_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/device_subnet_routes.md",
+      "slug": "device_subnet_routes",
+      "subcategory": "",
+      "title": "device_subnet_routes"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/device_tags.md",
+      "slug": "device_tags",
+      "subcategory": "",
+      "title": "device_tags"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_configuration.md",
+      "slug": "dns_configuration",
+      "subcategory": "",
+      "title": "dns_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_nameservers.md",
+      "slug": "dns_nameservers",
+      "subcategory": "",
+      "title": "dns_nameservers"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_preferences.md",
+      "slug": "dns_preferences",
+      "subcategory": "",
+      "title": "dns_preferences"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_search_paths.md",
+      "slug": "dns_search_paths",
+      "subcategory": "",
+      "title": "dns_search_paths"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_split_nameservers.md",
+      "slug": "dns_split_nameservers",
+      "subcategory": "",
+      "title": "dns_split_nameservers"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/federated_identity.md",
+      "slug": "federated_identity",
+      "subcategory": "",
+      "title": "federated_identity"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/logstream_configuration.md",
+      "slug": "logstream_configuration",
+      "subcategory": "",
+      "title": "logstream_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oauth_client.md",
+      "slug": "oauth_client",
+      "subcategory": "",
+      "title": "oauth_client"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/posture_integration.md",
+      "slug": "posture_integration",
+      "subcategory": "",
+      "title": "posture_integration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service.md",
+      "slug": "service",
+      "subcategory": "",
+      "title": "service"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tailnet_key.md",
+      "slug": "tailnet_key",
+      "subcategory": "",
+      "title": "tailnet_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tailnet_settings.md",
+      "slug": "tailnet_settings",
+      "subcategory": "",
+      "title": "tailnet_settings"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/webhook.md",
+      "slug": "webhook",
+      "subcategory": "",
+      "title": "webhook"
+    }
+  ],
+  "registry_docs_count": 28,
+  "repo": "tailscale/terraform-provider-tailscale",
+  "revision": "v0.30.0",
+  "sdk": "https://github.com/tailscale/terraform-provider-tailscale",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

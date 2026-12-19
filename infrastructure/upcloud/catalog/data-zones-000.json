@@ -1,0 +1,1 @@
+{"upcloud_zones":{"attributes":{"filter_type":{"optional":true,"type":"string"},"id":{"computed":true,"type":"string"},"zone_ids":{"computed":true,"type":["set","string"]}},"blocks":{}}}

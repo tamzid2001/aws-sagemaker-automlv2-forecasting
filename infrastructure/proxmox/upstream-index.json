@@ -1,0 +1,2192 @@
+{
+  "archive_sha256": "a018ae56fbb3e144e9e3869509a0efd6eaabda4ed31a3b67fea810ccf39d834c",
+  "description": "Terraform / OpenTofu Provider for Proxmox VE",
+  "docs": [
+    "docs/adr/001-use-plugin-framework.md",
+    "docs/adr/002-api-client-structure.md",
+    "docs/adr/003-resource-file-organization.md",
+    "docs/adr/004-schema-design-conventions.md",
+    "docs/adr/005-error-handling.md",
+    "docs/adr/006-testing-requirements.md",
+    "docs/adr/007-resource-type-name-migration.md",
+    "docs/adr/008-sub-block-contract.md",
+    "docs/adr/README.md",
+    "docs/adr/reference-examples.md",
+    "docs/data-sources/acme_account.md",
+    "docs/data-sources/acme_accounts.md",
+    "docs/data-sources/acme_plugin.md",
+    "docs/data-sources/acme_plugins.md",
+    "docs/data-sources/apt_repository.md",
+    "docs/data-sources/apt_standard_repository.md",
+    "docs/data-sources/backup_jobs.md",
+    "docs/data-sources/ceph_status.md",
+    "docs/data-sources/datastores.md",
+    "docs/data-sources/file.md",
+    "docs/data-sources/files.md",
+    "docs/data-sources/hagroup.md",
+    "docs/data-sources/hagroups.md",
+    "docs/data-sources/hardware_mapping_dir.md",
+    "docs/data-sources/hardware_mapping_pci.md",
+    "docs/data-sources/hardware_mapping_usb.md",
+    "docs/data-sources/hardware_mappings.md",
+    "docs/data-sources/hardware_pci.md",
+    "docs/data-sources/haresource.md",
+    "docs/data-sources/haresources.md",
+    "docs/data-sources/metrics_server.md",
+    "docs/data-sources/node_config.md",
+    "docs/data-sources/replication.md",
+    "docs/data-sources/replications.md",
+    "docs/data-sources/sdn_controller_bgp.md",
+    "docs/data-sources/sdn_controller_evpn.md",
+    "docs/data-sources/sdn_fabric_node_openfabric.md",
+    "docs/data-sources/sdn_fabric_node_ospf.md",
+    "docs/data-sources/sdn_fabric_openfabric.md",
+    "docs/data-sources/sdn_fabric_ospf.md",
+    "docs/data-sources/sdn_subnet.md",
+    "docs/data-sources/sdn_vnet.md",
+    "docs/data-sources/sdn_vnets.md",
+    "docs/data-sources/sdn_zone_evpn.md",
+    "docs/data-sources/sdn_zone_qinq.md",
+    "docs/data-sources/sdn_zone_simple.md",
+    "docs/data-sources/sdn_zone_vlan.md",
+    "docs/data-sources/sdn_zone_vxlan.md",
+    "docs/data-sources/sdn_zones.md",
+    "docs/data-sources/version.md",
+    "docs/data-sources/virtual_environment_acme_account.md",
+    "docs/data-sources/virtual_environment_acme_accounts.md",
+    "docs/data-sources/virtual_environment_acme_plugin.md",
+    "docs/data-sources/virtual_environment_acme_plugins.md",
+    "docs/data-sources/virtual_environment_apt_repository.md",
+    "docs/data-sources/virtual_environment_apt_standard_repository.md",
+    "docs/data-sources/virtual_environment_container.md",
+    "docs/data-sources/virtual_environment_containers.md",
+    "docs/data-sources/virtual_environment_datastores.md",
+    "docs/data-sources/virtual_environment_dns.md",
+    "docs/data-sources/virtual_environment_file.md",
+    "docs/data-sources/virtual_environment_group.md",
+    "docs/data-sources/virtual_environment_groups.md",
+    "docs/data-sources/virtual_environment_hagroup.md",
+    "docs/data-sources/virtual_environment_hagroups.md",
+    "docs/data-sources/virtual_environment_hardware_mapping_dir.md",
+    "docs/data-sources/virtual_environment_hardware_mapping_pci.md",
+    "docs/data-sources/virtual_environment_hardware_mapping_usb.md",
+    "docs/data-sources/virtual_environment_hardware_mappings.md",
+    "docs/data-sources/virtual_environment_haresource.md",
+    "docs/data-sources/virtual_environment_haresources.md",
+    "docs/data-sources/virtual_environment_hosts.md",
+    "docs/data-sources/virtual_environment_metrics_server.md",
+    "docs/data-sources/virtual_environment_node.md",
+    "docs/data-sources/virtual_environment_nodes.md",
+    "docs/data-sources/virtual_environment_pool.md",
+    "docs/data-sources/virtual_environment_pools.md",
+    "docs/data-sources/virtual_environment_replication.md",
+    "docs/data-sources/virtual_environment_replications.md",
+    "docs/data-sources/virtual_environment_role.md",
+    "docs/data-sources/virtual_environment_roles.md",
+    "docs/data-sources/virtual_environment_sdn_fabric_node_openfabric.md",
+    "docs/data-sources/virtual_environment_sdn_fabric_node_ospf.md",
+    "docs/data-sources/virtual_environment_sdn_fabric_openfabric.md",
+    "docs/data-sources/virtual_environment_sdn_fabric_ospf.md",
+    "docs/data-sources/virtual_environment_sdn_subnet.md",
+    "docs/data-sources/virtual_environment_sdn_vnet.md",
+    "docs/data-sources/virtual_environment_sdn_vnets.md",
+    "docs/data-sources/virtual_environment_sdn_zone_evpn.md",
+    "docs/data-sources/virtual_environment_sdn_zone_qinq.md",
+    "docs/data-sources/virtual_environment_sdn_zone_simple.md",
+    "docs/data-sources/virtual_environment_sdn_zone_vlan.md",
+    "docs/data-sources/virtual_environment_sdn_zone_vxlan.md",
+    "docs/data-sources/virtual_environment_sdn_zones.md",
+    "docs/data-sources/virtual_environment_time.md",
+    "docs/data-sources/virtual_environment_user.md",
+    "docs/data-sources/virtual_environment_users.md",
+    "docs/data-sources/virtual_environment_version.md",
+    "docs/data-sources/virtual_environment_vm.md",
+    "docs/data-sources/virtual_environment_vm2.md",
+    "docs/data-sources/virtual_environment_vms.md",
+    "docs/data-sources/vm.md",
+    "docs/guides/clone-vm.md",
+    "docs/guides/cloned-vm.md",
+    "docs/guides/cloud-image.md",
+    "docs/guides/cloud-init.md",
+    "docs/guides/dev-proxmox-setup.md",
+    "docs/guides/dev-proxmox-unattend-script.md",
+    "docs/guides/dev-troubleshooting.md",
+    "docs/guides/known-issues.md",
+    "docs/guides/migration-vm-clone.md",
+    "docs/guides/multi-node.md",
+    "docs/guides/upgrade.md",
+    "docs/guides/vm-lifecycle.md",
+    "docs/index.md",
+    "docs/resources/acl.md",
+    "docs/resources/acme_account.md",
+    "docs/resources/acme_certificate.md",
+    "docs/resources/acme_dns_plugin.md",
+    "docs/resources/apt_repository.md",
+    "docs/resources/apt_standard_repository.md",
+    "docs/resources/backup_job.md",
+    "docs/resources/ceph_fs.md",
+    "docs/resources/ceph_mds.md",
+    "docs/resources/ceph_pool.md",
+    "docs/resources/cloned_vm.md",
+    "docs/resources/cloudinit_bootstrap.md",
+    "docs/resources/cluster_options.md",
+    "docs/resources/custom_cpu_model.md",
+    "docs/resources/download_file.md",
+    "docs/resources/hagroup.md",
+    "docs/resources/hardware_mapping_dir.md",
+    "docs/resources/hardware_mapping_pci.md",
+    "docs/resources/hardware_mapping_usb.md",
+    "docs/resources/haresource.md",
+    "docs/resources/harule.md",
+    "docs/resources/metrics_server.md",
+    "docs/resources/network_applier.md",
+    "docs/resources/network_linux_bond.md",
+    "docs/resources/network_linux_bridge.md",
+    "docs/resources/network_linux_vlan.md",
+    "docs/resources/node_config.md",
+    "docs/resources/node_disk_zfs.md",
+    "docs/resources/node_firewall.md",
+    "docs/resources/oci_image.md",
+    "docs/resources/pool_membership.md",
+    "docs/resources/realm_ldap.md",
+    "docs/resources/realm_openid.md",
+    "docs/resources/realm_sync.md",
+    "docs/resources/replication.md",
+    "docs/resources/sdn_applier.md",
+    "docs/resources/sdn_controller_bgp.md",
+    "docs/resources/sdn_controller_evpn.md",
+    "docs/resources/sdn_fabric_node_openfabric.md",
+    "docs/resources/sdn_fabric_node_ospf.md",
+    "docs/resources/sdn_fabric_openfabric.md",
+    "docs/resources/sdn_fabric_ospf.md",
+    "docs/resources/sdn_subnet.md",
+    "docs/resources/sdn_vnet.md",
+    "docs/resources/sdn_zone_evpn.md",
+    "docs/resources/sdn_zone_qinq.md",
+    "docs/resources/sdn_zone_simple.md",
+    "docs/resources/sdn_zone_vlan.md",
+    "docs/resources/sdn_zone_vxlan.md",
+    "docs/resources/storage_cephfs.md",
+    "docs/resources/storage_cifs.md",
+    "docs/resources/storage_directory.md",
+    "docs/resources/storage_lvm.md",
+    "docs/resources/storage_lvmthin.md",
+    "docs/resources/storage_nfs.md",
+    "docs/resources/storage_pbs.md",
+    "docs/resources/storage_rbd.md",
+    "docs/resources/storage_zfspool.md",
+    "docs/resources/user_token.md",
+    "docs/resources/virtual_environment_acl.md",
+    "docs/resources/virtual_environment_acme_account.md",
+    "docs/resources/virtual_environment_acme_certificate.md",
+    "docs/resources/virtual_environment_acme_dns_plugin.md",
+    "docs/resources/virtual_environment_apt_repository.md",
+    "docs/resources/virtual_environment_apt_standard_repository.md",
+    "docs/resources/virtual_environment_certificate.md",
+    "docs/resources/virtual_environment_cloned_vm.md",
+    "docs/resources/virtual_environment_cluster_firewall.md",
+    "docs/resources/virtual_environment_cluster_firewall_security_group.md",
+    "docs/resources/virtual_environment_cluster_options.md",
+    "docs/resources/virtual_environment_container.md",
+    "docs/resources/virtual_environment_dns.md",
+    "docs/resources/virtual_environment_download_file.md",
+    "docs/resources/virtual_environment_file.md",
+    "docs/resources/virtual_environment_firewall_alias.md",
+    "docs/resources/virtual_environment_firewall_ipset.md",
+    "docs/resources/virtual_environment_firewall_options.md",
+    "docs/resources/virtual_environment_firewall_rules.md",
+    "docs/resources/virtual_environment_group.md",
+    "docs/resources/virtual_environment_hagroup.md",
+    "docs/resources/virtual_environment_hardware_mapping_dir.md",
+    "docs/resources/virtual_environment_hardware_mapping_pci.md",
+    "docs/resources/virtual_environment_hardware_mapping_usb.md",
+    "docs/resources/virtual_environment_haresource.md",
+    "docs/resources/virtual_environment_harule.md",
+    "docs/resources/virtual_environment_hosts.md",
+    "docs/resources/virtual_environment_metrics_server.md",
+    "docs/resources/virtual_environment_network_linux_bridge.md",
+    "docs/resources/virtual_environment_network_linux_vlan.md",
+    "docs/resources/virtual_environment_node_firewall.md",
+    "docs/resources/virtual_environment_oci_image.md",
+    "docs/resources/virtual_environment_pool.md",
+    "docs/resources/virtual_environment_pool_membership.md",
+    "docs/resources/virtual_environment_realm_ldap.md",
+    "docs/resources/virtual_environment_realm_openid.md",
+    "docs/resources/virtual_environment_realm_sync.md",
+    "docs/resources/virtual_environment_replication.md",
+    "docs/resources/virtual_environment_role.md",
+    "docs/resources/virtual_environment_sdn_applier.md",
+    "docs/resources/virtual_environment_sdn_fabric_node_openfabric.md",
+    "docs/resources/virtual_environment_sdn_fabric_node_ospf.md",
+    "docs/resources/virtual_environment_sdn_fabric_openfabric.md",
+    "docs/resources/virtual_environment_sdn_fabric_ospf.md",
+    "docs/resources/virtual_environment_sdn_subnet.md",
+    "docs/resources/virtual_environment_sdn_vnet.md",
+    "docs/resources/virtual_environment_sdn_zone_evpn.md",
+    "docs/resources/virtual_environment_sdn_zone_qinq.md",
+    "docs/resources/virtual_environment_sdn_zone_simple.md",
+    "docs/resources/virtual_environment_sdn_zone_vlan.md",
+    "docs/resources/virtual_environment_sdn_zone_vxlan.md",
+    "docs/resources/virtual_environment_storage_cifs.md",
+    "docs/resources/virtual_environment_storage_directory.md",
+    "docs/resources/virtual_environment_storage_lvm.md",
+    "docs/resources/virtual_environment_storage_lvmthin.md",
+    "docs/resources/virtual_environment_storage_nfs.md",
+    "docs/resources/virtual_environment_storage_pbs.md",
+    "docs/resources/virtual_environment_storage_zfspool.md",
+    "docs/resources/virtual_environment_time.md",
+    "docs/resources/virtual_environment_user.md",
+    "docs/resources/virtual_environment_user_token.md",
+    "docs/resources/virtual_environment_vm.md",
+    "docs/resources/virtual_environment_vm2.md",
+    "docs/resources/vm.md"
+  ],
+  "examples": [
+    "example/data_source_virtual_environment_container.tf",
+    "example/data_source_virtual_environment_containers.tf",
+    "example/data_source_virtual_environment_datastores.tf",
+    "example/data_source_virtual_environment_dns.tf",
+    "example/data_source_virtual_environment_group.tf",
+    "example/data_source_virtual_environment_groups.tf",
+    "example/data_source_virtual_environment_hosts.tf",
+    "example/data_source_virtual_environment_metrics_server.tf",
+    "example/data_source_virtual_environment_node.tf",
+    "example/data_source_virtual_environment_nodes.tf",
+    "example/data_source_virtual_environment_pool.tf",
+    "example/data_source_virtual_environment_pools.tf",
+    "example/data_source_virtual_environment_role.tf",
+    "example/data_source_virtual_environment_roles.tf",
+    "example/data_source_virtual_environment_sdn.tf",
+    "example/data_source_virtual_environment_time.tf",
+    "example/data_source_virtual_environment_user.tf",
+    "example/data_source_virtual_environment_users.tf",
+    "example/data_source_virtual_environment_vm.tf",
+    "example/data_source_virtual_environment_vms.tf",
+    "example/main.tf",
+    "example/resource_cloudinit_bootstrap.tf",
+    "example/resource_virtual_environment_cluster_firewall_security_group.tf",
+    "example/resource_virtual_environment_cluster_options.tf",
+    "example/resource_virtual_environment_container.tf",
+    "example/resource_virtual_environment_dns.tf",
+    "example/resource_virtual_environment_download_file.tf",
+    "example/resource_virtual_environment_file.tf",
+    "example/resource_virtual_environment_firewall_alias.tf",
+    "example/resource_virtual_environment_firewall_ipset.tf",
+    "example/resource_virtual_environment_firewall_options.tf",
+    "example/resource_virtual_environment_firewall_rules.tf",
+    "example/resource_virtual_environment_group.tf",
+    "example/resource_virtual_environment_hosts.tf",
+    "example/resource_virtual_environment_metrics_server.tf",
+    "example/resource_virtual_environment_pool.tf",
+    "example/resource_virtual_environment_role.tf",
+    "example/resource_virtual_environment_sdn.tf",
+    "example/resource_virtual_environment_time.tf",
+    "example/resource_virtual_environment_trunks.tf",
+    "example/resource_virtual_environment_user.tf",
+    "example/resource_virtual_environment_vm.tf",
+    "example/ssh.tf",
+    "example/test-api-creds-auth/api-creds-tester.sh",
+    "example/test-api-creds-auth/data_object.tf",
+    "example/test-api-creds-auth/main.tf",
+    "example/test-api-creds-auth/variables.tf",
+    "example/test-api-creds-auth/versions.tf",
+    "example/variables.tf",
+    "example/versions.tf",
+    "examples/data-sources/proxmox_acme_account/data-source.tf",
+    "examples/data-sources/proxmox_acme_accounts/data-source.tf",
+    "examples/data-sources/proxmox_acme_plugin/data-source.tf",
+    "examples/data-sources/proxmox_acme_plugins/data-source.tf",
+    "examples/data-sources/proxmox_apt_repository/data-source.tf",
+    "examples/data-sources/proxmox_apt_standard_repository/data-source.tf",
+    "examples/data-sources/proxmox_backup_jobs/data-source.tf",
+    "examples/data-sources/proxmox_ceph_status/data-source.tf",
+    "examples/data-sources/proxmox_file/data-source.tf",
+    "examples/data-sources/proxmox_files/data-source.tf",
+    "examples/data-sources/proxmox_hagroup/data-source.tf",
+    "examples/data-sources/proxmox_hagroups/data-source.tf",
+    "examples/data-sources/proxmox_hardware_mapping_dir/data-source.tf",
+    "examples/data-sources/proxmox_hardware_mapping_pci/data-source.tf",
+    "examples/data-sources/proxmox_hardware_mapping_usb/data-source.tf",
+    "examples/data-sources/proxmox_hardware_mappings/data-source.tf",
+    "examples/data-sources/proxmox_hardware_pci/data-source.tf",
+    "examples/data-sources/proxmox_haresource/data-source.tf",
+    "examples/data-sources/proxmox_haresources/data-source.tf",
+    "examples/data-sources/proxmox_metrics_server/data-source.tf",
+    "examples/data-sources/proxmox_node_config/data-source.tf",
+    "examples/data-sources/proxmox_replication/data-source.tf",
+    "examples/data-sources/proxmox_replications/data-source.tf",
+    "examples/data-sources/proxmox_sdn_controller_bgp/data-source.tf",
+    "examples/data-sources/proxmox_sdn_controller_evpn/data-source.tf",
+    "examples/data-sources/proxmox_sdn_vnet/data-source.tf",
+    "examples/data-sources/proxmox_sdn_vnets/data-source.tf",
+    "examples/data-sources/proxmox_sdn_zone_evpn/data-source.tf",
+    "examples/data-sources/proxmox_sdn_zone_qinq/data-source.tf",
+    "examples/data-sources/proxmox_sdn_zone_simple/data-source.tf",
+    "examples/data-sources/proxmox_sdn_zone_vlan/data-source.tf",
+    "examples/data-sources/proxmox_sdn_zone_vxlan/data-source.tf",
+    "examples/data-sources/proxmox_sdn_zones/data-source.tf",
+    "examples/data-sources/proxmox_version/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_acme_account/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_acme_accounts/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_acme_plugin/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_acme_plugins/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_apt_repository/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_apt_standard_repository/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_file/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_hagroup/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_hagroups/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_hardware_mapping_dir/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_hardware_mapping_pci/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_hardware_mapping_usb/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_hardware_mappings/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_haresource/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_haresources/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_metrics_server/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_node/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_nodes/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_replication/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_replications/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_sdn_vnet/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_sdn_vnets/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_sdn_zone_evpn/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_sdn_zone_qinq/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_sdn_zone_simple/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_sdn_zone_vlan/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_sdn_zone_vxlan/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_sdn_zones/data-source.tf",
+    "examples/data-sources/proxmox_virtual_environment_version/data-source.tf",
+    "examples/guides/clone-vm/clone.tf",
+    "examples/guides/clone-vm/cloud-config.tf",
+    "examples/guides/clone-vm/provider.tf",
+    "examples/guides/clone-vm/template.tf",
+    "examples/guides/clone-vm/variables.tf",
+    "examples/guides/cloned-vm/clone.tf",
+    "examples/guides/cloned-vm/cloned-vms.tf",
+    "examples/guides/cloned-vm/cloud-config.tf",
+    "examples/guides/cloned-vm/provider.tf",
+    "examples/guides/cloned-vm/template.tf",
+    "examples/guides/cloned-vm/variables.tf",
+    "examples/guides/cloud-image/centos-qcow2/main.tf",
+    "examples/guides/cloud-image/centos-qcow2/provider.tf",
+    "examples/guides/cloud-image/centos-qcow2/variables.tf",
+    "examples/guides/cloud-image/coreos-xz/main.tf",
+    "examples/guides/cloud-image/coreos-xz/provider.tf",
+    "examples/guides/cloud-image/coreos-xz/variables.tf",
+    "examples/guides/cloud-image/debian-from-storage/main.tf",
+    "examples/guides/cloud-image/debian-from-storage/provider.tf",
+    "examples/guides/cloud-image/debian-from-storage/variables.tf",
+    "examples/guides/cloud-image/ubuntu-img/main.tf",
+    "examples/guides/cloud-image/ubuntu-img/provider.tf",
+    "examples/guides/cloud-image/ubuntu-img/variables.tf",
+    "examples/guides/cloud-init/bootstrap/main.tf",
+    "examples/guides/cloud-init/bootstrap/provider.tf",
+    "examples/guides/cloud-init/bootstrap/variables.tf",
+    "examples/guides/cloud-init/custom/cloud-config.tf",
+    "examples/guides/cloud-init/custom/main.tf",
+    "examples/guides/cloud-init/custom/provider.tf",
+    "examples/guides/cloud-init/custom/variables.tf",
+    "examples/guides/cloud-init/native/main.tf",
+    "examples/guides/cloud-init/native/provider.tf",
+    "examples/guides/cloud-init/native/variables.tf",
+    "examples/guides/vm-lifecycle/create.tf",
+    "examples/guides/vm-lifecycle/destroy.tf",
+    "examples/guides/vm-lifecycle/provider.tf",
+    "examples/guides/vm-lifecycle/update.tf",
+    "examples/guides/vm-lifecycle/variables.tf",
+    "examples/provider/provider.tf",
+    "examples/provider/variables.tf",
+    "examples/resources/proxmox_acl/import.sh",
+    "examples/resources/proxmox_acl/resource.tf",
+    "examples/resources/proxmox_acme_account/import.sh",
+    "examples/resources/proxmox_acme_account/resource.tf",
+    "examples/resources/proxmox_acme_certificate/import.sh",
+    "examples/resources/proxmox_acme_certificate/resource.tf",
+    "examples/resources/proxmox_acme_dns_plugin/import.sh",
+    "examples/resources/proxmox_acme_dns_plugin/resource.tf",
+    "examples/resources/proxmox_apt_repository/import.sh",
+    "examples/resources/proxmox_apt_repository/resource.tf",
+    "examples/resources/proxmox_apt_standard_repository/import.sh",
+    "examples/resources/proxmox_apt_standard_repository/resource.tf",
+    "examples/resources/proxmox_backup_job/import.sh",
+    "examples/resources/proxmox_backup_job/resource.tf",
+    "examples/resources/proxmox_ceph_fs/import.sh",
+    "examples/resources/proxmox_ceph_fs/resource.tf",
+    "examples/resources/proxmox_ceph_mds/import.sh",
+    "examples/resources/proxmox_ceph_mds/resource.tf",
+    "examples/resources/proxmox_ceph_pool/import.sh",
+    "examples/resources/proxmox_ceph_pool/resource.tf",
+    "examples/resources/proxmox_cloned_vm/resource.tf",
+    "examples/resources/proxmox_cloudinit_bootstrap/resource.tf",
+    "examples/resources/proxmox_cluster_options/import.sh",
+    "examples/resources/proxmox_cluster_options/resource.tf",
+    "examples/resources/proxmox_custom_cpu_model/import.sh",
+    "examples/resources/proxmox_custom_cpu_model/resource.tf",
+    "examples/resources/proxmox_download_file/import.sh",
+    "examples/resources/proxmox_download_file/resource.tf",
+    "examples/resources/proxmox_hagroup/import.sh",
+    "examples/resources/proxmox_hagroup/resource.tf",
+    "examples/resources/proxmox_hardware_mapping_dir/import.sh",
+    "examples/resources/proxmox_hardware_mapping_dir/resource.tf",
+    "examples/resources/proxmox_hardware_mapping_pci/import.sh",
+    "examples/resources/proxmox_hardware_mapping_pci/resource.tf",
+    "examples/resources/proxmox_hardware_mapping_usb/import.sh",
+    "examples/resources/proxmox_hardware_mapping_usb/resource.tf",
+    "examples/resources/proxmox_haresource/import.sh",
+    "examples/resources/proxmox_haresource/resource.tf",
+    "examples/resources/proxmox_harule/import.sh",
+    "examples/resources/proxmox_harule/resource.tf",
+    "examples/resources/proxmox_metrics_server/import.sh",
+    "examples/resources/proxmox_metrics_server/resource.tf",
+    "examples/resources/proxmox_network_applier/resource.tf",
+    "examples/resources/proxmox_network_linux_bond/import.sh",
+    "examples/resources/proxmox_network_linux_bond/resource.tf",
+    "examples/resources/proxmox_network_linux_bridge/import.sh",
+    "examples/resources/proxmox_network_linux_bridge/resource.tf",
+    "examples/resources/proxmox_network_linux_vlan/import.sh",
+    "examples/resources/proxmox_network_linux_vlan/resource.tf",
+    "examples/resources/proxmox_node_config/import.sh",
+    "examples/resources/proxmox_node_config/resource.tf",
+    "examples/resources/proxmox_node_disk_zfs/import.sh",
+    "examples/resources/proxmox_node_disk_zfs/resource.tf",
+    "examples/resources/proxmox_node_firewall/import.sh",
+    "examples/resources/proxmox_node_firewall/resource.tf",
+    "examples/resources/proxmox_oci_image/resource.tf",
+    "examples/resources/proxmox_pool_membership/import.sh",
+    "examples/resources/proxmox_pool_membership/resource.tf",
+    "examples/resources/proxmox_realm_ldap/import.sh",
+    "examples/resources/proxmox_realm_ldap/resource.tf",
+    "examples/resources/proxmox_realm_openid/import.sh",
+    "examples/resources/proxmox_realm_openid/resource.tf",
+    "examples/resources/proxmox_realm_sync/import.sh",
+    "examples/resources/proxmox_realm_sync/resource.tf",
+    "examples/resources/proxmox_replication/resource.tf",
+    "examples/resources/proxmox_sdn_applier/resource.tf",
+    "examples/resources/proxmox_sdn_controller_bgp/import.sh",
+    "examples/resources/proxmox_sdn_controller_bgp/resource.tf",
+    "examples/resources/proxmox_sdn_controller_evpn/import.sh",
+    "examples/resources/proxmox_sdn_controller_evpn/resource.tf",
+    "examples/resources/proxmox_sdn_subnet/import.sh",
+    "examples/resources/proxmox_sdn_subnet/resource.tf",
+    "examples/resources/proxmox_sdn_vnet/import.sh",
+    "examples/resources/proxmox_sdn_vnet/resource.tf",
+    "examples/resources/proxmox_sdn_zone_evpn/import.sh",
+    "examples/resources/proxmox_sdn_zone_evpn/resource.tf",
+    "examples/resources/proxmox_sdn_zone_qinq/import.sh",
+    "examples/resources/proxmox_sdn_zone_qinq/resource.tf",
+    "examples/resources/proxmox_sdn_zone_simple/import.sh",
+    "examples/resources/proxmox_sdn_zone_simple/resource.tf",
+    "examples/resources/proxmox_sdn_zone_vlan/import.sh",
+    "examples/resources/proxmox_sdn_zone_vlan/resource.tf",
+    "examples/resources/proxmox_sdn_zone_vxlan/import.sh",
+    "examples/resources/proxmox_sdn_zone_vxlan/resource.tf",
+    "examples/resources/proxmox_storage_cephfs/import.sh",
+    "examples/resources/proxmox_storage_cephfs/resource.tf",
+    "examples/resources/proxmox_storage_cifs/import.sh",
+    "examples/resources/proxmox_storage_cifs/resource.tf",
+    "examples/resources/proxmox_storage_directory/import.sh",
+    "examples/resources/proxmox_storage_directory/resource.tf",
+    "examples/resources/proxmox_storage_lvm/import.sh",
+    "examples/resources/proxmox_storage_lvm/resource.tf",
+    "examples/resources/proxmox_storage_lvmthin/import.sh",
+    "examples/resources/proxmox_storage_lvmthin/resource.tf",
+    "examples/resources/proxmox_storage_nfs/import.sh",
+    "examples/resources/proxmox_storage_nfs/resource.tf",
+    "examples/resources/proxmox_storage_pbs/import.sh",
+    "examples/resources/proxmox_storage_pbs/resource.tf",
+    "examples/resources/proxmox_storage_rbd/import.sh",
+    "examples/resources/proxmox_storage_rbd/resource.tf",
+    "examples/resources/proxmox_storage_zfspool/import.sh",
+    "examples/resources/proxmox_storage_zfspool/resource.tf",
+    "examples/resources/proxmox_user_token/import.sh",
+    "examples/resources/proxmox_user_token/resource.tf",
+    "examples/resources/proxmox_virtual_environment_acl/import.sh",
+    "examples/resources/proxmox_virtual_environment_acl/resource.tf",
+    "examples/resources/proxmox_virtual_environment_acme_account/import.sh",
+    "examples/resources/proxmox_virtual_environment_acme_account/resource.tf",
+    "examples/resources/proxmox_virtual_environment_acme_certificate/import.sh",
+    "examples/resources/proxmox_virtual_environment_acme_certificate/resource.tf",
+    "examples/resources/proxmox_virtual_environment_acme_dns_plugin/import.sh",
+    "examples/resources/proxmox_virtual_environment_acme_dns_plugin/resource.tf",
+    "examples/resources/proxmox_virtual_environment_apt_repository/import.sh",
+    "examples/resources/proxmox_virtual_environment_apt_repository/resource.tf",
+    "examples/resources/proxmox_virtual_environment_apt_standard_repository/import.sh",
+    "examples/resources/proxmox_virtual_environment_apt_standard_repository/resource.tf",
+    "examples/resources/proxmox_virtual_environment_cloned_vm/resource.tf",
+    "examples/resources/proxmox_virtual_environment_cluster_options/import.sh",
+    "examples/resources/proxmox_virtual_environment_cluster_options/resource.tf",
+    "examples/resources/proxmox_virtual_environment_download_file/import.sh",
+    "examples/resources/proxmox_virtual_environment_download_file/resource.tf",
+    "examples/resources/proxmox_virtual_environment_file/resource.tf",
+    "examples/resources/proxmox_virtual_environment_hagroup/import.sh",
+    "examples/resources/proxmox_virtual_environment_hagroup/resource.tf",
+    "examples/resources/proxmox_virtual_environment_hardware_mapping_dir/import.sh",
+    "examples/resources/proxmox_virtual_environment_hardware_mapping_dir/resource.tf",
+    "examples/resources/proxmox_virtual_environment_hardware_mapping_pci/import.sh",
+    "examples/resources/proxmox_virtual_environment_hardware_mapping_pci/resource.tf",
+    "examples/resources/proxmox_virtual_environment_hardware_mapping_usb/import.sh",
+    "examples/resources/proxmox_virtual_environment_hardware_mapping_usb/resource.tf",
+    "examples/resources/proxmox_virtual_environment_haresource/import.sh",
+    "examples/resources/proxmox_virtual_environment_haresource/resource.tf",
+    "examples/resources/proxmox_virtual_environment_harule/import.sh",
+    "examples/resources/proxmox_virtual_environment_harule/resource.tf",
+    "examples/resources/proxmox_virtual_environment_metrics_server/import.sh",
+    "examples/resources/proxmox_virtual_environment_metrics_server/resource.tf",
+    "examples/resources/proxmox_virtual_environment_network_linux_bridge/import.sh",
+    "examples/resources/proxmox_virtual_environment_network_linux_bridge/resource.tf",
+    "examples/resources/proxmox_virtual_environment_network_linux_vlan/import.sh",
+    "examples/resources/proxmox_virtual_environment_network_linux_vlan/resource.tf",
+    "examples/resources/proxmox_virtual_environment_node_firewall/import.sh",
+    "examples/resources/proxmox_virtual_environment_node_firewall/resource.tf",
+    "examples/resources/proxmox_virtual_environment_oci_image/resource.tf",
+    "examples/resources/proxmox_virtual_environment_pool_membership/import.sh",
+    "examples/resources/proxmox_virtual_environment_pool_membership/resource.tf",
+    "examples/resources/proxmox_virtual_environment_realm_ldap/import.sh",
+    "examples/resources/proxmox_virtual_environment_realm_ldap/resource.tf",
+    "examples/resources/proxmox_virtual_environment_realm_openid/import.sh",
+    "examples/resources/proxmox_virtual_environment_realm_openid/resource.tf",
+    "examples/resources/proxmox_virtual_environment_realm_sync/import.sh",
+    "examples/resources/proxmox_virtual_environment_realm_sync/resource.tf",
+    "examples/resources/proxmox_virtual_environment_replication/resource.tf",
+    "examples/resources/proxmox_virtual_environment_sdn_applier/resource.tf",
+    "examples/resources/proxmox_virtual_environment_sdn_subnet/import.sh",
+    "examples/resources/proxmox_virtual_environment_sdn_subnet/resource.tf",
+    "examples/resources/proxmox_virtual_environment_sdn_vnet/import.sh",
+    "examples/resources/proxmox_virtual_environment_sdn_vnet/resource.tf",
+    "examples/resources/proxmox_virtual_environment_sdn_zone_evpn/import.sh",
+    "examples/resources/proxmox_virtual_environment_sdn_zone_evpn/resource.tf",
+    "examples/resources/proxmox_virtual_environment_sdn_zone_qinq/import.sh",
+    "examples/resources/proxmox_virtual_environment_sdn_zone_qinq/resource.tf",
+    "examples/resources/proxmox_virtual_environment_sdn_zone_simple/import.sh",
+    "examples/resources/proxmox_virtual_environment_sdn_zone_simple/resource.tf",
+    "examples/resources/proxmox_virtual_environment_sdn_zone_vlan/import.sh",
+    "examples/resources/proxmox_virtual_environment_sdn_zone_vlan/resource.tf",
+    "examples/resources/proxmox_virtual_environment_sdn_zone_vxlan/import.sh",
+    "examples/resources/proxmox_virtual_environment_sdn_zone_vxlan/resource.tf",
+    "examples/resources/proxmox_virtual_environment_storage_cifs/import.sh",
+    "examples/resources/proxmox_virtual_environment_storage_cifs/resource.tf",
+    "examples/resources/proxmox_virtual_environment_storage_directory/import.sh",
+    "examples/resources/proxmox_virtual_environment_storage_directory/resource.tf",
+    "examples/resources/proxmox_virtual_environment_storage_lvm/import.sh",
+    "examples/resources/proxmox_virtual_environment_storage_lvm/resource.tf",
+    "examples/resources/proxmox_virtual_environment_storage_lvmthin/import.sh",
+    "examples/resources/proxmox_virtual_environment_storage_lvmthin/resource.tf",
+    "examples/resources/proxmox_virtual_environment_storage_nfs/import.sh",
+    "examples/resources/proxmox_virtual_environment_storage_nfs/resource.tf",
+    "examples/resources/proxmox_virtual_environment_storage_pbs/import.sh",
+    "examples/resources/proxmox_virtual_environment_storage_pbs/resource.tf",
+    "examples/resources/proxmox_virtual_environment_storage_zfspool/import.sh",
+    "examples/resources/proxmox_virtual_environment_storage_zfspool/resource.tf",
+    "examples/resources/proxmox_virtual_environment_user_token/import.sh",
+    "examples/resources/proxmox_virtual_environment_user_token/resource.tf"
+  ],
+  "key": "proxmox",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/bpg/proxmox/0.126.0/docs",
+  "published_at": "2026-12-13T21:41:45Z",
+  "registry": "https://registry.terraform.io/v1/providers/bpg/proxmox/0.126.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/acme_account.md",
+      "slug": "acme_account",
+      "subcategory": "Virtual Environment",
+      "title": "acme_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/acme_accounts.md",
+      "slug": "acme_accounts",
+      "subcategory": "Virtual Environment",
+      "title": "acme_accounts"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/acme_plugin.md",
+      "slug": "acme_plugin",
+      "subcategory": "Virtual Environment",
+      "title": "acme_plugin"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/acme_plugins.md",
+      "slug": "acme_plugins",
+      "subcategory": "Virtual Environment",
+      "title": "acme_plugins"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/apt_repository.md",
+      "slug": "apt_repository",
+      "subcategory": "Virtual Environment",
+      "title": "apt_repository"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/apt_standard_repository.md",
+      "slug": "apt_standard_repository",
+      "subcategory": "Virtual Environment",
+      "title": "apt_standard_repository"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/backup_jobs.md",
+      "slug": "backup_jobs",
+      "subcategory": "Virtual Environment",
+      "title": "backup_jobs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/ceph_status.md",
+      "slug": "ceph_status",
+      "subcategory": "Virtual Environment",
+      "title": "ceph_status"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/datastores.md",
+      "slug": "datastores",
+      "subcategory": "Virtual Environment",
+      "title": "datastores"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/file.md",
+      "slug": "file",
+      "subcategory": "Virtual Environment",
+      "title": "file"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/files.md",
+      "slug": "files",
+      "subcategory": "Virtual Environment",
+      "title": "files"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/hagroup.md",
+      "slug": "hagroup",
+      "subcategory": "Virtual Environment",
+      "title": "hagroup"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/hagroups.md",
+      "slug": "hagroups",
+      "subcategory": "Virtual Environment",
+      "title": "hagroups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/hardware_mapping_dir.md",
+      "slug": "hardware_mapping_dir",
+      "subcategory": "Virtual Environment",
+      "title": "hardware_mapping_dir"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/hardware_mapping_pci.md",
+      "slug": "hardware_mapping_pci",
+      "subcategory": "Virtual Environment",
+      "title": "hardware_mapping_pci"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/hardware_mappings.md",
+      "slug": "hardware_mappings",
+      "subcategory": "Virtual Environment",
+      "title": "hardware_mappings"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/hardware_mapping_usb.md",
+      "slug": "hardware_mapping_usb",
+      "subcategory": "Virtual Environment",
+      "title": "hardware_mapping_usb"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/hardware_pci.md",
+      "slug": "hardware_pci",
+      "subcategory": "Virtual Environment",
+      "title": "hardware_pci"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/haresource.md",
+      "slug": "haresource",
+      "subcategory": "Virtual Environment",
+      "title": "haresource"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/haresources.md",
+      "slug": "haresources",
+      "subcategory": "Virtual Environment",
+      "title": "haresources"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/metrics_server.md",
+      "slug": "metrics_server",
+      "subcategory": "Virtual Environment",
+      "title": "metrics_server"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/node_config.md",
+      "slug": "node_config",
+      "subcategory": "Virtual Environment",
+      "title": "node_config"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/replication.md",
+      "slug": "replication",
+      "subcategory": "Virtual Environment",
+      "title": "replication"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/replications.md",
+      "slug": "replications",
+      "subcategory": "Virtual Environment",
+      "title": "replications"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sdn_controller_bgp.md",
+      "slug": "sdn_controller_bgp",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_controller_bgp"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sdn_controller_evpn.md",
+      "slug": "sdn_controller_evpn",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_controller_evpn"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sdn_fabric_node_openfabric.md",
+      "slug": "sdn_fabric_node_openfabric",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_fabric_node_openfabric"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sdn_fabric_node_ospf.md",
+      "slug": "sdn_fabric_node_ospf",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_fabric_node_ospf"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sdn_fabric_openfabric.md",
+      "slug": "sdn_fabric_openfabric",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_fabric_openfabric"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sdn_fabric_ospf.md",
+      "slug": "sdn_fabric_ospf",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_fabric_ospf"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sdn_subnet.md",
+      "slug": "sdn_subnet",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_subnet"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sdn_vnet.md",
+      "slug": "sdn_vnet",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_vnet"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sdn_vnets.md",
+      "slug": "sdn_vnets",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_vnets"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sdn_zone_evpn.md",
+      "slug": "sdn_zone_evpn",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_zone_evpn"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sdn_zone_qinq.md",
+      "slug": "sdn_zone_qinq",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_zone_qinq"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sdn_zones.md",
+      "slug": "sdn_zones",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_zones"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sdn_zone_simple.md",
+      "slug": "sdn_zone_simple",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_zone_simple"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sdn_zone_vlan.md",
+      "slug": "sdn_zone_vlan",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_zone_vlan"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sdn_zone_vxlan.md",
+      "slug": "sdn_zone_vxlan",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_zone_vxlan"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/version.md",
+      "slug": "version",
+      "subcategory": "Virtual Environment",
+      "title": "version"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_acme_account.md",
+      "slug": "virtual_environment_acme_account",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_acme_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_acme_accounts.md",
+      "slug": "virtual_environment_acme_accounts",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_acme_accounts"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_acme_plugin.md",
+      "slug": "virtual_environment_acme_plugin",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_acme_plugin"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_acme_plugins.md",
+      "slug": "virtual_environment_acme_plugins",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_acme_plugins"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_apt_repository.md",
+      "slug": "virtual_environment_apt_repository",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_apt_repository"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_apt_standard_repository.md",
+      "slug": "virtual_environment_apt_standard_repository",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_apt_standard_repository"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_container.md",
+      "slug": "virtual_environment_container",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_container"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_containers.md",
+      "slug": "virtual_environment_containers",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_containers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_datastores.md",
+      "slug": "virtual_environment_datastores",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_datastores"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_dns.md",
+      "slug": "virtual_environment_dns",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_dns"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_file.md",
+      "slug": "virtual_environment_file",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_file"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_group.md",
+      "slug": "virtual_environment_group",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_groups.md",
+      "slug": "virtual_environment_groups",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_hagroup.md",
+      "slug": "virtual_environment_hagroup",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_hagroup"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_hagroups.md",
+      "slug": "virtual_environment_hagroups",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_hagroups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_hardware_mapping_dir.md",
+      "slug": "virtual_environment_hardware_mapping_dir",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_hardware_mapping_dir"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_hardware_mapping_pci.md",
+      "slug": "virtual_environment_hardware_mapping_pci",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_hardware_mapping_pci"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_hardware_mappings.md",
+      "slug": "virtual_environment_hardware_mappings",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_hardware_mappings"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_hardware_mapping_usb.md",
+      "slug": "virtual_environment_hardware_mapping_usb",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_hardware_mapping_usb"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_haresource.md",
+      "slug": "virtual_environment_haresource",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_haresource"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_haresources.md",
+      "slug": "virtual_environment_haresources",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_haresources"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_hosts.md",
+      "slug": "virtual_environment_hosts",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_hosts"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_metrics_server.md",
+      "slug": "virtual_environment_metrics_server",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_metrics_server"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_node.md",
+      "slug": "virtual_environment_node",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_node"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_nodes.md",
+      "slug": "virtual_environment_nodes",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_nodes"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_pool.md",
+      "slug": "virtual_environment_pool",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_pools.md",
+      "slug": "virtual_environment_pools",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_pools"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_replication.md",
+      "slug": "virtual_environment_replication",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_replication"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_replications.md",
+      "slug": "virtual_environment_replications",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_replications"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_role.md",
+      "slug": "virtual_environment_role",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_roles.md",
+      "slug": "virtual_environment_roles",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_sdn_fabric_node_openfabric.md",
+      "slug": "virtual_environment_sdn_fabric_node_openfabric",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_fabric_node_openfabric"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_sdn_fabric_node_ospf.md",
+      "slug": "virtual_environment_sdn_fabric_node_ospf",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_fabric_node_ospf"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_sdn_fabric_openfabric.md",
+      "slug": "virtual_environment_sdn_fabric_openfabric",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_fabric_openfabric"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_sdn_fabric_ospf.md",
+      "slug": "virtual_environment_sdn_fabric_ospf",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_fabric_ospf"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_sdn_subnet.md",
+      "slug": "virtual_environment_sdn_subnet",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_subnet"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_sdn_vnet.md",
+      "slug": "virtual_environment_sdn_vnet",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_vnet"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_sdn_vnets.md",
+      "slug": "virtual_environment_sdn_vnets",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_vnets"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_sdn_zone_evpn.md",
+      "slug": "virtual_environment_sdn_zone_evpn",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_zone_evpn"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_sdn_zone_qinq.md",
+      "slug": "virtual_environment_sdn_zone_qinq",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_zone_qinq"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_sdn_zones.md",
+      "slug": "virtual_environment_sdn_zones",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_zones"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_sdn_zone_simple.md",
+      "slug": "virtual_environment_sdn_zone_simple",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_zone_simple"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_sdn_zone_vlan.md",
+      "slug": "virtual_environment_sdn_zone_vlan",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_zone_vlan"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_sdn_zone_vxlan.md",
+      "slug": "virtual_environment_sdn_zone_vxlan",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_zone_vxlan"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_time.md",
+      "slug": "virtual_environment_time",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_time"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_user.md",
+      "slug": "virtual_environment_user",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_users.md",
+      "slug": "virtual_environment_users",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_users"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_version.md",
+      "slug": "virtual_environment_version",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_version"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_vm.md",
+      "slug": "virtual_environment_vm",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_vm"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_vm2.md",
+      "slug": "virtual_environment_vm2",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_vm2"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/virtual_environment_vms.md",
+      "slug": "virtual_environment_vms",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_vms"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vm.md",
+      "slug": "vm",
+      "subcategory": "Virtual Environment",
+      "title": "vm"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/cloned-vm.md",
+      "slug": "cloned-vm",
+      "subcategory": "Guides",
+      "title": "Clone a VM with cloned_vm Resource"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/clone-vm.md",
+      "slug": "clone-vm",
+      "subcategory": "Guides",
+      "title": "Clone a VM"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/cloud-image.md",
+      "slug": "cloud-image",
+      "subcategory": "Guides",
+      "title": "Create a VM from a Cloud Image"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/cloud-init.md",
+      "slug": "cloud-init",
+      "subcategory": "Guides",
+      "title": "Configure a VM with Cloud-Init"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/dev-proxmox-setup.md",
+      "slug": "dev-proxmox-setup",
+      "subcategory": "Guides",
+      "title": "Development Proxmox Setup"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/dev-proxmox-unattend-script.md",
+      "slug": "dev-proxmox-unattend-script",
+      "subcategory": "Guides",
+      "title": "Unattended Proxmox VE VM Script"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/dev-troubleshooting.md",
+      "slug": "dev-troubleshooting",
+      "subcategory": "Guides",
+      "title": "Development Troubleshooting"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/known-issues.md",
+      "slug": "known-issues",
+      "subcategory": "Guides",
+      "title": "Known Issues"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration-vm-clone.md",
+      "slug": "migration-vm-clone",
+      "subcategory": "Guides",
+      "title": "Clone VM: Choosing Between Resources"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/multi-node.md",
+      "slug": "multi-node",
+      "subcategory": "Guides",
+      "title": "Multi-Node Cluster Management"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/upgrade.md",
+      "slug": "upgrade",
+      "subcategory": "Guides",
+      "title": "Upgrade Guide"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/vm-lifecycle.md",
+      "slug": "vm-lifecycle",
+      "subcategory": "Guides",
+      "title": "VM Lifecycle Management"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/acl.md",
+      "slug": "acl",
+      "subcategory": "Virtual Environment",
+      "title": "acl"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/acme_account.md",
+      "slug": "acme_account",
+      "subcategory": "Virtual Environment",
+      "title": "acme_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/acme_certificate.md",
+      "slug": "acme_certificate",
+      "subcategory": "Virtual Environment",
+      "title": "acme_certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/acme_dns_plugin.md",
+      "slug": "acme_dns_plugin",
+      "subcategory": "Virtual Environment",
+      "title": "acme_dns_plugin"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apt_repository.md",
+      "slug": "apt_repository",
+      "subcategory": "Virtual Environment",
+      "title": "apt_repository"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/apt_standard_repository.md",
+      "slug": "apt_standard_repository",
+      "subcategory": "Virtual Environment",
+      "title": "apt_standard_repository"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/backup_job.md",
+      "slug": "backup_job",
+      "subcategory": "Virtual Environment",
+      "title": "backup_job"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ceph_fs.md",
+      "slug": "ceph_fs",
+      "subcategory": "Virtual Environment",
+      "title": "ceph_fs"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ceph_mds.md",
+      "slug": "ceph_mds",
+      "subcategory": "Virtual Environment",
+      "title": "ceph_mds"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ceph_pool.md",
+      "slug": "ceph_pool",
+      "subcategory": "Virtual Environment",
+      "title": "ceph_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloned_vm.md",
+      "slug": "cloned_vm",
+      "subcategory": "Virtual Environment",
+      "title": "cloned_vm"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cloudinit_bootstrap.md",
+      "slug": "cloudinit_bootstrap",
+      "subcategory": "Virtual Environment",
+      "title": "cloudinit_bootstrap"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cluster_options.md",
+      "slug": "cluster_options",
+      "subcategory": "Virtual Environment",
+      "title": "cluster_options"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/custom_cpu_model.md",
+      "slug": "custom_cpu_model",
+      "subcategory": "Virtual Environment",
+      "title": "custom_cpu_model"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/download_file.md",
+      "slug": "download_file",
+      "subcategory": "Virtual Environment",
+      "title": "download_file"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/hagroup.md",
+      "slug": "hagroup",
+      "subcategory": "Virtual Environment",
+      "title": "hagroup"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/hardware_mapping_dir.md",
+      "slug": "hardware_mapping_dir",
+      "subcategory": "Virtual Environment",
+      "title": "hardware_mapping_dir"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/hardware_mapping_pci.md",
+      "slug": "hardware_mapping_pci",
+      "subcategory": "Virtual Environment",
+      "title": "hardware_mapping_pci"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/hardware_mapping_usb.md",
+      "slug": "hardware_mapping_usb",
+      "subcategory": "Virtual Environment",
+      "title": "hardware_mapping_usb"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/haresource.md",
+      "slug": "haresource",
+      "subcategory": "Virtual Environment",
+      "title": "haresource"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/harule.md",
+      "slug": "harule",
+      "subcategory": "Virtual Environment",
+      "title": "harule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/metrics_server.md",
+      "slug": "metrics_server",
+      "subcategory": "Virtual Environment",
+      "title": "metrics_server"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_applier.md",
+      "slug": "network_applier",
+      "subcategory": "Virtual Environment",
+      "title": "network_applier"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_linux_bond.md",
+      "slug": "network_linux_bond",
+      "subcategory": "Virtual Environment",
+      "title": "network_linux_bond"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_linux_bridge.md",
+      "slug": "network_linux_bridge",
+      "subcategory": "Virtual Environment",
+      "title": "network_linux_bridge"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_linux_vlan.md",
+      "slug": "network_linux_vlan",
+      "subcategory": "Virtual Environment",
+      "title": "network_linux_vlan"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/node_config.md",
+      "slug": "node_config",
+      "subcategory": "Virtual Environment",
+      "title": "node_config"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/node_disk_zfs.md",
+      "slug": "node_disk_zfs",
+      "subcategory": "Virtual Environment",
+      "title": "node_disk_zfs"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/node_firewall.md",
+      "slug": "node_firewall",
+      "subcategory": "Virtual Environment",
+      "title": "node_firewall"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oci_image.md",
+      "slug": "oci_image",
+      "subcategory": "Virtual Environment",
+      "title": "oci_image"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/pool_membership.md",
+      "slug": "pool_membership",
+      "subcategory": "Virtual Environment",
+      "title": "pool_membership"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/realm_ldap.md",
+      "slug": "realm_ldap",
+      "subcategory": "Virtual Environment",
+      "title": "realm_ldap"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/realm_openid.md",
+      "slug": "realm_openid",
+      "subcategory": "Virtual Environment",
+      "title": "realm_openid"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/realm_sync.md",
+      "slug": "realm_sync",
+      "subcategory": "Virtual Environment",
+      "title": "realm_sync"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/replication.md",
+      "slug": "replication",
+      "subcategory": "Virtual Environment",
+      "title": "replication"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdn_applier.md",
+      "slug": "sdn_applier",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_applier"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdn_controller_bgp.md",
+      "slug": "sdn_controller_bgp",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_controller_bgp"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdn_controller_evpn.md",
+      "slug": "sdn_controller_evpn",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_controller_evpn"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdn_fabric_node_openfabric.md",
+      "slug": "sdn_fabric_node_openfabric",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_fabric_node_openfabric"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdn_fabric_node_ospf.md",
+      "slug": "sdn_fabric_node_ospf",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_fabric_node_ospf"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdn_fabric_openfabric.md",
+      "slug": "sdn_fabric_openfabric",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_fabric_openfabric"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdn_fabric_ospf.md",
+      "slug": "sdn_fabric_ospf",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_fabric_ospf"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdn_subnet.md",
+      "slug": "sdn_subnet",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_subnet"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdn_vnet.md",
+      "slug": "sdn_vnet",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_vnet"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdn_zone_evpn.md",
+      "slug": "sdn_zone_evpn",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_zone_evpn"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdn_zone_qinq.md",
+      "slug": "sdn_zone_qinq",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_zone_qinq"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdn_zone_simple.md",
+      "slug": "sdn_zone_simple",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_zone_simple"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdn_zone_vlan.md",
+      "slug": "sdn_zone_vlan",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_zone_vlan"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sdn_zone_vxlan.md",
+      "slug": "sdn_zone_vxlan",
+      "subcategory": "Virtual Environment",
+      "title": "sdn_zone_vxlan"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_cephfs.md",
+      "slug": "storage_cephfs",
+      "subcategory": "Virtual Environment",
+      "title": "storage_cephfs"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_cifs.md",
+      "slug": "storage_cifs",
+      "subcategory": "Virtual Environment",
+      "title": "storage_cifs"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_directory.md",
+      "slug": "storage_directory",
+      "subcategory": "Virtual Environment",
+      "title": "storage_directory"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_lvm.md",
+      "slug": "storage_lvm",
+      "subcategory": "Virtual Environment",
+      "title": "storage_lvm"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_lvmthin.md",
+      "slug": "storage_lvmthin",
+      "subcategory": "Virtual Environment",
+      "title": "storage_lvmthin"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_nfs.md",
+      "slug": "storage_nfs",
+      "subcategory": "Virtual Environment",
+      "title": "storage_nfs"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_pbs.md",
+      "slug": "storage_pbs",
+      "subcategory": "Virtual Environment",
+      "title": "storage_pbs"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_rbd.md",
+      "slug": "storage_rbd",
+      "subcategory": "Virtual Environment",
+      "title": "storage_rbd"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/storage_zfspool.md",
+      "slug": "storage_zfspool",
+      "subcategory": "Virtual Environment",
+      "title": "storage_zfspool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user_token.md",
+      "slug": "user_token",
+      "subcategory": "Virtual Environment",
+      "title": "user_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_acl.md",
+      "slug": "virtual_environment_acl",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_acl"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_acme_account.md",
+      "slug": "virtual_environment_acme_account",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_acme_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_acme_certificate.md",
+      "slug": "virtual_environment_acme_certificate",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_acme_certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_acme_dns_plugin.md",
+      "slug": "virtual_environment_acme_dns_plugin",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_acme_dns_plugin"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_apt_repository.md",
+      "slug": "virtual_environment_apt_repository",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_apt_repository"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_apt_standard_repository.md",
+      "slug": "virtual_environment_apt_standard_repository",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_apt_standard_repository"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_certificate.md",
+      "slug": "virtual_environment_certificate",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_cloned_vm.md",
+      "slug": "virtual_environment_cloned_vm",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_cloned_vm"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_cluster_firewall.md",
+      "slug": "virtual_environment_cluster_firewall",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_cluster_firewall"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_cluster_firewall_security_group.md",
+      "slug": "virtual_environment_cluster_firewall_security_group",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_cluster_firewall_security_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_cluster_options.md",
+      "slug": "virtual_environment_cluster_options",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_cluster_options"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_container.md",
+      "slug": "virtual_environment_container",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_container"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_dns.md",
+      "slug": "virtual_environment_dns",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_dns"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_download_file.md",
+      "slug": "virtual_environment_download_file",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_download_file"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_file.md",
+      "slug": "virtual_environment_file",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_file"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_firewall_alias.md",
+      "slug": "virtual_environment_firewall_alias",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_firewall_alias"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_firewall_ipset.md",
+      "slug": "virtual_environment_firewall_ipset",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_firewall_ipset"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_firewall_options.md",
+      "slug": "virtual_environment_firewall_options",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_firewall_options"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_firewall_rules.md",
+      "slug": "virtual_environment_firewall_rules",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_firewall_rules"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_group.md",
+      "slug": "virtual_environment_group",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_hagroup.md",
+      "slug": "virtual_environment_hagroup",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_hagroup"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_hardware_mapping_dir.md",
+      "slug": "virtual_environment_hardware_mapping_dir",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_hardware_mapping_dir"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_hardware_mapping_pci.md",
+      "slug": "virtual_environment_hardware_mapping_pci",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_hardware_mapping_pci"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_hardware_mapping_usb.md",
+      "slug": "virtual_environment_hardware_mapping_usb",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_hardware_mapping_usb"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_haresource.md",
+      "slug": "virtual_environment_haresource",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_haresource"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_harule.md",
+      "slug": "virtual_environment_harule",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_harule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_hosts.md",
+      "slug": "virtual_environment_hosts",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_hosts"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_metrics_server.md",
+      "slug": "virtual_environment_metrics_server",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_metrics_server"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_network_linux_bridge.md",
+      "slug": "virtual_environment_network_linux_bridge",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_network_linux_bridge"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_network_linux_vlan.md",
+      "slug": "virtual_environment_network_linux_vlan",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_network_linux_vlan"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_node_firewall.md",
+      "slug": "virtual_environment_node_firewall",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_node_firewall"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_oci_image.md",
+      "slug": "virtual_environment_oci_image",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_oci_image"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_pool.md",
+      "slug": "virtual_environment_pool",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_pool_membership.md",
+      "slug": "virtual_environment_pool_membership",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_pool_membership"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_realm_ldap.md",
+      "slug": "virtual_environment_realm_ldap",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_realm_ldap"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_realm_openid.md",
+      "slug": "virtual_environment_realm_openid",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_realm_openid"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_realm_sync.md",
+      "slug": "virtual_environment_realm_sync",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_realm_sync"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_replication.md",
+      "slug": "virtual_environment_replication",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_replication"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_role.md",
+      "slug": "virtual_environment_role",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_sdn_applier.md",
+      "slug": "virtual_environment_sdn_applier",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_applier"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_sdn_fabric_node_openfabric.md",
+      "slug": "virtual_environment_sdn_fabric_node_openfabric",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_fabric_node_openfabric"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_sdn_fabric_node_ospf.md",
+      "slug": "virtual_environment_sdn_fabric_node_ospf",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_fabric_node_ospf"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_sdn_fabric_openfabric.md",
+      "slug": "virtual_environment_sdn_fabric_openfabric",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_fabric_openfabric"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_sdn_fabric_ospf.md",
+      "slug": "virtual_environment_sdn_fabric_ospf",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_fabric_ospf"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_sdn_subnet.md",
+      "slug": "virtual_environment_sdn_subnet",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_subnet"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_sdn_vnet.md",
+      "slug": "virtual_environment_sdn_vnet",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_vnet"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_sdn_zone_evpn.md",
+      "slug": "virtual_environment_sdn_zone_evpn",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_zone_evpn"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_sdn_zone_qinq.md",
+      "slug": "virtual_environment_sdn_zone_qinq",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_zone_qinq"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_sdn_zone_simple.md",
+      "slug": "virtual_environment_sdn_zone_simple",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_zone_simple"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_sdn_zone_vlan.md",
+      "slug": "virtual_environment_sdn_zone_vlan",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_zone_vlan"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_sdn_zone_vxlan.md",
+      "slug": "virtual_environment_sdn_zone_vxlan",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_sdn_zone_vxlan"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_storage_cifs.md",
+      "slug": "virtual_environment_storage_cifs",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_storage_cifs"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_storage_directory.md",
+      "slug": "virtual_environment_storage_directory",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_storage_directory"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_storage_lvm.md",
+      "slug": "virtual_environment_storage_lvm",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_storage_lvm"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_storage_lvmthin.md",
+      "slug": "virtual_environment_storage_lvmthin",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_storage_lvmthin"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_storage_nfs.md",
+      "slug": "virtual_environment_storage_nfs",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_storage_nfs"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_storage_pbs.md",
+      "slug": "virtual_environment_storage_pbs",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_storage_pbs"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_storage_zfspool.md",
+      "slug": "virtual_environment_storage_zfspool",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_storage_zfspool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_time.md",
+      "slug": "virtual_environment_time",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_time"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_user.md",
+      "slug": "virtual_environment_user",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_user_token.md",
+      "slug": "virtual_environment_user_token",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_user_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_vm.md",
+      "slug": "virtual_environment_vm",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_vm"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/virtual_environment_vm2.md",
+      "slug": "virtual_environment_vm2",
+      "subcategory": "Virtual Environment",
+      "title": "virtual_environment_vm2"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vm.md",
+      "slug": "vm",
+      "subcategory": "Virtual Environment",
+      "title": "vm"
+    }
+  ],
+  "registry_docs_count": 228,
+  "repo": "bpg/terraform-provider-proxmox",
+  "revision": "v0.126.0",
+  "sdk": "https://github.com/bpg/terraform-provider-proxmox",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

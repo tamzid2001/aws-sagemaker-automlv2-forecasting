@@ -1,0 +1,1 @@
+{"tailscale_aws_external_id":{"attributes":{"external_id":{"computed":true,"type":"string"},"id":{"computed":true,"type":"string"},"tailscale_aws_account_id":{"computed":true,"type":"string"}},"blocks":{}}}

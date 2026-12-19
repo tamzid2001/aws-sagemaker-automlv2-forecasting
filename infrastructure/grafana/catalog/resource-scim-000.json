@@ -1,0 +1,1 @@
+{"grafana_scim_config":{"attributes":{"enable_group_sync":{"required":true,"type":"bool"},"enable_user_sync":{"required":true,"type":"bool"},"id":{"computed":true,"type":"string"},"org_id":{"computed":true,"optional":true,"type":"string"},"reject_non_provisioned_users":{"required":true,"type":"bool"}},"blocks":{}}}

@@ -1,0 +1,807 @@
+{
+  "description": "",
+  "docs": [
+    "docs/data-sources/fabric_advertised_routes.md",
+    "docs/data-sources/fabric_asn.md",
+    "docs/data-sources/fabric_asns.md",
+    "docs/data-sources/fabric_cloud_router.md",
+    "docs/data-sources/fabric_cloud_routers.md",
+    "docs/data-sources/fabric_connection.md",
+    "docs/data-sources/fabric_connection_route_aggregation.md",
+    "docs/data-sources/fabric_connection_route_aggregations.md",
+    "docs/data-sources/fabric_connection_route_filter.md",
+    "docs/data-sources/fabric_connection_route_filters.md",
+    "docs/data-sources/fabric_connections.md",
+    "docs/data-sources/fabric_internet_access_service.md",
+    "docs/data-sources/fabric_internet_access_services.md",
+    "docs/data-sources/fabric_ip_block.md",
+    "docs/data-sources/fabric_ip_blocks.md",
+    "docs/data-sources/fabric_market_place_subscription.md",
+    "docs/data-sources/fabric_metro.md",
+    "docs/data-sources/fabric_metros.md",
+    "docs/data-sources/fabric_network.md",
+    "docs/data-sources/fabric_networks.md",
+    "docs/data-sources/fabric_port.md",
+    "docs/data-sources/fabric_ports.md",
+    "docs/data-sources/fabric_precision_time_service.md",
+    "docs/data-sources/fabric_precision_time_services.md",
+    "docs/data-sources/fabric_received_routes.md",
+    "docs/data-sources/fabric_route_aggregation.md",
+    "docs/data-sources/fabric_route_aggregation_rule.md",
+    "docs/data-sources/fabric_route_aggregation_rules.md",
+    "docs/data-sources/fabric_route_aggregations.md",
+    "docs/data-sources/fabric_route_filter.md",
+    "docs/data-sources/fabric_route_filter_rule.md",
+    "docs/data-sources/fabric_route_filter_rules.md",
+    "docs/data-sources/fabric_route_filters.md",
+    "docs/data-sources/fabric_routing_protocol.md",
+    "docs/data-sources/fabric_service_profile.md",
+    "docs/data-sources/fabric_service_profiles.md",
+    "docs/data-sources/fabric_service_token.md",
+    "docs/data-sources/fabric_service_tokens.md",
+    "docs/data-sources/fabric_stream.md",
+    "docs/data-sources/fabric_stream_alert_rule.md",
+    "docs/data-sources/fabric_stream_alert_rules.md",
+    "docs/data-sources/fabric_stream_attachment.md",
+    "docs/data-sources/fabric_stream_attachments.md",
+    "docs/data-sources/fabric_stream_subscription.md",
+    "docs/data-sources/fabric_stream_subscriptions.md",
+    "docs/data-sources/fabric_streams.md",
+    "docs/data-sources/network_account.md",
+    "docs/data-sources/network_device.md",
+    "docs/data-sources/network_device_platform.md",
+    "docs/data-sources/network_device_software.md",
+    "docs/data-sources/network_device_type.md",
+    "docs/guides/equinix_fabric_cloud_providers.md",
+    "docs/guides/migration_guide_fabricv3_to_fabricv4.md",
+    "docs/index.md",
+    "docs/resources/fabric_asn.md",
+    "docs/resources/fabric_cloud_router.md",
+    "docs/resources/fabric_connection.md",
+    "docs/resources/fabric_connection_route_aggregation.md",
+    "docs/resources/fabric_connection_route_filter.md",
+    "docs/resources/fabric_internet_access_service.md",
+    "docs/resources/fabric_ip_block.md",
+    "docs/resources/fabric_network.md",
+    "docs/resources/fabric_port.md",
+    "docs/resources/fabric_precision_time_service.md",
+    "docs/resources/fabric_route_aggregation.md",
+    "docs/resources/fabric_route_aggregation_rule.md",
+    "docs/resources/fabric_route_filter.md",
+    "docs/resources/fabric_route_filter_rule.md",
+    "docs/resources/fabric_routing_protocol.md",
+    "docs/resources/fabric_service_profile.md",
+    "docs/resources/fabric_service_token.md",
+    "docs/resources/fabric_stream.md",
+    "docs/resources/fabric_stream_alert_rule.md",
+    "docs/resources/fabric_stream_attachment.md",
+    "docs/resources/fabric_stream_subscription.md",
+    "docs/resources/network_acl_template.md",
+    "docs/resources/network_bgp.md",
+    "docs/resources/network_device.md",
+    "docs/resources/network_device_link.md",
+    "docs/resources/network_file.md",
+    "docs/resources/network_ssh_key.md",
+    "docs/resources/network_ssh_user.md"
+  ],
+  "examples": [
+    "examples/data-sources/equinix_fabric_cloud_router/data-source.tf",
+    "examples/data-sources/equinix_fabric_cloud_routers/data-source.tf",
+    "examples/data-sources/equinix_fabric_connection/data-source.tf",
+    "examples/data-sources/equinix_fabric_connection_route_aggregation/data-source.tf",
+    "examples/data-sources/equinix_fabric_connection_route_aggregations/data-source.tf",
+    "examples/data-sources/equinix_fabric_connection_route_filter/data-source.tf",
+    "examples/data-sources/equinix_fabric_connection_route_filters/data-source.tf",
+    "examples/data-sources/equinix_fabric_connections/data-source.tf",
+    "examples/data-sources/equinix_fabric_market_place_subscription/data-source.tf",
+    "examples/data-sources/equinix_fabric_metro/data-source.tf",
+    "examples/data-sources/equinix_fabric_metros/data-source.tf",
+    "examples/data-sources/equinix_fabric_network/data-source.tf",
+    "examples/data-sources/equinix_fabric_networks/data-source.tf",
+    "examples/data-sources/equinix_fabric_port/data-source.tf",
+    "examples/data-sources/equinix_fabric_ports/data-source.tf",
+    "examples/data-sources/equinix_fabric_precision_time_service/data-source.tf",
+    "examples/data-sources/equinix_fabric_precision_time_services/data-source.tf",
+    "examples/data-sources/equinix_fabric_route_aggregation/data-source.tf",
+    "examples/data-sources/equinix_fabric_route_aggregation_rule/data-source.tf",
+    "examples/data-sources/equinix_fabric_route_aggregation_rules/data-source.tf",
+    "examples/data-sources/equinix_fabric_route_aggregations/data-source.tf",
+    "examples/data-sources/equinix_fabric_route_filter/data-source.tf",
+    "examples/data-sources/equinix_fabric_route_filter_rule/data-source.tf",
+    "examples/data-sources/equinix_fabric_route_filter_rules/data-source.tf",
+    "examples/data-sources/equinix_fabric_route_filters/data-source.tf",
+    "examples/data-sources/equinix_fabric_routing_protocol/data-source.tf",
+    "examples/data-sources/equinix_fabric_service_profile/data-source.tf",
+    "examples/data-sources/equinix_fabric_service_profiles/data-source.tf",
+    "examples/data-sources/equinix_fabric_service_token/data-source.tf",
+    "examples/data-sources/equinix_fabric_service_tokens/data-source.tf",
+    "examples/data-sources/equinix_fabric_stream/data-source.tf",
+    "examples/data-sources/equinix_fabric_stream_alert_rule/data-source.tf",
+    "examples/data-sources/equinix_fabric_stream_alert_rules/data-source.tf",
+    "examples/data-sources/equinix_fabric_stream_attachment/data-source.tf",
+    "examples/data-sources/equinix_fabric_stream_attachments/data-source.tf",
+    "examples/data-sources/equinix_fabric_stream_subscription/data-source.tf",
+    "examples/data-sources/equinix_fabric_stream_subscriptions/data-source.tf",
+    "examples/data-sources/equinix_fabric_streams/data-source.tf",
+    "examples/data-sources/equinix_network_account/example_1.tf",
+    "examples/data-sources/equinix_network_device/example_1.tf",
+    "examples/data-sources/equinix_network_device_platform/example_1.tf",
+    "examples/data-sources/equinix_network_device_software/example_1.tf",
+    "examples/data-sources/equinix_network_device_type/example_1.tf",
+    "examples/example_1.tf",
+    "examples/example_3.tf",
+    "examples/example_4.tf",
+    "examples/resources/equinix_fabric_cloud_router/example_1.tf",
+    "examples/resources/equinix_fabric_cloud_router/example_2.tf",
+    "examples/resources/equinix_fabric_connection/fcr_to_azure.tf",
+    "examples/resources/equinix_fabric_connection/fcr_to_network.tf",
+    "examples/resources/equinix_fabric_connection/fcr_to_port.tf",
+    "examples/resources/equinix_fabric_connection/port_to_alibaba.tf",
+    "examples/resources/equinix_fabric_connection/port_to_aws.tf",
+    "examples/resources/equinix_fabric_connection/port_to_network_eplan.tf",
+    "examples/resources/equinix_fabric_connection/port_to_network_evplan.tf",
+    "examples/resources/equinix_fabric_connection/port_to_port.tf",
+    "examples/resources/equinix_fabric_connection/port_to_port_access_epl.tf",
+    "examples/resources/equinix_fabric_connection/port_to_port_epl.tf",
+    "examples/resources/equinix_fabric_connection/port_to_vd.tf",
+    "examples/resources/equinix_fabric_connection/token_to_aws.tf",
+    "examples/resources/equinix_fabric_connection/vd_to_azure.tf",
+    "examples/resources/equinix_fabric_connection/vd_to_azure_redundant.tf",
+    "examples/resources/equinix_fabric_connection/vd_to_network.tf",
+    "examples/resources/equinix_fabric_connection/vd_to_token.tf",
+    "examples/resources/equinix_fabric_connection_route_aggregation/resource.tf",
+    "examples/resources/equinix_fabric_connection_route_filter/resource.tf",
+    "examples/resources/equinix_fabric_network/resource.tf",
+    "examples/resources/equinix_fabric_port/resource.tf",
+    "examples/resources/equinix_fabric_precision_time_service/resource.tf",
+    "examples/resources/equinix_fabric_route_aggregation/resource.tf",
+    "examples/resources/equinix_fabric_route_aggregation_rule/resource.tf",
+    "examples/resources/equinix_fabric_route_filter/resource.tf",
+    "examples/resources/equinix_fabric_route_filter_rule/resource.tf",
+    "examples/resources/equinix_fabric_routing_protocol/example_1.tf",
+    "examples/resources/equinix_fabric_routing_protocol/example_2.tf",
+    "examples/resources/equinix_fabric_routing_protocol/example_3.tf",
+    "examples/resources/equinix_fabric_service_profile/resource.tf",
+    "examples/resources/equinix_fabric_service_token/aside_colo_service_token.tf",
+    "examples/resources/equinix_fabric_service_token/zside_colo_service_token.tf",
+    "examples/resources/equinix_fabric_service_token/zside_network_service_token.tf",
+    "examples/resources/equinix_fabric_service_token/zside_vd_service_token.tf",
+    "examples/resources/equinix_fabric_stream/resource.tf",
+    "examples/resources/equinix_fabric_stream_alert_rule/resource.tf",
+    "examples/resources/equinix_fabric_stream_attachment/resource.tf",
+    "examples/resources/equinix_fabric_stream_subscription/resource.tf",
+    "examples/resources/equinix_network_acl_template/example_1.tf",
+    "examples/resources/equinix_network_bgp/example_1.tf",
+    "examples/resources/equinix_network_device/6wind_vsr_ha_device.tf",
+    "examples/resources/equinix_network_device/Aviatrix_Transit_Edge.tf",
+    "examples/resources/equinix_network_device/add_secondary_device/c8000v_add_secondary.tf",
+    "examples/resources/equinix_network_device/aruba_edgeconnect_ha_device.tf",
+    "examples/resources/equinix_network_device/aruba_edgeconnect_ha_device_wth_purchase_order.tf",
+    "examples/resources/equinix_network_device/c8000v_byol_with_bandwidth_throughput.tf",
+    "examples/resources/equinix_network_device/c8000v_byol_with_bandwidth_tier.tf",
+    "examples/resources/equinix_network_device/c8000v_byol_without_default_password.tf",
+    "examples/resources/equinix_network_device/c8000v_ha_with_cloud_init_rest_api_support.tf",
+    "examples/resources/equinix_network_device/c8000v_znpd_ha_dhcp.tf",
+    "examples/resources/equinix_network_device/c8000v_znpd_ha_no_ip_address.tf",
+    "examples/resources/equinix_network_device/c8000v_znpd_ha_static.tf",
+    "examples/resources/equinix_network_device/checkpoint_single_device.tf",
+    "examples/resources/equinix_network_device/cisco_ftd_cluster_znpd.tf",
+    "examples/resources/equinix_network_device/example_1.tf",
+    "examples/resources/equinix_network_device/example_2.tf",
+    "examples/resources/equinix_network_device/example_3.tf",
+    "examples/resources/equinix_network_device/example_4.tf",
+    "examples/resources/equinix_network_device/example_5.tf",
+    "examples/resources/equinix_network_device/example_6.tf",
+    "examples/resources/equinix_network_device/example_7.tf",
+    "examples/resources/equinix_network_device/example_8.tf",
+    "examples/resources/equinix_network_device/example_9.tf",
+    "examples/resources/equinix_network_device/f5xc_single.tf",
+    "examples/resources/equinix_network_device/fortigate_firewall_cluster_device_znpd_static_ip.tf",
+    "examples/resources/equinix_network_device/fortigate_firewall_ha_device_znpd_dhcp.tf",
+    "examples/resources/equinix_network_device/fortigate_firewall_ha_device_znpd_no_ip.tf",
+    "examples/resources/equinix_network_device/fortigate_firewall_ha_device_znpd_static.tf",
+    "examples/resources/equinix_network_device/fortigate_sdwan_single_device.tf",
+    "examples/resources/equinix_network_device/infoblox_cluster_device.tf",
+    "examples/resources/equinix_network_device/infoblox_ha_device.tf",
+    "examples/resources/equinix_network_device/infoblox_niosx_ha_device.tf",
+    "examples/resources/equinix_network_device/infoblox_single_device.tf",
+    "examples/resources/equinix_network_device/netskope_npa_ha_device.tf",
+    "examples/resources/equinix_network_device/thales_ha_device.tf",
+    "examples/resources/equinix_network_device/versa_sdwan_ha_device.tf",
+    "examples/resources/equinix_network_device/vyos_router_ha_device.tf",
+    "examples/resources/equinix_network_device/zscaler_appc.tf",
+    "examples/resources/equinix_network_device/zscaler_pse.tf",
+    "examples/resources/equinix_network_device_link/example_1.tf",
+    "examples/resources/equinix_network_file/example_1.tf",
+    "examples/resources/equinix_network_ssh_key/example_1.tf",
+    "examples/resources/equinix_network_ssh_user/example_1.tf"
+  ],
+  "key": "equinix",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/equinix/equinix/5.4.1/docs",
+  "published_at": "2026-12-02T22:00:20.060412Z",
+  "registry": "https://registry.terraform.io/v1/providers/equinix/equinix/5.4.1",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_advertised_routes.md",
+      "slug": "fabric_advertised_routes",
+      "subcategory": "Fabric",
+      "title": "fabric_advertised_routes"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_asn.md",
+      "slug": "fabric_asn",
+      "subcategory": "Fabric",
+      "title": "fabric_asn"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_asns.md",
+      "slug": "fabric_asns",
+      "subcategory": "Fabric",
+      "title": "fabric_asns"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_cloud_router.md",
+      "slug": "fabric_cloud_router",
+      "subcategory": "Fabric",
+      "title": "fabric_cloud_router"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_cloud_routers.md",
+      "slug": "fabric_cloud_routers",
+      "subcategory": "Fabric",
+      "title": "fabric_cloud_routers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_connection.md",
+      "slug": "fabric_connection",
+      "subcategory": "Fabric",
+      "title": "fabric_connection"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_connection_route_aggregation.md",
+      "slug": "fabric_connection_route_aggregation",
+      "subcategory": "Fabric",
+      "title": "fabric_connection_route_aggregation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_connection_route_aggregations.md",
+      "slug": "fabric_connection_route_aggregations",
+      "subcategory": "Fabric",
+      "title": "fabric_connection_route_aggregations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_connection_route_filter.md",
+      "slug": "fabric_connection_route_filter",
+      "subcategory": "Fabric",
+      "title": "fabric_connection_route_filter"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_connection_route_filters.md",
+      "slug": "fabric_connection_route_filters",
+      "subcategory": "Fabric",
+      "title": "fabric_connection_route_filters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_connections.md",
+      "slug": "fabric_connections",
+      "subcategory": "Fabric",
+      "title": "fabric_connections"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_internet_access_service.md",
+      "slug": "fabric_internet_access_service",
+      "subcategory": "Fabric",
+      "title": "fabric_internet_access_service"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_internet_access_services.md",
+      "slug": "fabric_internet_access_services",
+      "subcategory": "Fabric",
+      "title": "fabric_internet_access_services"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_ip_block.md",
+      "slug": "fabric_ip_block",
+      "subcategory": "Fabric",
+      "title": "fabric_ip_block"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_ip_blocks.md",
+      "slug": "fabric_ip_blocks",
+      "subcategory": "Fabric",
+      "title": "fabric_ip_blocks"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_market_place_subscription.md",
+      "slug": "fabric_market_place_subscription",
+      "subcategory": "Fabric",
+      "title": "fabric_market_place_subscription"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_metro.md",
+      "slug": "fabric_metro",
+      "subcategory": "Fabric",
+      "title": "fabric_metro"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_metros.md",
+      "slug": "fabric_metros",
+      "subcategory": "Fabric",
+      "title": "fabric_metros"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_network.md",
+      "slug": "fabric_network",
+      "subcategory": "Fabric",
+      "title": "fabric_network"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_networks.md",
+      "slug": "fabric_networks",
+      "subcategory": "Fabric",
+      "title": "fabric_networks"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_port.md",
+      "slug": "fabric_port",
+      "subcategory": "Fabric",
+      "title": "fabric_port"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_ports.md",
+      "slug": "fabric_ports",
+      "subcategory": "Fabric",
+      "title": "fabric_ports"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_precision_time_service.md",
+      "slug": "fabric_precision_time_service",
+      "subcategory": "Fabric",
+      "title": "fabric_precision_time_service"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_precision_time_services.md",
+      "slug": "fabric_precision_time_services",
+      "subcategory": "Fabric",
+      "title": "fabric_precision_time_services"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_received_routes.md",
+      "slug": "fabric_received_routes",
+      "subcategory": "Fabric",
+      "title": "fabric_received_routes"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_route_aggregation.md",
+      "slug": "fabric_route_aggregation",
+      "subcategory": "Fabric",
+      "title": "fabric_route_aggregation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_route_aggregation_rule.md",
+      "slug": "fabric_route_aggregation_rule",
+      "subcategory": "Fabric",
+      "title": "fabric_route_aggregation_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_route_aggregation_rules.md",
+      "slug": "fabric_route_aggregation_rules",
+      "subcategory": "Fabric",
+      "title": "fabric_route_aggregation_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_route_aggregations.md",
+      "slug": "fabric_route_aggregations",
+      "subcategory": "Fabric",
+      "title": "fabric_route_aggregations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_route_filter.md",
+      "slug": "fabric_route_filter",
+      "subcategory": "Fabric",
+      "title": "fabric_route_filter"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_route_filter_rule.md",
+      "slug": "fabric_route_filter_rule",
+      "subcategory": "Fabric",
+      "title": "fabric_route_filter_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_route_filter_rules.md",
+      "slug": "fabric_route_filter_rules",
+      "subcategory": "Fabric",
+      "title": "fabric_route_filter_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_route_filters.md",
+      "slug": "fabric_route_filters",
+      "subcategory": "Fabric",
+      "title": "fabric_route_filters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_routing_protocol.md",
+      "slug": "fabric_routing_protocol",
+      "subcategory": "Fabric",
+      "title": "fabric_routing_protocol"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_service_profile.md",
+      "slug": "fabric_service_profile",
+      "subcategory": "Fabric",
+      "title": "fabric_service_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_service_profiles.md",
+      "slug": "fabric_service_profiles",
+      "subcategory": "Fabric",
+      "title": "fabric_service_profiles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_service_token.md",
+      "slug": "fabric_service_token",
+      "subcategory": "Fabric",
+      "title": "fabric_service_token"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_service_tokens.md",
+      "slug": "fabric_service_tokens",
+      "subcategory": "Fabric",
+      "title": "fabric_service_tokens"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_stream.md",
+      "slug": "fabric_stream",
+      "subcategory": "Fabric",
+      "title": "fabric_stream"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_stream_alert_rule.md",
+      "slug": "fabric_stream_alert_rule",
+      "subcategory": "Fabric",
+      "title": "fabric_stream_alert_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_stream_alert_rules.md",
+      "slug": "fabric_stream_alert_rules",
+      "subcategory": "Fabric",
+      "title": "fabric_stream_alert_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_stream_attachment.md",
+      "slug": "fabric_stream_attachment",
+      "subcategory": "Fabric",
+      "title": "fabric_stream_attachment"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_stream_attachments.md",
+      "slug": "fabric_stream_attachments",
+      "subcategory": "Fabric",
+      "title": "fabric_stream_attachments"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_streams.md",
+      "slug": "fabric_streams",
+      "subcategory": "Fabric",
+      "title": "fabric_streams"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_stream_subscription.md",
+      "slug": "fabric_stream_subscription",
+      "subcategory": "Fabric",
+      "title": "fabric_stream_subscription"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric_stream_subscriptions.md",
+      "slug": "fabric_stream_subscriptions",
+      "subcategory": "Fabric",
+      "title": "fabric_stream_subscriptions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/network_account.md",
+      "slug": "network_account",
+      "subcategory": "Network Edge",
+      "title": "network_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/network_device.md",
+      "slug": "network_device",
+      "subcategory": "Network Edge",
+      "title": "network_device"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/network_device_platform.md",
+      "slug": "network_device_platform",
+      "subcategory": "Network Edge",
+      "title": "network_device_platform"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/network_device_software.md",
+      "slug": "network_device_software",
+      "subcategory": "Network Edge",
+      "title": "network_device_software"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/network_device_type.md",
+      "slug": "network_device_type",
+      "subcategory": "Network Edge",
+      "title": "network_device_type"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/equinix_fabric_cloud_providers.md",
+      "slug": "equinix_fabric_cloud_providers",
+      "subcategory": "",
+      "title": "Connecting to the cloud with Equinix Fabric via Terraform"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/migration_guide_fabricv3_to_fabricv4.md",
+      "slug": "migration_guide_fabricv3_to_fabricv4",
+      "subcategory": "",
+      "title": "Migrating from Fabric v3 (ecx) to Fabric v4 (fabric)"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_asn.md",
+      "slug": "fabric_asn",
+      "subcategory": "Fabric",
+      "title": "fabric_asn"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_cloud_router.md",
+      "slug": "fabric_cloud_router",
+      "subcategory": "Fabric",
+      "title": "fabric_cloud_router"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_connection.md",
+      "slug": "fabric_connection",
+      "subcategory": "Fabric",
+      "title": "fabric_connection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_connection_route_aggregation.md",
+      "slug": "fabric_connection_route_aggregation",
+      "subcategory": "Fabric",
+      "title": "fabric_connection_route_aggregation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_connection_route_filter.md",
+      "slug": "fabric_connection_route_filter",
+      "subcategory": "Fabric",
+      "title": "fabric_connection_route_filter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_internet_access_service.md",
+      "slug": "fabric_internet_access_service",
+      "subcategory": "Fabric",
+      "title": "fabric_internet_access_service"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_ip_block.md",
+      "slug": "fabric_ip_block",
+      "subcategory": "Fabric",
+      "title": "fabric_ip_block"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_network.md",
+      "slug": "fabric_network",
+      "subcategory": "Fabric",
+      "title": "fabric_network"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_port.md",
+      "slug": "fabric_port",
+      "subcategory": "Fabric",
+      "title": "fabric_port"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_precision_time_service.md",
+      "slug": "fabric_precision_time_service",
+      "subcategory": "Fabric",
+      "title": "fabric_precision_time_service"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_route_aggregation.md",
+      "slug": "fabric_route_aggregation",
+      "subcategory": "Fabric",
+      "title": "fabric_route_aggregation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_route_aggregation_rule.md",
+      "slug": "fabric_route_aggregation_rule",
+      "subcategory": "Fabric",
+      "title": "fabric_route_aggregation_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_route_filter.md",
+      "slug": "fabric_route_filter",
+      "subcategory": "Fabric",
+      "title": "fabric_route_filter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_route_filter_rule.md",
+      "slug": "fabric_route_filter_rule",
+      "subcategory": "Fabric",
+      "title": "fabric_route_filter_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_routing_protocol.md",
+      "slug": "fabric_routing_protocol",
+      "subcategory": "Fabric",
+      "title": "fabric_routing_protocol"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_service_profile.md",
+      "slug": "fabric_service_profile",
+      "subcategory": "Fabric",
+      "title": "fabric_service_profile"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_service_token.md",
+      "slug": "fabric_service_token",
+      "subcategory": "Fabric",
+      "title": "fabric_service_token"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_stream.md",
+      "slug": "fabric_stream",
+      "subcategory": "Fabric",
+      "title": "fabric_stream"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_stream_alert_rule.md",
+      "slug": "fabric_stream_alert_rule",
+      "subcategory": "Fabric",
+      "title": "fabric_stream_alert_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_stream_attachment.md",
+      "slug": "fabric_stream_attachment",
+      "subcategory": "Fabric",
+      "title": "fabric_stream_attachment"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric_stream_subscription.md",
+      "slug": "fabric_stream_subscription",
+      "subcategory": "Fabric",
+      "title": "fabric_stream_subscription"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_acl_template.md",
+      "slug": "network_acl_template",
+      "subcategory": "Network Edge",
+      "title": "network_acl_template"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_bgp.md",
+      "slug": "network_bgp",
+      "subcategory": "Network Edge",
+      "title": "network_bgp"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_device.md",
+      "slug": "network_device",
+      "subcategory": "Network Edge",
+      "title": "network_device"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_device_link.md",
+      "slug": "network_device_link",
+      "subcategory": "Network Edge",
+      "title": "network_device_link"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_file.md",
+      "slug": "network_file",
+      "subcategory": "Network Edge",
+      "title": "network_file"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_ssh_key.md",
+      "slug": "network_ssh_key",
+      "subcategory": "Network Edge",
+      "title": "network_ssh_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_ssh_user.md",
+      "slug": "network_ssh_user",
+      "subcategory": "Network Edge",
+      "title": "network_ssh_user"
+    }
+  ],
+  "registry_docs_count": 82,
+  "repo": "equinix/terraform-provider-equinix",
+  "revision": "v5.4.1",
+  "sdk": "https://github.com/equinix/terraform-provider-equinix",
+  "skills": [],
+  "tree_sha": "a34ef10db0e3575b49e5e3f9ba4a19d50e230e95",
+  "truncated": false
+}

@@ -1,0 +1,1 @@
+{"vercel_vcr_repository":{"attributes":{"id":{"computed":true,"type":"string"},"name":{"required":true,"type":"string"},"project_id":{"required":true,"type":"string"},"public":{"computed":true,"type":"bool"},"team_id":{"computed":true,"optional":true,"type":"string"},"url":{"computed":true,"type":"string"}},"blocks":{}}}

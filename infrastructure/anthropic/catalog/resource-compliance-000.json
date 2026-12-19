@@ -1,0 +1,1 @@
+{"anthropic_compliance_settings":{"attributes":{"state":{"nested":{"attributes":{"disabled":{"nested":{"attributes":{},"blocks":{},"mode":"single"},"optional":true},"enabled":{"nested":{"attributes":{},"blocks":{},"mode":"single"},"optional":true}},"blocks":{},"mode":"single"},"required":true}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"neon_api_key":{"attributes":{"id":{"computed":true,"type":"string"},"key":{"computed":true,"sensitive":true,"type":"string"},"name":{"required":true,"type":"string"}},"blocks":{}}}

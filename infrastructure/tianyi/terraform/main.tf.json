@@ -1,0 +1,31 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "ctyun": {
+        "source": "ctyun-it/ctyun",
+        "version": "2.3.2"
+      }
+    }
+  },
+  "resource": {
+    "ctyun_vpc": {
+      "example": {
+        "cidr": "${var.sandbox_cidr}",
+        "name": "${var.sandbox_name}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_cidr": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

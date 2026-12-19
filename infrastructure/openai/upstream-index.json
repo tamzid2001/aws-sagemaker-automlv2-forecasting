@@ -1,0 +1,1118 @@
+{
+  "archive_sha256": "f531254e2f4e9c8a8cd44aee0c10c5c824cb7ed09e367272bf2cb03ad0505d6d",
+  "description": "",
+  "docs": [
+    "docs/architecture/security-model.md",
+    "docs/data-sources/certificate.md",
+    "docs/data-sources/certificates.md",
+    "docs/data-sources/group.md",
+    "docs/data-sources/group_role.md",
+    "docs/data-sources/group_roles.md",
+    "docs/data-sources/group_user.md",
+    "docs/data-sources/group_users.md",
+    "docs/data-sources/groups.md",
+    "docs/data-sources/invite.md",
+    "docs/data-sources/invites.md",
+    "docs/data-sources/mcp_tunnel.md",
+    "docs/data-sources/organization_api_key_settings.md",
+    "docs/data-sources/organization_data_retention.md",
+    "docs/data-sources/organization_health_alert_rules.md",
+    "docs/data-sources/organization_profile.md",
+    "docs/data-sources/organization_service_tier_settings.md",
+    "docs/data-sources/organization_spend_alerts.md",
+    "docs/data-sources/organization_spend_limit.md",
+    "docs/data-sources/organization_text_watermarking.md",
+    "docs/data-sources/organization_user.md",
+    "docs/data-sources/organization_users.md",
+    "docs/data-sources/organization_webhook_endpoint.md",
+    "docs/data-sources/organization_webhook_endpoints.md",
+    "docs/data-sources/organization_webhook_event_types.md",
+    "docs/data-sources/project.md",
+    "docs/data-sources/project_api_key_spend_limit.md",
+    "docs/data-sources/project_certificates.md",
+    "docs/data-sources/project_data_retention.md",
+    "docs/data-sources/project_group.md",
+    "docs/data-sources/project_group_role.md",
+    "docs/data-sources/project_group_roles.md",
+    "docs/data-sources/project_groups.md",
+    "docs/data-sources/project_health_alert_rules.md",
+    "docs/data-sources/project_hosted_tool_permissions.md",
+    "docs/data-sources/project_model_permissions.md",
+    "docs/data-sources/project_rate_limit.md",
+    "docs/data-sources/project_rate_limits.md",
+    "docs/data-sources/project_role.md",
+    "docs/data-sources/project_roles.md",
+    "docs/data-sources/project_service_tier_settings.md",
+    "docs/data-sources/project_spend_alert.md",
+    "docs/data-sources/project_spend_alerts.md",
+    "docs/data-sources/project_spend_limit.md",
+    "docs/data-sources/project_text_watermarking.md",
+    "docs/data-sources/project_user.md",
+    "docs/data-sources/project_user_role.md",
+    "docs/data-sources/project_user_roles.md",
+    "docs/data-sources/project_users.md",
+    "docs/data-sources/projects.md",
+    "docs/data-sources/role.md",
+    "docs/data-sources/roles.md",
+    "docs/data-sources/tenant_workload_identity_federation_rule.md",
+    "docs/data-sources/tenant_workload_identity_federation_rules.md",
+    "docs/data-sources/tenant_workload_identity_provider.md",
+    "docs/data-sources/tenant_workload_identity_providers.md",
+    "docs/data-sources/user_role.md",
+    "docs/data-sources/user_roles.md",
+    "docs/data-sources/webhook_endpoint.md",
+    "docs/data-sources/webhook_endpoints.md",
+    "docs/data-sources/webhook_event_types.md",
+    "docs/data-sources/workload_identity_federation_rule.md",
+    "docs/data-sources/workload_identity_federation_rules.md",
+    "docs/data-sources/workload_identity_provider.md",
+    "docs/data-sources/workload_identity_providers.md",
+    "docs/data-sources/workspace_group.md",
+    "docs/data-sources/workspace_workload_identity_federation_rule.md",
+    "docs/data-sources/workspace_workload_identity_federation_rules.md",
+    "docs/data-sources/workspace_workload_identity_provider.md",
+    "docs/data-sources/workspace_workload_identity_providers.md",
+    "docs/guides/mcp-tunnel.md",
+    "docs/guides/workload-identity.md",
+    "docs/index.md",
+    "docs/list-resources/project.md",
+    "docs/resources/certificate.md",
+    "docs/resources/external_key.md",
+    "docs/resources/group.md",
+    "docs/resources/group_role.md",
+    "docs/resources/group_user.md",
+    "docs/resources/invite.md",
+    "docs/resources/mcp_tunnel.md",
+    "docs/resources/organization_api_key_settings.md",
+    "docs/resources/organization_data_retention.md",
+    "docs/resources/organization_health_alert_rule.md",
+    "docs/resources/organization_profile.md",
+    "docs/resources/organization_service_tier_settings.md",
+    "docs/resources/organization_spend_alert.md",
+    "docs/resources/organization_spend_limit.md",
+    "docs/resources/organization_text_watermarking.md",
+    "docs/resources/organization_user.md",
+    "docs/resources/organization_webhook_endpoint.md",
+    "docs/resources/project.md",
+    "docs/resources/project_api_key_spend_limit.md",
+    "docs/resources/project_data_retention.md",
+    "docs/resources/project_group.md",
+    "docs/resources/project_group_role.md",
+    "docs/resources/project_health_alert_rule.md",
+    "docs/resources/project_hosted_tool_permissions.md",
+    "docs/resources/project_model_permissions.md",
+    "docs/resources/project_rate_limit.md",
+    "docs/resources/project_role.md",
+    "docs/resources/project_service_account.md",
+    "docs/resources/project_service_tier_settings.md",
+    "docs/resources/project_spend_alert.md",
+    "docs/resources/project_spend_limit.md",
+    "docs/resources/project_text_watermarking.md",
+    "docs/resources/project_user.md",
+    "docs/resources/project_user_role.md",
+    "docs/resources/role.md",
+    "docs/resources/tenant_workload_identity_federation_rule.md",
+    "docs/resources/tenant_workload_identity_provider.md",
+    "docs/resources/user_role.md",
+    "docs/resources/webhook_endpoint.md",
+    "docs/resources/workload_identity_federation_rule.md",
+    "docs/resources/workload_identity_provider.md",
+    "docs/resources/workspace_global_policy.md",
+    "docs/resources/workspace_workload_identity_federation_rule.md",
+    "docs/resources/workspace_workload_identity_provider.md"
+  ],
+  "examples": [
+    "examples/data-sources/openai_certificate/data-source.tf",
+    "examples/data-sources/openai_certificates/data-source.tf",
+    "examples/data-sources/openai_group/data-source.tf",
+    "examples/data-sources/openai_group_role/data-source.tf",
+    "examples/data-sources/openai_group_roles/data-source.tf",
+    "examples/data-sources/openai_group_user/data-source.tf",
+    "examples/data-sources/openai_group_users/data-source.tf",
+    "examples/data-sources/openai_groups/data-source.tf",
+    "examples/data-sources/openai_invite/data-source.tf",
+    "examples/data-sources/openai_invites/data-source.tf",
+    "examples/data-sources/openai_mcp_tunnel/data-source.tf",
+    "examples/data-sources/openai_organization_api_key_settings/data-source.tf",
+    "examples/data-sources/openai_organization_data_retention/data-source.tf",
+    "examples/data-sources/openai_organization_health_alert_rules/data-source.tf",
+    "examples/data-sources/openai_organization_profile/data-source.tf",
+    "examples/data-sources/openai_organization_service_tier_settings/data-source.tf",
+    "examples/data-sources/openai_organization_spend_alerts/data-source.tf",
+    "examples/data-sources/openai_organization_spend_limit/data-source.tf",
+    "examples/data-sources/openai_organization_text_watermarking/data-source.tf",
+    "examples/data-sources/openai_organization_user/data-source.tf",
+    "examples/data-sources/openai_organization_users/data-source.tf",
+    "examples/data-sources/openai_organization_webhook_endpoint/data-source.tf",
+    "examples/data-sources/openai_organization_webhook_endpoints/data-source.tf",
+    "examples/data-sources/openai_organization_webhook_event_types/data-source.tf",
+    "examples/data-sources/openai_project/data-source.tf",
+    "examples/data-sources/openai_project_api_key_spend_limit/data-source.tf",
+    "examples/data-sources/openai_project_certificates/data-source.tf",
+    "examples/data-sources/openai_project_data_retention/data-source.tf",
+    "examples/data-sources/openai_project_group/data-source.tf",
+    "examples/data-sources/openai_project_group_role/data-source.tf",
+    "examples/data-sources/openai_project_group_roles/data-source.tf",
+    "examples/data-sources/openai_project_groups/data-source.tf",
+    "examples/data-sources/openai_project_health_alert_rules/data-source.tf",
+    "examples/data-sources/openai_project_hosted_tool_permissions/data-source.tf",
+    "examples/data-sources/openai_project_model_permissions/data-source.tf",
+    "examples/data-sources/openai_project_rate_limit/data-source.tf",
+    "examples/data-sources/openai_project_rate_limits/data-source.tf",
+    "examples/data-sources/openai_project_role/data-source.tf",
+    "examples/data-sources/openai_project_roles/data-source.tf",
+    "examples/data-sources/openai_project_service_tier_settings/data-source.tf",
+    "examples/data-sources/openai_project_spend_alert/data-source.tf",
+    "examples/data-sources/openai_project_spend_alerts/data-source.tf",
+    "examples/data-sources/openai_project_spend_limit/data-source.tf",
+    "examples/data-sources/openai_project_text_watermarking/data-source.tf",
+    "examples/data-sources/openai_project_user/data-source.tf",
+    "examples/data-sources/openai_project_user_role/data-source.tf",
+    "examples/data-sources/openai_project_user_roles/data-source.tf",
+    "examples/data-sources/openai_project_users/data-source.tf",
+    "examples/data-sources/openai_projects/data-source.tf",
+    "examples/data-sources/openai_role/data-source.tf",
+    "examples/data-sources/openai_roles/data-source.tf",
+    "examples/data-sources/openai_tenant_workload_identity_federation_rule/data-source.tf",
+    "examples/data-sources/openai_tenant_workload_identity_federation_rules/data-source.tf",
+    "examples/data-sources/openai_tenant_workload_identity_provider/data-source.tf",
+    "examples/data-sources/openai_tenant_workload_identity_providers/data-source.tf",
+    "examples/data-sources/openai_user_role/data-source.tf",
+    "examples/data-sources/openai_user_roles/data-source.tf",
+    "examples/data-sources/openai_webhook_endpoint/data-source.tf",
+    "examples/data-sources/openai_webhook_endpoints/data-source.tf",
+    "examples/data-sources/openai_webhook_event_types/data-source.tf",
+    "examples/data-sources/openai_workload_identity_federation_rule/data-source.tf",
+    "examples/data-sources/openai_workload_identity_federation_rules/data-source.tf",
+    "examples/data-sources/openai_workload_identity_provider/data-source.tf",
+    "examples/data-sources/openai_workload_identity_providers/data-source.tf",
+    "examples/data-sources/openai_workspace_group/data-source.tf",
+    "examples/data-sources/openai_workspace_workload_identity_federation_rule/data-source.tf",
+    "examples/data-sources/openai_workspace_workload_identity_federation_rules/data-source.tf",
+    "examples/data-sources/openai_workspace_workload_identity_provider/data-source.tf",
+    "examples/data-sources/openai_workspace_workload_identity_providers/data-source.tf",
+    "examples/list-resources/openai_project/list-resource.tfquery.hcl",
+    "examples/mcp-tunnel-kubernetes/main.tf",
+    "examples/mcp-tunnel-kubernetes/variables.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/openai_certificate/import-by-string-id.tf",
+    "examples/resources/openai_certificate/resource.tf",
+    "examples/resources/openai_external_key/import-by-string-id.tf",
+    "examples/resources/openai_external_key/resource.tf",
+    "examples/resources/openai_group/import-by-string-id.tf",
+    "examples/resources/openai_group/resource.tf",
+    "examples/resources/openai_group_role/import-by-string-id.tf",
+    "examples/resources/openai_group_role/resource.tf",
+    "examples/resources/openai_group_user/import-by-string-id.tf",
+    "examples/resources/openai_group_user/resource.tf",
+    "examples/resources/openai_invite/import-by-string-id.tf",
+    "examples/resources/openai_invite/resource.tf",
+    "examples/resources/openai_mcp_tunnel/import-by-string-id.tf",
+    "examples/resources/openai_mcp_tunnel/resource.tf",
+    "examples/resources/openai_organization_api_key_settings/import-by-string-id.tf",
+    "examples/resources/openai_organization_api_key_settings/resource.tf",
+    "examples/resources/openai_organization_data_retention/import-by-string-id.tf",
+    "examples/resources/openai_organization_data_retention/resource.tf",
+    "examples/resources/openai_organization_health_alert_rule/import-by-string-id.tf",
+    "examples/resources/openai_organization_health_alert_rule/resource.tf",
+    "examples/resources/openai_organization_profile/import-by-string-id.tf",
+    "examples/resources/openai_organization_profile/resource.tf",
+    "examples/resources/openai_organization_service_tier_settings/import-by-string-id.tf",
+    "examples/resources/openai_organization_service_tier_settings/resource.tf",
+    "examples/resources/openai_organization_spend_alert/import-by-string-id.tf",
+    "examples/resources/openai_organization_spend_alert/resource.tf",
+    "examples/resources/openai_organization_spend_limit/import-by-string-id.tf",
+    "examples/resources/openai_organization_spend_limit/resource.tf",
+    "examples/resources/openai_organization_text_watermarking/import-by-string-id.tf",
+    "examples/resources/openai_organization_text_watermarking/resource.tf",
+    "examples/resources/openai_organization_user/resource.tf",
+    "examples/resources/openai_organization_webhook_endpoint/import-by-string-id.tf",
+    "examples/resources/openai_organization_webhook_endpoint/resource.tf",
+    "examples/resources/openai_project/import-by-string-id.tf",
+    "examples/resources/openai_project/resource.tf",
+    "examples/resources/openai_project_api_key_spend_limit/import-by-string-id.tf",
+    "examples/resources/openai_project_api_key_spend_limit/resource.tf",
+    "examples/resources/openai_project_data_retention/import-by-string-id.tf",
+    "examples/resources/openai_project_data_retention/resource.tf",
+    "examples/resources/openai_project_group/import-by-string-id.tf",
+    "examples/resources/openai_project_group/resource.tf",
+    "examples/resources/openai_project_group_role/import-by-string-id.tf",
+    "examples/resources/openai_project_group_role/resource.tf",
+    "examples/resources/openai_project_health_alert_rule/import-by-string-id.tf",
+    "examples/resources/openai_project_health_alert_rule/resource.tf",
+    "examples/resources/openai_project_hosted_tool_permissions/import-by-string-id.tf",
+    "examples/resources/openai_project_hosted_tool_permissions/resource.tf",
+    "examples/resources/openai_project_model_permissions/import-by-string-id.tf",
+    "examples/resources/openai_project_model_permissions/resource.tf",
+    "examples/resources/openai_project_rate_limit/import-by-string-id.tf",
+    "examples/resources/openai_project_rate_limit/resource.tf",
+    "examples/resources/openai_project_role/import-by-string-id.tf",
+    "examples/resources/openai_project_role/resource.tf",
+    "examples/resources/openai_project_service_account/import-by-string-id.tf",
+    "examples/resources/openai_project_service_account/resource.tf",
+    "examples/resources/openai_project_service_tier_settings/import-by-string-id.tf",
+    "examples/resources/openai_project_service_tier_settings/resource.tf",
+    "examples/resources/openai_project_spend_alert/import-by-string-id.tf",
+    "examples/resources/openai_project_spend_alert/resource.tf",
+    "examples/resources/openai_project_spend_limit/import-by-string-id.tf",
+    "examples/resources/openai_project_spend_limit/resource.tf",
+    "examples/resources/openai_project_text_watermarking/import-by-string-id.tf",
+    "examples/resources/openai_project_text_watermarking/resource.tf",
+    "examples/resources/openai_project_user/import-by-string-id.tf",
+    "examples/resources/openai_project_user/resource.tf",
+    "examples/resources/openai_project_user_role/import-by-string-id.tf",
+    "examples/resources/openai_project_user_role/resource.tf",
+    "examples/resources/openai_role/import-by-string-id.tf",
+    "examples/resources/openai_role/resource.tf",
+    "examples/resources/openai_tenant_workload_identity_federation_rule/import-by-string-id.tf",
+    "examples/resources/openai_tenant_workload_identity_federation_rule/resource.tf",
+    "examples/resources/openai_tenant_workload_identity_provider/import-by-string-id.tf",
+    "examples/resources/openai_tenant_workload_identity_provider/resource.tf",
+    "examples/resources/openai_user_role/import-by-string-id.tf",
+    "examples/resources/openai_user_role/resource.tf",
+    "examples/resources/openai_webhook_endpoint/import-by-string-id.tf",
+    "examples/resources/openai_webhook_endpoint/resource.tf",
+    "examples/resources/openai_workload_identity_federation_rule/import-by-string-id.tf",
+    "examples/resources/openai_workload_identity_federation_rule/resource.tf",
+    "examples/resources/openai_workload_identity_provider/import-by-string-id.tf",
+    "examples/resources/openai_workload_identity_provider/resource.tf",
+    "examples/resources/openai_workspace_global_policy/resource.tf",
+    "examples/resources/openai_workspace_workload_identity_federation_rule/import-by-string-id.tf",
+    "examples/resources/openai_workspace_workload_identity_federation_rule/resource.tf",
+    "examples/resources/openai_workspace_workload_identity_provider/import-by-string-id.tf",
+    "examples/resources/openai_workspace_workload_identity_provider/resource.tf"
+  ],
+  "key": "openai",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/openai/openai/2.4.0/docs",
+  "published_at": "2026-12-16T16:12:08.717087Z",
+  "registry": "https://registry.terraform.io/v1/providers/openai/openai/2.4.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/certificate.md",
+      "slug": "certificate",
+      "subcategory": "",
+      "title": "certificate"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/certificates.md",
+      "slug": "certificates",
+      "subcategory": "",
+      "title": "certificates"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/group.md",
+      "slug": "group",
+      "subcategory": "",
+      "title": "group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/group_role.md",
+      "slug": "group_role",
+      "subcategory": "",
+      "title": "group_role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/group_roles.md",
+      "slug": "group_roles",
+      "subcategory": "",
+      "title": "group_roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/groups.md",
+      "slug": "groups",
+      "subcategory": "",
+      "title": "groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/group_user.md",
+      "slug": "group_user",
+      "subcategory": "",
+      "title": "group_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/group_users.md",
+      "slug": "group_users",
+      "subcategory": "",
+      "title": "group_users"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/invite.md",
+      "slug": "invite",
+      "subcategory": "",
+      "title": "invite"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/invites.md",
+      "slug": "invites",
+      "subcategory": "",
+      "title": "invites"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mcp_tunnel.md",
+      "slug": "mcp_tunnel",
+      "subcategory": "",
+      "title": "mcp_tunnel"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_api_key_settings.md",
+      "slug": "organization_api_key_settings",
+      "subcategory": "",
+      "title": "organization_api_key_settings"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_data_retention.md",
+      "slug": "organization_data_retention",
+      "subcategory": "",
+      "title": "organization_data_retention"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_health_alert_rules.md",
+      "slug": "organization_health_alert_rules",
+      "subcategory": "",
+      "title": "organization_health_alert_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_profile.md",
+      "slug": "organization_profile",
+      "subcategory": "",
+      "title": "organization_profile"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_service_tier_settings.md",
+      "slug": "organization_service_tier_settings",
+      "subcategory": "",
+      "title": "organization_service_tier_settings"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_spend_alerts.md",
+      "slug": "organization_spend_alerts",
+      "subcategory": "",
+      "title": "organization_spend_alerts"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_spend_limit.md",
+      "slug": "organization_spend_limit",
+      "subcategory": "",
+      "title": "organization_spend_limit"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_text_watermarking.md",
+      "slug": "organization_text_watermarking",
+      "subcategory": "",
+      "title": "organization_text_watermarking"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_user.md",
+      "slug": "organization_user",
+      "subcategory": "",
+      "title": "organization_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_users.md",
+      "slug": "organization_users",
+      "subcategory": "",
+      "title": "organization_users"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_webhook_endpoint.md",
+      "slug": "organization_webhook_endpoint",
+      "subcategory": "",
+      "title": "organization_webhook_endpoint"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_webhook_endpoints.md",
+      "slug": "organization_webhook_endpoints",
+      "subcategory": "",
+      "title": "organization_webhook_endpoints"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/organization_webhook_event_types.md",
+      "slug": "organization_webhook_event_types",
+      "subcategory": "",
+      "title": "organization_webhook_event_types"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_api_key_spend_limit.md",
+      "slug": "project_api_key_spend_limit",
+      "subcategory": "",
+      "title": "project_api_key_spend_limit"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_certificates.md",
+      "slug": "project_certificates",
+      "subcategory": "",
+      "title": "project_certificates"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_data_retention.md",
+      "slug": "project_data_retention",
+      "subcategory": "",
+      "title": "project_data_retention"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_group.md",
+      "slug": "project_group",
+      "subcategory": "",
+      "title": "project_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_group_role.md",
+      "slug": "project_group_role",
+      "subcategory": "",
+      "title": "project_group_role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_group_roles.md",
+      "slug": "project_group_roles",
+      "subcategory": "",
+      "title": "project_group_roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_groups.md",
+      "slug": "project_groups",
+      "subcategory": "",
+      "title": "project_groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_health_alert_rules.md",
+      "slug": "project_health_alert_rules",
+      "subcategory": "",
+      "title": "project_health_alert_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_hosted_tool_permissions.md",
+      "slug": "project_hosted_tool_permissions",
+      "subcategory": "",
+      "title": "project_hosted_tool_permissions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_model_permissions.md",
+      "slug": "project_model_permissions",
+      "subcategory": "",
+      "title": "project_model_permissions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_rate_limit.md",
+      "slug": "project_rate_limit",
+      "subcategory": "",
+      "title": "project_rate_limit"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_rate_limits.md",
+      "slug": "project_rate_limits",
+      "subcategory": "",
+      "title": "project_rate_limits"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_role.md",
+      "slug": "project_role",
+      "subcategory": "",
+      "title": "project_role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_roles.md",
+      "slug": "project_roles",
+      "subcategory": "",
+      "title": "project_roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/projects.md",
+      "slug": "projects",
+      "subcategory": "",
+      "title": "projects"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_service_tier_settings.md",
+      "slug": "project_service_tier_settings",
+      "subcategory": "",
+      "title": "project_service_tier_settings"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_spend_alert.md",
+      "slug": "project_spend_alert",
+      "subcategory": "",
+      "title": "project_spend_alert"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_spend_alerts.md",
+      "slug": "project_spend_alerts",
+      "subcategory": "",
+      "title": "project_spend_alerts"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_spend_limit.md",
+      "slug": "project_spend_limit",
+      "subcategory": "",
+      "title": "project_spend_limit"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_text_watermarking.md",
+      "slug": "project_text_watermarking",
+      "subcategory": "",
+      "title": "project_text_watermarking"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_user.md",
+      "slug": "project_user",
+      "subcategory": "",
+      "title": "project_user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_user_role.md",
+      "slug": "project_user_role",
+      "subcategory": "",
+      "title": "project_user_role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_user_roles.md",
+      "slug": "project_user_roles",
+      "subcategory": "",
+      "title": "project_user_roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/project_users.md",
+      "slug": "project_users",
+      "subcategory": "",
+      "title": "project_users"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/role.md",
+      "slug": "role",
+      "subcategory": "",
+      "title": "role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/roles.md",
+      "slug": "roles",
+      "subcategory": "",
+      "title": "roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tenant_workload_identity_federation_rule.md",
+      "slug": "tenant_workload_identity_federation_rule",
+      "subcategory": "",
+      "title": "tenant_workload_identity_federation_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tenant_workload_identity_federation_rules.md",
+      "slug": "tenant_workload_identity_federation_rules",
+      "subcategory": "",
+      "title": "tenant_workload_identity_federation_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tenant_workload_identity_provider.md",
+      "slug": "tenant_workload_identity_provider",
+      "subcategory": "",
+      "title": "tenant_workload_identity_provider"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tenant_workload_identity_providers.md",
+      "slug": "tenant_workload_identity_providers",
+      "subcategory": "",
+      "title": "tenant_workload_identity_providers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/user_role.md",
+      "slug": "user_role",
+      "subcategory": "",
+      "title": "user_role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/user_roles.md",
+      "slug": "user_roles",
+      "subcategory": "",
+      "title": "user_roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/webhook_endpoint.md",
+      "slug": "webhook_endpoint",
+      "subcategory": "",
+      "title": "webhook_endpoint"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/webhook_endpoints.md",
+      "slug": "webhook_endpoints",
+      "subcategory": "",
+      "title": "webhook_endpoints"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/webhook_event_types.md",
+      "slug": "webhook_event_types",
+      "subcategory": "",
+      "title": "webhook_event_types"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/workload_identity_federation_rule.md",
+      "slug": "workload_identity_federation_rule",
+      "subcategory": "",
+      "title": "workload_identity_federation_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/workload_identity_federation_rules.md",
+      "slug": "workload_identity_federation_rules",
+      "subcategory": "",
+      "title": "workload_identity_federation_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/workload_identity_provider.md",
+      "slug": "workload_identity_provider",
+      "subcategory": "",
+      "title": "workload_identity_provider"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/workload_identity_providers.md",
+      "slug": "workload_identity_providers",
+      "subcategory": "",
+      "title": "workload_identity_providers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/workspace_group.md",
+      "slug": "workspace_group",
+      "subcategory": "",
+      "title": "workspace_group"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/workspace_workload_identity_federation_rule.md",
+      "slug": "workspace_workload_identity_federation_rule",
+      "subcategory": "",
+      "title": "workspace_workload_identity_federation_rule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/workspace_workload_identity_federation_rules.md",
+      "slug": "workspace_workload_identity_federation_rules",
+      "subcategory": "",
+      "title": "workspace_workload_identity_federation_rules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/workspace_workload_identity_provider.md",
+      "slug": "workspace_workload_identity_provider",
+      "subcategory": "",
+      "title": "workspace_workload_identity_provider"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/workspace_workload_identity_providers.md",
+      "slug": "workspace_workload_identity_providers",
+      "subcategory": "",
+      "title": "workspace_workload_identity_providers"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/mcp-tunnel.md",
+      "slug": "mcp-tunnel",
+      "subcategory": "",
+      "title": "mcp-tunnel"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/workload-identity.md",
+      "slug": "workload-identity",
+      "subcategory": "",
+      "title": "workload-identity"
+    },
+    {
+      "category": "list-resources",
+      "path": "docs/list-resources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/certificate.md",
+      "slug": "certificate",
+      "subcategory": "",
+      "title": "certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/external_key.md",
+      "slug": "external_key",
+      "subcategory": "",
+      "title": "external_key"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/group.md",
+      "slug": "group",
+      "subcategory": "",
+      "title": "group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/group_role.md",
+      "slug": "group_role",
+      "subcategory": "",
+      "title": "group_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/group_user.md",
+      "slug": "group_user",
+      "subcategory": "",
+      "title": "group_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/invite.md",
+      "slug": "invite",
+      "subcategory": "",
+      "title": "invite"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mcp_tunnel.md",
+      "slug": "mcp_tunnel",
+      "subcategory": "",
+      "title": "mcp_tunnel"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organization_api_key_settings.md",
+      "slug": "organization_api_key_settings",
+      "subcategory": "",
+      "title": "organization_api_key_settings"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organization_data_retention.md",
+      "slug": "organization_data_retention",
+      "subcategory": "",
+      "title": "organization_data_retention"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organization_health_alert_rule.md",
+      "slug": "organization_health_alert_rule",
+      "subcategory": "",
+      "title": "organization_health_alert_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organization_profile.md",
+      "slug": "organization_profile",
+      "subcategory": "",
+      "title": "organization_profile"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organization_service_tier_settings.md",
+      "slug": "organization_service_tier_settings",
+      "subcategory": "",
+      "title": "organization_service_tier_settings"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organization_spend_alert.md",
+      "slug": "organization_spend_alert",
+      "subcategory": "",
+      "title": "organization_spend_alert"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organization_spend_limit.md",
+      "slug": "organization_spend_limit",
+      "subcategory": "",
+      "title": "organization_spend_limit"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organization_text_watermarking.md",
+      "slug": "organization_text_watermarking",
+      "subcategory": "",
+      "title": "organization_text_watermarking"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organization_user.md",
+      "slug": "organization_user",
+      "subcategory": "",
+      "title": "organization_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/organization_webhook_endpoint.md",
+      "slug": "organization_webhook_endpoint",
+      "subcategory": "",
+      "title": "organization_webhook_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project.md",
+      "slug": "project",
+      "subcategory": "",
+      "title": "project"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_api_key_spend_limit.md",
+      "slug": "project_api_key_spend_limit",
+      "subcategory": "",
+      "title": "project_api_key_spend_limit"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_data_retention.md",
+      "slug": "project_data_retention",
+      "subcategory": "",
+      "title": "project_data_retention"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_group.md",
+      "slug": "project_group",
+      "subcategory": "",
+      "title": "project_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_group_role.md",
+      "slug": "project_group_role",
+      "subcategory": "",
+      "title": "project_group_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_health_alert_rule.md",
+      "slug": "project_health_alert_rule",
+      "subcategory": "",
+      "title": "project_health_alert_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_hosted_tool_permissions.md",
+      "slug": "project_hosted_tool_permissions",
+      "subcategory": "",
+      "title": "project_hosted_tool_permissions"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_model_permissions.md",
+      "slug": "project_model_permissions",
+      "subcategory": "",
+      "title": "project_model_permissions"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_rate_limit.md",
+      "slug": "project_rate_limit",
+      "subcategory": "",
+      "title": "project_rate_limit"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_role.md",
+      "slug": "project_role",
+      "subcategory": "",
+      "title": "project_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_service_account.md",
+      "slug": "project_service_account",
+      "subcategory": "",
+      "title": "project_service_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_service_tier_settings.md",
+      "slug": "project_service_tier_settings",
+      "subcategory": "",
+      "title": "project_service_tier_settings"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_spend_alert.md",
+      "slug": "project_spend_alert",
+      "subcategory": "",
+      "title": "project_spend_alert"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_spend_limit.md",
+      "slug": "project_spend_limit",
+      "subcategory": "",
+      "title": "project_spend_limit"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_text_watermarking.md",
+      "slug": "project_text_watermarking",
+      "subcategory": "",
+      "title": "project_text_watermarking"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_user.md",
+      "slug": "project_user",
+      "subcategory": "",
+      "title": "project_user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/project_user_role.md",
+      "slug": "project_user_role",
+      "subcategory": "",
+      "title": "project_user_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/role.md",
+      "slug": "role",
+      "subcategory": "",
+      "title": "role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tenant_workload_identity_federation_rule.md",
+      "slug": "tenant_workload_identity_federation_rule",
+      "subcategory": "",
+      "title": "tenant_workload_identity_federation_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tenant_workload_identity_provider.md",
+      "slug": "tenant_workload_identity_provider",
+      "subcategory": "",
+      "title": "tenant_workload_identity_provider"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user_role.md",
+      "slug": "user_role",
+      "subcategory": "",
+      "title": "user_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/webhook_endpoint.md",
+      "slug": "webhook_endpoint",
+      "subcategory": "",
+      "title": "webhook_endpoint"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/workload_identity_federation_rule.md",
+      "slug": "workload_identity_federation_rule",
+      "subcategory": "",
+      "title": "workload_identity_federation_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/workload_identity_provider.md",
+      "slug": "workload_identity_provider",
+      "subcategory": "",
+      "title": "workload_identity_provider"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/workspace_global_policy.md",
+      "slug": "workspace_global_policy",
+      "subcategory": "",
+      "title": "workspace_global_policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/workspace_workload_identity_federation_rule.md",
+      "slug": "workspace_workload_identity_federation_rule",
+      "subcategory": "",
+      "title": "workspace_workload_identity_federation_rule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/workspace_workload_identity_provider.md",
+      "slug": "workspace_workload_identity_provider",
+      "subcategory": "",
+      "title": "workspace_workload_identity_provider"
+    }
+  ],
+  "registry_docs_count": 117,
+  "repo": "openai/terraform-provider-openai",
+  "revision": "v2.4.0",
+  "sdk": "https://github.com/openai/terraform-provider-openai",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

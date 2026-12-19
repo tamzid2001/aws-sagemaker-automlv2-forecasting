@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "9d1a2130324a9be2ed413e848f66c1157d3e1bd1eb2b8e526c95f46408684015",
+  "category": "Analytics cloud",
+  "data_sources": 86,
+  "display_name": "Starburst Galaxy",
+  "download_url": "https://github.com/starburstdata/terraform-provider-galaxy/releases/download/v0.44.0/terraform-provider-galaxy_0.44.0_linux_amd64.zip",
+  "downloads": 58882,
+  "ephemeral_resources": 0,
+  "families": 44,
+  "functions": 0,
+  "key": "starburst",
+  "name": "Starburst Galaxy",
+  "provider_required": [],
+  "published_at": "2026-12-18T21:43:47.908864Z",
+  "registry": "https://registry.terraform.io/providers/starburstdata/galaxy/0.44.0/docs",
+  "repo": "https://github.com/starburstdata/terraform-provider-galaxy",
+  "resources": 31,
+  "schema_sha256": "5b481815c652ee6005169386024aae020944d9fe08547c50409b71563ca6e80e",
+  "source": "starburstdata/galaxy",
+  "source_index": {
+    "documentation_paths": 118,
+    "example_paths": 112,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 118,
+    "revision": "v0.44.0",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "galaxy_tag",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "galaxy_tag",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "0.44.0"
+}

@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "db8bed07d1a24fc364d503663d3a9457cf9a131f1ee80483039ea085ff34ca9a",
+  "category": "Managed database",
+  "data_sources": 28,
+  "display_name": "TiDB Cloud",
+  "download_url": "https://github.com/tidbcloud/terraform-provider-tidbcloud/releases/download/v0.4.11/terraform-provider-tidbcloud_0.4.11_linux_amd64.zip",
+  "downloads": 153639,
+  "ephemeral_resources": 0,
+  "families": 11,
+  "functions": 0,
+  "key": "tidb",
+  "name": "TiDB Cloud",
+  "provider_required": [],
+  "published_at": "2026-07-03T03:34:13Z",
+  "registry": "https://registry.terraform.io/providers/tidbcloud/tidbcloud/0.4.11/docs",
+  "repo": "https://github.com/tidbcloud/terraform-provider-tidbcloud",
+  "resources": 13,
+  "schema_sha256": "3f968f3c6873b6c0ce7cdb1ae68f0efc2940accfecf5144c506752ee8b5dd782",
+  "source": "tidbcloud/tidbcloud",
+  "source_index": {
+    "documentation_paths": 42,
+    "example_paths": 45,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 42,
+    "revision": "v0.4.11",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "tidbcloud_dedicated_regions",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "tidbcloud_dedicated_regions",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "0.4.11"
+}

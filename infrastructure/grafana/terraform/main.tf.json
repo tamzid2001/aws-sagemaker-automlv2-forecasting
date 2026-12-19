@@ -1,0 +1,37 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "grafana": {
+        "source": "grafana/grafana",
+        "version": "5.3.0"
+      }
+    }
+  },
+  "resource": {
+    "grafana_cloud_private_data_source_connect_network": {
+      "example": {
+        "name": "${var.sandbox_name}",
+        "region": "${var.sandbox_region}",
+        "stack_identifier": "${var.sandbox_stack_identifier}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_region": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_stack_identifier": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

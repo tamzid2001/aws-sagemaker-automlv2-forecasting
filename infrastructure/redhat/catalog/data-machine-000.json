@@ -1,0 +1,1 @@
+{"ocm_machine_types":{"attributes":{"items":{"computed":true,"nested":{"attributes":{"cloud_provider":{"computed":true,"type":"string"},"cpu":{"computed":true,"type":"number"},"id":{"computed":true,"type":"string"},"name":{"computed":true,"type":"string"},"ram":{"computed":true,"type":"number"}},"blocks":{},"mode":"list"}}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"attributes":{"api_token":{"optional":true,"sensitive":true,"type":"string"},"oidc_policy_id":{"optional":true,"type":"string"},"oidc_token":{"optional":true,"sensitive":true,"type":"string"},"oidc_token_file_path":{"optional":true,"type":"string"},"team":{"optional":true,"type":"string"}},"blocks":{}}

@@ -1,0 +1,1 @@
+{"vcd_library_certificate":{"attributes":{"alias":{"computed":true,"optional":true,"type":"string"},"certificate":{"computed":true,"optional":true,"type":"string"},"description":{"computed":true,"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"org":{"optional":true,"type":"string"}},"blocks":{}}}

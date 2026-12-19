@@ -1,0 +1,1 @@
+{"ec_aws_privatelink_endpoint":{"attributes":{"domain_name":{"computed":true,"type":"string"},"region":{"required":true,"type":"string"},"vpc_service_name":{"computed":true,"type":"string"},"zone_ids":{"computed":true,"type":["list","string"]}},"blocks":{}}}

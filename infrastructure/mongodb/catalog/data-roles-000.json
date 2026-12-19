@@ -1,0 +1,1 @@
+{"mongodbatlas_roles_org_id":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"org_id":{"computed":true,"type":"string"}},"blocks":{}}}

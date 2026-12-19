@@ -1,0 +1,1 @@
+{"rediscloud_cloud_account":{"attributes":{"access_key_id":{"computed":true,"type":"string"},"exclude_internal_account":{"optional":true,"type":"bool"},"id":{"computed":true,"type":"string"},"name":{"computed":true,"optional":true,"type":"string"},"provider_type":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

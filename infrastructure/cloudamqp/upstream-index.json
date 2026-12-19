@@ -1,0 +1,472 @@
+{
+  "archive_sha256": "3db5e8c50f8e68d932de7c0e6b8014b17e7480a0bcc5d4ed9300bb9ccfd2e09c",
+  "description": "",
+  "docs": [
+    "docs/data-sources/account.md",
+    "docs/data-sources/account_vpcs.md",
+    "docs/data-sources/alarm.md",
+    "docs/data-sources/alarms.md",
+    "docs/data-sources/credentials.md",
+    "docs/data-sources/instance.md",
+    "docs/data-sources/nodes.md",
+    "docs/data-sources/notification.md",
+    "docs/data-sources/notifications.md",
+    "docs/data-sources/plugins.md",
+    "docs/data-sources/plugins_community.md",
+    "docs/data-sources/upgradable_versions.md",
+    "docs/data-sources/vpc_gcp_info.md",
+    "docs/data-sources/vpc_info.md",
+    "docs/guides/info_http_api.md",
+    "docs/guides/info_lavinmq_shared_to_dedicated.md",
+    "docs/guides/info_managed_vpc.md",
+    "docs/guides/info_marketplace_migration.md",
+    "docs/guides/info_plan.md",
+    "docs/guides/info_region.md",
+    "docs/guides/info_vpc_existing.md",
+    "docs/index.md",
+    "docs/resources/account_action.md",
+    "docs/resources/alarm.md",
+    "docs/resources/custom_certificate.md",
+    "docs/resources/custom_domain.md",
+    "docs/resources/extra_disk_size.md",
+    "docs/resources/instance.md",
+    "docs/resources/integration_aws_eventbridge.md",
+    "docs/resources/integration_log.md",
+    "docs/resources/integration_log_agent.md",
+    "docs/resources/integration_metric.md",
+    "docs/resources/integration_metric_prometheus.md",
+    "docs/resources/maintenance_window.md",
+    "docs/resources/node_actions.md",
+    "docs/resources/notification.md",
+    "docs/resources/oauth2_configuration.md",
+    "docs/resources/plugin.md",
+    "docs/resources/plugin_batch.md",
+    "docs/resources/plugin_community.md",
+    "docs/resources/privatelink_aws.md",
+    "docs/resources/privatelink_azure.md",
+    "docs/resources/rabbitmq_configuration.md",
+    "docs/resources/security_firewall.md",
+    "docs/resources/team_member.md",
+    "docs/resources/trust_store.md",
+    "docs/resources/upgrade_lavinmq.md",
+    "docs/resources/upgrade_rabbitmq.md",
+    "docs/resources/vpc.md",
+    "docs/resources/vpc_connect.md",
+    "docs/resources/vpc_gcp_peering.md",
+    "docs/resources/vpc_peering.md",
+    "docs/resources/webhook.md"
+  ],
+  "examples": [
+    "examples/alarm/main.tf",
+    "examples/alarm/output.tf",
+    "examples/alarm/variables.tf",
+    "examples/api_request/main.tf",
+    "examples/api_request/variables.tf",
+    "examples/custom_certificate/main.tf",
+    "examples/custom_certificate/variables.tf",
+    "examples/firewall/main.tf",
+    "examples/firewall/output.tf",
+    "examples/firewall/variables.tf",
+    "examples/instances/main.tf",
+    "examples/instances/variables.tf",
+    "examples/integration/main.tf",
+    "examples/integration/output.tf",
+    "examples/integration/variables.tf",
+    "examples/oauth2_configuration/main.tf",
+    "examples/oauth2_configuration/variables.tf",
+    "examples/plugins/main.tf",
+    "examples/plugins/output.tf",
+    "examples/plugins/variables.tf",
+    "examples/vpc_connect/main.tf",
+    "examples/vpc_connect/variables.tf",
+    "examples/vpc_peering_aws/main.tf",
+    "examples/vpc_peering_aws/output.tf",
+    "examples/vpc_peering_aws/variables.tf",
+    "examples/vpc_peering_gcp/main.tf"
+  ],
+  "key": "cloudamqp",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/cloudamqp/cloudamqp/1.53.0/docs",
+  "published_at": "2026-11-13T09:56:39.02892Z",
+  "registry": "https://registry.terraform.io/v1/providers/cloudamqp/cloudamqp/1.53.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/account.md",
+      "slug": "account",
+      "subcategory": "",
+      "title": "account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/account_vpcs.md",
+      "slug": "account_vpcs",
+      "subcategory": "",
+      "title": "account_vpcs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/alarm.md",
+      "slug": "alarm",
+      "subcategory": "",
+      "title": "alarm"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/alarms.md",
+      "slug": "alarms",
+      "subcategory": "",
+      "title": "alarms"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/credentials.md",
+      "slug": "credentials",
+      "subcategory": "",
+      "title": "credentials"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/instance.md",
+      "slug": "instance",
+      "subcategory": "",
+      "title": "instance"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/nodes.md",
+      "slug": "nodes",
+      "subcategory": "",
+      "title": "nodes"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/notification.md",
+      "slug": "notification",
+      "subcategory": "",
+      "title": "notification"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/notifications.md",
+      "slug": "notifications",
+      "subcategory": "",
+      "title": "notifications"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/plugins.md",
+      "slug": "plugins",
+      "subcategory": "",
+      "title": "plugins"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/plugins_community.md",
+      "slug": "plugins_community",
+      "subcategory": "",
+      "title": "plugins_community"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/upgradable_versions.md",
+      "slug": "upgradable_versions",
+      "subcategory": "",
+      "title": "upgradable_versions"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_gcp_info.md",
+      "slug": "vpc_gcp_info",
+      "subcategory": "",
+      "title": "vpc_gcp_info"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vpc_info.md",
+      "slug": "vpc_info",
+      "subcategory": "",
+      "title": "vpc_info"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/info_http_api.md",
+      "slug": "info_http_api",
+      "subcategory": "info",
+      "title": "Message Broker HTTP API"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/info_lavinmq_shared_to_dedicated.md",
+      "slug": "info_lavinmq_shared_to_dedicated",
+      "subcategory": "info",
+      "title": "CloudAMQP: LavinMQ shared to dedicated upgrade"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/info_managed_vpc.md",
+      "slug": "info_managed_vpc",
+      "subcategory": "info",
+      "title": "CloudAMQP: Managed VPC"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/info_marketplace_migration.md",
+      "slug": "info_marketplace_migration",
+      "subcategory": "info",
+      "title": "Marketplace migration"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/info_plan.md",
+      "slug": "info_plan",
+      "subcategory": "info",
+      "title": "CloudAMQP: subscription plans"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/info_region.md",
+      "slug": "info_region",
+      "subcategory": "info",
+      "title": "CloudAMQP: instance regions"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/info_vpc_existing.md",
+      "slug": "info_vpc_existing",
+      "subcategory": "info",
+      "title": "CloudAMQP: Create instance in existing VPC"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/account_action.md",
+      "slug": "account_action",
+      "subcategory": "",
+      "title": "account_action"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/alarm.md",
+      "slug": "alarm",
+      "subcategory": "",
+      "title": "alarm"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/custom_certificate.md",
+      "slug": "custom_certificate",
+      "subcategory": "",
+      "title": "custom_certificate"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/custom_domain.md",
+      "slug": "custom_domain",
+      "subcategory": "",
+      "title": "custom_domain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/extra_disk_size.md",
+      "slug": "extra_disk_size",
+      "subcategory": "",
+      "title": "extra_disk_size"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/instance.md",
+      "slug": "instance",
+      "subcategory": "",
+      "title": "instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_aws_eventbridge.md",
+      "slug": "integration_aws_eventbridge",
+      "subcategory": "",
+      "title": "integration_aws_eventbridge"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_log.md",
+      "slug": "integration_log",
+      "subcategory": "",
+      "title": "integration_log"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_log_agent.md",
+      "slug": "integration_log_agent",
+      "subcategory": "",
+      "title": "integration_log_agent"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_metric.md",
+      "slug": "integration_metric",
+      "subcategory": "",
+      "title": "integration_metric"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/integration_metric_prometheus.md",
+      "slug": "integration_metric_prometheus",
+      "subcategory": "",
+      "title": "integration_metric_prometheus"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/maintenance_window.md",
+      "slug": "maintenance_window",
+      "subcategory": "",
+      "title": "maintenance_window"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/node_actions.md",
+      "slug": "node_actions",
+      "subcategory": "",
+      "title": "node_actions"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/notification.md",
+      "slug": "notification",
+      "subcategory": "",
+      "title": "notification"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/oauth2_configuration.md",
+      "slug": "oauth2_configuration",
+      "subcategory": "",
+      "title": "oauth2_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/plugin.md",
+      "slug": "plugin",
+      "subcategory": "",
+      "title": "plugin"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/plugin_batch.md",
+      "slug": "plugin_batch",
+      "subcategory": "",
+      "title": "plugin_batch"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/plugin_community.md",
+      "slug": "plugin_community",
+      "subcategory": "",
+      "title": "plugin_community"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/privatelink_aws.md",
+      "slug": "privatelink_aws",
+      "subcategory": "",
+      "title": "privatelink_aws"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/privatelink_azure.md",
+      "slug": "privatelink_azure",
+      "subcategory": "",
+      "title": "privatelink_azure"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/rabbitmq_configuration.md",
+      "slug": "rabbitmq_configuration",
+      "subcategory": "",
+      "title": "rabbitmq_configuration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/security_firewall.md",
+      "slug": "security_firewall",
+      "subcategory": "",
+      "title": "security_firewall"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/team_member.md",
+      "slug": "team_member",
+      "subcategory": "",
+      "title": "team_member"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/trust_store.md",
+      "slug": "trust_store",
+      "subcategory": "",
+      "title": "trust_store"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/upgrade_lavinmq.md",
+      "slug": "upgrade_lavinmq",
+      "subcategory": "",
+      "title": "upgrade_lavinmq"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/upgrade_rabbitmq.md",
+      "slug": "upgrade_rabbitmq",
+      "subcategory": "",
+      "title": "upgrade_rabbitmq"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc.md",
+      "slug": "vpc",
+      "subcategory": "",
+      "title": "vpc"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_connect.md",
+      "slug": "vpc_connect",
+      "subcategory": "",
+      "title": "vpc_connect"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_gcp_peering.md",
+      "slug": "vpc_gcp_peering",
+      "subcategory": "",
+      "title": "vpc_gcp_peering"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vpc_peering.md",
+      "slug": "vpc_peering",
+      "subcategory": "",
+      "title": "vpc_peering"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/webhook.md",
+      "slug": "webhook",
+      "subcategory": "",
+      "title": "webhook"
+    }
+  ],
+  "registry_docs_count": 53,
+  "repo": "cloudamqp/terraform-provider-cloudamqp",
+  "revision": "v1.53.0",
+  "sdk": "https://github.com/cloudamqp/terraform-provider-cloudamqp",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

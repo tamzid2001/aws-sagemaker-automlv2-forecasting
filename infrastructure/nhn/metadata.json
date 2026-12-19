@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "8c1f7f82925d9b26c54438e15ab7c8d9922672b61ae537954a9ec30b0e0c5ed6",
+  "category": "Regional IaaS",
+  "data_sources": 54,
+  "display_name": "NHN Cloud",
+  "download_url": "https://github.com/nhn-cloud/terraform-provider-nhncloud/releases/download/v1.0.10/terraform-provider-nhncloud_1.0.10_linux_amd64.zip",
+  "downloads": 51001,
+  "ephemeral_resources": 0,
+  "families": 16,
+  "functions": 0,
+  "key": "nhn",
+  "name": "NHN Cloud",
+  "provider_required": [],
+  "published_at": "2026-08-25T00:47:09Z",
+  "registry": "https://registry.terraform.io/providers/nhn-cloud/nhncloud/1.0.10/docs",
+  "repo": "https://github.com/nhn-cloud/terraform-provider-nhncloud",
+  "resources": 111,
+  "schema_sha256": "9892af382db2eadbbac24e813c164f2282df6c2131c77ec3b7440c3c0bd34144",
+  "source": "nhn-cloud/nhncloud",
+  "source_index": {
+    "documentation_paths": 43,
+    "example_paths": 11,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 43,
+    "revision": "v1.0.10",
+    "tree_sha": "60dfdf570e5363f4da99ad47185e826a810e61bb",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "nhncloud_dns_zone_v2",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "nhncloud_dns_zone_v2",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "1.0.10"
+}

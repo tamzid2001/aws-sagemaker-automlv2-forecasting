@@ -1,0 +1,1 @@
+{"cloudamqp_upgradable_versions":{"attributes":{"id":{"computed":true,"type":"string"},"instance_id":{"required":true,"type":"number"},"new_erlang_version":{"computed":true,"type":"string"},"new_rabbitmq_version":{"computed":true,"type":"string"}},"blocks":{}}}

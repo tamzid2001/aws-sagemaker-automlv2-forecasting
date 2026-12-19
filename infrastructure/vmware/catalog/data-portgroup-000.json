@@ -1,0 +1,1 @@
+{"vcd_portgroup":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"},"type":{"required":true,"type":"string"}},"blocks":{}}}

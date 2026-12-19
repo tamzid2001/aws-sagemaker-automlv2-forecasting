@@ -1,0 +1,1 @@
+{"crusoe_ib_partition":{"attributes":{"ib_network_id":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"},"name":{"required":true,"type":"string"},"project_id":{"computed":true,"optional":true,"type":"string"}},"blocks":{},"deprecated":true}}

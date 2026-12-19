@@ -1,0 +1,28 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "infomaniak": {
+        "source": "infomaniak/infomaniak",
+        "version": "1.4.1"
+      }
+    }
+  },
+  "provider": {
+    "infomaniak": {
+      "token": "${var.provider_token}"
+    }
+  },
+  "data": {
+    "infomaniak_dbaas_constants": {
+      "example": {}
+    }
+  },
+  "variable": {
+    "provider_token": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"heroku_collaborator":{"attributes":{"app_id":{"required":true,"type":"string"},"email":{"required":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

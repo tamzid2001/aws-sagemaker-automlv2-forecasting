@@ -1,0 +1,1 @@
+{"mongodbatlas_private_endpoint_regional_mode":{"attributes":{"enabled":{"optional":true,"type":"bool"},"id":{"computed":true,"optional":true,"type":"string"},"project_id":{"required":true,"type":"string"}},"blocks":{}}}

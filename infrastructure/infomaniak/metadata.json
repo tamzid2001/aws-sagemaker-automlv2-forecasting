@@ -1,0 +1,47 @@
+{
+  "archive_sha256": "20dfe412137bf451ffbfe95595adaf97742f0e5a8d8e4b7087dacd0ce343ac3c",
+  "category": "Regional IaaS",
+  "data_sources": 5,
+  "display_name": "Infomaniak",
+  "download_url": "https://github.com/Infomaniak/terraform-provider-infomaniak/releases/download/v1.4.1/terraform-provider-infomaniak_1.4.1_linux_amd64.zip",
+  "downloads": 104877,
+  "ephemeral_resources": 0,
+  "families": 4,
+  "functions": 0,
+  "key": "infomaniak",
+  "name": "Infomaniak",
+  "provider_required": [
+    "token"
+  ],
+  "published_at": "2026-04-16T10:12:53Z",
+  "registry": "https://registry.terraform.io/providers/infomaniak/infomaniak/1.4.1/docs",
+  "repo": "https://github.com/Infomaniak/terraform-provider-infomaniak",
+  "resources": 6,
+  "schema_sha256": "bb5e504a3b7d0ea8d48c1ec8c0c5d3816a0ac212bad1f380b92e33e338ed38d7",
+  "source": "infomaniak/infomaniak",
+  "source_index": {
+    "documentation_paths": 12,
+    "example_paths": 15,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 12,
+    "revision": "v1.4.1",
+    "tree_sha": "c97bb9a822bb7e9f435f71c832863c882d5d7e78",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "infomaniak_dbaas_constants",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "infomaniak_dbaas_constants",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "1.4.1"
+}

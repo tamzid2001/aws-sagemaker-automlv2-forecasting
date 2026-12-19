@@ -1,0 +1,1 @@
+{"datadog_dashboard":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"},"title":{"computed":true,"type":"string"},"url":{"computed":true,"type":"string"}},"blocks":{}},"datadog_dashboard_list":{"attributes":{"id":{"computed":true,"type":"string"},"name":{"required":true,"type":"string"}},"blocks":{}}}

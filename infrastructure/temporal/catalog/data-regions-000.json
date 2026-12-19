@@ -1,0 +1,1 @@
+{"temporalcloud_regions":{"attributes":{"id":{"computed":true,"type":"string"},"regions":{"computed":true,"nested":{"attributes":{"cloud_provider":{"computed":true,"type":"string"},"cloud_provider_region":{"computed":true,"type":"string"},"id":{"computed":true,"type":"string"},"location":{"computed":true,"type":"string"}},"blocks":{},"mode":"list"}}},"blocks":{}}}

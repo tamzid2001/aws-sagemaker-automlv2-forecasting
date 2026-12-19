@@ -1,0 +1,1 @@
+{"grafana_folders":{"attributes":{"folders":{"computed":true,"type":["set",["object",{"id":"number","title":"string","uid":"string","url":"string"}]]},"id":{"computed":true,"optional":true,"type":"string"},"org_id":{"optional":true,"type":"string"}},"blocks":{}}}

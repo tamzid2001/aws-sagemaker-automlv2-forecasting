@@ -1,0 +1,1 @@
+{"proxmox_hagroup":{"attributes":{"comment":{"optional":true,"type":"string"},"group":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"},"no_failback":{"computed":true,"optional":true,"type":"bool"},"nodes":{"required":true,"type":["map","number"]},"restricted":{"computed":true,"optional":true,"type":"bool"}},"blocks":{}}}

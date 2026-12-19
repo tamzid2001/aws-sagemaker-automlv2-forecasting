@@ -1,0 +1,1 @@
+{"attributes":{"default_team_id":{"optional":true,"type":"string"},"default_team_slug":{"optional":true,"type":"string"},"endpoint":{"optional":true,"type":"string"},"token":{"optional":true,"sensitive":true,"type":"string"}},"blocks":{}}

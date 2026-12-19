@@ -1,0 +1,37 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "temporalcloud": {
+        "source": "temporalio/temporalcloud",
+        "version": "1.13.0"
+      }
+    }
+  },
+  "resource": {
+    "temporalcloud_namespace": {
+      "example": {
+        "name": "${var.sandbox_name}",
+        "regions": "${var.sandbox_regions}",
+        "retention_days": "${var.sandbox_retention_days}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_regions": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_retention_days": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

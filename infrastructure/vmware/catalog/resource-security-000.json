@@ -1,0 +1,1 @@
+{"vcd_security_tag":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"},"org":{"optional":true,"type":"string"},"vm_ids":{"required":true,"type":["set","string"]}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"clickhouse_private_endpoint_config":{"attributes":{"cloud_provider":{"required":true,"type":"string"},"endpoint_service_id":{"computed":true,"type":"string"},"region":{"required":true,"type":"string"}},"blocks":{},"deprecated":true}}

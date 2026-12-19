@@ -1,0 +1,1 @@
+{"datadog_cloud_workload_security_agent_rules":{"attributes":{"agent_rules":{"computed":true,"type":["list",["object",{"description":"string","enabled":"bool","expression":"string","id":"string","name":"string"}]]},"id":{"computed":true,"optional":true,"type":"string"}},"blocks":{},"deprecated":true}}

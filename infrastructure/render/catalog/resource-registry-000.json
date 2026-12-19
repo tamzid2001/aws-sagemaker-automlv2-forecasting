@@ -1,0 +1,1 @@
+{"render_registry_credential":{"attributes":{"auth_token":{"required":true,"sensitive":true,"type":"string"},"id":{"computed":true,"type":"string"},"name":{"required":true,"type":"string"},"registry":{"required":true,"type":"string"},"username":{"required":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"minio_prometheus_bearer_token":{"attributes":{"expires_in":{"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"limit":{"optional":true,"type":"number"},"metric_type":{"required":true,"type":"string"},"token":{"computed":true,"sensitive":true,"type":"string"},"token_expiry":{"computed":true,"type":"string"}},"blocks":{}}}

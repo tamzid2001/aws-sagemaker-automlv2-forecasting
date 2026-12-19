@@ -1,0 +1,1 @@
+{"bunnynet_account_subuser":{"attributes":{"email":{"required":true,"type":"string"},"firstname":{"required":true,"type":"string"},"id":{"computed":true,"type":"string"},"lastname":{"required":true,"type":"string"},"password":{"optional":true,"sensitive":true,"type":"string","write_only":true},"permissions":{"required":true,"type":["set","string"]}},"blocks":{}}}

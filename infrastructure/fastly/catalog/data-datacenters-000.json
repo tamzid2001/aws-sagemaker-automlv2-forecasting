@@ -1,0 +1,1 @@
+{"fastly_datacenters":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"pops":{"computed":true,"type":["list",["object",{"code":"string","group":"string","name":"string","shield":"string"}]]}},"blocks":{}}}

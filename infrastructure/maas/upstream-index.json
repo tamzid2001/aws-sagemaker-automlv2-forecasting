@@ -1,0 +1,562 @@
+{
+  "archive_sha256": "0bb69b28a4bab762ea6e9349ba2778598cc1467fc4405377813bb7c44b348649",
+  "description": "Terraform MAAS provider",
+  "docs": [
+    "docs/data-sources/boot_resources.md",
+    "docs/data-sources/boot_source.md",
+    "docs/data-sources/boot_source_selection.md",
+    "docs/data-sources/configuration.md",
+    "docs/data-sources/device.md",
+    "docs/data-sources/devices.md",
+    "docs/data-sources/fabric.md",
+    "docs/data-sources/machine.md",
+    "docs/data-sources/machines.md",
+    "docs/data-sources/network_interface_physical.md",
+    "docs/data-sources/package_repository.md",
+    "docs/data-sources/rack_controller.md",
+    "docs/data-sources/rack_controllers.md",
+    "docs/data-sources/resource_pool.md",
+    "docs/data-sources/subnet.md",
+    "docs/data-sources/vlan.md",
+    "docs/data-sources/vm_host.md",
+    "docs/data-sources/zone.md",
+    "docs/guides/tagging.md",
+    "docs/index.md",
+    "docs/resources/block_device.md",
+    "docs/resources/block_device_tag.md",
+    "docs/resources/boot_source.md",
+    "docs/resources/boot_source_selection.md",
+    "docs/resources/configuration.md",
+    "docs/resources/device.md",
+    "docs/resources/dns_domain.md",
+    "docs/resources/dns_record.md",
+    "docs/resources/fabric.md",
+    "docs/resources/instance.md",
+    "docs/resources/logical_volume.md",
+    "docs/resources/machine.md",
+    "docs/resources/network_interface_bond.md",
+    "docs/resources/network_interface_bridge.md",
+    "docs/resources/network_interface_link.md",
+    "docs/resources/network_interface_physical.md",
+    "docs/resources/network_interface_tag.md",
+    "docs/resources/network_interface_vlan.md",
+    "docs/resources/node_script.md",
+    "docs/resources/package_repository.md",
+    "docs/resources/raid.md",
+    "docs/resources/reserved_ip.md",
+    "docs/resources/resource_pool.md",
+    "docs/resources/space.md",
+    "docs/resources/ssh_keys.md",
+    "docs/resources/static_route.md",
+    "docs/resources/subnet.md",
+    "docs/resources/subnet_ip_range.md",
+    "docs/resources/tag.md",
+    "docs/resources/user.md",
+    "docs/resources/vlan.md",
+    "docs/resources/vlan_dhcp.md",
+    "docs/resources/vm_host.md",
+    "docs/resources/vm_host_machine.md",
+    "docs/resources/volume_group.md",
+    "docs/resources/zone.md"
+  ],
+  "examples": [
+    "examples/0-network.tf",
+    "examples/1-machines.tf",
+    "examples/2-vm_hosts.tf",
+    "examples/3-tags.tf",
+    "examples/4-instances.tf",
+    "examples/data-sources/maas_boot_resources/data-source.tf",
+    "examples/data-sources/maas_boot_source/data-source.tf",
+    "examples/data-sources/maas_boot_source_selection/data-source.tf",
+    "examples/data-sources/maas_configuration/data-source.tf",
+    "examples/data-sources/maas_device/data-source.tf",
+    "examples/data-sources/maas_devices/data-source.tf",
+    "examples/data-sources/maas_fabric/data-source.tf",
+    "examples/data-sources/maas_machine/data-source.tf",
+    "examples/data-sources/maas_machines/data-source.tf",
+    "examples/data-sources/maas_network_interface_physical/data-source.tf",
+    "examples/data-sources/maas_package_repository/data-source.tf",
+    "examples/data-sources/maas_rack_controller/data-source.tf",
+    "examples/data-sources/maas_rack_controllers/data-source.tf",
+    "examples/data-sources/maas_resource_pool/data-source.tf",
+    "examples/data-sources/maas_subnet/data-source.tf",
+    "examples/data-sources/maas_vlan/data-source.tf",
+    "examples/data-sources/maas_vm_host/data-source.tf",
+    "examples/data-sources/maas_zone/data-source.tf",
+    "examples/main.tf",
+    "examples/output.tf",
+    "examples/provider/provider.tf",
+    "examples/resources/maas_block_device/import.sh",
+    "examples/resources/maas_block_device/resource.tf",
+    "examples/resources/maas_block_device_tag/import.sh",
+    "examples/resources/maas_block_device_tag/resource.tf",
+    "examples/resources/maas_boot_source/resource.tf",
+    "examples/resources/maas_boot_source_selection/import.sh",
+    "examples/resources/maas_boot_source_selection/resource.tf",
+    "examples/resources/maas_configuration/resource.tf",
+    "examples/resources/maas_device/import.sh",
+    "examples/resources/maas_device/resource.tf",
+    "examples/resources/maas_dns_domain/import.sh",
+    "examples/resources/maas_dns_domain/resource.tf",
+    "examples/resources/maas_dns_record/import.sh",
+    "examples/resources/maas_dns_record/resource.tf",
+    "examples/resources/maas_fabric/import.sh",
+    "examples/resources/maas_fabric/resource.tf",
+    "examples/resources/maas_instance/import.sh",
+    "examples/resources/maas_instance/resource.tf",
+    "examples/resources/maas_logical_volume/resource.tf",
+    "examples/resources/maas_machine/import.sh",
+    "examples/resources/maas_machine/resource.tf",
+    "examples/resources/maas_network_interface_bond/import.sh",
+    "examples/resources/maas_network_interface_bond/resource.tf",
+    "examples/resources/maas_network_interface_bridge/import.sh",
+    "examples/resources/maas_network_interface_bridge/resource.tf",
+    "examples/resources/maas_network_interface_link/resource.tf",
+    "examples/resources/maas_network_interface_physical/import.sh",
+    "examples/resources/maas_network_interface_physical/resource.tf",
+    "examples/resources/maas_network_interface_tag/import.sh",
+    "examples/resources/maas_network_interface_tag/resource.tf",
+    "examples/resources/maas_network_interface_vlan/import.sh",
+    "examples/resources/maas_network_interface_vlan/resource.tf",
+    "examples/resources/maas_node_script/import.sh",
+    "examples/resources/maas_node_script/resource.tf",
+    "examples/resources/maas_package_repository/import.sh",
+    "examples/resources/maas_package_repository/resource.tf",
+    "examples/resources/maas_raid/resource.tf",
+    "examples/resources/maas_reserved_ip/import.sh",
+    "examples/resources/maas_reserved_ip/resource.tf",
+    "examples/resources/maas_resource_pool/import.sh",
+    "examples/resources/maas_resource_pool/resource.tf",
+    "examples/resources/maas_space/import.sh",
+    "examples/resources/maas_space/resource.tf",
+    "examples/resources/maas_ssh_keys/import.sh",
+    "examples/resources/maas_ssh_keys/resource.tf",
+    "examples/resources/maas_static_route/import.sh",
+    "examples/resources/maas_static_route/resource.tf",
+    "examples/resources/maas_subnet/import.sh",
+    "examples/resources/maas_subnet/resource.tf",
+    "examples/resources/maas_subnet_ip_range/import.sh",
+    "examples/resources/maas_subnet_ip_range/resource.tf",
+    "examples/resources/maas_tag/import.sh",
+    "examples/resources/maas_tag/resource.tf",
+    "examples/resources/maas_user/import.sh",
+    "examples/resources/maas_user/resource.tf",
+    "examples/resources/maas_vlan/import.sh",
+    "examples/resources/maas_vlan/resource.tf",
+    "examples/resources/maas_vlan_dhcp/resource.tf",
+    "examples/resources/maas_vm_host/import.sh",
+    "examples/resources/maas_vm_host/resource.tf",
+    "examples/resources/maas_vm_host_machine/import.sh",
+    "examples/resources/maas_vm_host_machine/resource.tf",
+    "examples/resources/maas_volume_group/import.sh",
+    "examples/resources/maas_volume_group/resource.tf",
+    "examples/resources/maas_zone/import.sh",
+    "examples/resources/maas_zone/resource.tf"
+  ],
+  "key": "maas",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/canonical/maas/2.10.0/docs",
+  "published_at": "2026-09-09T10:48:37Z",
+  "registry": "https://registry.terraform.io/v1/providers/canonical/maas/2.10.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/boot_resources.md",
+      "slug": "boot_resources",
+      "subcategory": "",
+      "title": "boot_resources"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/boot_source.md",
+      "slug": "boot_source",
+      "subcategory": "",
+      "title": "boot_source"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/boot_source_selection.md",
+      "slug": "boot_source_selection",
+      "subcategory": "",
+      "title": "boot_source_selection"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/configuration.md",
+      "slug": "configuration",
+      "subcategory": "",
+      "title": "configuration"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/device.md",
+      "slug": "device",
+      "subcategory": "",
+      "title": "device"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/devices.md",
+      "slug": "devices",
+      "subcategory": "",
+      "title": "devices"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/fabric.md",
+      "slug": "fabric",
+      "subcategory": "",
+      "title": "fabric"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/machine.md",
+      "slug": "machine",
+      "subcategory": "",
+      "title": "machine"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/machines.md",
+      "slug": "machines",
+      "subcategory": "",
+      "title": "machines"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/network_interface_physical.md",
+      "slug": "network_interface_physical",
+      "subcategory": "",
+      "title": "network_interface_physical"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/package_repository.md",
+      "slug": "package_repository",
+      "subcategory": "",
+      "title": "package_repository"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rack_controller.md",
+      "slug": "rack_controller",
+      "subcategory": "",
+      "title": "rack_controller"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rack_controllers.md",
+      "slug": "rack_controllers",
+      "subcategory": "",
+      "title": "rack_controllers"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/resource_pool.md",
+      "slug": "resource_pool",
+      "subcategory": "",
+      "title": "resource_pool"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/subnet.md",
+      "slug": "subnet",
+      "subcategory": "",
+      "title": "subnet"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vlan.md",
+      "slug": "vlan",
+      "subcategory": "",
+      "title": "vlan"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/vm_host.md",
+      "slug": "vm_host",
+      "subcategory": "",
+      "title": "vm_host"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/zone.md",
+      "slug": "zone",
+      "subcategory": "",
+      "title": "zone"
+    },
+    {
+      "category": "guides",
+      "path": "docs/guides/tagging.md",
+      "slug": "tagging",
+      "subcategory": "",
+      "title": "Resource tagging"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/block_device.md",
+      "slug": "block_device",
+      "subcategory": "",
+      "title": "block_device"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/block_device_tag.md",
+      "slug": "block_device_tag",
+      "subcategory": "",
+      "title": "block_device_tag"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/boot_source.md",
+      "slug": "boot_source",
+      "subcategory": "",
+      "title": "boot_source"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/boot_source_selection.md",
+      "slug": "boot_source_selection",
+      "subcategory": "",
+      "title": "boot_source_selection"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/configuration.md",
+      "slug": "configuration",
+      "subcategory": "",
+      "title": "configuration"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/device.md",
+      "slug": "device",
+      "subcategory": "",
+      "title": "device"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_domain.md",
+      "slug": "dns_domain",
+      "subcategory": "",
+      "title": "dns_domain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dns_record.md",
+      "slug": "dns_record",
+      "subcategory": "",
+      "title": "dns_record"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/fabric.md",
+      "slug": "fabric",
+      "subcategory": "",
+      "title": "fabric"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/instance.md",
+      "slug": "instance",
+      "subcategory": "",
+      "title": "instance"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/logical_volume.md",
+      "slug": "logical_volume",
+      "subcategory": "",
+      "title": "logical_volume"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/machine.md",
+      "slug": "machine",
+      "subcategory": "",
+      "title": "machine"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_interface_bond.md",
+      "slug": "network_interface_bond",
+      "subcategory": "",
+      "title": "network_interface_bond"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_interface_bridge.md",
+      "slug": "network_interface_bridge",
+      "subcategory": "",
+      "title": "network_interface_bridge"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_interface_link.md",
+      "slug": "network_interface_link",
+      "subcategory": "",
+      "title": "network_interface_link"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_interface_physical.md",
+      "slug": "network_interface_physical",
+      "subcategory": "",
+      "title": "network_interface_physical"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_interface_tag.md",
+      "slug": "network_interface_tag",
+      "subcategory": "",
+      "title": "network_interface_tag"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/network_interface_vlan.md",
+      "slug": "network_interface_vlan",
+      "subcategory": "",
+      "title": "network_interface_vlan"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/node_script.md",
+      "slug": "node_script",
+      "subcategory": "",
+      "title": "node_script"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/package_repository.md",
+      "slug": "package_repository",
+      "subcategory": "",
+      "title": "package_repository"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/raid.md",
+      "slug": "raid",
+      "subcategory": "",
+      "title": "raid"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/reserved_ip.md",
+      "slug": "reserved_ip",
+      "subcategory": "",
+      "title": "reserved_ip"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/resource_pool.md",
+      "slug": "resource_pool",
+      "subcategory": "",
+      "title": "resource_pool"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/space.md",
+      "slug": "space",
+      "subcategory": "",
+      "title": "space"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/ssh_keys.md",
+      "slug": "ssh_keys",
+      "subcategory": "",
+      "title": "ssh_keys"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/static_route.md",
+      "slug": "static_route",
+      "subcategory": "",
+      "title": "static_route"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/subnet.md",
+      "slug": "subnet",
+      "subcategory": "",
+      "title": "subnet"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/subnet_ip_range.md",
+      "slug": "subnet_ip_range",
+      "subcategory": "",
+      "title": "subnet_ip_range"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tag.md",
+      "slug": "tag",
+      "subcategory": "",
+      "title": "tag"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/user.md",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vlan.md",
+      "slug": "vlan",
+      "subcategory": "",
+      "title": "vlan"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vlan_dhcp.md",
+      "slug": "vlan_dhcp",
+      "subcategory": "",
+      "title": "vlan_dhcp"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vm_host.md",
+      "slug": "vm_host",
+      "subcategory": "",
+      "title": "vm_host"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/vm_host_machine.md",
+      "slug": "vm_host_machine",
+      "subcategory": "",
+      "title": "vm_host_machine"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/volume_group.md",
+      "slug": "volume_group",
+      "subcategory": "",
+      "title": "volume_group"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/zone.md",
+      "slug": "zone",
+      "subcategory": "",
+      "title": "zone"
+    }
+  ],
+  "registry_docs_count": 56,
+  "repo": "canonical/terraform-provider-maas",
+  "revision": "v2.10.0",
+  "sdk": "https://github.com/canonical/terraform-provider-maas",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

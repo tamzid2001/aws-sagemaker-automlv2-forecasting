@@ -1,0 +1,1078 @@
+{
+  "archive_sha256": "008becfa7fbb0b214ea530407c19f7a0c3a4415b24c1c6de6afcffc2d9696063",
+  "description": "",
+  "docs": [
+    "docs/data-sources/bigquery_catalog.md",
+    "docs/data-sources/bigquery_catalog_validation.md",
+    "docs/data-sources/bigquery_catalogs.md",
+    "docs/data-sources/cassandra_catalog.md",
+    "docs/data-sources/cassandra_catalog_validation.md",
+    "docs/data-sources/cassandra_catalogs.md",
+    "docs/data-sources/catalog_metadata.md",
+    "docs/data-sources/catalog_metadatas.md",
+    "docs/data-sources/catalogs.md",
+    "docs/data-sources/cluster.md",
+    "docs/data-sources/clusters.md",
+    "docs/data-sources/column.md",
+    "docs/data-sources/column_mask.md",
+    "docs/data-sources/column_masks.md",
+    "docs/data-sources/columns.md",
+    "docs/data-sources/cross_account_iam_role_metadatas.md",
+    "docs/data-sources/cross_account_iam_roles.md",
+    "docs/data-sources/data_domain.md",
+    "docs/data-sources/data_domains.md",
+    "docs/data-sources/data_product.md",
+    "docs/data-sources/data_products.md",
+    "docs/data-sources/data_quality_check.md",
+    "docs/data-sources/data_quality_checks.md",
+    "docs/data-sources/data_quality_evaluation.md",
+    "docs/data-sources/data_quality_schedule.md",
+    "docs/data-sources/data_quality_schedules.md",
+    "docs/data-sources/data_quality_summaries.md",
+    "docs/data-sources/data_quality_summary.md",
+    "docs/data-sources/evaluations.md",
+    "docs/data-sources/file_ingest_source.md",
+    "docs/data-sources/file_ingest_sources.md",
+    "docs/data-sources/gcs_catalog.md",
+    "docs/data-sources/gcs_catalog_validation.md",
+    "docs/data-sources/gcs_catalogs.md",
+    "docs/data-sources/groups.md",
+    "docs/data-sources/kafka_ingest_source.md",
+    "docs/data-sources/kafka_ingest_sources.md",
+    "docs/data-sources/live_table.md",
+    "docs/data-sources/live_tables.md",
+    "docs/data-sources/mongodb_catalog.md",
+    "docs/data-sources/mongodb_catalog_validation.md",
+    "docs/data-sources/mongodb_catalogs.md",
+    "docs/data-sources/mysql_catalog.md",
+    "docs/data-sources/mysql_catalog_validation.md",
+    "docs/data-sources/mysql_catalogs.md",
+    "docs/data-sources/opensearch_catalog.md",
+    "docs/data-sources/opensearch_catalog_validation.md",
+    "docs/data-sources/opensearch_catalogs.md",
+    "docs/data-sources/policies.md",
+    "docs/data-sources/policy.md",
+    "docs/data-sources/postgresql_catalog.md",
+    "docs/data-sources/postgresql_catalog_validation.md",
+    "docs/data-sources/postgresql_catalogs.md",
+    "docs/data-sources/privatelink.md",
+    "docs/data-sources/privatelinks.md",
+    "docs/data-sources/redshift_catalog.md",
+    "docs/data-sources/redshift_catalog_validation.md",
+    "docs/data-sources/redshift_catalogs.md",
+    "docs/data-sources/role.md",
+    "docs/data-sources/role_privilege_grants.md",
+    "docs/data-sources/rolegrant.md",
+    "docs/data-sources/rolegrants.md",
+    "docs/data-sources/roles.md",
+    "docs/data-sources/row_filter.md",
+    "docs/data-sources/row_filters.md",
+    "docs/data-sources/s3_catalog.md",
+    "docs/data-sources/s3_catalog_validation.md",
+    "docs/data-sources/s3_catalogs.md",
+    "docs/data-sources/schema.md",
+    "docs/data-sources/schemas.md",
+    "docs/data-sources/service_account.md",
+    "docs/data-sources/service_accounts.md",
+    "docs/data-sources/snowflake_catalog.md",
+    "docs/data-sources/snowflake_catalog_validation.md",
+    "docs/data-sources/snowflake_catalogs.md",
+    "docs/data-sources/sqlserver_catalog.md",
+    "docs/data-sources/sqlserver_catalog_validation.md",
+    "docs/data-sources/sqlserver_catalogs.md",
+    "docs/data-sources/table.md",
+    "docs/data-sources/tables.md",
+    "docs/data-sources/tag.md",
+    "docs/data-sources/tags.md",
+    "docs/data-sources/usage_example.md",
+    "docs/data-sources/usage_examples.md",
+    "docs/data-sources/user.md",
+    "docs/data-sources/users.md",
+    "docs/index.md",
+    "docs/resources/bigquery_catalog.md",
+    "docs/resources/cassandra_catalog.md",
+    "docs/resources/cluster.md",
+    "docs/resources/column_mask.md",
+    "docs/resources/cross_account_iam_role.md",
+    "docs/resources/data_domain.md",
+    "docs/resources/data_product.md",
+    "docs/resources/data_quality_check.md",
+    "docs/resources/data_quality_schedule.md",
+    "docs/resources/evaluation.md",
+    "docs/resources/file_ingest_source.md",
+    "docs/resources/gcs_catalog.md",
+    "docs/resources/kafka_ingest_source.md",
+    "docs/resources/live_table.md",
+    "docs/resources/mongodb_catalog.md",
+    "docs/resources/mysql_catalog.md",
+    "docs/resources/opensearch_catalog.md",
+    "docs/resources/policy.md",
+    "docs/resources/postgresql_catalog.md",
+    "docs/resources/redshift_catalog.md",
+    "docs/resources/role.md",
+    "docs/resources/role_grant.md",
+    "docs/resources/role_privilege_grant.md",
+    "docs/resources/row_filter.md",
+    "docs/resources/s3_catalog.md",
+    "docs/resources/service_account.md",
+    "docs/resources/service_account_password.md",
+    "docs/resources/snowflake_catalog.md",
+    "docs/resources/sqlserver_catalog.md",
+    "docs/resources/tag.md",
+    "docs/resources/usage_example.md"
+  ],
+  "examples": [
+    "examples/bigquery_catalog/main.tf",
+    "examples/bigquery_catalog/variables.tf",
+    "examples/bigquery_catalogs/main.tf",
+    "examples/cassandra_catalog/main.tf",
+    "examples/cassandra_catalogs/main.tf",
+    "examples/catalog_metadatas/main.tf",
+    "examples/catalogs/main.tf",
+    "examples/cluster/main.tf",
+    "examples/column/main.tf",
+    "examples/column/variables.tf",
+    "examples/column_mask/main.tf",
+    "examples/columns/main.tf",
+    "examples/comprehensive/main.tf",
+    "examples/cross_account_iam_role/main.tf",
+    "examples/cross_account_iam_role_metadatas/main.tf",
+    "examples/cross_account_iam_role_metadatas/variables.tf",
+    "examples/data_domain/main.tf",
+    "examples/data_domains/main.tf",
+    "examples/data_governance/main.tf",
+    "examples/data_product/main.tf",
+    "examples/data_products/main.tf",
+    "examples/data_quality_check/main.tf",
+    "examples/data_quality_checks/main.tf",
+    "examples/data_quality_schedule/main.tf",
+    "examples/data_quality_schedules/main.tf",
+    "examples/data_quality_summaries/main.tf",
+    "examples/data_quality_summaries/variables.tf",
+    "examples/data_quality_summary/main.tf",
+    "examples/data_quality_summary/variables.tf",
+    "examples/evaluation/main.tf",
+    "examples/evaluations/main.tf",
+    "examples/file_ingest_source/main.tf",
+    "examples/file_ingest_sources/main.tf",
+    "examples/gcs_catalog/main.tf",
+    "examples/gcs_catalog/variables.tf",
+    "examples/gcs_catalogs/main.tf",
+    "examples/groups/main.tf",
+    "examples/kafka_ingest_source/main.tf",
+    "examples/kafka_ingest_sources/main.tf",
+    "examples/live_table/main.tf",
+    "examples/live_tables/main.tf",
+    "examples/mongodb_catalog/main.tf",
+    "examples/mongodb_catalogs/main.tf",
+    "examples/mysql_catalog/main.tf",
+    "examples/mysql_catalog/variables.tf",
+    "examples/mysql_catalogs/main.tf",
+    "examples/opensearch_catalog/main.tf",
+    "examples/opensearch_catalogs/main.tf",
+    "examples/plural_data_sources/examples/debug_clusters/main.tf",
+    "examples/plural_data_sources/main.tf",
+    "examples/policy/main.tf",
+    "examples/postgresql_catalog/main.tf",
+    "examples/postgresql_catalog/variables.tf",
+    "examples/postgresql_catalogs/main.tf",
+    "examples/privatelink/main.tf",
+    "examples/privatelink/variables.tf",
+    "examples/privatelinks/main.tf",
+    "examples/privatelinks/variables.tf",
+    "examples/provider/provider.tf",
+    "examples/redshift_catalog/main.tf",
+    "examples/redshift_catalogs/main.tf",
+    "examples/resources/galaxy_bigquery_catalog/import.sh",
+    "examples/resources/galaxy_cassandra_catalog/import.sh",
+    "examples/resources/galaxy_cluster/import.sh",
+    "examples/resources/galaxy_column_mask/import.sh",
+    "examples/resources/galaxy_cross_account_iam_role/import.sh",
+    "examples/resources/galaxy_data_product/import.sh",
+    "examples/resources/galaxy_gcs_catalog/import.sh",
+    "examples/resources/galaxy_mongodb_catalog/import.sh",
+    "examples/resources/galaxy_mysql_catalog/import.sh",
+    "examples/resources/galaxy_opensearch_catalog/import.sh",
+    "examples/resources/galaxy_policy/import.sh",
+    "examples/resources/galaxy_postgresql_catalog/import.sh",
+    "examples/resources/galaxy_redshift_catalog/import.sh",
+    "examples/resources/galaxy_role/import.sh",
+    "examples/resources/galaxy_role_grant/import.sh",
+    "examples/resources/galaxy_role_privilege_grant/import.sh",
+    "examples/resources/galaxy_row_filter/import.sh",
+    "examples/resources/galaxy_s3_catalog/import.sh",
+    "examples/resources/galaxy_service_account/import.sh",
+    "examples/resources/galaxy_service_account_password/import.sh",
+    "examples/resources/galaxy_snowflake_catalog/import.sh",
+    "examples/resources/galaxy_sqlserver_catalog/import.sh",
+    "examples/resources/galaxy_tag/import.sh",
+    "examples/role/main.tf",
+    "examples/role_grant/main.tf",
+    "examples/role_privilege_grant/main.tf",
+    "examples/role_privilege_grants/main.tf",
+    "examples/rolegrant/main.tf",
+    "examples/rolegrant/variables.tf",
+    "examples/rolegrants/main.tf",
+    "examples/row_filter/main.tf",
+    "examples/s3_catalog/main.tf",
+    "examples/s3_catalog/variables.tf",
+    "examples/s3_catalogs/main.tf",
+    "examples/schema/main.tf",
+    "examples/schema/variables.tf",
+    "examples/schemas/main.tf",
+    "examples/service_account/main.tf",
+    "examples/service_account_password/main.tf",
+    "examples/service_account_password/variables.tf",
+    "examples/snowflake_catalog/main.tf",
+    "examples/snowflake_catalog/variables.tf",
+    "examples/snowflake_catalogs/main.tf",
+    "examples/sqlserver_catalog/main.tf",
+    "examples/sqlserver_catalogs/main.tf",
+    "examples/table/main.tf",
+    "examples/table/variables.tf",
+    "examples/tables/main.tf",
+    "examples/tag/main.tf",
+    "examples/usage_example/main.tf",
+    "examples/usage_examples/main.tf"
+  ],
+  "key": "starburst",
+  "method": "registry release metadata and exact version source archive path index",
+  "official_docs": "https://registry.terraform.io/providers/starburstdata/galaxy/0.44.0/docs",
+  "published_at": "2026-12-18T21:43:47.908864Z",
+  "registry": "https://registry.terraform.io/v1/providers/starburstdata/galaxy/0.44.0",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/bigquery_catalog.md",
+      "slug": "bigquery_catalog",
+      "subcategory": "",
+      "title": "bigquery_catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/bigquery_catalogs.md",
+      "slug": "bigquery_catalogs",
+      "subcategory": "",
+      "title": "bigquery_catalogs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/bigquery_catalog_validation.md",
+      "slug": "bigquery_catalog_validation",
+      "subcategory": "",
+      "title": "bigquery_catalog_validation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cassandra_catalog.md",
+      "slug": "cassandra_catalog",
+      "subcategory": "",
+      "title": "cassandra_catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cassandra_catalogs.md",
+      "slug": "cassandra_catalogs",
+      "subcategory": "",
+      "title": "cassandra_catalogs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cassandra_catalog_validation.md",
+      "slug": "cassandra_catalog_validation",
+      "subcategory": "",
+      "title": "cassandra_catalog_validation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/catalog_metadata.md",
+      "slug": "catalog_metadata",
+      "subcategory": "",
+      "title": "catalog_metadata"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/catalog_metadatas.md",
+      "slug": "catalog_metadatas",
+      "subcategory": "",
+      "title": "catalog_metadatas"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/catalogs.md",
+      "slug": "catalogs",
+      "subcategory": "",
+      "title": "catalogs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cluster.md",
+      "slug": "cluster",
+      "subcategory": "",
+      "title": "cluster"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/clusters.md",
+      "slug": "clusters",
+      "subcategory": "",
+      "title": "clusters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/column.md",
+      "slug": "column",
+      "subcategory": "",
+      "title": "column"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/column_mask.md",
+      "slug": "column_mask",
+      "subcategory": "",
+      "title": "column_mask"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/column_masks.md",
+      "slug": "column_masks",
+      "subcategory": "",
+      "title": "column_masks"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/columns.md",
+      "slug": "columns",
+      "subcategory": "",
+      "title": "columns"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cross_account_iam_role_metadatas.md",
+      "slug": "cross_account_iam_role_metadatas",
+      "subcategory": "",
+      "title": "cross_account_iam_role_metadatas"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/cross_account_iam_roles.md",
+      "slug": "cross_account_iam_roles",
+      "subcategory": "",
+      "title": "cross_account_iam_roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/data_domain.md",
+      "slug": "data_domain",
+      "subcategory": "",
+      "title": "data_domain"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/data_domains.md",
+      "slug": "data_domains",
+      "subcategory": "",
+      "title": "data_domains"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/data_product.md",
+      "slug": "data_product",
+      "subcategory": "",
+      "title": "data_product"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/data_products.md",
+      "slug": "data_products",
+      "subcategory": "",
+      "title": "data_products"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/data_quality_check.md",
+      "slug": "data_quality_check",
+      "subcategory": "",
+      "title": "data_quality_check"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/data_quality_checks.md",
+      "slug": "data_quality_checks",
+      "subcategory": "",
+      "title": "data_quality_checks"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/data_quality_evaluation.md",
+      "slug": "data_quality_evaluation",
+      "subcategory": "",
+      "title": "data_quality_evaluation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/data_quality_schedule.md",
+      "slug": "data_quality_schedule",
+      "subcategory": "",
+      "title": "data_quality_schedule"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/data_quality_schedules.md",
+      "slug": "data_quality_schedules",
+      "subcategory": "",
+      "title": "data_quality_schedules"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/data_quality_summaries.md",
+      "slug": "data_quality_summaries",
+      "subcategory": "",
+      "title": "data_quality_summaries"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/data_quality_summary.md",
+      "slug": "data_quality_summary",
+      "subcategory": "",
+      "title": "data_quality_summary"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/evaluations.md",
+      "slug": "evaluations",
+      "subcategory": "",
+      "title": "evaluations"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/file_ingest_source.md",
+      "slug": "file_ingest_source",
+      "subcategory": "",
+      "title": "file_ingest_source"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/file_ingest_sources.md",
+      "slug": "file_ingest_sources",
+      "subcategory": "",
+      "title": "file_ingest_sources"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/gcs_catalog.md",
+      "slug": "gcs_catalog",
+      "subcategory": "",
+      "title": "gcs_catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/gcs_catalogs.md",
+      "slug": "gcs_catalogs",
+      "subcategory": "",
+      "title": "gcs_catalogs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/gcs_catalog_validation.md",
+      "slug": "gcs_catalog_validation",
+      "subcategory": "",
+      "title": "gcs_catalog_validation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/groups.md",
+      "slug": "groups",
+      "subcategory": "",
+      "title": "groups"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kafka_ingest_source.md",
+      "slug": "kafka_ingest_source",
+      "subcategory": "",
+      "title": "kafka_ingest_source"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kafka_ingest_sources.md",
+      "slug": "kafka_ingest_sources",
+      "subcategory": "",
+      "title": "kafka_ingest_sources"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/live_table.md",
+      "slug": "live_table",
+      "subcategory": "",
+      "title": "live_table"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/live_tables.md",
+      "slug": "live_tables",
+      "subcategory": "",
+      "title": "live_tables"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mongodb_catalog.md",
+      "slug": "mongodb_catalog",
+      "subcategory": "",
+      "title": "mongodb_catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mongodb_catalogs.md",
+      "slug": "mongodb_catalogs",
+      "subcategory": "",
+      "title": "mongodb_catalogs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mongodb_catalog_validation.md",
+      "slug": "mongodb_catalog_validation",
+      "subcategory": "",
+      "title": "mongodb_catalog_validation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_catalog.md",
+      "slug": "mysql_catalog",
+      "subcategory": "",
+      "title": "mysql_catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_catalogs.md",
+      "slug": "mysql_catalogs",
+      "subcategory": "",
+      "title": "mysql_catalogs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/mysql_catalog_validation.md",
+      "slug": "mysql_catalog_validation",
+      "subcategory": "",
+      "title": "mysql_catalog_validation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/opensearch_catalog.md",
+      "slug": "opensearch_catalog",
+      "subcategory": "",
+      "title": "opensearch_catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/opensearch_catalogs.md",
+      "slug": "opensearch_catalogs",
+      "subcategory": "",
+      "title": "opensearch_catalogs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/opensearch_catalog_validation.md",
+      "slug": "opensearch_catalog_validation",
+      "subcategory": "",
+      "title": "opensearch_catalog_validation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/policies.md",
+      "slug": "policies",
+      "subcategory": "",
+      "title": "policies"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/policy.md",
+      "slug": "policy",
+      "subcategory": "",
+      "title": "policy"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgresql_catalog.md",
+      "slug": "postgresql_catalog",
+      "subcategory": "",
+      "title": "postgresql_catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgresql_catalogs.md",
+      "slug": "postgresql_catalogs",
+      "subcategory": "",
+      "title": "postgresql_catalogs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/postgresql_catalog_validation.md",
+      "slug": "postgresql_catalog_validation",
+      "subcategory": "",
+      "title": "postgresql_catalog_validation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/privatelink.md",
+      "slug": "privatelink",
+      "subcategory": "",
+      "title": "privatelink"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/privatelinks.md",
+      "slug": "privatelinks",
+      "subcategory": "",
+      "title": "privatelinks"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/redshift_catalog.md",
+      "slug": "redshift_catalog",
+      "subcategory": "",
+      "title": "redshift_catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/redshift_catalogs.md",
+      "slug": "redshift_catalogs",
+      "subcategory": "",
+      "title": "redshift_catalogs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/redshift_catalog_validation.md",
+      "slug": "redshift_catalog_validation",
+      "subcategory": "",
+      "title": "redshift_catalog_validation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/role.md",
+      "slug": "role",
+      "subcategory": "",
+      "title": "role"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rolegrant.md",
+      "slug": "rolegrant",
+      "subcategory": "",
+      "title": "rolegrant"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/rolegrants.md",
+      "slug": "rolegrants",
+      "subcategory": "",
+      "title": "rolegrants"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/role_privilege_grants.md",
+      "slug": "role_privilege_grants",
+      "subcategory": "",
+      "title": "role_privilege_grants"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/roles.md",
+      "slug": "roles",
+      "subcategory": "",
+      "title": "roles"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/row_filter.md",
+      "slug": "row_filter",
+      "subcategory": "",
+      "title": "row_filter"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/row_filters.md",
+      "slug": "row_filters",
+      "subcategory": "",
+      "title": "row_filters"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_catalog.md",
+      "slug": "s3_catalog",
+      "subcategory": "",
+      "title": "s3_catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_catalogs.md",
+      "slug": "s3_catalogs",
+      "subcategory": "",
+      "title": "s3_catalogs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/s3_catalog_validation.md",
+      "slug": "s3_catalog_validation",
+      "subcategory": "",
+      "title": "s3_catalog_validation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/schema.md",
+      "slug": "schema",
+      "subcategory": "",
+      "title": "schema"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/schemas.md",
+      "slug": "schemas",
+      "subcategory": "",
+      "title": "schemas"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service_account.md",
+      "slug": "service_account",
+      "subcategory": "",
+      "title": "service_account"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/service_accounts.md",
+      "slug": "service_accounts",
+      "subcategory": "",
+      "title": "service_accounts"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/snowflake_catalog.md",
+      "slug": "snowflake_catalog",
+      "subcategory": "",
+      "title": "snowflake_catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/snowflake_catalogs.md",
+      "slug": "snowflake_catalogs",
+      "subcategory": "",
+      "title": "snowflake_catalogs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/snowflake_catalog_validation.md",
+      "slug": "snowflake_catalog_validation",
+      "subcategory": "",
+      "title": "snowflake_catalog_validation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sqlserver_catalog.md",
+      "slug": "sqlserver_catalog",
+      "subcategory": "",
+      "title": "sqlserver_catalog"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sqlserver_catalogs.md",
+      "slug": "sqlserver_catalogs",
+      "subcategory": "",
+      "title": "sqlserver_catalogs"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/sqlserver_catalog_validation.md",
+      "slug": "sqlserver_catalog_validation",
+      "subcategory": "",
+      "title": "sqlserver_catalog_validation"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/table.md",
+      "slug": "table",
+      "subcategory": "",
+      "title": "table"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tables.md",
+      "slug": "tables",
+      "subcategory": "",
+      "title": "tables"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tag.md",
+      "slug": "tag",
+      "subcategory": "",
+      "title": "tag"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/tags.md",
+      "slug": "tags",
+      "subcategory": "",
+      "title": "tags"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/usage_example.md",
+      "slug": "usage_example",
+      "subcategory": "",
+      "title": "usage_example"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/usage_examples.md",
+      "slug": "usage_examples",
+      "subcategory": "",
+      "title": "usage_examples"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/user.md",
+      "slug": "user",
+      "subcategory": "",
+      "title": "user"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/users.md",
+      "slug": "users",
+      "subcategory": "",
+      "title": "users"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/bigquery_catalog.md",
+      "slug": "bigquery_catalog",
+      "subcategory": "",
+      "title": "bigquery_catalog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cassandra_catalog.md",
+      "slug": "cassandra_catalog",
+      "subcategory": "",
+      "title": "cassandra_catalog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cluster.md",
+      "slug": "cluster",
+      "subcategory": "",
+      "title": "cluster"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/column_mask.md",
+      "slug": "column_mask",
+      "subcategory": "",
+      "title": "column_mask"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/cross_account_iam_role.md",
+      "slug": "cross_account_iam_role",
+      "subcategory": "",
+      "title": "cross_account_iam_role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/data_domain.md",
+      "slug": "data_domain",
+      "subcategory": "",
+      "title": "data_domain"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/data_product.md",
+      "slug": "data_product",
+      "subcategory": "",
+      "title": "data_product"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/data_quality_check.md",
+      "slug": "data_quality_check",
+      "subcategory": "",
+      "title": "data_quality_check"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/data_quality_schedule.md",
+      "slug": "data_quality_schedule",
+      "subcategory": "",
+      "title": "data_quality_schedule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/evaluation.md",
+      "slug": "evaluation",
+      "subcategory": "",
+      "title": "evaluation"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/file_ingest_source.md",
+      "slug": "file_ingest_source",
+      "subcategory": "",
+      "title": "file_ingest_source"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/gcs_catalog.md",
+      "slug": "gcs_catalog",
+      "subcategory": "",
+      "title": "gcs_catalog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kafka_ingest_source.md",
+      "slug": "kafka_ingest_source",
+      "subcategory": "",
+      "title": "kafka_ingest_source"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/live_table.md",
+      "slug": "live_table",
+      "subcategory": "",
+      "title": "live_table"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mongodb_catalog.md",
+      "slug": "mongodb_catalog",
+      "subcategory": "",
+      "title": "mongodb_catalog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/mysql_catalog.md",
+      "slug": "mysql_catalog",
+      "subcategory": "",
+      "title": "mysql_catalog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/opensearch_catalog.md",
+      "slug": "opensearch_catalog",
+      "subcategory": "",
+      "title": "opensearch_catalog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/policy.md",
+      "slug": "policy",
+      "subcategory": "",
+      "title": "policy"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/postgresql_catalog.md",
+      "slug": "postgresql_catalog",
+      "subcategory": "",
+      "title": "postgresql_catalog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/redshift_catalog.md",
+      "slug": "redshift_catalog",
+      "subcategory": "",
+      "title": "redshift_catalog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/role.md",
+      "slug": "role",
+      "subcategory": "",
+      "title": "role"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/role_grant.md",
+      "slug": "role_grant",
+      "subcategory": "",
+      "title": "role_grant"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/role_privilege_grant.md",
+      "slug": "role_privilege_grant",
+      "subcategory": "",
+      "title": "role_privilege_grant"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/row_filter.md",
+      "slug": "row_filter",
+      "subcategory": "",
+      "title": "row_filter"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/s3_catalog.md",
+      "slug": "s3_catalog",
+      "subcategory": "",
+      "title": "s3_catalog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account.md",
+      "slug": "service_account",
+      "subcategory": "",
+      "title": "service_account"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/service_account_password.md",
+      "slug": "service_account_password",
+      "subcategory": "",
+      "title": "service_account_password"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/snowflake_catalog.md",
+      "slug": "snowflake_catalog",
+      "subcategory": "",
+      "title": "snowflake_catalog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/sqlserver_catalog.md",
+      "slug": "sqlserver_catalog",
+      "subcategory": "",
+      "title": "sqlserver_catalog"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/tag.md",
+      "slug": "tag",
+      "subcategory": "",
+      "title": "tag"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/usage_example.md",
+      "slug": "usage_example",
+      "subcategory": "",
+      "title": "usage_example"
+    }
+  ],
+  "registry_docs_count": 118,
+  "repo": "starburstdata/terraform-provider-galaxy",
+  "revision": "v0.44.0",
+  "sdk": "https://github.com/starburstdata/terraform-provider-galaxy",
+  "skills": [],
+  "tree_sha": null,
+  "truncated": false
+}

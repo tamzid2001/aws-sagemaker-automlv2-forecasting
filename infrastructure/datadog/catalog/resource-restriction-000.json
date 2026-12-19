@@ -1,0 +1,1 @@
+{"datadog_restriction_policy":{"attributes":{"id":{"computed":true,"type":"string"},"resource_id":{"required":true,"type":"string"}},"blocks":{"bindings":{"block":{"attributes":{"principals":{"required":true,"type":["set","string"]},"relation":{"required":true,"type":"string"}},"blocks":{}},"mode":"set"}}}}

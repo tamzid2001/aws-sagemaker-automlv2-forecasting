@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "7c8c4e263480d2df45e716d88b465bd2abe86f06a838ec95838c3f378ccba812",
+  "category": "Regional IaaS",
+  "data_sources": 155,
+  "display_name": "Yandex Cloud",
+  "download_url": "https://github.com/yandex-cloud/terraform-provider-yandex/releases/download/v0.268.0/terraform-provider-yandex_0.268.0_linux_amd64.zip",
+  "downloads": 32146704,
+  "ephemeral_resources": 0,
+  "families": 47,
+  "functions": 0,
+  "key": "yandex",
+  "name": "Yandex Cloud",
+  "provider_required": [],
+  "published_at": "2026-12-18T08:13:48Z",
+  "registry": "https://registry.terraform.io/providers/yandex-cloud/yandex/0.268.0/docs",
+  "repo": "https://github.com/yandex-cloud/terraform-provider-yandex",
+  "resources": 268,
+  "schema_sha256": "6086a5e6316080e051f7b9716bdac3bb850af3cfbeb7caee58164f64a45c3e55",
+  "source": "yandex-cloud/yandex",
+  "source_index": {
+    "documentation_paths": 424,
+    "example_paths": 645,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 424,
+    "revision": "v0.268.0",
+    "tree_sha": "7c7346f37f22aaefb32c38f927d252db52752794",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "yandex_vpc_network",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "yandex_vpc_network",
+    "validated": true
+  },
+  "tier": "community",
+  "verified": true,
+  "version": "0.268.0"
+}

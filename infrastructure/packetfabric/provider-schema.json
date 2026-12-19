@@ -1,0 +1,1 @@
+{"attributes":{"host":{"optional":true,"type":"string"},"password":{"optional":true,"sensitive":true,"type":"string"},"token":{"optional":true,"sensitive":true,"type":"string"},"username":{"optional":true,"sensitive":true,"type":"string"}},"blocks":{}}

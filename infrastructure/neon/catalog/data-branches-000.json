@@ -1,0 +1,1 @@
+{"neon_branches":{"attributes":{"branches":{"computed":true,"type":["list",["object",{"id":"string","logical_size":"number","name":"string","parent_id":"string","primary":"bool"}]]},"id":{"computed":true,"optional":true,"type":"string"},"project_id":{"required":true,"type":"string"}},"blocks":{}}}

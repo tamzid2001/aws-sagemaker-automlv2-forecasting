@@ -1,0 +1,1 @@
+{"attributes":{"client_id":{"optional":true,"type":"string"},"client_secret":{"optional":true,"type":"string"},"key_file_path":{"optional":true,"type":"string"}},"blocks":{}}

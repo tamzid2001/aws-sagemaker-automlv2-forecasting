@@ -1,0 +1,1 @@
+{"attributes":{"api_key":{"optional":true,"sensitive":true,"type":"string"},"base_url":{"optional":true,"type":"string"},"graphql_url":{"optional":true,"type":"string"},"rest_v1_url":{"deprecated":true,"optional":true,"type":"string"}},"blocks":{}}

@@ -1,0 +1,768 @@
+{
+  "description": "Terraform provider for SakuraCloud",
+  "docs": [
+    "website/docs/d/apprun_application.md",
+    "website/docs/d/archive.md",
+    "website/docs/d/auto_scale.md",
+    "website/docs/d/bridge.md",
+    "website/docs/d/cdrom.md",
+    "website/docs/d/certificate_authority.md",
+    "website/docs/d/container_registry.md",
+    "website/docs/d/database.md",
+    "website/docs/d/disk.md",
+    "website/docs/d/dns.md",
+    "website/docs/d/enhanced_db.md",
+    "website/docs/d/esme.md",
+    "website/docs/d/gslb.md",
+    "website/docs/d/icon.md",
+    "website/docs/d/internet.md",
+    "website/docs/d/kms.md",
+    "website/docs/d/load_balancer.md",
+    "website/docs/d/local_router.md",
+    "website/docs/d/nfs.md",
+    "website/docs/d/note.md",
+    "website/docs/d/packet_filter.md",
+    "website/docs/d/private_host.md",
+    "website/docs/d/proxylb.md",
+    "website/docs/d/secret_manager.md",
+    "website/docs/d/secret_manager_secret.md",
+    "website/docs/d/server.md",
+    "website/docs/d/server_vnc_info.md",
+    "website/docs/d/simple_monitor.md",
+    "website/docs/d/simple_mq.md",
+    "website/docs/d/ssh_key.md",
+    "website/docs/d/subnet.md",
+    "website/docs/d/switch.md",
+    "website/docs/d/vpc_router.md",
+    "website/docs/d/webaccel.md",
+    "website/docs/d/zone.md",
+    "website/docs/guides/object_storage.md",
+    "website/docs/guides/tags.md",
+    "website/docs/index.md",
+    "website/docs/r/apprun_application.md",
+    "website/docs/r/archive.md",
+    "website/docs/r/archive_share.md",
+    "website/docs/r/auto_backup.md",
+    "website/docs/r/auto_scale.md",
+    "website/docs/r/bridge.md",
+    "website/docs/r/cdrom.md",
+    "website/docs/r/certificate_authority.md",
+    "website/docs/r/container_registry.md",
+    "website/docs/r/database.md",
+    "website/docs/r/database_read_replica.md",
+    "website/docs/r/disk.md",
+    "website/docs/r/dns.md",
+    "website/docs/r/dns_record.md",
+    "website/docs/r/enhanced_db.md",
+    "website/docs/r/esme.md",
+    "website/docs/r/gslb.md",
+    "website/docs/r/icon.md",
+    "website/docs/r/internet.md",
+    "website/docs/r/ipv4_ptr.md",
+    "website/docs/r/kms.md",
+    "website/docs/r/load_balancer.md",
+    "website/docs/r/local_router.md",
+    "website/docs/r/mobile_gateway.md",
+    "website/docs/r/nfs.md",
+    "website/docs/r/note.md",
+    "website/docs/r/packet_filter.md",
+    "website/docs/r/packet_filter_rules.md",
+    "website/docs/r/private_host.md",
+    "website/docs/r/proxylb.md",
+    "website/docs/r/proxylb_acme.md",
+    "website/docs/r/secret_manager.md",
+    "website/docs/r/secret_manager_secret.md",
+    "website/docs/r/server.md",
+    "website/docs/r/sim.md",
+    "website/docs/r/simple_monitor.md",
+    "website/docs/r/simple_mq.md",
+    "website/docs/r/ssh_key.md",
+    "website/docs/r/subnet.md",
+    "website/docs/r/switch.md",
+    "website/docs/r/vpc_router.md",
+    "website/docs/r/webaccel.md",
+    "website/docs/r/webaccel_acl.md",
+    "website/docs/r/webaccel_activation.md",
+    "website/docs/r/webaccel_certificate.md"
+  ],
+  "examples": [
+    "examples/load-balancer/main.tf",
+    "examples/server/main.tf",
+    "examples/vpc-router/main.tf",
+    "examples/webaccel/main.tf",
+    "examples/website/d/archive/archive.tf",
+    "examples/website/d/auto_scale/auto_scale.tf",
+    "examples/website/d/bridge/bridge.tf",
+    "examples/website/d/cdrom/cdrom.tf",
+    "examples/website/d/certificate_authority/certificate_authority.tf",
+    "examples/website/d/container_registry/container_registry.tf",
+    "examples/website/d/database/database.tf",
+    "examples/website/d/disk/disk.tf",
+    "examples/website/d/dns/dns.tf",
+    "examples/website/d/enhanced_db/enhanced_db.tf",
+    "examples/website/d/esme/esme.tf",
+    "examples/website/d/gslb/gslb.tf",
+    "examples/website/d/icon/icon.tf",
+    "examples/website/d/internet/internet.tf",
+    "examples/website/d/kms/kms.tf",
+    "examples/website/d/load_balancer/load_balancer.tf",
+    "examples/website/d/local_router/local_router.tf",
+    "examples/website/d/nfs/nfs.tf",
+    "examples/website/d/note/note.tf",
+    "examples/website/d/packet_filter/packet_filter.tf",
+    "examples/website/d/private_host/private_host.tf",
+    "examples/website/d/proxylb/proxylb.tf",
+    "examples/website/d/secret_manager/secret_manager.tf",
+    "examples/website/d/secret_manager_secret/secret_manager_secret.tf",
+    "examples/website/d/server/server.tf",
+    "examples/website/d/server_vnc_info/server_vnc_info.tf",
+    "examples/website/d/simple_monitor/simple_monitor.tf",
+    "examples/website/d/simple_mq/simple_mq.tf",
+    "examples/website/d/ssh_key/ssh_key.tf",
+    "examples/website/d/subnet/subnet.tf",
+    "examples/website/d/switch/switch.tf",
+    "examples/website/d/vpc_router/vpc_router.tf",
+    "examples/website/d/web_accel/zone.tf",
+    "examples/website/d/zone/zone.tf",
+    "examples/website/provider.tf",
+    "examples/website/r/archive/archive.tf",
+    "examples/website/r/archive_share/archive_share.tf",
+    "examples/website/r/auto_backup/auto_backup.tf",
+    "examples/website/r/auto_scale/auto_scale.tf",
+    "examples/website/r/bridge/bridge.tf",
+    "examples/website/r/cdrom/cdrom.tf",
+    "examples/website/r/certificate_authority/certificate_authority.tf",
+    "examples/website/r/container_registry/container_registry.tf",
+    "examples/website/r/database/database.tf",
+    "examples/website/r/database_read_replica/database_read_replica.tf",
+    "examples/website/r/disk/disk.tf",
+    "examples/website/r/dns/dns.tf",
+    "examples/website/r/dns_record/dns_record.tf",
+    "examples/website/r/enhanced_db/enhanced_db.tf",
+    "examples/website/r/esme/esme.tf",
+    "examples/website/r/gslb/gslb.tf",
+    "examples/website/r/icon/icon.tf",
+    "examples/website/r/internet/internet.tf",
+    "examples/website/r/ipv4_ptr/ipv4_ptr.tf",
+    "examples/website/r/kms/kms.tf",
+    "examples/website/r/load_balancer/load_balancer.tf",
+    "examples/website/r/local_router/local_router.tf",
+    "examples/website/r/mobile_gateway/mobile_gateway.tf",
+    "examples/website/r/nfs/nfs.tf",
+    "examples/website/r/note/note.tf",
+    "examples/website/r/packet_filter/packet_filter.tf",
+    "examples/website/r/packet_filter_rules/packet_filter_rules.tf",
+    "examples/website/r/private_host/private_host.tf",
+    "examples/website/r/proxylb/proxylb.tf",
+    "examples/website/r/proxylb_acme/proxylb_acme.tf",
+    "examples/website/r/secret_manager/secret_manager.tf",
+    "examples/website/r/secret_manager_secret/secret_manager_secret.tf",
+    "examples/website/r/server/server.tf",
+    "examples/website/r/sim/sim.tf",
+    "examples/website/r/simple_monitor/simple_monitor.tf",
+    "examples/website/r/simple_mq/simple_mq.tf",
+    "examples/website/r/ssh_key/ssh_key.tf",
+    "examples/website/r/subnet/subnet.tf",
+    "examples/website/r/switch/switch.tf",
+    "examples/website/r/vpc_router/vpc_router.tf",
+    "examples/website/r/webaccel/webaccel.tf",
+    "examples/website/r/webaccel_acl/webaccel_acl.tf",
+    "examples/website/r/webaccel_activation/webaccel_activation.tf",
+    "examples/website/r/webaccel_certificate/webaccel_certificate.tf"
+  ],
+  "key": "sakura",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/sacloud/sakuracloud/2.36.2/docs",
+  "published_at": "2026-11-10T07:06:35Z",
+  "registry": "https://registry.terraform.io/v1/providers/sacloud/sakuracloud/2.36.2",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/apprun_application.md",
+      "slug": "apprun_application",
+      "subcategory": "AppRun",
+      "title": "apprun_application"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/archive.md",
+      "slug": "archive",
+      "subcategory": "Storage",
+      "title": "archive"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/auto_scale.md",
+      "slug": "auto_scale",
+      "subcategory": "Misc",
+      "title": "auto_scale"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/bridge.md",
+      "slug": "bridge",
+      "subcategory": "Networking",
+      "title": "bridge"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/cdrom.md",
+      "slug": "cdrom",
+      "subcategory": "Storage",
+      "title": "cdrom"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/certificate_authority.md",
+      "slug": "certificate_authority",
+      "subcategory": "Lab",
+      "title": "certificate_authority"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/container_registry.md",
+      "slug": "container_registry",
+      "subcategory": "Global",
+      "title": "container_registry"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/database.md",
+      "slug": "database",
+      "subcategory": "Appliance",
+      "title": "database"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/disk.md",
+      "slug": "disk",
+      "subcategory": "Storage",
+      "title": "disk"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/dns.md",
+      "slug": "dns",
+      "subcategory": "Global",
+      "title": "dns"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/enhanced_db.md",
+      "slug": "enhanced_db",
+      "subcategory": "Lab",
+      "title": "enhanced_db"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/esme.md",
+      "slug": "esme",
+      "subcategory": "SMS",
+      "title": "esme"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/gslb.md",
+      "slug": "gslb",
+      "subcategory": "Global",
+      "title": "gslb"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/icon.md",
+      "slug": "icon",
+      "subcategory": "Misc",
+      "title": "icon"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/internet.md",
+      "slug": "internet",
+      "subcategory": "Networking",
+      "title": "internet"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/kms.md",
+      "slug": "kms",
+      "subcategory": "Global",
+      "title": "kms"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/load_balancer.md",
+      "slug": "load_balancer",
+      "subcategory": "Appliance",
+      "title": "load_balancer"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/local_router.md",
+      "slug": "local_router",
+      "subcategory": "Networking",
+      "title": "local_router"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/nfs.md",
+      "slug": "nfs",
+      "subcategory": "Appliance",
+      "title": "nfs"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/note.md",
+      "slug": "note",
+      "subcategory": "Misc",
+      "title": "note"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/packet_filter.md",
+      "slug": "packet_filter",
+      "subcategory": "Networking",
+      "title": "packet_filter"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/private_host.md",
+      "slug": "private_host",
+      "subcategory": "Compute",
+      "title": "private_host"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/proxylb.md",
+      "slug": "proxylb",
+      "subcategory": "Global",
+      "title": "proxylb"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/secret_manager.md",
+      "slug": "secret_manager",
+      "subcategory": "Global",
+      "title": "secret_manager"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/secret_manager_secret.md",
+      "slug": "secret_manager_secret",
+      "subcategory": "Global",
+      "title": "secret_manager_secret"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/server.md",
+      "slug": "server",
+      "subcategory": "Compute",
+      "title": "server"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/server_vnc_info.md",
+      "slug": "server_vnc_info",
+      "subcategory": "Compute",
+      "title": "server_vnc_info"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/simple_monitor.md",
+      "slug": "simple_monitor",
+      "subcategory": "Global",
+      "title": "simple_monitor"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/simple_mq.md",
+      "slug": "simple_mq",
+      "subcategory": "Global",
+      "title": "simple_mq"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/ssh_key.md",
+      "slug": "ssh_key",
+      "subcategory": "Misc",
+      "title": "ssh_key"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/subnet.md",
+      "slug": "subnet",
+      "subcategory": "Networking",
+      "title": "subnet"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/switch.md",
+      "slug": "switch",
+      "subcategory": "Networking",
+      "title": "switch"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/vpc_router.md",
+      "slug": "vpc_router",
+      "subcategory": "Appliance",
+      "title": "vpc_router"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/webaccel.md",
+      "slug": "webaccel",
+      "subcategory": "WebAccelerator",
+      "title": "webaccel"
+    },
+    {
+      "category": "data-sources",
+      "path": "website/docs/d/zone.md",
+      "slug": "zone",
+      "subcategory": "Provider Data Sources",
+      "title": "zone"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/object_storage.md",
+      "slug": "object_storage",
+      "subcategory": "Guides",
+      "title": "Guide: Object Storage"
+    },
+    {
+      "category": "guides",
+      "path": "website/docs/guides/tags.md",
+      "slug": "tags",
+      "subcategory": "Guides",
+      "title": "Guide: Handling of Resource Tags with SAKURA Cloud Provider"
+    },
+    {
+      "category": "overview",
+      "path": "website/docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/apprun_application.md",
+      "slug": "apprun_application",
+      "subcategory": "AppRun",
+      "title": "apprun_application"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/archive.md",
+      "slug": "archive",
+      "subcategory": "Storage",
+      "title": "archive"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/archive_share.md",
+      "slug": "archive_share",
+      "subcategory": "Storage",
+      "title": "archive_share"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/auto_backup.md",
+      "slug": "auto_backup",
+      "subcategory": "Appliance",
+      "title": "auto_backup"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/auto_scale.md",
+      "slug": "auto_scale",
+      "subcategory": "Misc",
+      "title": "auto_scale"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/bridge.md",
+      "slug": "bridge",
+      "subcategory": "Networking",
+      "title": "bridge"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/cdrom.md",
+      "slug": "cdrom",
+      "subcategory": "Storage",
+      "title": "cdrom"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/certificate_authority.md",
+      "slug": "certificate_authority",
+      "subcategory": "Lab",
+      "title": "certificate_authority"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/container_registry.md",
+      "slug": "container_registry",
+      "subcategory": "Global",
+      "title": "container_registry"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/database.md",
+      "slug": "database",
+      "subcategory": "Appliance",
+      "title": "database"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/database_read_replica.md",
+      "slug": "database_read_replica",
+      "subcategory": "Appliance",
+      "title": "database_read_replica"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/disk.md",
+      "slug": "disk",
+      "subcategory": "Storage",
+      "title": "disk"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/dns.md",
+      "slug": "dns",
+      "subcategory": "Global",
+      "title": "dns"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/dns_record.md",
+      "slug": "dns_record",
+      "subcategory": "Global",
+      "title": "dns_record"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/enhanced_db.md",
+      "slug": "enhanced_db",
+      "subcategory": "Lab",
+      "title": "enhanced_db"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/esme.md",
+      "slug": "esme",
+      "subcategory": "SMS",
+      "title": "esme"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/gslb.md",
+      "slug": "gslb",
+      "subcategory": "Global",
+      "title": "gslb"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/icon.md",
+      "slug": "icon",
+      "subcategory": "Misc",
+      "title": "icon"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/internet.md",
+      "slug": "internet",
+      "subcategory": "Networking",
+      "title": "internet"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ipv4_ptr.md",
+      "slug": "ipv4_ptr",
+      "subcategory": "Networking",
+      "title": "ipv4_ptr"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/kms.md",
+      "slug": "kms",
+      "subcategory": "Global",
+      "title": "kms"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/load_balancer.md",
+      "slug": "load_balancer",
+      "subcategory": "Appliance",
+      "title": "load_balancer"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/local_router.md",
+      "slug": "local_router",
+      "subcategory": "Networking",
+      "title": "local_router"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/mobile_gateway.md",
+      "slug": "mobile_gateway",
+      "subcategory": "SecureMobile",
+      "title": "mobile_gateway"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/nfs.md",
+      "slug": "nfs",
+      "subcategory": "Appliance",
+      "title": "nfs"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/note.md",
+      "slug": "note",
+      "subcategory": "Misc",
+      "title": "note"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/packet_filter.md",
+      "slug": "packet_filter",
+      "subcategory": "Networking",
+      "title": "packet_filter"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/packet_filter_rules.md",
+      "slug": "packet_filter_rules",
+      "subcategory": "Networking",
+      "title": "packet_filter_rules"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/private_host.md",
+      "slug": "private_host",
+      "subcategory": "Compute",
+      "title": "private_host"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/proxylb.md",
+      "slug": "proxylb",
+      "subcategory": "Global",
+      "title": "proxylb"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/proxylb_acme.md",
+      "slug": "proxylb_acme",
+      "subcategory": "Global",
+      "title": "proxylb_acme"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/secret_manager.md",
+      "slug": "secret_manager",
+      "subcategory": "Global",
+      "title": "secret_manager"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/secret_manager_secret.md",
+      "slug": "secret_manager_secret",
+      "subcategory": "Global",
+      "title": "secret_manager_secret"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/server.md",
+      "slug": "server",
+      "subcategory": "Compute",
+      "title": "server"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/sim.md",
+      "slug": "sim",
+      "subcategory": "SecureMobile",
+      "title": "sim"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/simple_monitor.md",
+      "slug": "simple_monitor",
+      "subcategory": "Global",
+      "title": "simple_monitor"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/simple_mq.md",
+      "slug": "simple_mq",
+      "subcategory": "Global",
+      "title": "simple_mq"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/ssh_key.md",
+      "slug": "ssh_key",
+      "subcategory": "Misc",
+      "title": "ssh_key"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/subnet.md",
+      "slug": "subnet",
+      "subcategory": "Networking",
+      "title": "subnet"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/switch.md",
+      "slug": "switch",
+      "subcategory": "Networking",
+      "title": "switch"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/vpc_router.md",
+      "slug": "vpc_router",
+      "subcategory": "Appliance",
+      "title": "vpc_router"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/webaccel.md",
+      "slug": "webaccel",
+      "subcategory": "WebAccelerator",
+      "title": "webaccel"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/webaccel_acl.md",
+      "slug": "webaccel_acl",
+      "subcategory": "WebAccelerator",
+      "title": "webaccel_acl"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/webaccel_activation.md",
+      "slug": "webaccel_activation",
+      "subcategory": "WebAccelerator",
+      "title": "webaccel_activation"
+    },
+    {
+      "category": "resources",
+      "path": "website/docs/r/webaccel_certificate.md",
+      "slug": "webaccel_certificate",
+      "subcategory": "WebAccelerator",
+      "title": "webaccel_certificate"
+    }
+  ],
+  "registry_docs_count": 83,
+  "repo": "sacloud/terraform-provider-sakuracloud",
+  "revision": "v2.36.2",
+  "sdk": "https://github.com/sacloud/terraform-provider-sakuracloud",
+  "skills": [],
+  "tree_sha": "7f6847add051a37cca734aa591b181f85dbc9e51",
+  "truncated": false
+}

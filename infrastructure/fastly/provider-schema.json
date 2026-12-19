@@ -1,0 +1,1 @@
+{"attributes":{"api_key":{"optional":true,"type":"string"},"base_url":{"optional":true,"type":"string"},"force_http2":{"optional":true,"type":"bool"},"no_auth":{"optional":true,"type":"bool"}},"blocks":{}}

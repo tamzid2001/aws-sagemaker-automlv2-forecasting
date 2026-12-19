@@ -1,0 +1,1 @@
+{"netlify_site":{"attributes":{"custom_domain":{"computed":true,"type":"string"},"domain_aliases":{"computed":true,"type":["list","string"]},"git_deploy_key":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"computed":true,"optional":true,"type":"string"},"team_slug":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

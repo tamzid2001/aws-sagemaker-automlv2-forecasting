@@ -1,0 +1,1 @@
+{"datadog_authn_mapping":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"key":{"required":true,"type":"string"},"role":{"optional":true,"type":"string"},"team":{"optional":true,"type":"string"},"value":{"required":true,"type":"string"}},"blocks":{}}}

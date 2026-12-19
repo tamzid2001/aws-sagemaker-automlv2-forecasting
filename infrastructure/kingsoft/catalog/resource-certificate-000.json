@@ -1,0 +1,1 @@
+{"ksyun_certificate":{"attributes":{"certificate_id":{"computed":true,"type":"string"},"certificate_name":{"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"private_key":{"required":true,"type":"string"},"public_key":{"required":true,"type":"string"}},"blocks":{}}}

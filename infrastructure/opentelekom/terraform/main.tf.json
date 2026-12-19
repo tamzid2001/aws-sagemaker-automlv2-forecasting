@@ -1,0 +1,16 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "opentelekomcloud": {
+        "source": "opentelekomcloud/opentelekomcloud",
+        "version": "1.37.16"
+      }
+    }
+  },
+  "resource": {
+    "opentelekomcloud_s3_bucket": {
+      "example": {}
+    }
+  }
+}

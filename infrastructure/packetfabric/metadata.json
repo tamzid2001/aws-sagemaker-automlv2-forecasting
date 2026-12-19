@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "2944a02505486416e416b38874f7dcbe8b8ea13073f369b21b7199dc0e5297f3",
+  "category": "Interconnection",
+  "data_sources": 31,
+  "display_name": "PacketFabric",
+  "download_url": "https://github.com/PacketFabric/terraform-provider-packetfabric/releases/download/v1.9.3/terraform-provider-packetfabric_1.9.3_linux_amd64.zip",
+  "downloads": 100495,
+  "ephemeral_resources": 0,
+  "families": 20,
+  "functions": 0,
+  "key": "packetfabric",
+  "name": "PacketFabric",
+  "provider_required": [],
+  "published_at": "2024-11-27T13:28:39Z",
+  "registry": "https://registry.terraform.io/providers/packetfabric/packetfabric/1.9.3/docs",
+  "repo": "https://github.com/PacketFabric/terraform-provider-packetfabric",
+  "resources": 42,
+  "schema_sha256": "e334ea3167d0d81f049d81be29bf4527fe8e8bcff044c0516685db2805fe4442",
+  "source": "packetfabric/packetfabric",
+  "source_index": {
+    "documentation_paths": 78,
+    "example_paths": 224,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 78,
+    "revision": "v1.9.3",
+    "tree_sha": "cc0909da22f98827ddea76562f8a9718298d0236",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "data",
+        "name": "packetfabric_locations",
+        "valid": true
+      }
+    ],
+    "kind": "data",
+    "name": "packetfabric_locations",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "1.9.3"
+}

@@ -1,0 +1,1 @@
+{"volcengine_zones":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"ids":{"optional":true,"type":["set","string"]},"output_file":{"optional":true,"type":"string"},"total_count":{"computed":true,"type":"number"},"zones":{"computed":true,"type":["list",["object",{"id":"string","zone_id":"string"}]]}},"blocks":{}}}

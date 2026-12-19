@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "17cae4e7a9deb5b2547aba937cc96b73f49f63e587d0c24e5f98388baa36ebc8",
+  "category": "Managed Kubernetes",
+  "data_sources": 24,
+  "display_name": "SUSE Rancher",
+  "download_url": "https://github.com/rancher/terraform-provider-rancher2/releases/download/v15.3.0/terraform-provider-rancher2_15.3.0_linux_amd64.zip",
+  "downloads": 61239781,
+  "ephemeral_resources": 0,
+  "families": 25,
+  "functions": 0,
+  "key": "rancher",
+  "name": "SUSE Rancher",
+  "provider_required": [],
+  "published_at": "2026-11-12T20:26:49Z",
+  "registry": "https://registry.terraform.io/providers/rancher/rancher2/15.3.0/docs",
+  "repo": "https://github.com/rancher/terraform-provider-rancher2",
+  "resources": 44,
+  "schema_sha256": "c334374a3355c3af96f9f467ab81b939eab296a52893628581a31fd997b175de",
+  "source": "rancher/rancher2",
+  "source_index": {
+    "documentation_paths": 77,
+    "example_paths": 24,
+    "method": "registry release metadata and exact version source archive path index",
+    "registry_docs_count": 73,
+    "revision": "v15.3.0",
+    "tree_sha": null,
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "rancher2_namespace",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "rancher2_namespace",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "15.3.0"
+}

@@ -1,0 +1,1 @@
+{"identity":{"resource":["zerotier_identity"]},"member":{"resource":["zerotier_member"]},"members":{"data":["zerotier_members"]},"network":{"data":["zerotier_network"],"resource":["zerotier_network"]},"token":{"resource":["zerotier_token"]}}

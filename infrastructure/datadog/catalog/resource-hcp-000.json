@@ -1,0 +1,1 @@
+{"datadog_hcp_terraform_identity_mapping":{"attributes":{"account_identifier":{"required":true,"type":"string"},"account_uuid":{"computed":true,"type":"string"},"audience":{"computed":true,"type":"string"},"id":{"computed":true,"type":"string"},"issuer_url":{"required":true,"type":"string"},"sub_pattern":{"required":true,"type":"string"}},"blocks":{}}}

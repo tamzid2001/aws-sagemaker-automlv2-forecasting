@@ -1,0 +1,31 @@
+{
+  "terraform": {
+    "required_version": ">= 1.14.0",
+    "required_providers": {
+      "render": {
+        "source": "render-oss/render",
+        "version": "1.9.2"
+      }
+    }
+  },
+  "resource": {
+    "render_project": {
+      "example": {
+        "environments": "${var.sandbox_environments}",
+        "name": "${var.sandbox_name}"
+      }
+    }
+  },
+  "variable": {
+    "sandbox_environments": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    },
+    "sandbox_name": {
+      "type": "any",
+      "sensitive": true,
+      "nullable": false
+    }
+  }
+}

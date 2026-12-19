@@ -1,0 +1,1 @@
+{"vkcs_region":{"attributes":{"description":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"parent_region":{"computed":true,"type":"string"}},"blocks":{}}}

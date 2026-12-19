@@ -1,0 +1,132 @@
+{
+  "description": "Infomaniak Terraform Provider",
+  "docs": [
+    "docs/data-sources/dbaas.md",
+    "docs/data-sources/dbaas_constants.md",
+    "docs/data-sources/dbaas_pack.md",
+    "docs/data-sources/kaas.md",
+    "docs/data-sources/kaas_instance_pool.md",
+    "docs/index.md",
+    "docs/resources/dbaas.md",
+    "docs/resources/dbaas_backup_schedule.md",
+    "docs/resources/domain_record.md",
+    "docs/resources/domain_zone.md",
+    "docs/resources/kaas.md",
+    "docs/resources/kaas_instance_pool.md"
+  ],
+  "examples": [
+    "examples/dbaas/main.tf",
+    "examples/dbaas/outputs.tf",
+    "examples/dbaas/variables.tf",
+    "examples/domain/main.tf",
+    "examples/domain/variables.tf",
+    "examples/kaas-audit-log/main.tf",
+    "examples/kaas-audit-log/variables.tf",
+    "examples/kaas-ip-filter/main.tf",
+    "examples/kaas-ip-filter/variables.tf",
+    "examples/kaas-kubeconfig-usage/main.tf",
+    "examples/kaas-oidc/main.tf",
+    "examples/kaas-oidc/variables.tf",
+    "examples/kaas/main.tf",
+    "examples/kaas/outputs.tf",
+    "examples/kaas/variables.tf"
+  ],
+  "key": "infomaniak",
+  "method": "registry release metadata and upstream Git tree path index",
+  "official_docs": "https://registry.terraform.io/providers/infomaniak/infomaniak/1.4.1/docs",
+  "published_at": "2026-04-16T10:12:53Z",
+  "registry": "https://registry.terraform.io/v1/providers/infomaniak/infomaniak/1.4.1",
+  "registry_docs": [
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas.md",
+      "slug": "dbaas",
+      "subcategory": "DBaaS",
+      "title": "dbaas"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_constants.md",
+      "slug": "dbaas_constants",
+      "subcategory": "DBaaS",
+      "title": "dbaas_constants"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/dbaas_pack.md",
+      "slug": "dbaas_pack",
+      "subcategory": "DBaaS",
+      "title": "dbaas_pack"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kaas.md",
+      "slug": "kaas",
+      "subcategory": "KaaS",
+      "title": "kaas"
+    },
+    {
+      "category": "data-sources",
+      "path": "docs/data-sources/kaas_instance_pool.md",
+      "slug": "kaas_instance_pool",
+      "subcategory": "KaaS",
+      "title": "kaas_instance_pool"
+    },
+    {
+      "category": "overview",
+      "path": "docs/index.md",
+      "slug": "index",
+      "subcategory": "",
+      "title": "overview"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas.md",
+      "slug": "dbaas",
+      "subcategory": "DBaaS",
+      "title": "dbaas"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/dbaas_backup_schedule.md",
+      "slug": "dbaas_backup_schedule",
+      "subcategory": "DBaaS",
+      "title": "dbaas_backup_schedule"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/domain_record.md",
+      "slug": "domain_record",
+      "subcategory": "Domain",
+      "title": "domain_record"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/domain_zone.md",
+      "slug": "domain_zone",
+      "subcategory": "Domain",
+      "title": "domain_zone"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kaas.md",
+      "slug": "kaas",
+      "subcategory": "KaaS",
+      "title": "kaas"
+    },
+    {
+      "category": "resources",
+      "path": "docs/resources/kaas_instance_pool.md",
+      "slug": "kaas_instance_pool",
+      "subcategory": "KaaS",
+      "title": "kaas_instance_pool"
+    }
+  ],
+  "registry_docs_count": 12,
+  "repo": "Infomaniak/terraform-provider-infomaniak",
+  "revision": "v1.4.1",
+  "sdk": "https://github.com/Infomaniak/terraform-provider-infomaniak",
+  "skills": [],
+  "tree_sha": "c97bb9a822bb7e9f435f71c832863c882d5d7e78",
+  "truncated": false
+}

@@ -1,0 +1,45 @@
+{
+  "archive_sha256": "6386d8fa898dfcf89f9033e55ef996cbfdd843428c21307d748c6489942e7900",
+  "category": "Managed Kubernetes and IaaS",
+  "data_sources": 25,
+  "display_name": "Civo",
+  "download_url": "https://github.com/civo/terraform-provider-civo/releases/download/v1.5.0/terraform-provider-civo_1.5.0_linux_amd64.zip",
+  "downloads": 7865206,
+  "ephemeral_resources": 0,
+  "families": 16,
+  "functions": 0,
+  "key": "civo",
+  "name": "Civo",
+  "provider_required": [],
+  "published_at": "2026-12-09T15:13:50Z",
+  "registry": "https://registry.terraform.io/providers/civo/civo/1.5.0/docs",
+  "repo": "https://github.com/civo/terraform-provider-civo",
+  "resources": 20,
+  "schema_sha256": "13842bef1267c0c57d858a5308138555769d5ccaf6211889dbca333494a5c084",
+  "source": "civo/civo",
+  "source_index": {
+    "documentation_paths": 46,
+    "example_paths": 65,
+    "method": "registry release metadata and upstream Git tree path index",
+    "registry_docs_count": 46,
+    "revision": "v1.5.0",
+    "tree_sha": "8338ec694fadcee1719d0fc82ad462c5f147cc8f",
+    "truncated": false
+  },
+  "starter": {
+    "attempts": [
+      {
+        "diagnostics": [],
+        "kind": "resource",
+        "name": "civo_network",
+        "valid": true
+      }
+    ],
+    "kind": "resource",
+    "name": "civo_network",
+    "validated": true
+  },
+  "tier": "partner",
+  "verified": true,
+  "version": "1.5.0"
+}
