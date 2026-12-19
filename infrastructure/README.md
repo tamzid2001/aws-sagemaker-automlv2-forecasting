@@ -169,3 +169,6 @@ The [Registry Atlas](registry-atlas/README.md) adds searchable Terraform, OpenTo
 
 ### Registry-wide Frontier
 See the [Registry Atlas Frontier](registry-atlas/frontier/README.md) for the complete address-level metadata ledger, classification and repository-identity evidence, source-pinned configurations, multilingual static declarations, and a read-only MCP interface covering the registry discovery scope. It does not substitute for verified provider execution or account-authorized testing.
+
+### Address-specific integration workspaces
+Explore [the integration implementation layer](registry-atlas/integrations/README.md), which contains 8,775 address-specific Python adapters and documentation, exact version initialization where observed, machine-schema and documentation-derived configuration builders, Pulumi package data, and a local read-only MCP server.

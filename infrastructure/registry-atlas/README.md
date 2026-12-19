@@ -101,3 +101,6 @@ Upstream example retrieval, parsing and syntax checking is not execution or prov
 
 ## Registry Frontier — address-by-address inventory
 The [Frontier extension](frontier/README.md) reconciles all 8,778 originally discovered address records, quarantines malformed metadata paths, indexes release evidence and adds a separate read-only local MCP server for address lookup, offline initialization configuration, multilingual static source evidence, product discovery and Pulumi package schema tokens. The status of each record explicitly distinguishes discovery and release metadata from an actual tested integration. No new provider binary was executed.
+
+## Address-specific integration workspaces
+The [integration implementation layer](integrations/README.md) packages code and individual documentation for every syntactically valid discovery record, with release-pinned initialization, version-specific document-backed examples, original machine-schema reuse, schema-import validation, and Pulumi package shape adapters. It preserves the Frontier snapshot and explicitly gates unresolved release/object schemas and every live operation.
