@@ -1,0 +1,1 @@
+{"vultr_ssh_key":{"attributes":{"date_created":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"required":true,"type":"string"},"ssh_key":{"required":true,"type":"string"}},"blocks":{}}}

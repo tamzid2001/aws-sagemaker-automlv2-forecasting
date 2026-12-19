@@ -1,0 +1,1 @@
+{"ibm_security_group":{"attributes":{"description":{"computed":true,"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"most_recent":{"optional":true,"type":"bool"},"name":{"required":true,"type":"string"}},"blocks":{}}}

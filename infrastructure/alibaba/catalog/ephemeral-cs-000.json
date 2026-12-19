@@ -1,0 +1,1 @@
+{"alicloud_cs_cluster_credential":{"attributes":{"cluster_id":{"required":true,"type":"string"},"expiration":{"computed":true,"type":"string"},"kube_config":{"computed":true,"sensitive":true,"type":"string"},"temporary_duration_minutes":{"optional":true,"type":"number"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"scaleway_availability_zones":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"region":{"optional":true,"type":"string"},"zones":{"computed":true,"type":["list","string"]}},"blocks":{"timeouts":{"block":{"attributes":{"read":{"optional":true,"type":"string"}},"blocks":{}},"mode":"single"}}}}

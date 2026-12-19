@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "35794f6eb3e418902877795f2df44e687d87fe173fe9a98731dd6b0f4f88dd57",
+  "catalog_basis": "Terraform provider plugin schema; names are resource/data source/ephemeral/function types, not marketed applications",
+  "data_sources": 13,
+  "display_name": "CoreWeave",
+  "download_url": "https://github.com/coreweave/terraform-provider-coreweave/releases/download/v0.31.0/terraform-provider-coreweave_0.31.0_linux_amd64.zip",
+  "ephemeral_resources": 0,
+  "functions": 0,
+  "official_docs": "https://docs.coreweave.com/",
+  "provider_required": [],
+  "registry": "https://registry.terraform.io/providers/coreweave/coreweave/0.31.0/docs",
+  "research_revision": "1526198f5e02b5d10737eb88322fd8b7a2da691b",
+  "resources": 25,
+  "schema_sha256": "a4c4c913dcb8a2d3a2aef865fa53a2c7008d92635b5db11c700b5a954359148c",
+  "sdk_reference": "https://github.com/coreweave",
+  "source": "coreweave/coreweave",
+  "source_repository": "https://github.com/coreweave/terraform-provider-coreweave",
+  "source_tree_truncated": false,
+  "upstream_documentation_paths": 40,
+  "upstream_example_paths": 61,
+  "version": "0.31.0"
+}

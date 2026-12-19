@@ -1,0 +1,1 @@
+{"cloudflare_ip_ranges":{"attributes":{"etag":{"computed":true,"type":"string"},"ipv4_cidrs":{"computed":true,"type":["list","string"]},"ipv6_cidrs":{"computed":true,"type":["list","string"]},"jdcloud_cidrs":{"computed":true,"type":["list","string"]},"networks":{"optional":true,"type":"string"}},"blocks":{}}}

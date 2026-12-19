@@ -153,3 +153,8 @@ Terraform provider validation requires `terraform init -backend=false` and
 live account permission, service availability or execution correctness. No
 cloud resources are provisioned by tests. Do not interpret a catalog entry as
 a live-tested deployment workflow.
+
+
+## Expanded infrastructure catalog (15 additional providers)
+
+This original five-provider SDK catalog is preserved. See [EXPANSION.md](EXPANSION.md) for the 15 additional providers: 13,597 Terraform resource/data-source/ephemeral/function object launchers, 1,126 naming-family launchers, 6,342 REST API operations, 546 indexed upstream skill manifests, and 15 validated Terraform starter stacks. The object types use a different counting methodology from the original 1,166 SDK/API service scripts; do not treat the combined count as distinct marketed products. See [EXPANSION_VALIDATION.md](EXPANSION_VALIDATION.md).

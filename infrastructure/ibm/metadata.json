@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "c13e6c5bea66a3ef7f0934a0665f3bcd5462584ef6c2dbab0b59982b0f67278f",
+  "catalog_basis": "Terraform provider plugin schema; names are resource/data source/ephemeral/function types, not marketed applications",
+  "data_sources": 895,
+  "display_name": "IBM Cloud",
+  "download_url": "https://github.com/IBM-Cloud/terraform-provider-ibm/releases/download/v2.12.0/terraform-provider-ibm_2.12.0_linux_amd64.zip",
+  "ephemeral_resources": 0,
+  "functions": 0,
+  "official_docs": "https://cloud.ibm.com/docs/ibm-cloud-provider-for-terraform",
+  "provider_required": [],
+  "registry": "https://registry.terraform.io/providers/ibm-cloud/ibm/2.12.0/docs",
+  "research_revision": "27a02f3e87983c3c759c425152b7c316d9166df4",
+  "resources": 656,
+  "schema_sha256": "9af7daa8dc6211001a903208abb64acb46b4de3a9ccb34c855e1a97c97a870c4",
+  "sdk_reference": "https://github.com/IBM",
+  "source": "ibm-cloud/ibm",
+  "source_repository": "https://github.com/IBM-Cloud/terraform-provider-ibm",
+  "source_tree_truncated": false,
+  "upstream_documentation_paths": 1498,
+  "upstream_example_paths": 652,
+  "version": "2.12.0"
+}

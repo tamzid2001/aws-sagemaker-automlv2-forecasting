@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "3e0f283d8caa8d9b74369da6405168da4faff583786903281a591fa7fc37f498",
+  "catalog_basis": "Terraform provider plugin schema; names are resource/data source/ephemeral/function types, not marketed applications",
+  "data_sources": 296,
+  "display_name": "OVHcloud",
+  "download_url": "https://github.com/ovh/terraform-provider-ovh/releases/download/v2.27.0/terraform-provider-ovh_2.27.0_linux_amd64.zip",
+  "ephemeral_resources": 0,
+  "functions": 0,
+  "official_docs": "https://docs.ovhcloud.com/en/guides/manage-and-operate/terraform/at-ovhcloud",
+  "provider_required": [],
+  "registry": "https://registry.terraform.io/providers/ovh/ovh/2.27.0/docs",
+  "research_revision": "d20b2e8ca614d9e51490e1724400521c3b1eb6fb",
+  "resources": 212,
+  "schema_sha256": "21aacac73cfbabeb340bff7a5e9b6edaacf5d324a6f5839ace7a52f997ffaf29",
+  "sdk_reference": "https://github.com/ovh/python-ovh",
+  "source": "ovh/ovh",
+  "source_repository": "https://github.com/ovh/terraform-provider-ovh",
+  "source_tree_truncated": false,
+  "upstream_documentation_paths": 526,
+  "upstream_example_paths": 618,
+  "version": "2.27.0"
+}

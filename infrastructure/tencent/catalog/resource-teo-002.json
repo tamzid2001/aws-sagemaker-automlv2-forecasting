@@ -1,0 +1,1 @@
+{"tencentcloud_teo_l7_acc_rule_priority_operation":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"rule_ids":{"required":true,"type":["list","string"]},"zone_id":{"required":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"scaleway_marketplace_image":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"image_type":{"optional":true,"type":"string"},"instance_type":{"optional":true,"type":"string"},"label":{"required":true,"type":"string"},"zone":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

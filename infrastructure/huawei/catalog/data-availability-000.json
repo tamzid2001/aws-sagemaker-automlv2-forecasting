@@ -1,0 +1,1 @@
+{"huaweicloud_availability_zones":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"names":{"computed":true,"type":["list","string"]},"region":{"computed":true,"optional":true,"type":"string"},"state":{"optional":true,"type":"string"}},"blocks":{}}}

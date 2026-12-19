@@ -1,0 +1,1 @@
+{"databricks_recipients":{"attributes":{"provider_config":{"nested":{"attributes":{"workspace_id":{"computed":true,"optional":true,"type":"string"}},"blocks":{},"mode":"single"},"optional":true},"recipients":{"computed":true,"optional":true,"type":["set","string"]}},"blocks":{}}}

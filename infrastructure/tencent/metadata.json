@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "78a15981a1cddfbe7ea8a1967e395d199dc687dbc4823cb5b03b9522eece2632",
+  "catalog_basis": "Terraform provider plugin schema; names are resource/data source/ephemeral/function types, not marketed applications",
+  "data_sources": 967,
+  "display_name": "Tencent Cloud",
+  "download_url": "https://github.com/tencentcloudstack/terraform-provider-tencentcloud/releases/download/v1.83.50/terraform-provider-tencentcloud_1.83.50_linux_amd64.zip",
+  "ephemeral_resources": 1,
+  "functions": 0,
+  "official_docs": "https://www.tencentcloud.com/document/product/1172",
+  "provider_required": [],
+  "registry": "https://registry.terraform.io/providers/tencentcloudstack/tencentcloud/1.83.50/docs",
+  "research_revision": "ee202817b214689dc4b42ffcb4c4b10c0d36b526",
+  "resources": 1410,
+  "schema_sha256": "ba698e29bcf0a3af50d84f48f89f3906b2a263eda05f0b2af2c9ffdc0a2f0238",
+  "sdk_reference": "https://github.com/TencentCloud/tencentcloud-sdk-python",
+  "source": "tencentcloudstack/tencentcloud",
+  "source_repository": "https://github.com/tencentcloudstack/terraform-provider-tencentcloud",
+  "source_tree_truncated": false,
+  "upstream_documentation_paths": 2386,
+  "upstream_example_paths": 203,
+  "version": "1.83.50"
+}

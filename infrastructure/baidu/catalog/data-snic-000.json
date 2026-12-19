@@ -1,0 +1,1 @@
+{"baiducloud_snic_public_services":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"services":{"computed":true,"type":["list","string"]}},"blocks":{}}}

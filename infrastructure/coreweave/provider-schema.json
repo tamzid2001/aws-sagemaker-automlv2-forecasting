@@ -1,0 +1,1 @@
+{"attributes":{"endpoint":{"optional":true,"type":"string"},"http_timeout":{"optional":true,"type":"string"},"s3_endpoint":{"optional":true,"type":"string"},"token":{"optional":true,"sensitive":true,"type":"string"}},"blocks":{}}

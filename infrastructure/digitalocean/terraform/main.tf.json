@@ -1,0 +1,30 @@
+{
+  "terraform": {
+    "required_version": ">= 1.10.0",
+    "required_providers": {
+      "digitalocean": {
+        "source": "digitalocean/digitalocean",
+        "version": "2.113.0"
+      }
+    }
+  },
+  "variable": {
+    "region": {
+      "type": "string",
+      "nullable": false
+    },
+    "name": {
+      "type": "string",
+      "nullable": false
+    }
+  },
+  "resource": {
+    "digitalocean_vpc": {
+      "sandbox": {
+        "name": "${var.name}",
+        "region": "${var.region}",
+        "ip_range": "10.80.0.0/16"
+      }
+    }
+  }
+}

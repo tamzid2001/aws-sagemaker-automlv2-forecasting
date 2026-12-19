@@ -1,0 +1,15 @@
+{
+  "repository": "digitalocean/openapi",
+  "revision": "7ced03f28e4b50a9787109754926f8d62f6ae9d7",
+  "spec_path": "specification/DigitalOcean-public.v2.yaml",
+  "spec_sha256": "497450c233a5172320cb63142e23cfc4011eaae46b9c3c9fed08036667a3974e",
+  "declared_servers": [
+    {
+      "url": "https://api.digitalocean.com",
+      "description": "production"
+    }
+  ],
+  "display_base": "https://api.digitalocean.com",
+  "operations": 1014,
+  "scope": "OpenAPI path and method records; not full body/response schemas"
+}

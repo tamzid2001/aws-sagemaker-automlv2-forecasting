@@ -1,0 +1,1 @@
+{"ibm_kp_key":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"key_name":{"optional":true,"type":"string"},"key_protect_id":{"required":true,"type":"string"},"keys":{"computed":true,"type":["list",["object",{"crn":"string","id":"string","name":"string","standard_key":"bool"}]]}},"blocks":{}}}

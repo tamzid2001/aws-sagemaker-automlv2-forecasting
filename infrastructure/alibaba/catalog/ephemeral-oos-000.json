@@ -1,0 +1,1 @@
+{"alicloud_oos_secret_parameter":{"attributes":{"parameter_version":{"computed":true,"optional":true,"type":"number"},"secret_parameter_name":{"required":true,"type":"string"},"value":{"computed":true,"sensitive":true,"type":"string"}},"blocks":{}}}

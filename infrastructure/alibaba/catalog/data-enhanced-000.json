@@ -1,0 +1,1 @@
+{"alicloud_enhanced_nat_available_zones":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"ids":{"computed":true,"type":["list","string"]},"output_file":{"optional":true,"type":"string"},"zones":{"computed":true,"type":["list",["object",{"local_name":"string","zone_id":"string"}]]}},"blocks":{}}}

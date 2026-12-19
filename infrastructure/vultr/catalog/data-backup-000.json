@@ -1,0 +1,1 @@
+{"vultr_backup":{"attributes":{"backups":{"computed":true,"type":["list",["map","string"]]},"id":{"computed":true,"optional":true,"type":"string"}},"blocks":{"filter":{"block":{"attributes":{"name":{"required":true,"type":"string"},"values":{"required":true,"type":["list","string"]}},"blocks":{}},"mode":"set"}}}}

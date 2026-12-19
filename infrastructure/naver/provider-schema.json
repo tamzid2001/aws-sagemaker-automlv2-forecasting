@@ -1,0 +1,1 @@
+{"attributes":{"access_key":{"optional":true,"type":"string"},"region":{"optional":true,"type":"string"},"secret_key":{"optional":true,"type":"string"},"site":{"optional":true,"type":"string"},"support_vpc":{"optional":true,"type":"bool"}},"blocks":{}}

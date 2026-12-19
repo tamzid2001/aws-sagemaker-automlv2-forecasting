@@ -1,0 +1,1 @@
+{"cloudflare_total_tls":{"attributes":{"certificate_authority":{"computed":true,"type":"string"},"enabled":{"computed":true,"type":"bool"},"id":{"computed":true,"type":"string"},"validity_period":{"computed":true,"type":"number"},"zone_id":{"optional":true,"type":"string"}},"blocks":{}}}

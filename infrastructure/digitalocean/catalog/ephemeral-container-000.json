@@ -1,0 +1,1 @@
+{"digitalocean_container_registry_docker_credentials":{"attributes":{"credential_expiration_time":{"computed":true,"type":"string"},"docker_credentials":{"computed":true,"sensitive":true,"type":"string"},"expiry_seconds":{"optional":true,"type":"number"},"registry_name":{"required":true,"type":"string"},"write":{"optional":true,"type":"bool"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"alicloud_database_gateway_gateway":{"attributes":{"gateway_desc":{"optional":true,"type":"string"},"gateway_name":{"required":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"status":{"computed":true,"type":"string"}},"blocks":{}}}

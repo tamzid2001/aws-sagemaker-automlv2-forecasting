@@ -1,0 +1,14 @@
+{
+  "repository": "linode/linode-api-openapi",
+  "revision": "b3f41f52cbaefa59d7b0140373b08d3a1de1a323",
+  "spec_path": "openapi.json",
+  "spec_sha256": "77ffaa0c472848f103b401623b20298907970b21592182fc9a71b836d6332ca4",
+  "declared_servers": [
+    {
+      "url": "https://api.linode.com"
+    }
+  ],
+  "display_base": "https://api.linode.com",
+  "operations": 556,
+  "scope": "OpenAPI path and method records; not full body/response schemas"
+}

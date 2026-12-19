@@ -1,0 +1,1 @@
+{"cloudflare_botnet_feed_config_asn":{"attributes":{"account_id":{"optional":true,"type":"string"},"asn":{"computed":true,"type":"number"}},"blocks":{}}}

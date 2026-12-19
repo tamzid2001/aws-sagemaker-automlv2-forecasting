@@ -1,0 +1,29 @@
+{
+  "terraform": {
+    "required_version": ">= 1.10.0",
+    "required_providers": {
+      "cloudflare": {
+        "source": "cloudflare/cloudflare",
+        "version": "5.30.0"
+      }
+    }
+  },
+  "variable": {
+    "name": {
+      "type": "string",
+      "nullable": false
+    },
+    "account_id": {
+      "type": "string",
+      "nullable": false
+    }
+  },
+  "resource": {
+    "cloudflare_r2_bucket": {
+      "sandbox": {
+        "name": "${var.name}",
+        "account_id": "${var.account_id}"
+      }
+    }
+  }
+}

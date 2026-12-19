@@ -1,0 +1,1 @@
+{"ibm_account_traits":{"attributes":{"account_id":{"computed":true,"optional":true,"type":"string"},"endpoint":{"optional":true,"type":"string"},"fs_ready":{"optional":true,"type":"bool"},"id":{"computed":true,"type":"string"},"team_directory_enabled":{"optional":true,"type":"bool"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"databricks_metastores":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"ids":{"computed":true,"optional":true,"type":["map","string"]}},"blocks":{}}}

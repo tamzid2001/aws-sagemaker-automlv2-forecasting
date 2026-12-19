@@ -1,0 +1,34 @@
+{
+  "terraform": {
+    "required_version": ">= 1.10.0",
+    "required_providers": {
+      "ovh": {
+        "source": "ovh/ovh",
+        "version": "2.27.0"
+      }
+    }
+  },
+  "variable": {
+    "region": {
+      "type": "string",
+      "nullable": false
+    },
+    "name": {
+      "type": "string",
+      "nullable": false
+    },
+    "project_id": {
+      "type": "string",
+      "nullable": false
+    }
+  },
+  "resource": {
+    "ovh_cloud_network_private_vrack": {
+      "sandbox": {
+        "name": "${var.name}",
+        "service_name": "${var.project_id}",
+        "region": "${var.region}"
+      }
+    }
+  }
+}

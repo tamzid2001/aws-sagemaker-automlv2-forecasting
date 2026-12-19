@@ -1,0 +1,46 @@
+{
+  "terraform": {
+    "required_version": ">= 1.10.0",
+    "required_providers": {
+      "tencentcloud": {
+        "source": "tencentcloudstack/tencentcloud",
+        "version": "1.83.50"
+      }
+    }
+  },
+  "variable": {
+    "region": {
+      "type": "string",
+      "nullable": false
+    },
+    "name": {
+      "type": "string",
+      "nullable": false
+    },
+    "zone": {
+      "type": "string",
+      "nullable": false
+    }
+  },
+  "resource": {
+    "tencentcloud_vpc": {
+      "sandbox": {
+        "name": "${var.name}",
+        "cidr_block": "10.80.0.0/16"
+      }
+    },
+    "tencentcloud_subnet": {
+      "sandbox": {
+        "name": "${var.name}",
+        "cidr_block": "10.80.1.0/24",
+        "availability_zone": "${var.zone}",
+        "vpc_id": "${tencentcloud_vpc.sandbox.id}"
+      }
+    }
+  },
+  "provider": {
+    "tencentcloud": {
+      "region": "${var.region}"
+    }
+  }
+}

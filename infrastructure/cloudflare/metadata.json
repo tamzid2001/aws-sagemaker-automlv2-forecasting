@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "e6396e475cb58c23f1069328251c73435cc61af3d592201024eb66bc54831e88",
+  "catalog_basis": "Terraform provider plugin schema; names are resource/data source/ephemeral/function types, not marketed applications",
+  "data_sources": 502,
+  "display_name": "Cloudflare",
+  "download_url": "https://github.com/cloudflare/terraform-provider-cloudflare/releases/download/v5.30.0/terraform-provider-cloudflare_5.30.0_linux_amd64.zip",
+  "ephemeral_resources": 0,
+  "functions": 0,
+  "official_docs": "https://developers.cloudflare.com/terraform/",
+  "provider_required": [],
+  "registry": "https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs",
+  "research_revision": "0e040ec1e5f26a6b56da37802cb05bc3457ec65b",
+  "resources": 292,
+  "schema_sha256": "770a671f8fc1840f3494ebf1fc18c3293b82a5c0d3c4147dcaae9bbc7d24bfc9",
+  "sdk_reference": "https://github.com/cloudflare/api-schemas",
+  "source": "cloudflare/cloudflare",
+  "source_repository": "https://github.com/cloudflare/terraform-provider-cloudflare",
+  "source_tree_truncated": false,
+  "upstream_documentation_paths": 802,
+  "upstream_example_paths": 792,
+  "version": "5.30.0"
+}

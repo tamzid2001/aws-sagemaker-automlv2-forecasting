@@ -1,0 +1,1 @@
+{"digitalocean_floating_ip":{"attributes":{"droplet_id":{"computed":true,"type":"number"},"id":{"computed":true,"optional":true,"type":"string"},"ip_address":{"required":true,"type":"string"},"region":{"computed":true,"type":"string"},"urn":{"computed":true,"type":"string"}},"blocks":{}}}

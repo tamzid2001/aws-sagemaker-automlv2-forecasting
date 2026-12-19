@@ -1,0 +1,25 @@
+{
+  "archive_sha256": "02655df9634df5646cb01c46fca2f272c19b375f8585d41e077d4d76584ea9c3",
+  "catalog_basis": "Terraform provider plugin schema; names are resource/data source/ephemeral/function types, not marketed applications",
+  "data_sources": 76,
+  "display_name": "Baidu AI Cloud",
+  "download_url": "https://github.com/baidubce/terraform-provider-baiducloud/releases/download/v1.23.6/terraform-provider-baiducloud_1.23.6_linux_amd64.zip",
+  "ephemeral_resources": 0,
+  "functions": 0,
+  "official_docs": "https://cloud.baidu.com/doc/",
+  "provider_required": [
+    "access_key",
+    "secret_key"
+  ],
+  "registry": "https://registry.terraform.io/providers/baidubce/baiducloud/1.23.6/docs",
+  "research_revision": "8c8ef225187a1aa81486b0d459dcccc96d765457",
+  "resources": 94,
+  "schema_sha256": "e73d449a4fb8bfc451f5f63670a5ecb586dace6426ffd5f6c2200d85099eb2fb",
+  "sdk_reference": "https://github.com/baidubce/bce-sdk-python",
+  "source": "baidubce/baiducloud",
+  "source_repository": "https://github.com/baidubce/terraform-provider-baiducloud",
+  "source_tree_truncated": false,
+  "upstream_documentation_paths": 171,
+  "upstream_example_paths": 159,
+  "version": "1.23.6"
+}

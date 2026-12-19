@@ -1,0 +1,34 @@
+{
+  "terraform": {
+    "required_version": ">= 1.10.0",
+    "required_providers": {
+      "alicloud": {
+        "source": "aliyun/alicloud",
+        "version": "2.7.0"
+      }
+    }
+  },
+  "variable": {
+    "region": {
+      "type": "string",
+      "nullable": false
+    },
+    "name": {
+      "type": "string",
+      "nullable": false
+    }
+  },
+  "resource": {
+    "alicloud_vpc": {
+      "sandbox": {
+        "vpc_name": "${var.name}",
+        "cidr_block": "10.80.0.0/16"
+      }
+    }
+  },
+  "provider": {
+    "alicloud": {
+      "region": "${var.region}"
+    }
+  }
+}

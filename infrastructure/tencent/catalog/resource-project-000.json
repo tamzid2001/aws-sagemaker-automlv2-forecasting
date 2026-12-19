@@ -1,0 +1,1 @@
+{"tencentcloud_project":{"attributes":{"create_time":{"computed":true,"type":"string"},"creator_uin":{"computed":true,"type":"number"},"disable":{"optional":true,"type":"number"},"id":{"computed":true,"optional":true,"type":"string"},"info":{"optional":true,"type":"string"},"project_name":{"required":true,"type":"string"}},"blocks":{}}}

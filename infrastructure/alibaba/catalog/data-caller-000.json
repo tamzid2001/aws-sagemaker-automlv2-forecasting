@@ -1,0 +1,1 @@
+{"alicloud_caller_identity":{"attributes":{"account_id":{"computed":true,"type":"string"},"arn":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"identity_type":{"computed":true,"type":"string"}},"blocks":{}}}

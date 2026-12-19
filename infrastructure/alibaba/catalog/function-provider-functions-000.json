@@ -1,0 +1,1 @@
+{"arn_build":{"parameters":[{"name":"service","type":"string"},{"name":"region","type":"string"},{"name":"account_id","type":"string"},{"name":"resource","type":"string"}],"return":"dynamic"},"arn_parse":{"parameters":[{"name":"arn","type":"string"}],"return":"dynamic"}}

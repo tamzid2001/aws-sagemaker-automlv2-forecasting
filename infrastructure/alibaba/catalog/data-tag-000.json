@@ -1,0 +1,1 @@
+{"alicloud_tag_meta_tags":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"key_name":{"optional":true,"type":"string"},"output_file":{"optional":true,"type":"string"},"tags":{"computed":true,"type":["list",["object",{"category":"string","key_name":"string","value_name":"string"}]]}},"blocks":{}}}

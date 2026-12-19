@@ -130,3 +130,8 @@ Forecast defaults: 0.01, 0.10, 0.50, 0.90, 0.99. Edit QUANTILE_LEVELS in the not
 ## Multi-provider cloud infrastructure and agent toolkits
 
 Explore the [infrastructure catalog](infrastructure/README.md): 1,166 runnable per-service discovery/plan entry points across AWS (459), Google (338 Discovery APIs), Azure (156 ARM provider namespaces), OCI (174 exported client-service modules), and Snowflake (39 collection modules). Includes isolated five-provider Terraform sandbox recipes, official [toolkit and skill references](infrastructure/agent-toolkits/README.md), latest SageMaker schema-planning examples, and bounded Gemini agent evaluation. All defaults are offline; live reads require explicit confirmation. Never run paid or destructive cloud operations without account-owner approval. See [official sources](infrastructure/SOURCES.md) and the [coverage limitations](infrastructure/README.md).
+
+
+## Expanded infrastructure catalog — 20 cloud platforms
+
+The [15-provider expansion](infrastructure/EXPANSION.md) adds 13,597 independently runnable Terraform object entry points, 1,126 service-family launchers, 6,342 additional REST API operation records, 546 indexed upstream skills, and 15 validated Terraform starters. See the [validation report](infrastructure/EXPANSION_VALIDATION.md). The original SDK-based five-provider catalog and forecasting notebooks remain available. No infrastructure is applied automatically.

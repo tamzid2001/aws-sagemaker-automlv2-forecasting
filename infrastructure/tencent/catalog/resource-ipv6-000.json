@@ -1,0 +1,1 @@
+{"tencentcloud_ipv6_address_bandwidth":{"attributes":{"bandwidth_package_id":{"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"internet_charge_type":{"optional":true,"type":"string"},"internet_max_bandwidth_out":{"optional":true,"type":"number"},"ipv6_address":{"required":true,"type":"string"}},"blocks":{}}}

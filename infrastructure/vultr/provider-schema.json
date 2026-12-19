@@ -1,0 +1,1 @@
+{"attributes":{"api_key":{"required":true,"type":"string"},"rate_limit":{"optional":true,"type":"number"},"retry_limit":{"optional":true,"type":"number"}},"blocks":{}}

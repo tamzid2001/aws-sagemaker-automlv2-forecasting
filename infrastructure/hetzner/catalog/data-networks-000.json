@@ -1,0 +1,1 @@
+{"hcloud_networks":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"networks":{"computed":true,"type":["list",["object",{"delete_protection":"bool","expose_routes_to_vswitch":"bool","id":"number","ip_range":"string","labels":["map","string"],"name":"string"}]]},"with_selector":{"optional":true,"type":"string"}},"blocks":{}}}

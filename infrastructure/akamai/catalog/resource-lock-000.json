@@ -1,0 +1,1 @@
+{"linode_lock":{"attributes":{"entity_id":{"required":true,"type":"number"},"entity_label":{"computed":true,"type":"string"},"entity_type":{"required":true,"type":"string"},"entity_url":{"computed":true,"type":"string"},"id":{"computed":true,"type":"string"},"lock_type":{"required":true,"type":"string"}},"blocks":{}}}

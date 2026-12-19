@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "1eb0c2616d6170f0009dc02cdeb8b13b7a9946389d1c91dc133d9d0e2d451ea8",
+  "catalog_basis": "Terraform provider plugin schema; names are resource/data source/ephemeral/function types, not marketed applications",
+  "data_sources": 159,
+  "display_name": "Scaleway",
+  "download_url": "https://github.com/scaleway/terraform-provider-scaleway/releases/download/v2.95.0/terraform-provider-scaleway_2.95.0_linux_amd64.zip",
+  "ephemeral_resources": 8,
+  "functions": 2,
+  "official_docs": "https://www.scaleway.com/en/developers/api",
+  "provider_required": [],
+  "registry": "https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs",
+  "research_revision": "db603c2154ada29891ab912521c2ef9ff9ea81d2",
+  "resources": 163,
+  "schema_sha256": "92daa077a9b1996046bf4923f273ef2899318e932d02c1ed65fb4b6d3898da13",
+  "sdk_reference": "https://github.com/scaleway/scaleway-sdk-go",
+  "source": "scaleway/scaleway",
+  "source_repository": "https://github.com/scaleway/terraform-provider-scaleway",
+  "source_tree_truncated": false,
+  "upstream_documentation_paths": 414,
+  "upstream_example_paths": 258,
+  "version": "2.95.0"
+}

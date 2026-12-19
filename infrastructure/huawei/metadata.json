@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "ee5c9b9ac7205b40064f5aee5b67090e7d421c533dc686f3004b990aaa322b96",
+  "catalog_basis": "Terraform provider plugin schema; names are resource/data source/ephemeral/function types, not marketed applications",
+  "data_sources": 2556,
+  "display_name": "Huawei Cloud",
+  "download_url": "https://github.com/huaweicloud/terraform-provider-huaweicloud/releases/download/v1.101.0/terraform-provider-huaweicloud_1.101.0_linux_amd64.zip",
+  "ephemeral_resources": 0,
+  "functions": 0,
+  "official_docs": "https://support.huaweicloud.com/intl/en-us/",
+  "provider_required": [],
+  "registry": "https://registry.terraform.io/providers/huaweicloud/huaweicloud/1.101.0/docs",
+  "research_revision": "29258e13eead924415319a669468f56fc0466173",
+  "resources": 1974,
+  "schema_sha256": "4486f27d52bbaf8f9498f8c2e98364cf945f5a589c33ba80cf6789ead9d9c72c",
+  "sdk_reference": "https://github.com/huaweicloud/huaweicloud-sdk-python-v3",
+  "source": "huaweicloud/huaweicloud",
+  "source_repository": "https://github.com/huaweicloud/terraform-provider-huaweicloud",
+  "source_tree_truncated": false,
+  "upstream_documentation_paths": 4260,
+  "upstream_example_paths": 1013,
+  "version": "1.101.0"
+}

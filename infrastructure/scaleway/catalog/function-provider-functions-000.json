@@ -1,0 +1,1 @@
+{"id_from_regional_id":{"parameters":[{"name":"regional_id","type":"string"},{"name":"skip_region_validation","type":"bool"}],"return":"dynamic"},"region_from_id":{"parameters":[{"name":"id","type":"string"},{"name":"skip_region_validation","type":"bool"}],"return":"dynamic"}}

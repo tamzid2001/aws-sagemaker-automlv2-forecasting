@@ -1,0 +1,1 @@
+{"cloudflare_url_normalization_settings":{"attributes":{"id":{"computed":true,"type":"string"},"scope":{"required":true,"type":"string"},"type":{"required":true,"type":"string"},"zone_id":{"required":true,"type":"string"}},"blocks":{}}}

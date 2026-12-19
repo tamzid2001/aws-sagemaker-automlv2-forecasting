@@ -1,0 +1,1 @@
+{"alicloud_rdc_organization":{"attributes":{"desired_member_count":{"optional":true,"type":"number"},"id":{"computed":true,"optional":true,"type":"string"},"organization_name":{"required":true,"type":"string"},"real_pk":{"optional":true,"type":"string"},"source":{"required":true,"type":"string"}},"blocks":{},"deprecated":true}}

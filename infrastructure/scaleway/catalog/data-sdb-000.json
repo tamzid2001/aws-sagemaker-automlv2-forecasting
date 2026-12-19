@@ -1,0 +1,1 @@
+{"scaleway_sdb_sql_versions":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"name":{"optional":true,"type":"string"},"region":{"computed":true,"optional":true,"type":"string"},"versions":{"computed":true,"type":["list",["object",{"end_of_life_at":"string","name":"string","srn":"string"}]]}},"blocks":{}}}

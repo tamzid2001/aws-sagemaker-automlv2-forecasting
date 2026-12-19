@@ -1,0 +1,47 @@
+{
+  "terraform": {
+    "required_version": ">= 1.10.0",
+    "required_providers": {
+      "scaleway": {
+        "source": "scaleway/scaleway",
+        "version": "2.95.0"
+      }
+    }
+  },
+  "variable": {
+    "region": {
+      "type": "string",
+      "nullable": false
+    },
+    "name": {
+      "type": "string",
+      "nullable": false
+    },
+    "project_id": {
+      "type": "string",
+      "nullable": false
+    }
+  },
+  "resource": {
+    "scaleway_vpc": {
+      "sandbox": {
+        "name": "${var.name}",
+        "region": "${var.region}",
+        "project_id": "${var.project_id}"
+      }
+    },
+    "scaleway_vpc_private_network": {
+      "sandbox": {
+        "name": "${var.name}-subnet",
+        "region": "${var.region}",
+        "project_id": "${var.project_id}",
+        "vpc_id": "${scaleway_vpc.sandbox.id}",
+        "ipv4_subnet": [
+          {
+            "subnet": "10.80.1.0/24"
+          }
+        ]
+      }
+    }
+  }
+}

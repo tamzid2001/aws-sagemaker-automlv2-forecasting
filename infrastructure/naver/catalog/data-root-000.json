@@ -1,0 +1,1 @@
+{"ncloud_root_password":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"private_key":{"required":true,"sensitive":true,"type":"string"},"root_password":{"computed":true,"sensitive":true,"type":"string"},"server_instance_no":{"required":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"databricks_shares":{"attributes":{"provider_config":{"nested":{"attributes":{"workspace_id":{"computed":true,"optional":true,"type":"string"}},"blocks":{},"mode":"single"},"optional":true},"shares":{"computed":true,"optional":true,"type":["list","string"]}},"blocks":{}}}

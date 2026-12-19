@@ -1,0 +1,1 @@
+{"databricks_volumes":{"attributes":{"catalog_name":{"required":true,"type":"string"},"ids":{"computed":true,"optional":true,"type":["list","string"]},"provider_config":{"nested":{"attributes":{"workspace_id":{"computed":true,"optional":true,"type":"string"}},"blocks":{},"mode":"single"},"optional":true},"schema_name":{"required":true,"type":"string"}},"blocks":{}}}

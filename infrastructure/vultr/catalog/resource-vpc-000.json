@@ -1,0 +1,1 @@
+{"vultr_vpc":{"attributes":{"date_created":{"computed":true,"type":"string"},"description":{"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"region":{"required":true,"type":"string"},"v4_subnet":{"computed":true,"optional":true,"type":"string"},"v4_subnet_mask":{"computed":true,"optional":true,"type":"number"}},"blocks":{}}}

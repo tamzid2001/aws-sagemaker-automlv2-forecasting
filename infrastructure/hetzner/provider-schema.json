@@ -1,0 +1,1 @@
+{"attributes":{"endpoint":{"optional":true,"type":"string"},"endpoint_hetzner":{"optional":true,"type":"string"},"poll_function":{"optional":true,"type":"string"},"poll_interval":{"optional":true,"type":"string"},"token":{"optional":true,"sensitive":true,"type":"string"}},"blocks":{}}

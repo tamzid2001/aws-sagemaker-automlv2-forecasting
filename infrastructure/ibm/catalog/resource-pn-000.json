@@ -1,0 +1,1 @@
+{"ibm_pn_application_chrome":{"attributes":{"guid":{"required":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"server_key":{"required":true,"type":"string"},"web_site_url":{"required":true,"type":"string"}},"blocks":{},"deprecated":true}}

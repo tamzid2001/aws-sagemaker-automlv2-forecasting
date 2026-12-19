@@ -1,0 +1,1 @@
+{"ncloud_init_script":{"attributes":{"content":{"required":true,"type":"string"},"description":{"computed":true,"optional":true,"type":"string"},"id":{"computed":true,"type":"string"},"init_script_no":{"computed":true,"type":"string"},"name":{"computed":true,"optional":true,"type":"string"},"os_type":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

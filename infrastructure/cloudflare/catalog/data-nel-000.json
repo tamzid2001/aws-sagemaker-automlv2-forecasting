@@ -1,0 +1,1 @@
+{"cloudflare_nel_setting":{"attributes":{"editable":{"computed":true,"type":"bool"},"id":{"computed":true,"type":"string"},"modified_on":{"computed":true,"type":"string"},"value":{"computed":true,"nested":{"attributes":{"enabled":{"computed":true,"type":"bool"}},"blocks":{},"mode":"single"}},"zone_id":{"required":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"ncloud_servers":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"ids":{"computed":true,"optional":true,"type":["set","string"]}},"blocks":{"filter":{"block":{"attributes":{"name":{"required":true,"type":"string"},"regex":{"optional":true,"type":"bool"},"values":{"required":true,"type":["list","string"]}},"blocks":{}},"mode":"set"}}}}

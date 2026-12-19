@@ -1,0 +1,1 @@
+{"linode_tag":{"attributes":{"id":{"computed":true,"type":"string"},"label":{"required":true,"type":"string"},"objects":{"computed":true,"nested":{"attributes":{"id":{"computed":true,"type":"string"},"type":{"computed":true,"type":"string"}},"blocks":{},"mode":"list"}}},"blocks":{}}}

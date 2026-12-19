@@ -1,0 +1,1 @@
+{"digitalocean_region":{"attributes":{"available":{"computed":true,"type":"bool"},"features":{"computed":true,"type":["set","string"]},"id":{"computed":true,"optional":true,"type":"string"},"name":{"computed":true,"type":"string"},"sizes":{"computed":true,"type":["set","string"]},"slug":{"required":true,"type":"string"}},"blocks":{}}}

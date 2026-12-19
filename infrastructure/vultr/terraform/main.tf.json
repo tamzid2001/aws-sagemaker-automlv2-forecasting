@@ -1,0 +1,31 @@
+{
+  "terraform": {
+    "required_version": ">= 1.10.0",
+    "required_providers": {
+      "vultr": {
+        "source": "vultr/vultr",
+        "version": "2.34.1"
+      }
+    }
+  },
+  "variable": {
+    "region": {
+      "type": "string",
+      "nullable": false
+    },
+    "name": {
+      "type": "string",
+      "nullable": false
+    }
+  },
+  "resource": {
+    "vultr_vpc": {
+      "sandbox": {
+        "region": "${var.region}",
+        "description": "${var.name}",
+        "v4_subnet": "10.80.0.0",
+        "v4_subnet_mask": 24
+      }
+    }
+  }
+}

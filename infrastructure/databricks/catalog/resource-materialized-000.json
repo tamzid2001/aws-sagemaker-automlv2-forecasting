@@ -1,0 +1,1 @@
+{"databricks_materialized_features_feature_tag":{"attributes":{"key":{"required":true,"type":"string"},"provider_config":{"computed":true,"nested":{"attributes":{"workspace_id":{"computed":true,"optional":true,"type":"string"}},"blocks":{},"mode":"single"},"optional":true},"value":{"optional":true,"type":"string"}},"blocks":{}}}

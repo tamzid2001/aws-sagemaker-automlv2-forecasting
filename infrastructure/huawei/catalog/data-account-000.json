@@ -1,0 +1,1 @@
+{"huaweicloud_account":{"attributes":{"current_project_id":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"computed":true,"type":"string"},"user_id":{"computed":true,"type":"string"},"username":{"computed":true,"type":"string"}},"blocks":{}}}

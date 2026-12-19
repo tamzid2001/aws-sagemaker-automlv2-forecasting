@@ -1,0 +1,1 @@
+{"alicloud_ram_access_key":{"attributes":{"access_key_id":{"computed":true,"sensitive":true,"type":"string"},"access_key_secret":{"computed":true,"sensitive":true,"type":"string"},"create_date":{"computed":true,"type":"string"},"status":{"computed":true,"type":"string"},"user_name":{"optional":true,"type":"string"}},"blocks":{}}}

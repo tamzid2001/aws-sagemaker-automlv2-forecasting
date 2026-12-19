@@ -1,0 +1,1 @@
+{"tencentcloud_products":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"product_list":{"computed":true,"type":["list",["object",{"name":"string"}]]},"result_output_file":{"optional":true,"type":"string"}},"blocks":{}}}

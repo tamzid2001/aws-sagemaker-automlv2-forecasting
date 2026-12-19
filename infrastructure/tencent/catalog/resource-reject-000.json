@@ -1,0 +1,1 @@
+{"tencentcloud_reject_join_share_unit_invitation_operation":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"unit_id":{"required":true,"type":"string"}},"blocks":{}}}

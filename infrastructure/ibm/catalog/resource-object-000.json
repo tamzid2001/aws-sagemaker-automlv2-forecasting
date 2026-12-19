@@ -1,0 +1,1 @@
+{"ibm_object_storage_account":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"local_note":{"optional":true,"type":"string"},"name":{"computed":true,"type":"string"},"tags":{"optional":true,"type":["set","string"]}},"blocks":{}}}

@@ -1,0 +1,15 @@
+{
+  "repository": "cloudflare/api-schemas",
+  "revision": "6a738a000723ebf34ad1da187c84edbf0d71cfd2",
+  "spec_path": "openapi.json",
+  "spec_sha256": "7a0362b7e7292f5338c13a663fb4882aa662100042b7e01335859ac9951f06d3",
+  "declared_servers": [
+    {
+      "description": "Client API",
+      "url": "https://api.cloudflare.com/client/v4"
+    }
+  ],
+  "display_base": "https://api.cloudflare.com/client/v4",
+  "operations": 4159,
+  "scope": "OpenAPI path and method records; not full body/response schemas"
+}

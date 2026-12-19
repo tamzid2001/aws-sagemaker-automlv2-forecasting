@@ -1,0 +1,1 @@
+{"tencentcloud_subdomain_validate_txt_value_operation":{"attributes":{"domain":{"computed":true,"type":"string"},"domain_zone":{"required":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"record_type":{"computed":true,"type":"string"},"subdomain":{"computed":true,"type":"string"},"value":{"computed":true,"type":"string"}},"blocks":{}}}

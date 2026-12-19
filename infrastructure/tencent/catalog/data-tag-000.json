@@ -1,0 +1,1 @@
+{"tencentcloud_tag_keys":{"attributes":{"category":{"optional":true,"type":"string"},"create_uin":{"optional":true,"type":"number"},"id":{"computed":true,"optional":true,"type":"string"},"result_output_file":{"optional":true,"type":"string"},"show_project":{"optional":true,"type":"number"},"tags":{"computed":true,"type":["set","string"]}},"blocks":{}}}

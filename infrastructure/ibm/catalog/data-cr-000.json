@@ -1,0 +1,1 @@
+{"ibm_cr_namespaces":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"namespaces":{"computed":true,"type":["list",["object",{"account":"string","created_date":"string","created_on":"string","crn":"string","name":"string","resource_created_date":"string","resource_group_id":"string","updated_date":"string","updated_on":"string"}]]}},"blocks":{}}}

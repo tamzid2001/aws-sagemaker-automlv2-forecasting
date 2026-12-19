@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "af3f721677cae2de87d3dc2f0da76b69840cc3e035fd102ab26a165afd07509d",
+  "catalog_basis": "Terraform provider plugin schema; names are resource/data source/ephemeral/function types, not marketed applications",
+  "data_sources": 85,
+  "display_name": "DigitalOcean",
+  "download_url": "https://github.com/digitalocean/terraform-provider-digitalocean/releases/download/v2.113.0/terraform-provider-digitalocean_2.113.0_linux_amd64.zip",
+  "ephemeral_resources": 7,
+  "functions": 0,
+  "official_docs": "https://docs.digitalocean.com/reference/",
+  "provider_required": [],
+  "registry": "https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs",
+  "research_revision": "2e4efb068de5751c4cf109309945f2203373f400",
+  "resources": 89,
+  "schema_sha256": "d7b259defb6d112f4be5ce6a2066669720bcf9a634dcf06d619b1216957c75c7",
+  "sdk_reference": "https://github.com/digitalocean/openapi",
+  "source": "digitalocean/digitalocean",
+  "source_repository": "https://github.com/digitalocean/terraform-provider-digitalocean",
+  "source_tree_truncated": false,
+  "upstream_documentation_paths": 157,
+  "upstream_example_paths": 29,
+  "version": "2.113.0"
+}

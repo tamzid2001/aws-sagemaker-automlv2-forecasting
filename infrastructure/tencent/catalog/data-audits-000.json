@@ -1,0 +1,1 @@
+{"tencentcloud_audits":{"attributes":{"audit_list":{"computed":true,"type":["list",["object",{"audit_switch":"bool","cos_bucket":"string","id":"string","log_file_prefix":"string","name":"string"}]]},"id":{"computed":true,"optional":true,"type":"string"},"name":{"optional":true,"type":"string"},"result_output_file":{"optional":true,"type":"string"}},"blocks":{}}}

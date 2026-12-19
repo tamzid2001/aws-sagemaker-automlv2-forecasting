@@ -1,0 +1,1 @@
+{"vultr_dns_domain":{"attributes":{"date_created":{"computed":true,"type":"string"},"dns_sec":{"computed":true,"type":"string"},"domain":{"required":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"hcloud_placement_group":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"labels":{"optional":true,"type":["map","string"]},"name":{"required":true,"type":"string"},"servers":{"computed":true,"type":["set","number"]},"type":{"required":true,"type":"string"}},"blocks":{}}}

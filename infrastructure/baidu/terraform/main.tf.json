@@ -1,0 +1,58 @@
+{
+  "terraform": {
+    "required_version": ">= 1.10.0",
+    "required_providers": {
+      "baiducloud": {
+        "source": "baidubce/baiducloud",
+        "version": "1.23.6"
+      }
+    }
+  },
+  "variable": {
+    "region": {
+      "type": "string",
+      "nullable": false
+    },
+    "name": {
+      "type": "string",
+      "nullable": false
+    },
+    "zone": {
+      "type": "string",
+      "nullable": false
+    },
+    "baidu_access_key": {
+      "type": "string",
+      "sensitive": true,
+      "nullable": false
+    },
+    "baidu_secret_key": {
+      "type": "string",
+      "sensitive": true,
+      "nullable": false
+    }
+  },
+  "resource": {
+    "baiducloud_vpc": {
+      "sandbox": {
+        "name": "${var.name}",
+        "cidr": "10.80.0.0/16"
+      }
+    },
+    "baiducloud_subnet": {
+      "sandbox": {
+        "name": "${var.name}-subnet",
+        "cidr": "10.80.1.0/24",
+        "vpc_id": "${baiducloud_vpc.sandbox.id}",
+        "zone_name": "${var.zone}"
+      }
+    }
+  },
+  "provider": {
+    "baiducloud": {
+      "region": "${var.region}",
+      "access_key": "${var.baidu_access_key}",
+      "secret_key": "${var.baidu_secret_key}"
+    }
+  }
+}

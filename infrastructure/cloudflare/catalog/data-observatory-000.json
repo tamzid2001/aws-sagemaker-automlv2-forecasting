@@ -1,0 +1,1 @@
+{"cloudflare_observatory_scheduled_test":{"attributes":{"frequency":{"computed":true,"type":"string"},"region":{"computed":true,"optional":true,"type":"string"},"url":{"required":true,"type":"string"},"zone_id":{"optional":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"hcloud_snapshot":{"attributes":{"description":{"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"labels":{"optional":true,"type":["map","string"]},"server_id":{"required":true,"type":"number"}},"blocks":{"timeouts":{"block":{"attributes":{"create":{"optional":true,"type":"string"}},"blocks":{}},"mode":"single"}}}}

@@ -1,0 +1,29 @@
+{
+  "terraform": {
+    "required_version": ">= 1.10.0",
+    "required_providers": {
+      "coreweave": {
+        "source": "coreweave/coreweave",
+        "version": "0.31.0"
+      }
+    }
+  },
+  "variable": {
+    "name": {
+      "type": "string",
+      "nullable": false
+    },
+    "zone": {
+      "type": "string",
+      "nullable": false
+    }
+  },
+  "resource": {
+    "coreweave_networking_vpc": {
+      "sandbox": {
+        "name": "${var.name}",
+        "zone": "${var.zone}"
+      }
+    }
+  }
+}

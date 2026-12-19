@@ -1,0 +1,1 @@
+{"vultr_os":{"attributes":{"arch":{"computed":true,"type":"string"},"family":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"computed":true,"type":"string"}},"blocks":{"filter":{"block":{"attributes":{"name":{"required":true,"type":"string"},"values":{"required":true,"type":["list","string"]}},"blocks":{}},"mode":"set"}}}}

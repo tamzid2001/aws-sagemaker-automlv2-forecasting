@@ -1,0 +1,1 @@
+{"alicloud_imm_project":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"project":{"required":true,"type":"string"},"service_role":{"computed":true,"optional":true,"type":"string"}},"blocks":{}}}

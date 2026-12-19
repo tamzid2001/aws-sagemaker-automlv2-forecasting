@@ -1,0 +1,1 @@
+{"idna":{"parameters":[{"name":"domain","type":"string"}],"return":"dynamic"},"txt_record":{"parameters":[{"name":"record","type":"string"}],"return":"dynamic"}}

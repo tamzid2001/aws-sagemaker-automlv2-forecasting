@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "c6b51089c46f593a265e8ef29ea5334c4ebfda794ac3f0f5226c9df8d1f0eabe",
+  "catalog_basis": "Terraform provider plugin schema; names are resource/data source/ephemeral/function types, not marketed applications",
+  "data_sources": 871,
+  "display_name": "Alibaba Cloud",
+  "download_url": "https://github.com/aliyun/terraform-provider-alicloud/releases/download/v2.7.0/terraform-provider-alicloud_2.7.0_linux_amd64.zip",
+  "ephemeral_resources": 7,
+  "functions": 2,
+  "official_docs": "https://www.alibabacloud.com/help/en/terraform/",
+  "provider_required": [],
+  "registry": "https://registry.terraform.io/providers/aliyun/alicloud/2.7.0/docs",
+  "research_revision": "ddeb1660d873a0dbda71bc854a465413b7c5842a",
+  "resources": 1282,
+  "schema_sha256": "3c9ed6ea3c78db09f38cdd1b1fd73e43d470181d701c1a8154922f45ad5884b0",
+  "sdk_reference": "https://github.com/aliyun/alibabacloud-python-sdk",
+  "source": "aliyun/alicloud",
+  "source_repository": "https://github.com/aliyun/terraform-provider-alicloud",
+  "source_tree_truncated": false,
+  "upstream_documentation_paths": 2167,
+  "upstream_example_paths": 369,
+  "version": "2.7.0"
+}

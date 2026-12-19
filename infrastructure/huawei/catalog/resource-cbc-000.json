@@ -1,0 +1,1 @@
+{"huaweicloud_cbc_resources_unsubscribe":{"attributes":{"enable_force_new":{"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"resource_ids":{"required":true,"type":["list","string"]}},"blocks":{"timeouts":{"block":{"attributes":{"create":{"optional":true,"type":"string"}},"blocks":{}},"mode":"single"}}}}

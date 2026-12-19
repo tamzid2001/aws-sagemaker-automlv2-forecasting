@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "1cb27ba72d232eb68718795ec22ac3cf6ae13378493e1229bbe3a18adc0092bf",
+  "catalog_basis": "Terraform provider plugin schema; names are resource/data source/ephemeral/function types, not marketed applications",
+  "data_sources": 230,
+  "display_name": "Databricks",
+  "download_url": "https://github.com/databricks/terraform-provider-databricks/releases/download/v1.148.0/terraform-provider-databricks_1.148.0_linux_amd64.zip",
+  "ephemeral_resources": 0,
+  "functions": 0,
+  "official_docs": "https://docs.databricks.com/aws/en/dev-tools/terraform",
+  "provider_required": [],
+  "registry": "https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs",
+  "research_revision": "aa4e7807610aeedda1c503ce88064ffb5822021a",
+  "resources": 194,
+  "schema_sha256": "0caa8063c632e575ebc44f0e75400b46601f38e986de26dc626de617adb8d729",
+  "sdk_reference": "https://github.com/databricks/databricks-sdk-py",
+  "source": "databricks/databricks",
+  "source_repository": "https://github.com/databricks/terraform-provider-databricks",
+  "source_tree_truncated": false,
+  "upstream_documentation_paths": 437,
+  "upstream_example_paths": 0,
+  "version": "1.148.0"
+}

@@ -1,0 +1,15 @@
+# Expanded catalog validation (2026-12-18)
+
+- Loaded all 15 pinned provider plugins and extracted their actual JSON schema using Terraform 1.14.0 in a dedicated standard CPU Google Colab session. Downloaded archives were SHA-256 matched to registry metadata; checked-in lockfiles are the Linux mirror lockfiles, not a multi-platform verification guarantee.
+- Imported 6,589 managed resource types, 6,979 data source types, 23 ephemeral types and six functions (13,597). Exact equality between schema record counts, wrapper filenames and family membership was verified in the local test suite.
+- Every one of 13,597 object launchers compiled; every one generated a configuration from its normalized required-input placeholders. Representative actual launcher executions for each provider/kind succeeded. All 1,126 family launchers compiled. This is not every generated configuration validated by Terraform against conditional requirements or live APIs.
+- 15/15 curated starter configurations passed actual Terraform initialization/provider schema handling and validation. The first Baidu trial required explicit sensitive access and secret-key variables; these were added and validation passed. OVH's deprecated resource was replaced with the current vRack private-network resource and validation passed. No plan, apply, destroy or account lookup ran.
+- REST operation index contained 6,342 unique method/path pairs across four official vendor specs; the four reviewed GET paths were verified against those specs; explicit confirmation was tested. No credentialed live REST calls.
+- 546 upstream skill manifests were inspected, with example *paths* indexed; not all upstream example bodies were audited or executed. The 15 Terraform source trees were enumerated and no recursive tree result was marked truncated.
+- Eight automated tests passed, including exhaustive object-schema checks and REST catalog checks. Credential-pattern and prohibited-file-path scans of staged files reported zero hits. Task-only Colab temporary directory was deleted and the dedicated session closed; the reusable standard CPU runtime remains available.
+- User cloud credentials were neither requested nor copied, no secrets or runtime tokens belong in repository files, and no paid cloud resources were created.
+- The earlier five-provider catalogs and existing forecasting work are preserved.
+
+## Known limits
+
+A Terraform provider plugin covers only the APIs and object types implemented by that release. It is not every marketed product, every SDK action, every IaC provider extension, or every physical data-center service. In particular OVHcloud and Akamai also have other provider namespaces; the indexed OVH and Linode plugins are explicitly scoped. Google/AWS predecessor counts are SDK/API modules, not equivalent to these Terraform object counts. No exact global top-20 market-share ranking is asserted. Credentials, service activation, account quota, API semantics, costs and region availability must be verified before real deployment. No provider account except the earlier AWS account was authenticated during this expansion.

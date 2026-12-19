@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "312616bb000ebfc029c85a5d5704036c4e98e9b06c57878b9f3a6a81da152c08",
+  "catalog_basis": "Terraform provider plugin schema; names are resource/data source/ephemeral/function types, not marketed applications",
+  "data_sources": 49,
+  "display_name": "Hetzner Cloud",
+  "download_url": "https://github.com/hetznercloud/terraform-provider-hcloud/releases/download/v1.72.0/terraform-provider-hcloud_1.72.0_linux_amd64.zip",
+  "ephemeral_resources": 0,
+  "functions": 2,
+  "official_docs": "https://docs.hetzner.cloud/reference/cloud",
+  "provider_required": [],
+  "registry": "https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs",
+  "research_revision": "0d22ee924f66cec7a00ff37dc816e61f2506f460",
+  "resources": 30,
+  "schema_sha256": "0ea4c89c1f30cb71c9e86bc6d3d5251e1c5a63523adfe1d6258950eb848194dd",
+  "sdk_reference": "https://github.com/hetznercloud/hcloud-python",
+  "source": "hetznercloud/hcloud",
+  "source_repository": "https://github.com/hetznercloud/terraform-provider-hcloud",
+  "source_tree_truncated": false,
+  "upstream_documentation_paths": 88,
+  "upstream_example_paths": 100,
+  "version": "1.72.0"
+}

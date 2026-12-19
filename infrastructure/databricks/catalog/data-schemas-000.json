@@ -1,0 +1,1 @@
+{"databricks_schemas":{"attributes":{"catalog_name":{"required":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"ids":{"computed":true,"optional":true,"type":["set","string"]}},"blocks":{"provider_config":{"block":{"attributes":{"workspace_id":{"computed":true,"optional":true,"type":"string"}},"blocks":{}},"max":1,"mode":"list"}}}}

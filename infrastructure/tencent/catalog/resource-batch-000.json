@@ -1,0 +1,1 @@
+{"tencentcloud_batch_apply_account_baselines":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"member_uin_list":{"required":true,"type":["set","number"]}},"blocks":{"baseline_config_items":{"block":{"attributes":{"configuration":{"optional":true,"type":"string"},"identifier":{"optional":true,"type":"string"}},"blocks":{}},"min":1,"mode":"list"}}}}

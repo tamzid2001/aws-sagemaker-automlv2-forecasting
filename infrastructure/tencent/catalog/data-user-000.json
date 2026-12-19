@@ -1,0 +1,1 @@
+{"tencentcloud_user_info":{"attributes":{"app_id":{"computed":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"name":{"computed":true,"type":"string"},"owner_uin":{"computed":true,"type":"string"},"result_output_file":{"optional":true,"type":"string"},"uin":{"computed":true,"type":"string"}},"blocks":{}}}

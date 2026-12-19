@@ -1,0 +1,1 @@
+{"hcloud_rdns":{"attributes":{"dns_ptr":{"required":true,"type":"string"},"floating_ip_id":{"optional":true,"type":"number"},"id":{"computed":true,"type":"string"},"ip_address":{"required":true,"type":"string"},"load_balancer_id":{"optional":true,"type":"number"},"primary_ip_id":{"optional":true,"type":"number"},"server_id":{"optional":true,"type":"number"}},"blocks":{}}}

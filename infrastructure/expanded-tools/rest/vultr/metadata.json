@@ -1,0 +1,14 @@
+{
+  "repository": "vultr/vultr-mcp",
+  "revision": "1eabb875112f0d5f921aade9add2dcd6921dbdbd",
+  "spec_path": "openapi.json",
+  "spec_sha256": "1962662c105daa6808546e1e097390bac5534d5c3e42f7bf8a071ba8d2cccc2e",
+  "declared_servers": [
+    {
+      "url": "https://api.vultr.com/v2"
+    }
+  ],
+  "display_base": "https://api.vultr.com/v2",
+  "operations": 613,
+  "scope": "OpenAPI path and method records; not full body/response schemas"
+}

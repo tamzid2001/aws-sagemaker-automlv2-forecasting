@@ -1,0 +1,1 @@
+{"baiducloud_iam_access_keys":{"attributes":{"access_keys":{"computed":true,"type":["list",["object",{"access_key_id":"string","create_time":"string","enabled":"bool","last_used_time":"string"}]]},"id":{"computed":true,"optional":true,"type":"string"},"username":{"required":true,"type":"string"}},"blocks":{}}}

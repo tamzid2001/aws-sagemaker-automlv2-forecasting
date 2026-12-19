@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "edbaca618aa59b9e5d5b04db1c4aabc34d108015609268ea276ace34eefac285",
+  "catalog_basis": "Terraform provider plugin schema; names are resource/data source/ephemeral/function types, not marketed applications",
+  "data_sources": 109,
+  "display_name": "NAVER Cloud Platform",
+  "download_url": "https://github.com/NaverCloudPlatform/terraform-provider-ncloud/releases/download/v4.0.7/terraform-provider-ncloud_4.0.7_linux_amd64.zip",
+  "ephemeral_resources": 0,
+  "functions": 0,
+  "official_docs": "https://api.ncloud-docs.com/",
+  "provider_required": [],
+  "registry": "https://registry.terraform.io/providers/navercloudplatform/ncloud/4.0.7/docs",
+  "research_revision": "5c0c05f24de5c8e341433e4fe7cb3ff93f1a232d",
+  "resources": 60,
+  "schema_sha256": "e65cd64c30795e2ea9c3fd5d99b8627b5a3fca4b9520ac0910e580eda9321f6b",
+  "sdk_reference": "https://github.com/NaverCloudPlatform",
+  "source": "navercloudplatform/ncloud",
+  "source_repository": "https://github.com/NaverCloudPlatform/terraform-provider-ncloud",
+  "source_tree_truncated": false,
+  "upstream_documentation_paths": 170,
+  "upstream_example_paths": 99,
+  "version": "4.0.7"
+}

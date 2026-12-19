@@ -1,0 +1,1 @@
+{"alicloud_dataworks_service":{"attributes":{"enable":{"optional":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"status":{"computed":true,"type":"string"}},"blocks":{}}}

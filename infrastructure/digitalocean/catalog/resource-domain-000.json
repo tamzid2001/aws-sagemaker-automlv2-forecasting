@@ -1,0 +1,1 @@
+{"digitalocean_domain":{"attributes":{"id":{"computed":true,"optional":true,"type":"string"},"ip_address":{"optional":true,"type":"string"},"name":{"required":true,"type":"string"},"ttl":{"computed":true,"type":"number"},"urn":{"computed":true,"type":"string"}},"blocks":{}}}

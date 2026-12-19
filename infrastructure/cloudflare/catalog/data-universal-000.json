@@ -1,0 +1,1 @@
+{"cloudflare_universal_ssl_setting":{"attributes":{"enabled":{"computed":true,"type":"bool"},"id":{"computed":true,"type":"string"},"zone_id":{"optional":true,"type":"string"}},"blocks":{}}}

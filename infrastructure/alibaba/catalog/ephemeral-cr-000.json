@@ -1,0 +1,1 @@
+{"alicloud_cr_ee_authorization_token":{"attributes":{"authorization_token":{"computed":true,"sensitive":true,"type":"string"},"expire_time":{"computed":true,"type":"number"},"expires_in_hours":{"optional":true,"type":"number"},"instance_id":{"required":true,"type":"string"},"temp_username":{"computed":true,"type":"string"}},"blocks":{}}}

@@ -1,0 +1,1 @@
+{"alicloud_iot_device_group":{"attributes":{"group_desc":{"optional":true,"type":"string"},"group_name":{"required":true,"type":"string"},"id":{"computed":true,"optional":true,"type":"string"},"iot_instance_id":{"optional":true,"type":"string"},"super_group_id":{"optional":true,"type":"string"}},"blocks":{}}}

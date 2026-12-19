@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "e7ab9686313b2f1f12e0301a06a7c6a75c55263dcd1ae4904e8ecdf960b1c492",
+  "catalog_basis": "Terraform provider plugin schema; names are resource/data source/ephemeral/function types, not marketed applications",
+  "data_sources": 126,
+  "display_name": "Akamai Cloud Computing (Linode)",
+  "download_url": "https://github.com/linode/terraform-provider-linode/releases/download/v4.11.0/terraform-provider-linode_4.11.0_linux_amd64.zip",
+  "ephemeral_resources": 0,
+  "functions": 0,
+  "official_docs": "https://techdocs.akamai.com/linode-api/reference/api",
+  "provider_required": [],
+  "registry": "https://registry.terraform.io/providers/linode/linode/4.11.0/docs",
+  "research_revision": "8a8f59297743ae92bd15f641a6624bac5f41ac38",
+  "resources": 55,
+  "schema_sha256": "79c5bdb1a734c36494e09db563fa9d910e0a6422429bc5f19cd5495ab719d036",
+  "sdk_reference": "https://github.com/linode/linode-api-openapi",
+  "source": "linode/linode",
+  "source_repository": "https://github.com/linode/terraform-provider-linode",
+  "source_tree_truncated": false,
+  "upstream_documentation_paths": 183,
+  "upstream_example_paths": 13,
+  "version": "4.11.0"
+}
