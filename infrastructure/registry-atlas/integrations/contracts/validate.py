@@ -4,6 +4,7 @@ import providers as p
 def audit():
     counts=collections.Counter();failures=[];seen=set()
     versions={r['address']:set(r['registries'].get('opentofu',{}).get('versions',[])) for r in p.engine.frontier.iter_addresses()}
+    versions['velodb/velodb']=set(p.EXTRA['additional_registry']['versions'])
     for address in p.FILES:
         row=p.record(address)
         assert row['address']==address and address not in seen
@@ -29,4 +30,5 @@ def audit():
     result={'counts':dict(counts),'exceptions':failures}
     (p.ROOT/'validation.json').write_text(json.dumps(result,indent=2)+'\n')
     print(counts,len(failures),failures[:3])
+    if failures:raise SystemExit(1)
 if __name__=='__main__':audit()

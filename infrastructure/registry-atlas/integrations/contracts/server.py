@@ -1,13 +1,14 @@
 """Local MCP server for schema inspection, offline request drafts and protobuf encoding."""
-import api,providers,rpc,releases,documents
+import api,providers,rpc,releases,documents,evidence
 from mcp.server.fastmcp import FastMCP
 server=FastMCP('Scout provider contracts')
 def register(prefix,module,names):
     for name in names.split():
         fn=getattr(module,name)
         server.tool(name=prefix+'_'+name,description=fn.__doc__ or f'Offline {prefix} {name}. No cloud calls.')(fn)
+register('evidence',evidence,'search fields inspect check')
 register('documents',documents,'search')
-register('registry',releases,'search status initialize')
+register('registry',releases,'search status initialize candidate')
 register('tofu',providers,'search provenance objects inspect template build documentation')
 register('rest',api,'routes operation definition draft check_response')
 register('rpc',rpc,'routes inspect encode decode')
@@ -15,5 +16,5 @@ register('rpc',rpc,'routes inspect encode decode')
 def available_contracts() -> dict:
     """Summarize observed release, archive, REST and RPC coverage."""
     import json
-    return {'registry':json.loads((providers.ROOT/'releases.json').read_text())['counts'],'archive':providers.INDEX['counts'],'rest':api.INDEX,'rpc':rpc.INDEX}
+    return {'review':evidence.index()['counts'],'registry':json.loads((providers.ROOT/'releases.json').read_text())['counts'],'archive':providers.INDEX['counts'],'rest':api.INDEX,'rpc':rpc.INDEX}
 if __name__=='__main__':server.run(transport='stdio')

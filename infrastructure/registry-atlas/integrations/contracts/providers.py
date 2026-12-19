@@ -4,20 +4,36 @@ ROOT=pathlib.Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT.parent))
 import engine
 INDEX=json.loads((ROOT/'schemas.json').read_text())
+EXTRA=json.loads((ROOT/'extra.json').read_text())
+for group in EXTRA['files']:INDEX['files'].append({**group,'directory':'extra'})
+for kind,count in EXTRA['counts'].items():INDEX['counts'][kind]+=count
 FILES={key:i for i,ref in enumerate(INDEX['files']) for key in ref['keys']}
 KINDS=('resource','data','ephemeral','function')
 @functools.lru_cache(maxsize=2)
 def read(i):
-    ref=INDEX['files'][i];raw=b''.join((ROOT/'schemas'/part).read_bytes() for part in ref.get('parts',[ref['file']]))
+    ref=INDEX['files'][i];raw=b''.join((ROOT/ref.get('directory','schemas')/part).read_bytes() for part in ref.get('parts',[ref['file']]))
     if hashlib.sha256(raw).hexdigest()!=ref['sha256']:raise ValueError('archive shard digest mismatch')
     rows=json.loads(gzip.decompress(raw))
     if sorted(rows)!=sorted(ref['keys']):raise ValueError('shard membership mismatch')
     return rows
 
-def record(address):return read(FILES[address])[address]
+UNIVERSE='operatorequals/universe'
+RAW_NAME='universe_v0.1.2'
+def record(address):
+    row=read(FILES[address])[address]
+    if address==UNIVERSE and row['version']=='0.1.2':
+        # The plugin uses its filename unless TERRAFORM_UNIVERSE_PROVIDERNAME is set.
+        resources=row['model']['resource']
+        if set(resources)!={RAW_NAME}:raise ValueError('unexpected Universe schema')
+        row={**row,'model':{**row['model'],'resource':{'universe':resources[RAW_NAME]}}}
+    return row
 def provenance(address):
     r=record(address)
-    return {'address':address,'version':r['version'],'registry':'registry.opentofu.org','source':INDEX['base']+r['archive_path'],
+    extra={}
+    if address==UNIVERSE and r['version']=='0.1.2':
+        extra={'archived_name':RAW_NAME,'required_environment':{'TERRAFORM_UNIVERSE_PROVIDERNAME':'universe'},
+               'name_source':'https://github.com/operatorequals/terraform-provider-universe/blob/5b21fd0a10afa927603cc0fe7b346f88d075ecb1/universe/provider.go'}
+    return {**extra,'prerelease':'-' in r['version'],'address':address,'version':r['version'],'registry':'registry.opentofu.org','source':INDEX['base']+r['archive_path'],
             'source_sha256':r['source_sha256'],'counts':r['counts'],'evidence':'third-party archived schema, no local plugin validation'}
 def search(query='',offset=0,limit=25):
     return engine.page((a for a in FILES if query.casefold() in a),offset,limit)
@@ -44,7 +60,10 @@ def build(address,kind,name,inputs,provider_inputs=None):
         return False
     if not deferred(provider_inputs):raise ValueError('use deferred provider variables')
     provider=engine.block(provider_inputs,model['provider'],variables,'provider')
-    cfg=engine.provider_config({'address':address,'pin':{'registry':engine.TOFU_REG,'version':r['version']}})
+    if '-' in r['version']:
+        # Exact prerelease selected by the archived contract, never a default stable pin.
+        cfg={'terraform':{'required_providers':{'target':{'source':engine.TOFU_REG+'/'+address,'version':'= '+r['version']}}}}
+    else:cfg=engine.provider_config({'address':address,'pin':{'registry':engine.TOFU_REG,'version':r['version']}})
     if provider:cfg['provider']={'target':provider}
     cfg[kind]={name:{'example':{**body,'provider':'target'}}}
     if variables:cfg['variable']=variables
@@ -54,6 +73,9 @@ def documentation(address,kind,name):
     item=inspect(address,kind,name);s=item['schema']
     lines=[f"# {address} / {name or kind}",'',f"OpenTofu {kind} at version {item['version']}.",
            '',f"Source [archived schema]({item['source']}). The provider was not executed locally.",'']
+    if item['prerelease']:lines+=['Prerelease contract. No stable version is implied.','']
+    if 'required_environment' in item:
+        lines+=['Set `TERRAFORM_UNIVERSE_PROVIDERNAME=universe` before starting the plugin. The archive captured the executable suffix. See [name resolution]('+item['name_source']+').','']
     if kind=='function':lines.extend(['~~~json',json.dumps(s,indent=2),'~~~'])
     else:
         lines+=['| Input or output | Access | Type or nesting |','|---|---|---|']

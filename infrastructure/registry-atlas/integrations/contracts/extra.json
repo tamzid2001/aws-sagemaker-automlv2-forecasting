@@ -1,0 +1,220 @@
+{
+  "files": [
+    {
+      "file": "000.json.gz",
+      "parts": [
+        "000.json.gz"
+      ],
+      "keys": [
+        "a0s/bitbucket-drfaust92",
+        "a0s/postgresql",
+        "aaronforce1/kubectl",
+        "ahawkins/sops",
+        "aiwantaozi/kaniko",
+        "andrewrynhard/talos",
+        "anth0d/nomad",
+        "anth0d/nomadutility",
+        "applike-ss/gosoline",
+        "avitsidis/rabbitmq",
+        "b-social/kafkaconnect",
+        "bpaquet/postgresql",
+        "c10l/proxmoxve",
+        "ccll/virtualbox",
+        "chendisheng/keycloak",
+        "claranet/argocd",
+        "claranet/rke",
+        "codecentric/leanix",
+        "contargo/minio",
+        "cray-hpe/libvirt",
+        "daangn/aws",
+        "dalet-oss/libvirt",
+        "dorgeln/libvirt",
+        "duffn/alertlogic",
+        "ecosia/aws",
+        "ecosia/sops",
+        "edflex-tech/keycloak"
+      ],
+      "sha256": "905a7798cb199bb466f584c137a3ca3310f60fc2567dc1fcb58230ead803f173"
+    },
+    {
+      "file": "001.json.gz",
+      "parts": [
+        "001.json.gz"
+      ],
+      "keys": [
+        "ereon/aws",
+        "eslutsky/ovirt",
+        "f21/storj",
+        "f21/tls",
+        "fabioantunes/metanetworks",
+        "figma/aws",
+        "finomen/swos",
+        "flaconi/github",
+        "forsakenharmony/proxmox",
+        "fredrikhgrelland/vsphere",
+        "getstackhead/acme",
+        "golfstrom/onepasswordorg",
+        "goquorum/quorum"
+      ],
+      "sha256": "7df30f745beffd07b5c924c4614e6df1f9ccbc1f99725a3cbdb34b38a20e86d1"
+    },
+    {
+      "file": "002.json.gz",
+      "parts": [
+        "002.json.gz"
+      ],
+      "keys": [
+        "gregy/aws",
+        "grixan482/grixan482",
+        "gxben/libvirt",
+        "gxben/template",
+        "hayorov/alicloud",
+        "henrywhitaker3/loadbalancer",
+        "hierynomus/jumphost",
+        "invidian/libvirt"
+      ],
+      "sha256": "ad52c6d73a5fa85f60205206b31aef887cdf998b33610f41cc904b3d583aab24"
+    },
+    {
+      "file": "003.json.gz",
+      "parts": [
+        "003.json.gz"
+      ],
+      "keys": [
+        "jfirebaugh/aws",
+        "kbst/kustomize",
+        "kinvey/aws",
+        "kittykatt/omni",
+        "m13t/testing",
+        "magicmemories/jerakia",
+        "martindstone/pagerduty",
+        "mhubig/commercetools",
+        "mietz-gmbh/postgresql",
+        "mikluko/wireguard",
+        "mozilla/github",
+        "mozilla/heroku",
+        "mri-appdat/keycloak",
+        "naag/scaffolding",
+        "nautobot/nautobot",
+        "neondatabase/neon",
+        "nicarl/postgresql",
+        "nijave/dnsimple",
+        "openhpi/icinga2",
+        "panasenco/fivetran",
+        "pango-inc/git",
+        "panzer1119/proxmox",
+        "particuleio/scaleway",
+        "patrick-kappen/azuredevops",
+        "pellegrino/tailscale",
+        "prudhvigodithi/opensearch",
+        "pruiz/restapi",
+        "psychopenguin/gandi"
+      ],
+      "sha256": "1cc98269e53bca5eb9a65f08ccc5df76aea6c5cdb927f7c4ba51ac0c22db6270"
+    },
+    {
+      "file": "004.json.gz",
+      "parts": [
+        "004.json.gz"
+      ],
+      "keys": [
+        "public-cloud-wl/google",
+        "readmeio/heroku",
+        "relay-sandbox/auth0"
+      ],
+      "sha256": "c09484331f93ee59d9848dbbfb996888cd5ddf73ae50254225211599a9a5a363"
+    },
+    {
+      "file": "005.json.gz",
+      "parts": [
+        "005.json.gz"
+      ],
+      "keys": [
+        "relay-sandbox/google",
+        "restatedev/restate",
+        "rhnvrm/jwt",
+        "salemgolemugoo/aws",
+        "sap/cloudfoundry",
+        "sap/sap-cloud-identity-services",
+        "sarahhenkens/vault",
+        "sean-mcgimpsey/jetbrains-space",
+        "sharan-rafay/gpupaas",
+        "stormforge-llc/better-uptime",
+        "stormforge-llc/dnsimple",
+        "stormforge-llc/logtail"
+      ],
+      "sha256": "059a25c97eb9caee48323cc1bb6ea51c11599f1efb988bfaab908629933fc6b5"
+    },
+    {
+      "file": "006.json.gz",
+      "parts": [
+        "006.json.gz.0",
+        "006.json.gz.1"
+      ],
+      "keys": [
+        "sylr/aws"
+      ],
+      "sha256": "1dbd73d0171b7972a4fbc49cb6d4cb4209aa9760806125586e2fcb189190c8b4"
+    },
+    {
+      "file": "007.json.gz",
+      "parts": [
+        "007.json.gz"
+      ],
+      "keys": [
+        "sylr/scalr",
+        "taptap/alicloud",
+        "tatacommunicationsvayu/vayucloud"
+      ],
+      "sha256": "19879de3fc7c89a8e799553c9ee460fdde6140fcf1b66e2c2cd87f744bce4964"
+    },
+    {
+      "file": "008.json.gz",
+      "parts": [
+        "008.json.gz"
+      ],
+      "keys": [
+        "tbdrobotics/aws",
+        "teamjourney/imgix",
+        "terra-farm/virtualbox",
+        "thomas-b-jackson/alexaskills",
+        "tle06/netbox",
+        "toscott/helm",
+        "trung/quorum",
+        "unicell/kind",
+        "utilitywarehouse/megaport",
+        "velodb/velodb",
+        "voly-tech/shopify",
+        "wwwsevolod/sops",
+        "xdevs23/network",
+        "xyhhx/opnsense",
+        "zimpler/postgresql",
+        "zscaler/zcc"
+      ],
+      "sha256": "7b2af459d9b434ea6ae198d3ad578a80227bb4f83d25ac1551505aabdc9cd0b8"
+    }
+  ],
+  "counts": {
+    "resource": 13328,
+    "data": 5495,
+    "ephemeral": 0,
+    "function": 12,
+    "addresses": 111
+  },
+  "additional_registry": {
+    "source": "https://registry.opentofu.org/v1/providers/velodb/velodb/versions",
+    "sha256": "9764cf9c7938d6e198e0ce3b7e21256b93d9ddf9ea2d6414e2b8c3c2a4a69202",
+    "versions": [
+      "1.2.0",
+      "1.1.12",
+      "1.1.11",
+      "1.1.10",
+      "1.1.9",
+      "1.1.8-rc.2",
+      "1.1.8-rc.1",
+      "1.1.7",
+      "1.1.6",
+      "1.1.5"
+    ]
+  }
+}

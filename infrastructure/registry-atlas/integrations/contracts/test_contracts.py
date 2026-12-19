@@ -62,7 +62,16 @@ class Contracts(unittest.TestCase):
         counts=json.loads((providers.ROOT/'releases.json').read_text())['counts']
         self.assertEqual(counts['addresses'],8775)
         self.assertEqual(counts['terraform_attempted'],7997)
-        self.assertEqual(sum(releases.status(a)['pin'] is not None for a in providers.FILES),len(providers.FILES))
+        for a in providers.FILES:
+            row=releases.status(a)
+            if not row['pin']:self.assertIn('-',row['archive_version'])
+            else:self.assertNotIn('-',row['pin']['version'].split('+')[0])
+    def test_universe(self):
+        draft=providers.build('operatorequals/universe','resource','universe',{'config':'{}'})
+        self.assertIn('universe',draft['configuration']['resource'])
+        self.assertEqual(draft['required_environment'],{'TERRAFORM_UNIVERSE_PROVIDERNAME':'universe'})
+        self.assertEqual(draft['archived_name'],'universe_v0.1.2')
+        with self.assertRaises(ValueError):providers.build('operatorequals/universe','resource','universe_v0.1.2',{})
     def test_documents_and_releases(self):
         counts=json.loads((providers.ROOT/'releases.json').read_text())['counts']
         total=0
@@ -86,8 +95,8 @@ class Contracts(unittest.TestCase):
             params=StdioServerParameters(command=sys.executable,args=[str(providers.ROOT/'server.py')],env=dict(os.environ))
             async with stdio_client(params) as (rd,wr),ClientSession(rd,wr) as s:
                 await s.initialize()
-                self.assertEqual(len((await s.list_tools()).tools),21)
-                for tool,args in [('available_contracts',{}),('registry_status',{'address':'hashicorp/random'}),('tofu_build',{'address':'hashicorp/random','kind':'resource','name':'random_id','inputs':{'byte_length':8}}),('rest_draft',{'key':'runpod','method':'GET','path':'/pods'}),('rpc_encode',{'key':'temporal','method':'/temporal.api.workflowservice.v1.WorkflowService/GetSystemInfo','values':{}})]:
+                self.assertEqual(len((await s.list_tools()).tools),26)
+                for tool,args in [('available_contracts',{}),('registry_candidate',{'address':'a0s/postgresql','registry':'registry.terraform.io','version':'1.14.0-jumphost-1'}),('evidence_fields',{'address':'0011blindmice/argocd','limit':1}),('evidence_inspect',{'address':'0011blindmice/argocd','group':0}),('evidence_check',{'address':'0011blindmice/argocd','group':0,'values':{'server_addr':'demo.invalid'}}),('evidence_search',{'scope':'partial','limit':1}),('registry_status',{'address':'hashicorp/random'}),('tofu_build',{'address':'hashicorp/random','kind':'resource','name':'random_id','inputs':{'byte_length':8}}),('rest_draft',{'key':'runpod','method':'GET','path':'/pods'}),('rpc_encode',{'key':'temporal','method':'/temporal.api.workflowservice.v1.WorkflowService/GetSystemInfo','values':{}})]:
                     r=await s.call_tool(tool,args)
                     self.assertFalse(r.isError,str(r.content)[:350])
         asyncio.run(run())
