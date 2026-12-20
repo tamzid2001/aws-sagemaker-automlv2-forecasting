@@ -1,0 +1,15 @@
+{
+  "address": "twilio/twilio", "version": "0.18.46",
+  "resource": "twilio_messaging_services_v1", "target": "smart_encoding",
+  "inputs": {"smart_encoding": false},
+  "recipe": {
+    "model": "sms_segments", "values": [false, true],
+    "typical": {"routes": [{"original_segments": 2, "smart_segments": 1,
+                            "messages": 1000, "usd_per_segment": 0.01}], "fixed_usd": 2},
+    "stress": {"routes": [{"original_segments": 2, "smart_segments": 1,
+                           "messages": 1500, "usd_per_segment": 0.01}], "fixed_usd": 2}
+  },
+  "policy": {"budget_usd": 40, "switch_usd": 1, "domain_verified": true,
+             "service_levels_verified": true, "billing_verified": true,
+             "message_equivalence_verified": true}
+}

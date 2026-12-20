@@ -10,6 +10,7 @@ from functools import lru_cache
 from pathlib import Path
 
 from .optimize import idle_policy, number, scenario, session
+from .workloads import MODELS, GATES, REPLAY
 
 
 @lru_cache(maxsize=1)
@@ -96,6 +97,8 @@ def capacity_cost(value, *, minimum, maximum, hourly, seconds, demand, start_usd
 def price(value, recipe, row):
     """Return period cost and feasibility for one scenario."""
     model = recipe['model']
+    if model in REPLAY:
+        return REPLAY[model](value, **row)
     if model == 'metered':
         cost, elapsed = scenario(**row)
         return cost, elapsed <= number(recipe['deadline_seconds'], positive=True)
@@ -135,7 +138,9 @@ PROTECTED = re.compile(
     r'(^|[_.])(?:ttl|default_ttl|preemption|idle_timeout)(?:[_.]|$)', re.I)
 
 
-def tariff_only(resource, target):
+def tariff_only(resource, target, group=''):
+    if group.startswith('reviewed_') and group[9:] in GATES:
+        return False
     if resource in ('fastly_service_vcl','fastly_service_compute') and target == 'default_ttl':
         return False
     if resource.startswith('velodb_') and target.endswith('auto_pause.[].idle_timeout_minutes'):
@@ -148,6 +153,19 @@ def tariff_only(resource, target):
     return bool(PROTECTED.search(resource+'.'+target))
 
 
+def workload_model(resource, spec):
+    kind, group, origin = spec
+    if not group.startswith('reviewed_'):
+        return None
+    model = MODELS.get(group[9:])
+    if model == 'cache_entries' and resource not in (
+            'opnsense_dnsmasq_settings', 'technitium_settings_cache'):
+        return None
+    if model == 'cache_trace' and kind != 'number':
+        return None
+    return model
+
+
 def optimize(*, address, version, resource, inputs, target, recipe, policy, slots=None):
     entry = catalog().get(address)
     if not entry or version != entry['version']:
@@ -155,14 +173,28 @@ def optimize(*, address, version, resource, inputs, target, recipe, policy, slot
     spec = entry['resources'].get(resource, {}).get(target)
     if not spec:
         raise ValueError('Unknown resource or field for this provider')
-    if tariff_only(resource, target):
-        raise ValueError('Use tariff comparison for non-compute or protected settings')
     kind, group, origin = spec
+    if tariff_only(resource, target, group):
+        raise ValueError('Use tariff comparison for non-compute or protected settings')
     current, _, pointer = locate(inputs, target, [] if slots is None else slots)
     validate(current, kind)
-    if recipe['model'] != 'metered' and kind != 'number':
-        raise ValueError('Use metered alternatives for categorical values')
     checks = ['domain_verified','service_levels_verified','billing_verified']
+    model = recipe['model']
+    if group.startswith('reviewed_'):
+        family = group[9:]
+        checks.append(GATES[family])
+        if model != 'metered' and (model not in REPLAY or model != workload_model(resource, spec)):
+            raise ValueError('Recipe does not match reviewed control')
+        if model == 'burst':
+            for trace in (recipe['typical'], recipe['stress']):
+                if len({len(p['aggregate_mbps']) for p in trace['profiles'].values()}) != 1:
+                    raise ValueError('All profiles must cover the same billing interval')
+        if model == 'cache_trace' and recipe['typical']['seconds_per_unit'] != recipe['stress']['seconds_per_unit']:
+            raise ValueError('Inconsistent cache units')
+        if model == 'lifetime' and recipe['typical']['lifetimes'] != recipe['stress']['lifetimes']:
+            raise ValueError('Inconsistent lifetime mapping')
+    elif model in REPLAY or (model != 'metered' and kind != 'number'):
+        raise ValueError('Incompatible model for original target')
     if group == 'traffic':
         checks.append('traffic_policy_verified')
     if group == 'interruptible':
@@ -184,6 +216,8 @@ def optimize(*, address, version, resource, inputs, target, recipe, policy, slot
     for choice in options:
         v = choice['value']
         validate(v, kind)
+        if group.startswith('reviewed_') and kind == 'number' and v < 0 and not (group == 'reviewed_bandwidth' and current == v == -1):
+            raise ValueError('Negative control values require manual review')
         if v in seen:
             raise ValueError('Duplicate alternative')
         seen.add(v)
@@ -251,7 +285,8 @@ def main():
         if args.targets:
             entry = catalog()[args.targets]
             result = dict(version=entry['version'], resources={
-                r: {t: dict(kind=s[0], group=s[1], source=s[2], tariff_only=tariff_only(r,t))
+                r: {t: dict(kind=s[0], group=s[1], source=s[2], tariff_only=tariff_only(r,t,s[1]),
+                        required_check=GATES.get(s[1][9:]), replay_model=workload_model(r,s))
                     for t,s in targets.items()} for r,targets in entry['resources'].items()})
         elif args.portfolio:
             from .tariffs import portfolio

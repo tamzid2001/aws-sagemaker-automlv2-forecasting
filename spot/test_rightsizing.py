@@ -8,6 +8,7 @@ from pathlib import Path
 
 from .rightsizing import capacity_cost, catalog, optimize, optimized_inputs, tariff_only
 from .tariffs import compare, portfolio
+from .workloads import GATES
 
 ROOT = Path(__file__).parent
 
@@ -39,6 +40,9 @@ def fixture(address, resource, target, kind):
     policy = dict(budget_usd=20, switch_usd=1, recoverable=True, domain_verified=True,
                   billing_verified=True, service_levels_verified=True, terms_verified=True,
                   data_policy_verified=True, traffic_policy_verified=True)
+    group = catalog()[address]['resources'][resource][target][1]
+    if group.startswith('reviewed_'):
+        policy[GATES[group[9:]]] = True
     return dict(address=address, version=catalog()[address]['version'], inputs=data,
                 resource=resource, slots=slots, target=target, policy=policy,
                 recipe=dict(model='metered',deadline_seconds=12,options=options))
@@ -60,7 +64,7 @@ def verify():
         for resource, targets in provider['resources'].items():
             for path, (kind, group, _) in targets.items():
                 job = fixture(address,resource,path,kind)
-                if tariff_only(resource,path):
+                if tariff_only(resource,path,group):
                     try:
                         optimize(**job)
                     except ValueError as exc:

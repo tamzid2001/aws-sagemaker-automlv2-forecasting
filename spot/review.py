@@ -24,7 +24,12 @@ def lookup(key, group=None):
         raise ValueError('Unknown group or no archived fields for this address')
     controls = [r for r in fields() if r['address'] == address and
                 (not group or r['review'] == group)] if source else []
-    return dict(platform=platform, archive=source, controls=controls)
+    result = dict(platform=platform, archive=source, controls=controls)
+    if group is None:
+        review = next((r for r in rows('reassessment.csv') if r['address'] == address), None)
+        if review:
+            result['reassessment'] = review
+    return result
 
 
 # Only top-level fields. Other required settings stay with the caller.

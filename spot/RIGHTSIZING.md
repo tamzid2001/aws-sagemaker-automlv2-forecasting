@@ -1,13 +1,15 @@
 # Optimize a provider configuration or contract offline
 
+[Review of the 102 previously price-only addresses](REASSESSMENT.md) includes 89 new configuration settings and explains the 13 exclusions.
+
 Use [coverage by address](offline-coverage.csv) to see which paths the tests exercised. Run from the repository root with Python 3.12. No provider plugins, credentials or network connections are needed. Keep real quotes and sanitized usage data outside the checkout.
 
 | Capability | Scope | What the test establishes |
 |---|---:|---|
 | Compare offers over typical and stressed usage | 762 addresses | Every archived address and version accepts a synthetic cheaper plan and rejects a more expensive switch. |
-| Search resource settings | 660 addresses | 17,909 typed paths support a test-and-replace patch on synthetic inputs. |
-| Offer comparison only | 102 addresses | All indexed settings for these addresses were excluded. |
-| Protected or ambiguous paths | 1,908 paths across the catalog | The optimizer rejects configuration changes to these paths. |
+| Search resource settings | 749 addresses | 17,998 typed paths support a test-and-replace patch on synthetic inputs. |
+| Offer comparison only | 13 addresses | All indexed settings for these addresses were excluded. |
+| Protected or ambiguous paths | 1,904 paths across the catalog | The optimizer rejects configuration changes to these paths. |
 
 The price engine is shared. Vendor-specific inputs come from the [compiled target catalog](targets.json.gz), your quotes and your approved configuration domain. A registry address can be a fork or a provider for self-hosted software. There may be no paid plan. Omit such a contract when no bill exists. Coverage does not imply 762 pricing feeds or native API integrations.
 
@@ -81,9 +83,9 @@ Use --portfolio with a JSON object containing upfront_budget_usd and contracts. 
 ~~~bash
 python -m spot.compile_targets
 python -m spot.test_rightsizing
-python -m unittest spot.test_rightsizing spot.test_review spot.test_cost spot.test_spot -v
+python -m unittest discover -s spot -t . -v
 ~~~
 
-The compiler reads the versioned, digest-checked archive. It expands matched structures into typed leaves, merges overlapping paths and substitutes quota or asset fields for Nomad and DoiT. It adds targeted sizing and retention fields for six additional addresses. This yields 19,817 typed paths from the earlier 19,171 review matches. The exclusion rules are conservative name-based filters. They cannot establish business relevance. Some eligible fields may have no measurable savings or may be inappropriate for a given installation.
+The compiler reads the versioned, digest-checked archive. It expands matched structures into typed leaves, merges overlapping paths and substitutes quota or asset fields for Nomad and DoiT. It adds targeted sizing and retention fields for six additional addresses. The reassessment added 85 paths and reclassified four existing paths. This yields 19,902 typed paths from the earlier 19,171 review matches. The exclusion rules are conservative name-based filters. They cannot establish business relevance. Some eligible fields may have no measurable savings or may be inappropriate for a given installation.
 
 The tests exercise typed traversal, alternative selection, policy rejection, budget constraints and local copy changes. Synthetic values deliberately test mechanics without claiming a valid SKU, validated provider plan or actual savings. The portfolio test treats all 762 addresses as independent hypothetical contracts.

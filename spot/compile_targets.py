@@ -1,4 +1,5 @@
 """Compile typed optimization targets from verified archive shards, offline."""
+import csv
 import gzip
 import json
 from collections import defaultdict
@@ -54,6 +55,8 @@ def mode(spec):
 
 
 def compile_targets():
+    with OUTPUT.with_name('reassessment.csv').open(encoding='utf-8') as source:
+        reviewed = {r['address']:r for r in csv.DictReader(source) if r['resource']}
     by_provider = defaultdict(list)
     for row in fields():
         by_provider[row['address']].append(row)
@@ -81,6 +84,17 @@ def compile_targets():
             parts = field.split('.')
             for path, kind, review, origin in leaves(resources[resource], parts, group, requested=parts):
                 targets[resource].setdefault(path, [kind, review, origin])
+        if address in reviewed:
+            rule = reviewed[address]
+            if version != rule['version'] or providers.provenance(address)['source'] != rule['schema_source']:
+                raise ValueError('Reassess changed archive for '+address)
+            name, field = rule['resource'], rule['field']
+            new = list(leaves(resources[name], field.split('.'), 'reviewed_'+rule['model'],
+                              requested=field.split('.')))
+            if len(new) != 1:
+                raise ValueError(f'{address}: expected one scalar field, found {new}')
+            path, kind, group, origin = new[0]
+            targets[name][path] = [kind,group,origin]
         if not targets:
             raise ValueError('No writable target for '+address)
         catalog[address] = {'version': version, 'resources': dict(targets)}

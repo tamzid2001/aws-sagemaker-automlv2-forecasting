@@ -1,0 +1,17 @@
+{
+  "address": "keycloak/keycloak", "version": "5.11.0",
+  "resource": "keycloak_ldap_user_federation", "target": "batch_size_for_sync",
+  "inputs": {"batch_size_for_sync": 100},
+  "recipe": {
+    "model": "batches", "values": [100, 250, 500, 1000],
+    "typical": {"runs": [1100, 100], "fixed_usd": 0, "per_batch_usd": 0.04,
+                "per_record_usd": 0.001, "bytes_per_record": 2048,
+                "memory_limit_bytes": 1500000, "max_batch": 1000},
+    "stress": {"runs": [2500, 100], "fixed_usd": 0, "per_batch_usd": 0.04,
+               "per_record_usd": 0.001, "bytes_per_record": 2500,
+               "memory_limit_bytes": 1500000, "max_batch": 1000}
+  },
+  "policy": {"budget_usd": 5, "switch_usd": 0.05, "domain_verified": true,
+             "service_levels_verified": true, "billing_verified": true,
+             "complete_sync_verified": true}
+}
