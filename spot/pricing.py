@@ -14,8 +14,17 @@ ROOT = Path(__file__).parent
 # https://cloud.google.com/storage/pricing Standard Iowa, 2026-12-19
 GIB_HOUR = Decimal('0.000027397')
 WHOLE = {'gitlab', 'azuredevops', 'proxmox', 'r2', 'twilio', 'actions',
-         'posthog', 'supabase'}
-LIMIT = {'posthog': 1000000, 'langfuse': 9}
+         'posthog', 'supabase', 'kclab', 'unifilab', 'aivenpg', 'upk', 'chr', 'flow',
+         'larflex', 'aruba50', 'nork', 'redess'}
+INCLUDED = {'fastna': 100, 'tidbrow': 25, 'crdb': 30}  # USD 15 / 0.50 per GiB
+HOST = {'gke', 'eksfee', 'gkehost', 'ec2host', 'gcehost', 'evs', 's3host',
+        's3backend', 'gp3', 'osdisk', 'upk', 'nork'}
+LAB = {'proxmox', 'kclab', 'unifilab', 'vaultlab', 'adlab'}
+EXAMPLES = {'oss', 'obs', 'atlas', 'azureblob', 'lat', 'astrodev', 'mom', 'tcos',
+            'cudoh', 'e2eh', 'ice', 'spotexample'}
+
+LIMIT = {'posthog': 1000000, 'langfuse': 9, 'fastna': 10000,
+         's3host': 50000, 's3backend': 50000, 'azureblob': 50000}
 
 
 @lru_cache(None)
@@ -66,7 +75,9 @@ def line(rate, before, after, overhead=0):
             raise ValueError('Outside this price tier')
         if key == 'wasabi':
             q = max(1, q)
-        return q * number(Decimal(rate['rate']), positive=True)
+        q = max(Decimal(0), q - INCLUDED.get(key, 0))
+        cost = q * number(Decimal(rate['rate']), positive=True)
+        return min(cost, Decimal(6)) if key == 'larflex' else cost
 
     return delta(charge(before), charge(after), overhead)
 
@@ -83,7 +94,9 @@ def scenario(address, version, *, before=None, after=None, overhead=0):
             raise ValueError('Supply a sourced quote for this address')
         return dict(address=address, version=version, basis='quote_required', savings=None, export=export)
     rate = table('rates.csv', 'id')[row['rate_id']]
-    if address.split('/')[-1] not in rate['families'].split():
+    if (address.split('/')[-1] not in rate['families'].split()
+            or row['resource'] not in rate['resources'].split()
+            or row['currency'] != rate['currency']):
         raise ValueError('Mismatched rate')
     example = before is None and after is None
     if example:
@@ -125,25 +138,53 @@ def benchmark():
                    basis='quote_required', resource='', rate_id='', currency='',
                    before='', after='', savings='', json_bytes=sizes[0],
                    stored_bytes=sizes[1], export_storage_usd_saved=storage(*sizes)['savings'])
-        for rate in rates:
-            if family not in rate['families'].split():
-                continue
-            resource = next((r for r in rate['resources'].split()
-                             if r == '*' or r in record['model']['resource']), None)
-            if not resource or row['rate_id']:
-                raise ValueError('Missing or ambiguous resource for ' + address)
-            key = rate['id']
-            basis = 'service_scenario'
-            if key in ('oss','obs'):
-                basis = 'vendor_example'
-            elif key == 'gke' or family in ('kops','eksctl'):
-                basis = 'conditional_host'
-            elif key == 'proxmox':
-                basis = 'lab_subscription'
-            values = line(rate, Decimal(rate['before']), Decimal(rate['after']))
-            row.update(basis=basis, resource=resource, rate_id=key, currency=rate['currency'],
-                       **{k:values[k] for k in ('before','after','savings')})
-        yield row
+        evidence = table('pricing-followup.csv', 'address').get(address)
+        resources = record['model']['resource']
+        if evidence and evidence['rate_id']:
+            selected = evidence['resource_checked']
+            if selected not in resources:
+                raise ValueError('Missing archived resource for ' + address)
+            resources = {selected}
+        yield price_row(row, resources, rates)
+
+
+def price_row(row, resources, rates):
+    """Select one eligible meter, never infer a hosting vendor from usage."""
+    family = row['address'].split('/')[-1]
+    result = dict(row, family=family, basis='quote_required', rate_id='', resource='',
+                  currency='', before='', after='', savings='')
+    for rate in rates:
+        if family not in rate['families'].split():
+            continue
+        resource = next((r for r in rate['resources'].split()
+                         if r == '*' or r in resources), None)
+        if not resource or result['rate_id']:
+            raise ValueError('Missing or ambiguous resource for ' + row['address'])
+        key = rate['id']
+        basis = 'service_scenario'
+        if key in EXAMPLES:
+            basis = 'vendor_example'
+        elif key in HOST or family in ('kops', 'eksctl', 'openstack', 'waldur'):
+            basis = 'conditional_host'
+        elif key in LAB:
+            basis = 'lab_subscription'
+        elif key == 'chr':
+            basis = 'planned_purchase'
+        values = line(rate, Decimal(rate['before']), Decimal(rate['after']))
+        result.update(basis=basis, resource=resource, rate_id=key, currency=rate['currency'],
+                      **{k: values[k] for k in ('before', 'after', 'savings')})
+    return result
+
+
+def refresh():
+    """Reprice without recompressing archives. Keep prior full-schema resource evidence."""
+    rates = table('rates.csv', 'id').values()
+    for address, row in table('estimates.csv', 'address').items():
+        check(address, row['version'])
+        resources = set(catalog()[address]['resources'])
+        if row['resource']:
+            resources.add(row['resource'])
+        yield price_row(row, resources, rates)
 
 
 def bill(data):
@@ -162,11 +203,12 @@ def main():
     parser.add_argument('address', nargs='?')
     parser.add_argument('--input', type=Path, help='JSON with address, version and meter inputs')
     parser.add_argument('--generate', action='store_true')
+    parser.add_argument('--refresh', action='store_true', help='Reprice existing export measurements')
     args = parser.parse_args()
-    if sum(bool(x) for x in (args.address, args.input, args.generate)) != 1:
-        parser.error('Choose one address, --input or --generate')
-    if args.generate:
-        rows = sorted(benchmark(), key=lambda r:r['address'])
+    if sum(bool(x) for x in (args.address, args.input, args.generate, args.refresh)) != 1:
+        parser.error('Choose one address, --input, --generate or --refresh')
+    if args.generate or args.refresh:
+        rows = sorted(benchmark() if args.generate else refresh(), key=lambda r:r['address'])
         if [r['address'] for r in rows] != sorted(catalog()):
             raise ValueError('Incomplete benchmark')
         with (ROOT/'estimates.csv').open('w', newline='', encoding='utf-8') as f:

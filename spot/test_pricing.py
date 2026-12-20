@@ -1,7 +1,7 @@
 import unittest
 from decimal import Decimal as D
 
-from .pricing import bill, line, scenario, storage, table
+from .pricing import bill, line, refresh, scenario, storage, table
 from .review import lookup
 from .rightsizing import catalog
 
@@ -25,8 +25,11 @@ class PricingTests(unittest.TestCase):
                     self.assertEqual(row['currency'], rate['currency'])
                     for key in ('before','after','savings'):
                         self.assertEqual(result[key], D(row[key]))
-                    self.assertEqual(result['savings'], D(rate['rate'])*(
-                        D(rate['before'])-D(rate['after'])))
+                    if rate['id'] == 'larflex':
+                        self.assertEqual(result['savings'], D('2.999998464'))
+                    else:
+                        self.assertEqual(result['savings'], D(rate['rate'])*(
+                            D(rate['before'])-D(rate['after'])))
                 else:
                     self.assertIsNone(result['savings'])
                     self.assertEqual(row['savings'], '')
@@ -60,10 +63,49 @@ class PricingTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             scenario('hashicorp/aws', 'other')
         with self.assertRaises(ValueError):
-            scenario('hashicorp/ad', '0.5.0', before=10, after=1)
+            scenario('hashicorp/consul', '2.24.0', before=10, after=1)
         self.assertEqual(lookup('hashicorp/aws')['pricing']['rate_id'], 'ec2')
 
     def test_storage(self):
         self.assertEqual(storage(2**30, 0, hours=1)['savings'], D('0.000027397'))
         self.assertEqual(storage(2**30, 0, remaining_gib_hours=730)['savings'], 0)
         self.assertEqual(storage(2**30, 0, remaining_gib_hours=729)['savings'], D('0.000027397'))
+
+    def test_research_and_refresh(self):
+        followup = table('pricing-followup.csv', 'address')
+        rows = table('estimates.csv', 'address')
+        self.assertEqual(len(followup), 601)
+        self.assertEqual(len({a.split('/')[-1] for a in followup}), 466)
+        self.assertEqual(sum(bool(r['rate_id']) for r in followup.values()), 185)
+        for a, evidence in followup.items():
+            self.assertIn(evidence['resource_checked'], catalog()[a]['resources'])
+            self.assertEqual(evidence['rate_id'], rows[a]['rate_id'])
+            if evidence['rate_id']:
+                self.assertEqual(evidence['resource_checked'], rows[a]['resource'])
+        for row in refresh():
+            self.assertEqual({k: str(v) for k, v in row.items()}, rows[row['address']])
+
+    def test_allowance_crossings_and_caps(self):
+        rates = table('rates.csv', 'id')
+        for key, included, price in [('fastna', 100, '0.12'), ('tidbrow', 25, '0.20'),
+                                     ('crdb', 30, '0.50')]:
+            self.assertEqual(line(rates[key], included, 0)['savings'], 0)
+            self.assertEqual(line(rates[key], included+1, 0)['savings'], D(price))
+            self.assertEqual(line(rates[key], 0, included+1, 1)['savings'], -1-D(price))
+        self.assertEqual(line(rates['larflex'], 2678400, 2592000)['savings'], 0)
+        self.assertEqual(line(rates['larflex'], 2592000, 0)['savings'], 6)
+        for key, bad in [('fastna', 10001), ('s3host', 50001), ('chr', 1.5),
+                         ('larflex', 1.5), ('kclab', 0.5), ('unifilab', 0.5)]:
+            with self.assertRaises(ValueError):
+                line(rates[key], bad, 0)
+
+    def test_new_meters(self):
+        rates = table('rates.csv', 'id')
+        for key, before, after, expected in [
+                ('appstream', 200, 120, '2'), ('ibmflex', 1000, 650, '3.15'),
+                ('evs', 3650, 2920, '8016.86'), ('kclab', 2, 1, '225'),
+                ('neb', 80, 48, '144'), ('verdagpu', 100, 60, '224.76'),
+                ('outdisk', 500, 300, '11.60'), ('e2eh', 100, 60, '60648')]:
+            self.assertEqual(line(rates[key], before, after)['savings'], D(expected))
+        self.assertEqual(rates['outdisk']['currency'], 'EUR')
+        self.assertEqual(rates['e2eh']['currency'], 'INR')

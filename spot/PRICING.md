@@ -8,11 +8,50 @@ were read. No savings are guaranteed.
 
 | Basis | Addresses | When the example applies |
 |---|---:|---|
-| service_scenario | 117 | The operator buys that exact service, offer and billing unit in the indicated market |
-| conditional_host | 20 | The Kubernetes deployment actually uses paid GKE management, or the node group uses the listed AWS on-demand offer |
-| lab_subscription | 17 | A Proxmox VE Community lab actually reduces licensed physical sockets at renewal |
-| vendor_example | 7 | The Alibaba or Huawei published example matches the regional quote |
-| quote_required | 601 | No sufficiently matched price was encoded. Blank amounts mean unknown |
+| service_scenario | 183 | The service, SKU, market, tier and billing unit match the invoice |
+| conditional_host | 78 | The stated infrastructure is actually billed and the underlying paid quantity changes |
+| lab_subscription | 57 | An isolated lab retires a whole paid deployment, subscription, directory, cluster or licensed socket |
+| vendor_example | 22 | The vendor's worked example matches an independently confirmed rate |
+| planned_purchase | 6 | A future perpetual license purchase is avoided. No refunds or recurring savings are assumed |
+| quote_required | 416 | No sufficiently matched price was encoded. Blank amounts mean unknown |
+
+## Follow-up on the 601 addresses
+
+The [follow-up ledger](pricing-followup.csv) covers every address marked unpriced
+in commit 9665721. The 466 distinct family queries use a representative namespace
+and resource. Forks share discovery results. The resource column identifies an
+archived candidate for that address. Result counts include irrelevant hits and
+are not evidence of vendor identity or pricing.
+
+The review added 68 meters and 185 conditional matches. These include 66 service
+scenarios, 58 hosting scenarios, 40 lab subscriptions, 15 vendor examples and six
+one-time purchase scenarios. The 416 remaining addresses still need evidence.
+For example, a Cisco network policy has no established per-policy charge here.
+A similar resource name in a private cloud does not establish AWS billing.
+Use the ledger's verification column to identify missing inputs. Follow the
+source and conditions in [rates.csv](rates.csv) before applying any rate.
+
+A match is a **what-if calculation**. The software cannot see your deployment,
+infer the current region, or establish that a configuration change reduces paid
+usage. Use zero change in billed units if an action only modifies metadata.
+For example, moving one VM saves no Amazon EVS host fees unless a whole host
+can be released. The EVS example assumes four hosts remain after validating
+capacity and redundancy. The historical AWS Spot example is expressly
+noncurrent and cannot be used for bidding or predicting Spot savings.
+
+### Billing rules for custom quantities
+
+- Fastly uses monthly North American account GB including the first 100 free.
+  Dropping from 150 GB to 80 GB saves USD 6 at USD 0.12 per paid GB.
+  Higher bands above 10,000 GB require a separate quote.
+- TiDB Starter takes total row GiB-months with the full 25 GiB allowance.
+  CockroachDB Basic assumes all USD 15 of the monthly allowance goes to
+  storage. Replace the schedule if other usage consumes the allowance.
+- Laravel Flex 512 MiB takes one replica's seconds within one month and caps
+  each side at USD 6. Split by replica and month before calculating.
+- Other meters use quantities already adjusted for billing rules unless stated
+  otherwise. Entry prices are conditional on that exact offer. Use overhead for
+  incremental costs in the same currency and period. No FX conversion occurs.
 
 The [search log](pricing-research.csv) records one discovery query per distinct address suffix
 and the count of result links parsed in that pass. The 504 suffixes include unrelated
@@ -29,9 +68,13 @@ From the repository root with Python and the standard library, run
 python -m spot.pricing hashicorp/aws
 python -m spot.pricing hashicorp/ad
 python -m spot.pricing --input local.json
+python -m spot.pricing --refresh
 python -m spot.pricing --generate
 python -m unittest discover -s spot -t . -v
 ```
+
+Use `--refresh` to reprice the existing export snapshot with the local catalog.
+Use `--generate` to rebuild export sizes as well, from the full schema archive.
 
 For example, [AWS T3 pricing](https://aws.amazon.com/ec2/instance-types/t3/)
 lists Linux t3.medium in Northern Virginia at USD 0.0418 per on-demand hour in
@@ -42,12 +85,12 @@ Do not apply this calculation to Spot, a prepaid commitment or a different SKU.
 For [R2](https://developers.cloudflare.com/r2/pricing/) the December rate expires
 January 1, 2027 for new subscriptions and March 15, 2027 for existing subscriptions.
 
-Use the same measurement window on each side. For catalog prices supply **billable**
+Use the same measurement window on each side. Except for the explicit rules above, supply **billable**
 quantities after any applicable credits, quota, per-session rounding, minimum
 duration, or tier assignment. Wasabi applies its one TB account floor in code.
 Prices marked by region, plan, pack or tier only apply within that scope.
 Never total the sample columns. Forks can represent the same deployment, and
-some rows use EUR or annual subscriptions. Decreasing a limit or replica count
+the examples span USD, EUR, CHF and INR with different billing periods. Decreasing a limit or replica count
 alone does not prove a reduction in paid usage. Preserve availability, restore,
 audit, retention, capacity and security requirements before considering any change.
 

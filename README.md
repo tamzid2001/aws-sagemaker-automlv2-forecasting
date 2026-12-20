@@ -19,7 +19,7 @@ Train a probabilistic forecast, run one of six other SageMaker AutoML V2 tasks, 
 
 ## Custom Spot training
 
-[Published pricing and savings scenarios](spot/PRICING.md) covers 161 conditional price matches and 601 addresses requiring a quote. See [all 762 results](spot/estimates.csv) or run `python -m spot.pricing hashicorp/aws`.
+[Published pricing and savings scenarios](spot/PRICING.md) covers 346 conditional price matches and 416 addresses requiring a quote. The [follow-up review](spot/pricing-followup.csv) adds 185 scenarios across the 601 previously unpriced addresses. See [all 762 results](spot/estimates.csv) or run `python -m spot.pricing hashicorp/aws`.
 
 [Offline cost optimizer](spot/RIGHTSIZING.md) compares offers for 762 provider addresses and searches configuration values for 749. Run `python -m spot.rightsizing --job spot/workers.json` for a local example with fictional rates.
 
