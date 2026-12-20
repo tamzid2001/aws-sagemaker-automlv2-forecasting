@@ -7,6 +7,10 @@ by one generic call**. AWS, Google Cloud, Microsoft Azure, OCI and Snowflake hav
 different management and data planes. Snowflake is a data/AI platform running
 on hyperscalers rather than a fifth general-purpose data-center operator.
 
+## Cost review and custom training
+
+[Review 95 platforms](../spot/platforms.csv), [inspect archived resource settings](../spot/controls.csv) or [plan custom SageMaker Spot training](../spot/README.md). The inventory scans and cost estimates run offline.
+
 ## Quick start (no credentials needed)
 
 From the repository root:

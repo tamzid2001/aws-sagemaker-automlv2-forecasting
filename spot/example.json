@@ -1,0 +1,10 @@
+{
+  "task":"forecast", "name":"scout-forecast-example-001", "region":"us-east-1",
+  "role":"arn:aws:iam::123456789012:role/ExampleTraining",
+  "image":"123456789012.dkr.ecr.us-east-1.amazonaws.com/scout@sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "train":"s3://example-bucket/training/nvda/",
+  "output":"s3://example-bucket/runs/",
+  "instance":"ml.m5.xlarge", "runtime":3600, "wait":7200,
+  "epochs":10, "window":28, "horizon":7, "quantiles":[0.1,0.5,0.9],
+  "cost":{"demand_hourly":1.0,"spot_hourly":0.4,"hours":0.5,"replay_hours":0.1,"extra_usd":0.02}
+}

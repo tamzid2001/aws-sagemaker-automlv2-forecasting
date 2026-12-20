@@ -17,6 +17,10 @@ Train a probabilistic forecast, run one of six other SageMaker AutoML V2 tasks, 
 | Connect an agent to provider tools | [Scout MCP server](#connect-scout-over-mcp) | 26 local tools for discovery, schema inspection, request drafting and protobuf messages |
 | Evaluate coverage or investigate missing data | [Registry coverage](#registry-coverage) | Separate counts for releases, exported schemas, partial evidence and unresolved addresses |
 
+## Custom Spot training
+
+[Plan a custom SageMaker Spot job](spot/README.md) for any of the seven task types with `python -m spot.job spot/example.json`. Plans are offline. Custom trainers use checkpoints and a separate training API. They do not reproduce AutoML candidate selection. See the [95-platform cost review](spot/platforms.csv).
+
 ## Local setup
 
 The examples use Python 3.12 and a POSIX shell. Run them from the repository root. Install the dependencies for the workflow you want.
