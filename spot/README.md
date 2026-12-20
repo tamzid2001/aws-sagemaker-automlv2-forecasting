@@ -1,5 +1,7 @@
 # Custom Spot training and infrastructure cost review
 
+[Offline cost optimizer](RIGHTSIZING.md) compares offers for 762 provider addresses and searches configuration values for 660. Run `python -m spot.rightsizing --job spot/workers.json` for a local example with fictional rates.
+
 [Provider cost review](PROVIDERS.md) covers 95 platform references, 762 matching provider addresses and 19,171 candidate fields. Use `python -m spot.review runpod` to inspect an example.
 
 [Cross-cloud costs, Kubernetes jobs and Terraform audit](COSTS.md) · [All 95 platforms](platforms.csv) · [Resource fields](controls.csv) · [Training request](job.py) · [Trainer](train.py) · [Savings functions](savings.py)

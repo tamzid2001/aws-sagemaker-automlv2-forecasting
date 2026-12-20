@@ -1,5 +1,7 @@
 # Provider cost review
 
+[Offline cost optimizer](RIGHTSIZING.md) compares offers for 762 provider addresses and searches configuration values for 660. Run `python -m spot.rightsizing --job spot/workers.json` for a local example with fictional rates.
+
 Use the [95-platform guide](platform-review.csv) to find a billing, product or configuration reference and one question to investigate per platform. The [address index](references.csv) gives a version, category counts and a pinned schema source for each matching provider. Registry addresses include forks. Several can describe the same cloud. A reference can be an implementation guide or a historical product document. Verify current terms and product availability before pricing a deployment.
 
 The expanded scan found 19,171 writable field candidates across 762 of 4,512 archived addresses. It includes 6,458 [original fields](controls.csv) and 12,713 [additional fields](additional.csv.gz). Of the 95 platform mappings, 69 have exact address matches here. The other 26 have review references without field matches. No match means the rules found nothing for that address or its schema is missing. It does not rule out savings.

@@ -19,6 +19,8 @@ Train a probabilistic forecast, run one of six other SageMaker AutoML V2 tasks, 
 
 ## Custom Spot training
 
+[Offline cost optimizer](spot/RIGHTSIZING.md) compares offers for 762 provider addresses and searches configuration values for 660. Run `python -m spot.rightsizing --job spot/workers.json` for a local example with fictional rates.
+
 [Provider cost review](spot/PROVIDERS.md) covers 95 platform references, 762 matching provider addresses and 19,171 candidate fields. Use `python -m spot.review runpod` to inspect an example.
 
 [Compare workload costs and render Kubernetes jobs](spot/COSTS.md) across the seven training tasks. Run `python -m spot.optimize spot/prices.json` for an offline example with fictional quotes. Use `python -m spot.kube spot/kube.json` for a Job manifest. The [Terraform audit](spot/audit.py) checks versioned controls locally.

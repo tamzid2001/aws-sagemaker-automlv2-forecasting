@@ -1,0 +1,14 @@
+{
+  "address": "hashicorp/nomad", "version": "2.6.1",
+  "current": "monthly", "budget_usd": 500,
+  "typical": [{"units": 90}, {"units": 80}],
+  "stress": [{"units": 150}, {"units": 160}],
+  "offers": [
+    {"name": "monthly", "term_periods": 1, "upfront_usd": 0, "fixed_usd": 0,
+     "quote_verified": true, "equivalent_service": true,
+     "rates": {"units": {"unit_usd": 1}}},
+    {"name": "bundle", "term_periods": 2, "upfront_usd": 20, "fixed_usd": 50,
+     "quote_verified": true, "equivalent_service": true,
+     "rates": {"units": {"included": 100, "unit_usd": 0.75}}}
+  ]
+}
