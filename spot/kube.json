@@ -1,0 +1,7 @@
+{
+  "pool": "gke", "name": "scout-forecast-001",
+  "image": "registry.example.org/scout@sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "input_claim": "scout-input", "output_claim": "scout-output-001",
+  "training": {"task": "forecast", "epochs": 10, "window": 28, "horizon": 7},
+  "deadline_seconds": 7200, "cpu_milli": 2000, "memory_mib": 4096, "retries": 1
+}

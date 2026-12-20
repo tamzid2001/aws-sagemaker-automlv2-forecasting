@@ -1,6 +1,6 @@
 # Custom Spot training and infrastructure cost review
 
-[All 95 platforms](platforms.csv) · [Resource fields](controls.csv) · [Training request](job.py) · [Trainer](train.py) · [Savings functions](savings.py)
+[Cross-cloud costs, Kubernetes jobs and Terraform audit](COSTS.md) · [All 95 platforms](platforms.csv) · [Resource fields](controls.csv) · [Training request](job.py) · [Trainer](train.py) · [Savings functions](savings.py)
 
 The seven repository workflows now have a separate single-instance training option. [CreateAutoMLJobV2](https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_CreateAutoMLJobV2.html) does not expose a managed Spot switch. This path uses [CreateTrainingJob](https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_CreateTrainingJob.html) with a custom image. Retain AutoML when you need managed candidate selection, Canvas behavior, backtesting or the existing endpoint workflow. Custom runs do not recreate those services.
 
@@ -42,7 +42,7 @@ Build the chosen stage, review its dependencies and publish to private ECR in th
 
 A paid launch requires boto3, AWS credentials and explicit approval for the account, region, chosen instance, horizon, duration and expected cost. The CLI requires both --allow-paid and --confirm ACCOUNT:REGION:JOB. The role account must match the caller. It submits a single job and prints the ARN. If submission is uncertain, inspect the same name before retrying. For results use DescribeTrainingJob.ModelArtifacts.S3ModelArtifacts. The estimate is a screening calculation, not a billing cap.
 
-SageMaker [synchronizes checkpoints](https://docs.aws.amazon.com/sagemaker/latest/dg/model-checkpoints.html) under /opt/ml/checkpoints. CPU fits commit after each epoch. LoRA saves the adapter, optimizer, random states and step every 25 examples and at completion. Resume checks the input/configuration fingerprint. Only a completed, synchronized checkpoint can be recovered. A local atomic rename does not guarantee remote synchronization. A stale or damaged checkpoint can stop training. Keep outputs and recovery data separate. Review expiration only after validating the delivered artifact.
+SageMaker [synchronizes checkpoints](https://docs.aws.amazon.com/sagemaker/latest/dg/model-checkpoints.html) under /opt/ml/checkpoints. CPU fits commit after each epoch and optionally within epochs using checkpoint_steps. LoRA saves the adapter, optimizer, random states and step every 25 examples by default and at completion. Resume checks the input/configuration fingerprint. Only a completed, synchronized checkpoint can be recovered. A local atomic rename does not guarantee remote synchronization. A stale or damaged checkpoint can stop training. Keep outputs and recovery data separate. Review expiration only after validating the delivered artifact.
 
 ## Where savings can come from
 
@@ -62,7 +62,7 @@ Use rank with a list of records containing name, quality_passed, deadline_passed
 | [Google custom training](https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/training/use-spot-vms) | Review the vertex scheduling fragment for recoverable custom jobs. | Implement durable checkpoints and a bounded restart policy for the selected runtime. |
 | [Azure ML](https://learn.microsoft.com/en-us/azure/machine-learning/reference-yaml-compute-aml?view=azureml-api-2) | Review low-priority compute with zero minimum nodes and idle scale-down. | Cold starts and eviction affect deadlines. |
 | [OCI](https://docs.oracle.com/en-us/iaas/Content/Compute/Concepts/preemptible.htm) | Compare preemptible compute for independent retryable batches. | Review supported shapes and boot volume retention. |
-| [Databricks on AWS](https://docs.databricks.com/aws/en/compute/configure) | Keep the driver on demand, use Spot workers with fallback and configure idle termination. | Model the cost of fallback and platform units. |
+| [Databricks on AWS](https://docs.databricks.com/aws/en/compute/configure) | Keep the driver on demand, use Spot workers with optional explicit fallback and configure idle termination. | Model the cost of fallback and platform units. |
 | [Snowflake](https://docs.snowflake.com/en/en/user-guide/cost-controlling-controls) | Tune warehouse auto-suspend and auto-resume to gaps between queries. | Frequent cold resumes can erase savings. |
 | [Alibaba ECS](https://www.alibabacloud.com/help/en/ecs/) and [Tencent CVM](https://www.tencentcloud.com/document/product/213) | Inspect the archived spot price limits for launch templates and scaling configurations. | Reconfirm current market rules and region eligibility. |
 

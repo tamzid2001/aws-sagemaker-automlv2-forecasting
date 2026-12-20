@@ -119,16 +119,20 @@ def fit(cfg,root=Path('/opt/ml'),stop=None):
     weight=np.zeros((x.shape[1],width))
     bias=np.zeros(width)
     state=root/'checkpoints/state.npz'
-    start=0
+    start=offset=0
+    interval=cfg.get('checkpoint_steps')
     if state.exists():
         with np.load(state,allow_pickle=False) as old:
             if str(old['sig'])!=sig:
                 raise ValueError('Checkpoint input or configuration changed')
             start=int(old['epoch'])
+            offset=int(old['offset']) if 'offset' in old else 0
+            if not 0<=start<=cfg['epochs'] or offset%32 or not 0<=offset<len(y):
+                raise ValueError('Invalid checkpoint position')
             weight,bias=old['weight'],old['bias']
     for epoch in range(start,cfg['epochs']):
         order=np.random.default_rng(epoch).permutation(len(y))
-        for pos in range(0,len(y),32):
+        for pos in range(offset if epoch==start else 0,len(y),32):
             ids=order[pos:pos+32]
             batch=x[ids]
             pred=batch@weight+bias
@@ -144,6 +148,11 @@ def fit(cfg,root=Path('/opt/ml'),stop=None):
             lr=(.001 if cfg['task']=='image' else .05)/np.sqrt(epoch+1)
             weight-=lr*(batch.T@grad)/len(ids)
             bias-=lr*grad.mean(axis=0)
+            if interval and (pos//32+1)%interval==0 and pos+32<len(y):
+                if not np.isfinite(weight).all() or not np.isfinite(bias).all():
+                    raise ValueError('Unstable fit')
+                atomic(state,lambda f:np.savez(f,sig=sig,epoch=epoch,offset=pos+32,
+                                               weight=weight,bias=bias))
         if not np.isfinite(weight).all() or not np.isfinite(bias).all():
             raise ValueError('Unstable fit')
         atomic(state,lambda f:np.savez(f,sig=sig,epoch=epoch+1,weight=weight,bias=bias))
@@ -206,7 +215,7 @@ def tune(cfg,root,sig):
             raise ValueError('Nonfinite loss')
         loss.backward()
         optimizer.step()
-        if (step+1)%25==0 or step+1==total:
+        if (step+1)%cfg.get('checkpoint_steps',25)==0 or step+1==total:
             atomic(path,lambda f:torch.save(dict(sig=sig,step=step+1,
                 adapter=get_peft_model_state_dict(model),optimizer=optimizer.state_dict(),
                 rng=torch.get_rng_state(),cuda=torch.cuda.get_rng_state() if device=='cuda' else None),f))
