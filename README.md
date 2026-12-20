@@ -122,6 +122,10 @@ The [release review](infrastructure/registry-atlas/integrations/contracts/REVIEW
 
 All **261,144** archived resource and data-source drafts passed offline construction. For `operatorequals/universe` 0.1.2, the builder records the original filename-derived type and the required provider-name override. Review `required_environment` before any authorized use. This provider can execute scripts.
 
+### Remaining work for Scout
+
+The [provider enumeration prompt](infrastructure/registry-atlas/integrations/contracts/ENUMERATE_PROVIDER_APPS.md) covers public product catalogs, SDK methods, CLI commands, API contracts and per-app MCP tools. It includes a checked queue for all 8,775 addresses and offline acceptance criteria. Application coverage remains open.
+
 ### Which catalog should I use?
 
 - **[Curated infrastructure](infrastructure/README.md)** provides SDK and service planning for AWS, Google Cloud, Azure, OCI and Snowflake. The [15-platform expansion](infrastructure/EXPANSION.md) and [75-platform expansion](infrastructure/EXPANSION_75.md) bring the curated catalog to 95 platforms. Together they provide 1,166 SDK service entry points, 21,780 Terraform object launchers and 2,890 service-family launchers. See the [MCP toolkit directory](infrastructure/next-tools/MCP_PROVIDERS.md) and [upstream skills](infrastructure/next-tools/UPSTREAM_SKILLS.md).
