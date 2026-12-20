@@ -24,6 +24,8 @@ The original discovery list includes three malformed paths excluded from the val
 
 [The address ledger](review.csv) records a separate result for every address. [The review guide](REVIEW.md) explains version exceptions, source evidence and the offline checks. A row marked partial means specific fields were recovered from source or documentation. Only archived and prior machine exports count toward the 4,517.
 
+Use the [provider enumeration prompt](ENUMERATE_PROVIDER_APPS.md) for the remaining app, SDK, CLI, API and MCP work. Its queue check covers every valid address, including those outside the review CSV.
+
 ## Start locally
 
 From the repository root, use a clean Python environment. Replace both absolute paths in [the MCP example](mcp-config.example.json) with your interpreter and checkout. The stdio server exposes 26 tools including available_contracts. The CLI exposes the other 25 and accepts a JSON object on stdin.
