@@ -28,8 +28,33 @@ def session(*, hourly, seconds, units=1, minimum=0, quantum=1):
     return billed * number(units) * number(hourly) / 3600
 
 
-def item(*, quantity, unit_usd):
-    return number(quantity) * number(unit_usd)
+def item(*, quantity, unit_usd=None, included=0, block=None, tiers=None):
+    """Charge net consumption per unit or per started block using marginal tiers."""
+    usage = max(Decimal(0), number(quantity) - number(included))
+    if (unit_usd is None) == (tiers is None):
+        raise ValueError('Choose exactly one of flat or tiered pricing')
+    if block is not None:
+        usage = (usage / number(block, positive=True)).to_integral_value(rounding=ROUND_CEILING)
+    if tiers is None:
+        return usage * number(unit_usd)
+    if not tiers or tiers[-1]['through'] is not None:
+        raise ValueError('Final tier must be open-ended')
+    lower = total = Decimal(0)
+    for i, tier in enumerate(tiers):
+        rate = number(tier['unit_usd'])
+        if i == len(tiers)-1:
+            return total + max(Decimal(0), usage-lower)*rate
+        upper = number(tier['through'])
+        if upper <= lower:
+            raise ValueError('Tier thresholds must increase')
+        total += max(Decimal(0), min(usage, upper)-lower)*rate
+        lower = upper
+
+
+def storage(*, gb, days, minimum_days, usd_per_gb_day, retrieved_gb, retrieval_usd_per_gb):
+    """One cohort of identical object lifetimes. Account for requests separately."""
+    return (number(gb)*max(number(days), number(minimum_days))*number(usd_per_gb_day)
+            + number(retrieved_gb)*number(retrieval_usd_per_gb))
 
 
 def scenario(*, elapsed_seconds, allocations, charges):
@@ -38,7 +63,7 @@ def scenario(*, elapsed_seconds, allocations, charges):
     elapsed = number(elapsed_seconds, positive=True)
     if any(number(a['seconds']) > elapsed for a in allocations):
         raise ValueError('Allocation exceeds elapsed time')
-    total = sum(session(**a) for a in allocations) + sum(item(**v) for v in charges.values())
+    total = sum(session(**a) for a in allocations) + sum((storage if "gb" in v else item)(**v) for v in charges.values())
     return total, elapsed
 
 

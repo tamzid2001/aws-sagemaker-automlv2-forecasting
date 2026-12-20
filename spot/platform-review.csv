@@ -1,0 +1,96 @@
+platform,address,review,reference
+aiven,aiven/aiven,Compare service plan hours and extra storage,https://aiven.io/docs/platform/concepts/service-pricing
+akamai,linode/linode,Check outbound transfer allowance before moving workloads,https://www.akamai.com/cloud/pricing
+alibaba,aliyun/alicloud,Reconcile discounts against itemized bills,https://www.alibabacloud.com/help/en/user-center/bill-view
+anthropic,anthropics/anthropic,Price asynchronous batches separately from cached tokens,https://platform.claude.com/docs/en/about-claude/pricing
+aws,hashicorp/aws,Compare Spot recovery overhead and commitments,https://aws.amazon.com/pricing/
+azure,hashicorp/azurerm,Check idle node floors and retained disks,https://azure.microsoft.com/en-us/pricing
+backblaze,backblaze/b2,Calculate billed egress above included transfer,https://www.backblaze.com/cloud-storage/pricing
+baidu,baidubce/baiducloud,Price the same VM and disk in eligible regions,https://cloud.baidu.com/product/price/calculator
+bunny,bunnyway/bunnynet,Compare regional CDN transfer mixes,https://bunny.net/pricing/
+cherryservers,cherryservers/cherryservers,Use Spot only for restartable server tasks,https://www.cherryservers.com/pricing/spot-servers
+civo,civo/civo,Check cluster nodes and orphaned volumes separately,https://www.civo.com/docs/account/billing
+cleura,cleura/cleura,Compare compute flavor hours and allocated volumes,https://cleura.com/cloud-pricing
+clickhouse,clickhouse/clickhouse,Replay idle gaps before allowing suspension,https://clickhouse.com/docs/manage/scaling
+cloudamqp,cloudamqp/cloudamqp,Size broker plans against connections and peak queues,https://www.cloudamqp.com/plans/
+cloudflare,cloudflare/cloudflare,Include request costs and early deletion in tier comparisons,https://developers.cloudflare.com/r2/pricing/
+cloudsigma,cloudsigma/cloudsigma,Compare reserved base resources with burst use,https://www.cloudsigma.com/pages/pricing
+cockroach,cockroachdb/cockroach,Compare provisioned and consumption pricing,https://www.cockroachlabs.com/pricing/
+confluent,confluentinc/confluent,Measure throughput peaks and required capacity,https://www.confluent.io/project-metamorphosis/elastic-scaling/
+coreweave,coreweave/coreweave,Compare GPU type and time to finish,https://coreweave.com/pricing
+crusoe,crusoecloud/crusoe,Reconcile on-demand usage against instance lifetime,https://support.crusoecloud.com/hc/en-us/articles/31619771210267-FAQ-On-Demand-Billing-Questions
+cudocompute,cudoventures/cudo,Compare GPU hourly cost per completed workload,https://www.cudocompute.com/pricing
+databricks,databricks/databricks,Include both compute and platform units,https://www.databricks.com/product/pricing
+datadog,datadog/datadog,Estimate indexed metric cardinality after tag filtering,https://docs.datadoghq.com/metrics/metrics-without-limits/
+dell,dell/powerstore,Compare minimum commitment and variable consumption,https://www.dell.com/en-us/shop/apex/custom-solutions/sl/apex-data-center-utility
+digitalocean,digitalocean/digitalocean,Bound autoscaling for secondary Kubernetes pools,https://docs.digitalocean.com/products/kubernetes/how-to/autoscale/
+elastic,elastic/ec,Check minimum allocations for trained models,https://www.elastic.co/docs/deploy-manage/autoscaling/trained-model-autoscaling
+equinix,equinix/equinix,Review port and connection charges separately,https://docs.equinix.com/billing/fabric-billing/
+exoscale,exoscale/exoscale,Price VM and attached storage separately,https://www.exoscale.com/pricing/
+fastly,fastly/fastly,Check bandwidth and request allowances,https://www.fastly.com/documentation/guides/organizations-and-accounts/billing/account-types/
+fly,fly-apps/fly,Permit proxy stop and restart for idle web machines,https://fly.io/docs/launch/autostop-autostart/
+gcp,hashicorp/google,Compare regional rates after egress,https://cloud.google.com/pricing
+grafana,grafana/grafana,Evaluate unused metrics before aggregation,https://grafana.com/docs/learning-paths/adaptive-metrics/how-it-works/
+heroku,heroku/heroku,Audit dyno hours and add-ons,https://devcenter.heroku.com/categories/billing
+hetzner,hetznercloud/hcloud,Include powered-off but allocated servers,https://docs.hetzner.com/cloud/billing/faq/
+hivelocity,hivelocity/hivelocity,Review term length and cancellation conditions,https://www.hivelocity.net/wp-content/uploads/2024/08/Service-Addendum-Bare-Metal-Hosting-VPS.pdf#page=1
+huawei,huaweicloud/huaweicloud,Check spot bid and retained storage,https://support.huaweicloud.com/intl/en-us/api-ecs/ecs-api-pdf.pdf#page=446
+ibm,ibm-cloud/ibm,Reconcile resource usage and billing adjustments,https://cloud.ibm.com/docs/account?topic=account-billing-pricing-charges
+infomaniak,infomaniak/infomaniak,Estimate compute storage and network together,https://www.infomaniak.com/en/hosting/public-cloud/calculator
+ionos,ionos-cloud/ionoscloud,Compare hourly compute with fixed plans,https://cloud.ionos.com/prices
+kakaocloud,kakaoenterprise/kakaocloud,Check estimated spend before resizing,https://docs.kakaocloud.com/en/service/billing/how-to-guides/billing-estimate-cost
+kingsoft,kingsoftcloud/ksyun,Compare instance shapes for equal throughput,https://www.ksyun.com/nv/product/KEC.html
+koyeb,koyeb/koyeb,Test cold-start latency before setting zero minimum,https://www.koyeb.com/docs/run-and-scale/scale-to-zero
+leaseweb,leaseweb/leaseweb,Compare flavor sizes and bandwidth,https://www.leaseweb.com/en/products-services/cloud/public-cloud-openstack/pricing
+maas,canonical/maas,Measure idle node power before changing power states,https://discourse.maas.io/t/about-power-drivers/6843
+megaport,megaport/megaport,Compare port speed and connection term,https://www.megaport.com/pricing/
+minio,aminueza/minio,Compare licensed capacity against required storage,https://www.min.io/pricing
+mongodb,mongodb/mongodbatlas,Compare cluster tier and backup growth,https://www.mongodb.com/pricing
+naver,navercloudplatform/ncloud,Calculate VM and disk charges together,https://ncloud.com/charge/price
+nebius,nebius/nebius,Compare GPU cost per completed task,https://nebius.com/prices
+neon,kislerdm/neon,Choose a suspend delay using observed idle gaps,https://neon.com/docs/introduction/scale-to-zero
+netlify,netlify/netlify,Compare deployment and request credit consumption,https://www.netlify.com/pricing/
+nhn,nhn-cloud/nhncloud,Price instance hours and network separately,https://www.nhncloud.com/kr/pricing/calculator
+ntt,nttcom/ecl,Check current contract terms against legacy VM inventory,https://www.ntt.com/content/dam/nttcom/hq/en/cmn/pdf/NTT-EC_DataSheet.pdf#page=1
+nutanix,nutanix/nutanix,Include software license and host charges,https://www.nutanix.com/products/nutanix-cloud-clusters/pricing
+oci,oracle/oci,Price shapes and outbound transfers together,https://www.oracle.com/cloud/pricing/
+openai,openai/openai,Separate cached inputs and asynchronous requests,https://developers.openai.com/api/docs/pricing
+openstack,terraform-provider-openstack/openstack,Use metered resource ratings to allocate costs,https://docs.openstack.org/cloudkitty/2026.1/
+opentelekom,opentelekomcloud/opentelekomcloud,Check billing mode by service,https://www.open-telekom-cloud.com/_Resources/Persistent/2/c/d/d/2cddd454c461e13fbd0387269c6df63325bb9739/open-telekom-cloud-billing-and-price-models.pdf#page=2
+orange,flexibleenginecloud/flexibleengine,Compare pay-per-use resources with contract terms,https://docs.prod-cloud-ocb.orange-business.com/en-us/bp/doc/download/pdf/bp-usermanual.pdf#page=4
+ovhcloud,ovh/ovh,Check node pool floors and data transfer,https://us.ovhcloud.com/resources/blog/public-cloud-our-prices-are-changing/
+packetfabric,packetfabric/packetfabric,Request pricing for specific ports and circuits,https://docs.packetfabric.com/api/examples/pricing/
+phoenixnap,phoenixnap/pnap,Compare machine classes and allocation durations,https://phoenixnap.com/cloud-pricing-calculator
+pinecone,pinecone-io/pinecone,Model read and write units independently,https://www.pinecone.io/pricing/estimate/
+planetscale,planetscale/planetscale,Price database size and region count,https://planetscale.com/pricing
+proxmox,bpg/proxmox,Review licensed CPU sockets and support tier,https://www.proxmox.com/en/products/proxmox-virtual-environment/pricing
+pulsar,streamnative/streamnative,Compare streaming throughput and retention,https://streamnative.io/pricing
+rancher,rancher/rancher2,Verify scale-down will respect disruption budgets,https://ranchermanager.docs.rancher.com/v2.11/how-to-guides/new-user-guides/manage-clusters/install-cluster-autoscaler/
+redhat,rh-mobb/ocm,Attribute cluster spend to namespaces before resizing,https://docs.redhat.com/en/documentation/cost_management_service/1-latest/administer-optimize_openshift_resource_usage
+redis,redislabs/rediscloud,Compare memory footprint and replication,https://redis.io/pricing/
+render,render-oss/render,Check idle spin-down eligibility before relying on it,https://render.com/docs/free
+runpod,runpod/runpod,Balance active workers against cold starts,https://docs.runpod.io/serverless/endpoints/endpoint-configurations
+sakura,sacloud/sakuracloud,Compare server plans and storage,https://cloud.sakura.ad.jp/payment/
+scaleway,scaleway/scaleway,Check idle function minimums,https://www.scaleway.com/en/docs/serverless-functions/reference-content/functions-autoscaling/
+selectel,selectel/selectel,Price instances and attached volumes separately,https://selectel.ru/prices/
+serverscom,serverscom/serverscom,Check storage duration and traffic,https://www.servers.com/docs/cloud-storage/billing/
+snowflake,snowflakedb/snowflake,Replay warehouse resumes with minimum billing,https://www.snowflake.com/en/pricing-options/calculator/overview/
+starburst,starburstdata/galaxy,Compare cluster hours with platform credits,https://www.starburst.io/pricing/pricing-details/
+supabase,supabase/supabase,Check which services a spend cap covers,https://supabase.com/docs/guides/platform/cost-control
+tailscale,tailscale/tailscale,Review billable users by plan,https://tailscale.com/pricing
+temporal,temporalio/temporalcloud,Price actions and retained workflow history,https://temporal.io/get-cloud/aws-marketplace
+tencent,tencentcloudstack/tencentcloud,Compare billing modes before committing,https://www-sg.tencentcloud.com/document/product/1000/55689
+tianyi,ctyun-it/ctyun,Compare instance specifications against workload peaks,https://www.ctyun.cn/document/10000015/11085181
+tidb,tidbcloud/tidbcloud,Review consumption units and backup retention,https://www.pingcap.com/pricing/
+timescale,timescale/timescale,Compare compute size with retained data,https://www.tigerdata.com/pricing
+twingate,twingate/twingate,Check billable seats and plan requirements,https://www.twingate.com/pricing
+ucloud,ucloud/ucloud,Compare instance sizes and billing periods,https://m.ucloud.cn/mobile/product/uhost.html
+upcloud,upcloudltd/upcloud,Review included transfer and compute cost,https://upcloud.com/pricing/
+vercel,vercel/vercel,Set spend thresholds and review their scope,https://vercel.com/docs/spend-management
+vkcloud,vk-cs/vkcs,Price VM storage and networking,https://land.vkcloud-static.ru/pricing/
+vmware,vmware/vcd,Check VM allocation against observed demand,https://www.vmware.com/docs/white-paper-building-a-successful-cloud-financial-management-practice#page=10
+volcengine,volcengine/volcengine,Compare market pricing with fixed bids,https://registry.terraform.io/providers/volcengine/volcengine/0.0.196/docs
+vultr,vultr/vultr,Include monthly billing caps by product,https://docs.vultr.com/support/platform/billing/how-am-i-billed-for-my-servers
+yandex,yandex-cloud/yandex,Include disks when evaluating preemption,https://yandex.cloud/en/docs/compute/pricing
+yugabyte,yugabyte/ybm,Compare node sizes with replication needs,https://www.yugabyte.com/pricing/
+zerotier,zerotier/zerotier,Review plan and authorized device counts,https://www.zerotier.com/pricing/

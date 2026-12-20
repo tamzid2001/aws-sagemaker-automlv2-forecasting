@@ -2,6 +2,7 @@
 import argparse
 import csv
 import json
+import gzip
 from collections import defaultdict
 from pathlib import Path
 
@@ -22,11 +23,18 @@ def present(value, parts):
     return isinstance(value, dict) and present(value.get(parts[0]), parts[1:])
 
 
-def audit(plan, versions):
-    index = defaultdict(list)
+def fields(extended=True):
     with Path(__file__).with_name('controls.csv').open() as source:
-        for row in csv.DictReader(source):
-            index[row['address'], row['resource']].append(row)
+        yield from csv.DictReader(source)
+    if extended:
+        with gzip.open(Path(__file__).with_name('additional.csv.gz'), 'rt', encoding='utf-8') as source:
+            yield from csv.DictReader(source)
+
+
+def audit(plan, versions, *, extended=False):
+    index = defaultdict(list)
+    for row in fields(extended):
+        index[row['address'], row['resource']].append(row)
     summary = defaultdict(int)
     matches = defaultdict(int)
     for module in modules(plan['planned_values']['root_module']):
@@ -56,6 +64,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('plan', type=Path)
     parser.add_argument('versions', type=Path)
+    parser.add_argument('--extended', action='store_true', help='Include all additional controls')
     args = parser.parse_args()
     print(json.dumps(audit(json.loads(args.plan.read_text()),
-                           json.loads(args.versions.read_text())), indent=2))
+                           json.loads(args.versions.read_text()), extended=args.extended), indent=2))

@@ -1,5 +1,7 @@
 # Custom Spot training and infrastructure cost review
 
+[Provider cost review](PROVIDERS.md) covers 95 platform references, 762 matching provider addresses and 19,171 candidate fields. Use `python -m spot.review runpod` to inspect an example.
+
 [Cross-cloud costs, Kubernetes jobs and Terraform audit](COSTS.md) · [All 95 platforms](platforms.csv) · [Resource fields](controls.csv) · [Training request](job.py) · [Trainer](train.py) · [Savings functions](savings.py)
 
 The seven repository workflows now have a separate single-instance training option. [CreateAutoMLJobV2](https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_CreateAutoMLJobV2.html) does not expose a managed Spot switch. This path uses [CreateTrainingJob](https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_CreateTrainingJob.html) with a custom image. Retain AutoML when you need managed candidate selection, Canvas behavior, backtesting or the existing endpoint workflow. Custom runs do not recreate those services.

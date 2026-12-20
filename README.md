@@ -19,6 +19,8 @@ Train a probabilistic forecast, run one of six other SageMaker AutoML V2 tasks, 
 
 ## Custom Spot training
 
+[Provider cost review](spot/PROVIDERS.md) covers 95 platform references, 762 matching provider addresses and 19,171 candidate fields. Use `python -m spot.review runpod` to inspect an example.
+
 [Compare workload costs and render Kubernetes jobs](spot/COSTS.md) across the seven training tasks. Run `python -m spot.optimize spot/prices.json` for an offline example with fictional quotes. Use `python -m spot.kube spot/kube.json` for a Job manifest. The [Terraform audit](spot/audit.py) checks versioned controls locally.
 
 [Plan a custom SageMaker Spot job](spot/README.md) for any of the seven task types with `python -m spot.job spot/example.json`. Plans are offline. Custom trainers use checkpoints and a separate training API. They do not reproduce AutoML candidate selection. See the [95-platform cost review](spot/platforms.csv).

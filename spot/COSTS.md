@@ -1,5 +1,7 @@
 # Choosing a lower-cost run
 
+[Provider cost review](PROVIDERS.md) covers 95 platform references, 762 matching provider addresses and 19,171 candidate fields. Use `python -m spot.review runpod` to inspect an example.
+
 Use the same data revision, evaluation split, quality floor and completion target for each option. Benchmark end-to-end first. A cheaper machine can take longer or require extra transfers. The tools here run offline. They do not fetch current quotes, provision capacity or establish invoice savings.
 
 ~~~bash
