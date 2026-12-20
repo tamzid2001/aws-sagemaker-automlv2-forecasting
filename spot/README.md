@@ -4,6 +4,10 @@
 
 The seven repository workflows now have a separate single-instance training option. [CreateAutoMLJobV2](https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_CreateAutoMLJobV2.html) does not expose a managed Spot switch. This path uses [CreateTrainingJob](https://docs.aws.amazon.com/sagemaker/latest/APIReference/API_CreateTrainingJob.html) with a custom image. Retain AutoML when you need managed candidate selection, Canvas behavior, backtesting or the existing endpoint workflow. Custom runs do not recreate those services.
 
+## Single-series forecasting research
+
+[Review the V3 notebook and NVDA results](forecasting/README.md) for a six-method ensemble, 32 historical backtests and a comparison with a saved AutoML V2 forecast. The offline checks require no AWS access.
+
 ## Plan before training
 
 Run these commands at the repository root with Python 3.12. The example uses a dummy digest and invented rates. No network calls or accounts are required for planning.
