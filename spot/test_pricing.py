@@ -63,7 +63,7 @@ class PricingTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             scenario('hashicorp/aws', 'other')
         with self.assertRaises(ValueError):
-            scenario('hashicorp/consul', '2.24.0', before=10, after=1)
+            scenario('nitrado/ec', catalog()['nitrado/ec']['version'], before=10, after=1)
         self.assertEqual(lookup('hashicorp/aws')['pricing']['rate_id'], 'ec2')
 
     def test_storage(self):
@@ -79,8 +79,8 @@ class PricingTests(unittest.TestCase):
         self.assertEqual(sum(bool(r['rate_id']) for r in followup.values()), 185)
         for a, evidence in followup.items():
             self.assertIn(evidence['resource_checked'], catalog()[a]['resources'])
-            self.assertEqual(evidence['rate_id'], rows[a]['rate_id'])
             if evidence['rate_id']:
+                self.assertEqual(evidence['rate_id'], rows[a]['rate_id'])
                 self.assertEqual(evidence['resource_checked'], rows[a]['resource'])
         for row in refresh():
             self.assertEqual({k: str(v) for k, v in row.items()}, rows[row['address']])
@@ -109,3 +109,84 @@ class PricingTests(unittest.TestCase):
             self.assertEqual(line(rates[key], before, after)['savings'], D(expected))
         self.assertEqual(rates['outdisk']['currency'], 'EUR')
         self.assertEqual(rates['e2eh']['currency'], 'INR')
+
+    def test_exact_meter_review(self):
+        initial = table('pricing-followup.csv', 'address')
+        reviewed = table('meter-review.csv', 'address')
+        estimates = table('estimates.csv', 'address')
+        self.assertEqual(set(reviewed), {a for a, r in initial.items() if not r['rate_id']})
+        self.assertEqual(len(reviewed), 416)
+        self.assertEqual(sum(bool(r['rate_id']) for r in reviewed.values()), 146)
+        self.assertEqual(len({r['rate_id'] for r in reviewed.values() if r['rate_id']}), 84)
+        for address, review in reviewed.items():
+            with self.subTest(address=address):
+                self.assertIn(review['resource'], catalog()[address]['resources'])
+                self.assertTrue(review['discovery_query'].strip())
+                self.assertGreaterEqual(int(review['results_returned']), 0)
+                row = estimates[address]
+                self.assertEqual(review['rate_id'], row['rate_id'])
+                self.assertEqual(review['basis'], row['basis'])
+                if review['rate_id']:
+                    self.assertEqual(row['resource'], review['resource'])
+                else:
+                    self.assertEqual([row[k] for k in ('before', 'after', 'savings')], ['', '', ''])
+                if review['basis'] == 'marketplace_software':
+                    rate = table('rates.csv', 'id')[review['rate_id']]
+                    self.assertIn('aws.amazon.com/marketplace/pp/prodview-', rate['source'])
+                    self.assertEqual(rate['unit'], 'software-instance-hour')
+
+    def test_same_suffix_and_missing_evidence(self):
+        from .pricing import price_row
+        rows = table('estimates.csv', 'address')
+        rates = table('rates.csv', 'id')
+        self.assertEqual(rows['elastic/ec']['rate_id'], 'security-es')
+        self.assertEqual(rows['nitrado/ec']['basis'], 'quote_required')
+        # Even a lookalike resource cannot override the address decision.
+        self.assertFalse(price_row(rows['nitrado/ec'], {'ec_security_project'}, rates.values())['rate_id'])
+        with self.assertRaises(ValueError):
+            price_row(rows['elastic/ec'], {'ec_deployment'}, rates.values())
+        with self.assertRaises(ValueError):
+            price_row(rows['elastic/ec'], {'ec_security_project'}, [])
+        wrong = dict(rates['security-es'], families='different')
+        with self.assertRaises(ValueError):
+            price_row(rows['elastic/ec'], {'ec_security_project'}, [wrong])
+
+    def test_monthly_minima(self):
+        rates = table('rates.csv', 'id')
+        for key, floor, below, above, saving in [
+                ('pine-std', 50, 150, 200, '16'), ('signoz-team', 49, 160, 200, '11'),
+                ('up-block', 5, 1, 3, '10'), ('okta-start', 125, 20, 25, '25')]:
+            with self.subTest(key=key):
+                self.assertEqual(line(rates[key], below, 0)['after'], floor)
+                self.assertEqual(line(rates[key], below, 0)['savings'], 0)
+                self.assertEqual(line(rates[key], above, below)['savings'], D(saving))
+                self.assertEqual(line(rates[key], below, above, 2)['savings'], -D(saving)-2)
+
+    def test_included_units(self):
+        rates = table('rates.csv', 'id')
+        for key, limit, price in [('apt-iops', 3000, '0.01'), ('boot-egress', 100, '0.01'),
+                                  ('bq-db', 1, '6.25'), ('or-trace', 1, '8'), ('ld-connect', 5, '12')]:
+            self.assertEqual(line(rates[key], limit, 0)['savings'], 0)
+            self.assertEqual(line(rates[key], limit+1, 0)['savings'], D(price))
+        self.assertEqual(line(rates['or-trace'], 10, 0)['savings'], 72)
+        self.assertEqual(line(rates['bq-db'], 1.5, 0.5)['savings'], D('3.125'))
+        for key, value in [('or-trace', 11), ('s3-logs', 50001), ('rack-ha', 1.5),
+                           ('apt-iops', 3000.5), ('up-block', 2.5), ('light-lab', 0.1),
+                           ('power-premium', 2000), ('okta-start', 1.5)]:
+            with self.assertRaises(ValueError):
+                line(rates[key], value, 0)
+
+    def test_regional_and_listing_examples(self):
+        rows = table('estimates.csv', 'address')
+        for address, currency, before, after, expected in [
+                ('navercloudplatform/ncloud', 'KRW', 7200, 0, '1152'),
+                ('wilac-pv/ks3', 'CNY', 1000, 600, '48'),
+                ('magalucloud/mgc', 'BRL', 3600, 0, '0.0479315052'),
+                ('bizflycloud/bizflycloud', 'VND', 3, 2, '95000'),
+                ('fortinetdev/fortios', 'USD', 240, 120, '122.40'),
+                ('webbankir/apisix', 'USD', 240, 120, '2.40'),
+                ('stackitcloud/stackit', 'EUR', 480, 240, '23.9028287952')]:
+            result = scenario(address, rows[address]['version'], before=before, after=after)
+            self.assertEqual(result['currency'], currency)
+            self.assertEqual(result['savings'], D(expected))
+            self.assertFalse(result['example'])

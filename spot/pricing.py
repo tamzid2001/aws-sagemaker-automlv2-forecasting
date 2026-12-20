@@ -15,8 +15,11 @@ ROOT = Path(__file__).parent
 GIB_HOUR = Decimal('0.000027397')
 WHOLE = {'gitlab', 'azuredevops', 'proxmox', 'r2', 'twilio', 'actions',
          'posthog', 'supabase', 'kclab', 'unifilab', 'aivenpg', 'upk', 'chr', 'flow',
-         'larflex', 'aruba50', 'nork', 'redess'}
-INCLUDED = {'fastna': 100, 'tidbrow': 25, 'crdb': 30}  # USD 15 / 0.50 per GiB
+         'larflex', 'aruba50', 'nork', 'redess', 'biz-p1', 'rare-g1', 'gcore-fra',
+         'up-block', 'rack-ha', 'dev-pro', 'apt-iops', 'dok-hobby', 'light-lab', 'light-docker',
+         'ld-connect', 'okta-start', 'teams-voice', 'exo-plan1', 'power-premium'}
+INCLUDED = {'fastna': 100, 'tidbrow': 25, 'crdb': 30, 'boot-egress': 100,
+            'apt-iops': 3000, 'bq-db': 1, 'or-trace': 1, 'ld-connect': 5}
 HOST = {'gke', 'eksfee', 'gkehost', 'ec2host', 'gcehost', 'evs', 's3host',
         's3backend', 'gp3', 'osdisk', 'upk', 'nork'}
 LAB = {'proxmox', 'kclab', 'unifilab', 'vaultlab', 'adlab'}
@@ -24,7 +27,10 @@ EXAMPLES = {'oss', 'obs', 'atlas', 'azureblob', 'lat', 'astrodev', 'mom', 'tcos'
             'cudoh', 'e2eh', 'ice', 'spotexample'}
 
 LIMIT = {'posthog': 1000000, 'langfuse': 9, 'fastna': 10000,
-         's3host': 50000, 's3backend': 50000, 'azureblob': 50000}
+         's3host': 50000, 's3backend': 50000, 'azureblob': 50000,
+         's3-logs': 50000, 'or-trace': 10, 'power-premium': 1999}
+MIN_SPEND = {'pine-std': 50, 'signoz-team': 49, 'okta-start': 125}
+MIN_UNITS = {'wasabi': 1, 'up-block': 1}
 
 
 @lru_cache(None)
@@ -73,13 +79,26 @@ def line(rate, before, after, overhead=0):
             raise ValueError('Supply whole billed units')
         if key in LIMIT and q > LIMIT[key]:
             raise ValueError('Outside this price tier')
-        if key == 'wasabi':
-            q = max(1, q)
+        if key in MIN_UNITS:
+            q = max(Decimal(MIN_UNITS[key]), q)
         q = max(Decimal(0), q - INCLUDED.get(key, 0))
         cost = q * number(Decimal(rate['rate']), positive=True)
+        if key in MIN_SPEND:
+            return max(Decimal(MIN_SPEND[key]), cost)
         return min(cost, Decimal(6)) if key == 'larflex' else cost
 
     return delta(charge(before), charge(after), overhead)
+
+
+def review_for(address):
+    """Use a full address for the 416 reviewed cases, including declined matches."""
+    review = table('meter-review.csv', 'address').get(address)
+    if review:
+        if review['resource'] not in catalog()[address]['resources']:
+            raise ValueError('Review resource absent for ' + address)
+        if bool(review['rate_id']) != (review['basis'] != 'quote_required'):
+            raise ValueError('Inconsistent review for ' + address)
+    return review
 
 
 def scenario(address, version, *, before=None, after=None, overhead=0):
@@ -87,6 +106,10 @@ def scenario(address, version, *, before=None, after=None, overhead=0):
     row = table('estimates.csv', 'address')[address]
     if row['version'] != version:
         raise ValueError('Regenerate estimates')
+    review = review_for(address)
+    if review and (row['rate_id'] != review['rate_id'] or row['basis'] != review['basis']
+                   or (row['rate_id'] and row['resource'] != review['resource'])):
+        raise ValueError('Estimate does not match address review')
     export = dict(json_bytes=int(row['json_bytes']), stored_bytes=int(row['stored_bytes']),
                   gcs_standard_730h_gross_usd_saved=row['export_storage_usd_saved'])
     if not row['rate_id']:
@@ -102,6 +125,7 @@ def scenario(address, version, *, before=None, after=None, overhead=0):
     if example:
         before, after = Decimal(rate['before']), Decimal(rate['after'])
     return dict(address=address, version=version, basis=row['basis'],
+                currency=rate['currency'], unit=rate['unit'],
                 example=example, export=export, resource=row['resource'], price={k:v for k,v in rate.items()
                 if k not in ('families','resources','before','after')},
                 quantity_before=before, quantity_after=after,
@@ -153,6 +177,16 @@ def price_row(row, resources, rates):
     family = row['address'].split('/')[-1]
     result = dict(row, family=family, basis='quote_required', rate_id='', resource='',
                   currency='', before='', after='', savings='')
+    review = review_for(row['address'])
+    if review:
+        if not review['rate_id']:
+            return result
+        if review['resource'] not in resources:
+            raise ValueError('Missing reviewed resource for ' + row['address'])
+        resources = {review['resource']}
+        rates = [r for r in rates if r['id'] == review['rate_id']]
+        if len(rates) != 1 or family not in rates[0]['families'].split():
+            raise ValueError('Unknown or mismatched meter for ' + row['address'])
     for rate in rates:
         if family not in rate['families'].split():
             continue
@@ -162,7 +196,9 @@ def price_row(row, resources, rates):
             raise ValueError('Missing or ambiguous resource for ' + row['address'])
         key = rate['id']
         basis = 'service_scenario'
-        if key in EXAMPLES:
+        if review:
+            basis = review['basis']
+        elif key in EXAMPLES:
             basis = 'vendor_example'
         elif key in HOST or family in ('kops', 'eksctl', 'openstack', 'waldur'):
             basis = 'conditional_host'

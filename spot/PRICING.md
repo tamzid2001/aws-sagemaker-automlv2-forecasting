@@ -8,14 +8,66 @@ were read. No savings are guaranteed.
 
 | Basis | Addresses | When the example applies |
 |---|---:|---|
-| service_scenario | 183 | The service, SKU, market, tier and billing unit match the invoice |
-| conditional_host | 78 | The stated infrastructure is actually billed and the underlying paid quantity changes |
+| service_scenario | 222 | The service, SKU, market, tier and billing unit match the invoice |
+| conditional_host | 119 | The stated infrastructure is actually billed and the underlying paid quantity changes |
 | lab_subscription | 57 | An isolated lab retires a whole paid deployment, subscription, directory, cluster or licensed socket |
-| vendor_example | 22 | The vendor's worked example matches an independently confirmed rate |
+| vendor_example | 34 | The vendor's worked example matches an independently confirmed rate |
 | planned_purchase | 6 | A future perpetual license purchase is avoided. No refunds or recurring savings are assumed |
-| quote_required | 416 | No sufficiently matched price was encoded. Blank amounts mean unknown |
+| marketplace_software | 49 | The exact hourly AWS Marketplace listing and instance type are in use |
+| license_renewal | 5 | Paid seat counts actually fall at annual renewal |
+| quote_required | 270 | No sufficiently matched price was encoded. Blank amounts mean unknown |
 
-## Follow-up on the 601 addresses
+## Review of the 416 remaining addresses
+
+The [address review](meter-review.csv) covers the 416 unresolved entries in
+commit 6cc6ed3. The [price table](rates.csv) adds 84 meters for 146 addresses.
+Of those matches, 39 are service scenarios, 12 use vendor examples, 49 use
+Marketplace software, 41 require the named hosting arrangement and five
+require an actual license renewal. Across all passes 492 addresses have
+conditional estimates and 270 remain unpriced.
+
+Each row records the initial search query and count of returned source entries.
+A subsequent product lookup can yield a different resource than the initial query.
+Use the rate ID for the pricing source and any context URL for deployment details.
+The latter cannot establish the actual host or plan. A rate's check date records
+the review, not its effective date. Some vendor examples are historical.
+Confirm the invoice period, regional rate, commitments and tax treatment.
+
+For this pass both the full address and an archived resource must match.
+For example, `elastic/ec` can model Elastic Security Serverless ingestion.
+The unrelated `nitrado/ec` stays unpriced. Repricing does not transfer rates
+between them. An unpriced result has null savings, not a zero-dollar estimate.
+
+### How to read the new estimates
+
+- **Hourly software** counts only paid instance hours of the listed image.
+  A customer running the same open-source product without that subscription
+  should skip this meter. Retiring 120 paid hours on the specified FortiGate
+  listing saves USD 122.40 in software fees alone. Changing a firewall rule
+  saves nothing by itself. Preserve required redundancy, capacity and controls.
+- **Hosting** applies only to the actual underlying bill. Do not multiply a
+  shared host fee by the number of Terraform resources. For the Lightsail lab
+  examples, count entire paid bundles retired for a full month. Stopping a VM,
+  changing a setting or retiring a container alone does not release a bundle.
+- **Licenses** use the monthly equivalent of an annual contract. Compare
+  seats at renewal. Do not assume refunds. Okta Starter has a USD 125 monthly
+  equivalent floor on an active annual contract. Moving from 25 to 20 seats
+  saves USD 25 per month, or USD 300 for a full new term. App or policy edits
+  alone do not remove licenses.
+- **Usage floors** apply separately on each side. Pinecone Standard assumes
+  a storage-only account and a USD 50 monthly minimum. SigNoz assumes logs only
+  and a USD 49 minimum. Use a custom schedule for mixed usage. UpCloud uses
+  250 GB blocks with a one-block floor. Use billed allocations, not stored bytes.
+- **Allowances** include the first 5 LaunchDarkly Foundation service connections,
+  1 TiB for BigQuery, 100 GB for Bootload, 3,000 Aptible IOPS and 100k Langfuse
+  units for the OpenRouter destination. Enter total quantities before these
+  deductions. The OpenRouter example accepts at most ten units of 100k.
+- **Regional pricing** retains native units. For example, 10 GB of Naver XEN
+  SSD for 720 hours costs KRW 1,152. Magalu uses BRL per second. For Kingsoft
+  KS3 and Volcengine TOS divide hourly capacity totals by 720 for the 30-day
+  rate. Keep GB and GiB distinct.
+
+## Earlier review of 601 addresses
 
 The [follow-up ledger](pricing-followup.csv) covers every address marked unpriced
 in commit 9665721. The 466 distinct family queries use a representative namespace
@@ -25,7 +77,7 @@ are not evidence of vendor identity or pricing.
 
 The review added 68 meters and 185 conditional matches. These include 66 service
 scenarios, 58 hosting scenarios, 40 lab subscriptions, 15 vendor examples and six
-one-time purchase scenarios. The 416 remaining addresses still need evidence.
+one-time purchase scenarios. The next pass examined the 416 gaps above.
 For example, a Cisco network policy has no established per-policy charge here.
 A similar resource name in a private cloud does not establish AWS billing.
 Use the ledger's verification column to identify missing inputs. Follow the
@@ -66,7 +118,8 @@ From the repository root with Python and the standard library, run
 
 ```sh
 python -m spot.pricing hashicorp/aws
-python -m spot.pricing hashicorp/ad
+python -m spot.pricing okta/okta
+python -m spot.pricing nitrado/ec
 python -m spot.pricing --input local.json
 python -m spot.pricing --refresh
 python -m spot.pricing --generate
@@ -90,7 +143,7 @@ quantities after any applicable credits, quota, per-session rounding, minimum
 duration, or tier assignment. Wasabi applies its one TB account floor in code.
 Prices marked by region, plan, pack or tier only apply within that scope.
 Never total the sample columns. Forks can represent the same deployment, and
-the examples span USD, EUR, CHF and INR with different billing periods. Decreasing a limit or replica count
+the examples span USD, EUR, CHF, INR, KRW, CNY, VND and BRL with different billing periods. Decreasing a limit or replica count
 alone does not prove a reduction in paid usage. Preserve availability, restore,
 audit, retention, capacity and security requirements before considering any change.
 
