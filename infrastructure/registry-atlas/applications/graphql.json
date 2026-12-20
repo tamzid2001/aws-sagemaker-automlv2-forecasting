@@ -1,0 +1,2228 @@
+{
+ "app": "github",
+ "declarations": [
+  {
+   "deprecated": false,
+   "line": 46120,
+   "parameters": "(representations: [_Any!]!)",
+   "returns": "[_Entity]!",
+   "symbol": "Query._entities"
+  },
+  {
+   "deprecated": false,
+   "line": 46125,
+   "parameters": "( key: String! )",
+   "returns": "CodeOfConduct",
+   "symbol": "Query.codeOfConduct"
+  },
+  {
+   "deprecated": false,
+   "line": 46135,
+   "parameters": null,
+   "returns": "[CodeOfConduct]",
+   "symbol": "Query.codesOfConduct"
+  },
+  {
+   "deprecated": false,
+   "line": 46140,
+   "parameters": "( invitationToken: String slug: String! )",
+   "returns": "Enterprise",
+   "symbol": "Query.enterprise"
+  },
+  {
+   "deprecated": false,
+   "line": 46155,
+   "parameters": "( enterpriseSlug: String! role: EnterpriseAdministratorRole! userLogin: String! )",
+   "returns": "EnterpriseAdministratorInvitation",
+   "symbol": "Query.enterpriseAdministratorInvitation"
+  },
+  {
+   "deprecated": false,
+   "line": 46177,
+   "parameters": "( invitationToken: String! )",
+   "returns": "EnterpriseAdministratorInvitation",
+   "symbol": "Query.enterpriseAdministratorInvitationByToken"
+  },
+  {
+   "deprecated": false,
+   "line": 46187,
+   "parameters": "( enterpriseSlug: String! userLogin: String! )",
+   "returns": "EnterpriseMemberInvitation",
+   "symbol": "Query.enterpriseMemberInvitation"
+  },
+  {
+   "deprecated": false,
+   "line": 46204,
+   "parameters": "( invitationToken: String! )",
+   "returns": "EnterpriseMemberInvitation",
+   "symbol": "Query.enterpriseMemberInvitationByToken"
+  },
+  {
+   "deprecated": false,
+   "line": 46214,
+   "parameters": null,
+   "returns": "ID!",
+   "symbol": "Query.id"
+  },
+  {
+   "deprecated": false,
+   "line": 46219,
+   "parameters": "( key: String! )",
+   "returns": "License",
+   "symbol": "Query.license"
+  },
+  {
+   "deprecated": false,
+   "line": 46229,
+   "parameters": null,
+   "returns": "[License]!",
+   "symbol": "Query.licenses"
+  },
+  {
+   "deprecated": false,
+   "line": 46234,
+   "parameters": "( excludeEmpty: Boolean excludeSubcategories: Boolean includeCategories: [String!] )",
+   "returns": "[MarketplaceCategory!]!",
+   "symbol": "Query.marketplaceCategories"
+  },
+  {
+   "deprecated": false,
+   "line": 46254,
+   "parameters": "( slug: String! useTopicAliases: Boolean )",
+   "returns": "MarketplaceCategory",
+   "symbol": "Query.marketplaceCategory"
+  },
+  {
+   "deprecated": false,
+   "line": 46269,
+   "parameters": "( slug: String! )",
+   "returns": "MarketplaceListing",
+   "symbol": "Query.marketplaceListing"
+  },
+  {
+   "deprecated": false,
+   "line": 46279,
+   "parameters": "( adminId: ID after: String allStates: Boolean before: String categorySlug: String first: Int last: Int organizationId: ID primaryCategoryOnly: Boolean = false slugs: [String] useTopicAliases: Boolean viewerCanAdmin: Boolean withFreeTrialsOnly: Boolean = false )",
+   "returns": "MarketplaceListingConnection!",
+   "symbol": "Query.marketplaceListings"
+  },
+  {
+   "deprecated": false,
+   "line": 46351,
+   "parameters": null,
+   "returns": "GitHubMetadata!",
+   "symbol": "Query.meta"
+  },
+  {
+   "deprecated": false,
+   "line": 46356,
+   "parameters": "( id: ID! )",
+   "returns": "Node",
+   "symbol": "Query.node"
+  },
+  {
+   "deprecated": false,
+   "line": 46366,
+   "parameters": "( ids: [ID!]! )",
+   "returns": "[Node]!",
+   "symbol": "Query.nodes"
+  },
+  {
+   "deprecated": false,
+   "line": 46376,
+   "parameters": "( login: String! )",
+   "returns": "Organization",
+   "symbol": "Query.organization"
+  },
+  {
+   "deprecated": false,
+   "line": 46386,
+   "parameters": "( dryRun: Boolean = false )",
+   "returns": "RateLimit",
+   "symbol": "Query.rateLimit"
+  },
+  {
+   "deprecated": false,
+   "line": 46397,
+   "parameters": null,
+   "returns": "Query!",
+   "symbol": "Query.relay"
+  },
+  {
+   "deprecated": false,
+   "line": 46402,
+   "parameters": "( followRenames: Boolean = true name: String! owner: String! )",
+   "returns": "Repository",
+   "symbol": "Query.repository"
+  },
+  {
+   "deprecated": false,
+   "line": 46422,
+   "parameters": "( login: String! )",
+   "returns": "RepositoryOwner",
+   "symbol": "Query.repositoryOwner"
+  },
+  {
+   "deprecated": false,
+   "line": 46432,
+   "parameters": "( url: URI! )",
+   "returns": "UniformResourceLocatable",
+   "symbol": "Query.resource"
+  },
+  {
+   "deprecated": false,
+   "line": 46442,
+   "parameters": "( after: String before: String first: Int last: Int query: String! type: SearchType! )",
+   "returns": "SearchResultItemConnection!",
+   "symbol": "Query.search"
+  },
+  {
+   "deprecated": false,
+   "line": 46481,
+   "parameters": "( after: String before: String classifications: [SecurityAdvisoryClassification!] epssPercentage: Float epssPercentile: Float first: Int identifier: SecurityAdvisoryIdentifierFilter isWithdrawn: Boolean last: Int orderBy: SecurityAdvisoryOrder = {field: UPDATED_AT, direction: DESC} publishedSince: DateTime severities: [SecurityAdvisorySeverity!] updatedSince: DateTime )",
+   "returns": "SecurityAdvisoryConnection!",
+   "symbol": "Query.securityAdvisories"
+  },
+  {
+   "deprecated": false,
+   "line": 46551,
+   "parameters": "( ghsaId: String! )",
+   "returns": "SecurityAdvisory",
+   "symbol": "Query.securityAdvisory"
+  },
+  {
+   "deprecated": false,
+   "line": 46561,
+   "parameters": "( after: String before: String classifications: [SecurityAdvisoryClassification!] ecosystem: SecurityAdvisoryEcosystem first: Int last: Int orderBy: SecurityVulnerabilityOrder = {field: UPDATED_AT, direction: DESC} package: String severities: [SecurityAdvisorySeverity!] )",
+   "returns": "SecurityVulnerabilityConnection!",
+   "symbol": "Query.securityVulnerabilities"
+  },
+  {
+   "deprecated": false,
+   "line": 46611,
+   "parameters": "( after: String before: String dependencyEcosystem: SecurityAdvisoryEcosystem ecosystem: DependencyGraphEcosystem first: Int last: Int onlyDependencies: Boolean = false orderBy: SponsorableOrder = {field: LOGIN, direction: ASC} orgLoginForDependencies: String )",
+   "returns": "SponsorableItemConnection!",
+   "symbol": "Query.sponsorables"
+  },
+  {
+   "deprecated": false,
+   "line": 46675,
+   "parameters": "( name: String! )",
+   "returns": "Topic",
+   "symbol": "Query.topic"
+  },
+  {
+   "deprecated": false,
+   "line": 46685,
+   "parameters": "( login: String! )",
+   "returns": "User",
+   "symbol": "Query.user"
+  },
+  {
+   "deprecated": false,
+   "line": 46695,
+   "parameters": null,
+   "returns": "User!",
+   "symbol": "Query.viewer"
+  },
+  {
+   "deprecated": false,
+   "line": 27107,
+   "parameters": "( input: AbortQueuedMigrationsInput! )",
+   "returns": "AbortQueuedMigrationsPayload",
+   "symbol": "Mutation.abortQueuedMigrations"
+  },
+  {
+   "deprecated": false,
+   "line": 27117,
+   "parameters": "( input: AbortRepositoryMigrationInput! )",
+   "returns": "AbortRepositoryMigrationPayload",
+   "symbol": "Mutation.abortRepositoryMigration"
+  },
+  {
+   "deprecated": false,
+   "line": 27127,
+   "parameters": "( input: AcceptEnterpriseAdministratorInvitationInput! )",
+   "returns": "AcceptEnterpriseAdministratorInvitationPayload",
+   "symbol": "Mutation.acceptEnterpriseAdministratorInvitation"
+  },
+  {
+   "deprecated": false,
+   "line": 27137,
+   "parameters": "( input: AcceptEnterpriseMemberInvitationInput! )",
+   "returns": "AcceptEnterpriseMemberInvitationPayload",
+   "symbol": "Mutation.acceptEnterpriseMemberInvitation"
+  },
+  {
+   "deprecated": false,
+   "line": 27147,
+   "parameters": "( input: AcceptTopicSuggestionInput! )",
+   "returns": "AcceptTopicSuggestionPayload",
+   "symbol": "Mutation.acceptTopicSuggestion"
+  },
+  {
+   "deprecated": false,
+   "line": 27157,
+   "parameters": "( input: AccessUserNamespaceRepositoryInput! )",
+   "returns": "AccessUserNamespaceRepositoryPayload",
+   "symbol": "Mutation.accessUserNamespaceRepository"
+  },
+  {
+   "deprecated": false,
+   "line": 27167,
+   "parameters": "( input: AddAssigneesToAssignableInput! )",
+   "returns": "AddAssigneesToAssignablePayload",
+   "symbol": "Mutation.addAssigneesToAssignable"
+  },
+  {
+   "deprecated": false,
+   "line": 27177,
+   "parameters": "( input: AddBlockedByInput! )",
+   "returns": "AddBlockedByPayload",
+   "symbol": "Mutation.addBlockedBy"
+  },
+  {
+   "deprecated": false,
+   "line": 27188,
+   "parameters": "( input: AddCloseIssueReferencesInput! )",
+   "returns": "AddCloseIssueReferencesPayload",
+   "symbol": "Mutation.addCloseIssueReferences"
+  },
+  {
+   "deprecated": false,
+   "line": 27198,
+   "parameters": "( input: AddCommentInput! )",
+   "returns": "AddCommentPayload",
+   "symbol": "Mutation.addComment"
+  },
+  {
+   "deprecated": false,
+   "line": 27208,
+   "parameters": "( input: AddDiscussionCommentInput! )",
+   "returns": "AddDiscussionCommentPayload",
+   "symbol": "Mutation.addDiscussionComment"
+  },
+  {
+   "deprecated": false,
+   "line": 27218,
+   "parameters": "( input: AddDiscussionPollVoteInput! )",
+   "returns": "AddDiscussionPollVotePayload",
+   "symbol": "Mutation.addDiscussionPollVote"
+  },
+  {
+   "deprecated": false,
+   "line": 27228,
+   "parameters": "( input: AddEnterpriseOrganizationMemberInput! )",
+   "returns": "AddEnterpriseOrganizationMemberPayload",
+   "symbol": "Mutation.addEnterpriseOrganizationMember"
+  },
+  {
+   "deprecated": false,
+   "line": 27238,
+   "parameters": "( input: AddEnterpriseSupportEntitlementInput! )",
+   "returns": "AddEnterpriseSupportEntitlementPayload",
+   "symbol": "Mutation.addEnterpriseSupportEntitlement"
+  },
+  {
+   "deprecated": false,
+   "line": 27248,
+   "parameters": "( input: AddLabelsToLabelableInput! )",
+   "returns": "AddLabelsToLabelablePayload",
+   "symbol": "Mutation.addLabelsToLabelable"
+  },
+  {
+   "deprecated": true,
+   "line": 27258,
+   "parameters": "( input: AddProjectCardInput! )",
+   "returns": "AddProjectCardPayload",
+   "symbol": "Mutation.addProjectCard"
+  },
+  {
+   "deprecated": true,
+   "line": 27268,
+   "parameters": "( input: AddProjectColumnInput! )",
+   "returns": "AddProjectColumnPayload",
+   "symbol": "Mutation.addProjectColumn"
+  },
+  {
+   "deprecated": false,
+   "line": 27278,
+   "parameters": "( input: AddProjectV2DraftIssueInput! )",
+   "returns": "AddProjectV2DraftIssuePayload",
+   "symbol": "Mutation.addProjectV2DraftIssue"
+  },
+  {
+   "deprecated": false,
+   "line": 27288,
+   "parameters": "( input: AddProjectV2ItemByIdInput! )",
+   "returns": "AddProjectV2ItemByIdPayload",
+   "symbol": "Mutation.addProjectV2ItemById"
+  },
+  {
+   "deprecated": false,
+   "line": 27301,
+   "parameters": "( input: AddPullRequestCreationCapBypassUsersInput! )",
+   "returns": "AddPullRequestCreationCapBypassUsersPayload",
+   "symbol": "Mutation.addPullRequestCreationCapBypassUsers"
+  },
+  {
+   "deprecated": false,
+   "line": 27311,
+   "parameters": "( input: AddPullRequestReviewInput! )",
+   "returns": "AddPullRequestReviewPayload",
+   "symbol": "Mutation.addPullRequestReview"
+  },
+  {
+   "deprecated": false,
+   "line": 27321,
+   "parameters": "( input: AddPullRequestReviewCommentInput! )",
+   "returns": "AddPullRequestReviewCommentPayload",
+   "symbol": "Mutation.addPullRequestReviewComment"
+  },
+  {
+   "deprecated": false,
+   "line": 27331,
+   "parameters": "( input: AddPullRequestReviewThreadInput! )",
+   "returns": "AddPullRequestReviewThreadPayload",
+   "symbol": "Mutation.addPullRequestReviewThread"
+  },
+  {
+   "deprecated": false,
+   "line": 27341,
+   "parameters": "( input: AddPullRequestReviewThreadReplyInput! )",
+   "returns": "AddPullRequestReviewThreadReplyPayload",
+   "symbol": "Mutation.addPullRequestReviewThreadReply"
+  },
+  {
+   "deprecated": false,
+   "line": 27351,
+   "parameters": "( input: AddReactionInput! )",
+   "returns": "AddReactionPayload",
+   "symbol": "Mutation.addReaction"
+  },
+  {
+   "deprecated": false,
+   "line": 27361,
+   "parameters": "( input: AddRelatesToInput! )",
+   "returns": "AddRelatesToPayload",
+   "symbol": "Mutation.addRelatesTo"
+  },
+  {
+   "deprecated": false,
+   "line": 27371,
+   "parameters": "( input: AddStarInput! )",
+   "returns": "AddStarPayload",
+   "symbol": "Mutation.addStar"
+  },
+  {
+   "deprecated": false,
+   "line": 27381,
+   "parameters": "( input: AddSubIssueInput! )",
+   "returns": "AddSubIssuePayload",
+   "symbol": "Mutation.addSubIssue"
+  },
+  {
+   "deprecated": false,
+   "line": 27391,
+   "parameters": "( input: AddUpvoteInput! )",
+   "returns": "AddUpvotePayload",
+   "symbol": "Mutation.addUpvote"
+  },
+  {
+   "deprecated": false,
+   "line": 27401,
+   "parameters": "( input: AddVerifiableDomainInput! )",
+   "returns": "AddVerifiableDomainPayload",
+   "symbol": "Mutation.addVerifiableDomain"
+  },
+  {
+   "deprecated": false,
+   "line": 27411,
+   "parameters": "( input: ApplyPendingIssueSuggestionsInput! )",
+   "returns": "ApplyPendingIssueSuggestionsPayload",
+   "symbol": "Mutation.applyPendingIssueSuggestions"
+  },
+  {
+   "deprecated": false,
+   "line": 27421,
+   "parameters": "( input: ApproveDeploymentsInput! )",
+   "returns": "ApproveDeploymentsPayload",
+   "symbol": "Mutation.approveDeployments"
+  },
+  {
+   "deprecated": false,
+   "line": 27431,
+   "parameters": "( input: ApproveVerifiableDomainInput! )",
+   "returns": "ApproveVerifiableDomainPayload",
+   "symbol": "Mutation.approveVerifiableDomain"
+  },
+  {
+   "deprecated": false,
+   "line": 27441,
+   "parameters": "( input: ArchiveProjectV2ItemInput! )",
+   "returns": "ArchiveProjectV2ItemPayload",
+   "symbol": "Mutation.archiveProjectV2Item"
+  },
+  {
+   "deprecated": false,
+   "line": 27452,
+   "parameters": "( input: ArchivePullRequestInput! )",
+   "returns": "ArchivePullRequestPayload",
+   "symbol": "Mutation.archivePullRequest"
+  },
+  {
+   "deprecated": false,
+   "line": 27462,
+   "parameters": "( input: ArchiveRepositoryInput! )",
+   "returns": "ArchiveRepositoryPayload",
+   "symbol": "Mutation.archiveRepository"
+  },
+  {
+   "deprecated": false,
+   "line": 27472,
+   "parameters": "( input: CancelEnterpriseAdminInvitationInput! )",
+   "returns": "CancelEnterpriseAdminInvitationPayload",
+   "symbol": "Mutation.cancelEnterpriseAdminInvitation"
+  },
+  {
+   "deprecated": false,
+   "line": 27482,
+   "parameters": "( input: CancelEnterpriseMemberInvitationInput! )",
+   "returns": "CancelEnterpriseMemberInvitationPayload",
+   "symbol": "Mutation.cancelEnterpriseMemberInvitation"
+  },
+  {
+   "deprecated": false,
+   "line": 27492,
+   "parameters": "( input: CancelSponsorshipInput! )",
+   "returns": "CancelSponsorshipPayload",
+   "symbol": "Mutation.cancelSponsorship"
+  },
+  {
+   "deprecated": false,
+   "line": 27502,
+   "parameters": "( input: ChangeUserStatusInput! )",
+   "returns": "ChangeUserStatusPayload",
+   "symbol": "Mutation.changeUserStatus"
+  },
+  {
+   "deprecated": false,
+   "line": 27512,
+   "parameters": "( input: ClearLabelsFromLabelableInput! )",
+   "returns": "ClearLabelsFromLabelablePayload",
+   "symbol": "Mutation.clearLabelsFromLabelable"
+  },
+  {
+   "deprecated": false,
+   "line": 27524,
+   "parameters": "( input: ClearProjectV2ItemFieldValueInput! )",
+   "returns": "ClearProjectV2ItemFieldValuePayload",
+   "symbol": "Mutation.clearProjectV2ItemFieldValue"
+  },
+  {
+   "deprecated": true,
+   "line": 27534,
+   "parameters": "( input: CloneProjectInput! )",
+   "returns": "CloneProjectPayload",
+   "symbol": "Mutation.cloneProject"
+  },
+  {
+   "deprecated": false,
+   "line": 27544,
+   "parameters": "( input: CloneTemplateRepositoryInput! )",
+   "returns": "CloneTemplateRepositoryPayload",
+   "symbol": "Mutation.cloneTemplateRepository"
+  },
+  {
+   "deprecated": false,
+   "line": 27554,
+   "parameters": "( input: CloseDiscussionInput! )",
+   "returns": "CloseDiscussionPayload",
+   "symbol": "Mutation.closeDiscussion"
+  },
+  {
+   "deprecated": false,
+   "line": 27564,
+   "parameters": "( input: CloseIssueInput! )",
+   "returns": "CloseIssuePayload",
+   "symbol": "Mutation.closeIssue"
+  },
+  {
+   "deprecated": false,
+   "line": 27574,
+   "parameters": "( input: ClosePullRequestInput! )",
+   "returns": "ClosePullRequestPayload",
+   "symbol": "Mutation.closePullRequest"
+  },
+  {
+   "deprecated": true,
+   "line": 27584,
+   "parameters": "( input: ConvertProjectCardNoteToIssueInput! )",
+   "returns": "ConvertProjectCardNoteToIssuePayload",
+   "symbol": "Mutation.convertProjectCardNoteToIssue"
+  },
+  {
+   "deprecated": false,
+   "line": 27594,
+   "parameters": "( input: ConvertProjectV2DraftIssueItemToIssueInput! )",
+   "returns": "ConvertProjectV2DraftIssueItemToIssuePayload",
+   "symbol": "Mutation.convertProjectV2DraftIssueItemToIssue"
+  },
+  {
+   "deprecated": false,
+   "line": 27604,
+   "parameters": "( input: ConvertPullRequestToDraftInput! )",
+   "returns": "ConvertPullRequestToDraftPayload",
+   "symbol": "Mutation.convertPullRequestToDraft"
+  },
+  {
+   "deprecated": false,
+   "line": 27614,
+   "parameters": "( input: CopyProjectV2Input! )",
+   "returns": "CopyProjectV2Payload",
+   "symbol": "Mutation.copyProjectV2"
+  },
+  {
+   "deprecated": false,
+   "line": 27624,
+   "parameters": "( input: CreateAttributionInvitationInput! )",
+   "returns": "CreateAttributionInvitationPayload",
+   "symbol": "Mutation.createAttributionInvitation"
+  },
+  {
+   "deprecated": false,
+   "line": 27634,
+   "parameters": "( input: CreateBranchProtectionRuleInput! )",
+   "returns": "CreateBranchProtectionRulePayload",
+   "symbol": "Mutation.createBranchProtectionRule"
+  },
+  {
+   "deprecated": false,
+   "line": 27644,
+   "parameters": "( input: CreateCheckRunInput! )",
+   "returns": "CreateCheckRunPayload",
+   "symbol": "Mutation.createCheckRun"
+  },
+  {
+   "deprecated": false,
+   "line": 27654,
+   "parameters": "( input: CreateCheckSuiteInput! )",
+   "returns": "CreateCheckSuitePayload",
+   "symbol": "Mutation.createCheckSuite"
+  },
+  {
+   "deprecated": false,
+   "line": 27705,
+   "parameters": "( input: CreateCommitOnBranchInput! )",
+   "returns": "CreateCommitOnBranchPayload",
+   "symbol": "Mutation.createCommitOnBranch"
+  },
+  {
+   "deprecated": false,
+   "line": 27715,
+   "parameters": "( input: CreateDeploymentInput! )",
+   "returns": "CreateDeploymentPayload",
+   "symbol": "Mutation.createDeployment"
+  },
+  {
+   "deprecated": false,
+   "line": 27725,
+   "parameters": "( input: CreateDeploymentStatusInput! )",
+   "returns": "CreateDeploymentStatusPayload",
+   "symbol": "Mutation.createDeploymentStatus"
+  },
+  {
+   "deprecated": false,
+   "line": 27735,
+   "parameters": "( input: CreateDiscussionInput! )",
+   "returns": "CreateDiscussionPayload",
+   "symbol": "Mutation.createDiscussion"
+  },
+  {
+   "deprecated": false,
+   "line": 27754,
+   "parameters": "( input: CreateEnterpriseOrganizationInput! )",
+   "returns": "CreateEnterpriseOrganizationPayload",
+   "symbol": "Mutation.createEnterpriseOrganization"
+  },
+  {
+   "deprecated": false,
+   "line": 27764,
+   "parameters": "( input: CreateEnvironmentInput! )",
+   "returns": "CreateEnvironmentPayload",
+   "symbol": "Mutation.createEnvironment"
+  },
+  {
+   "deprecated": false,
+   "line": 27774,
+   "parameters": "( input: CreateIpAllowListEntryInput! )",
+   "returns": "CreateIpAllowListEntryPayload",
+   "symbol": "Mutation.createIpAllowListEntry"
+  },
+  {
+   "deprecated": false,
+   "line": 27784,
+   "parameters": "( input: CreateIssueInput! )",
+   "returns": "CreateIssuePayload",
+   "symbol": "Mutation.createIssue"
+  },
+  {
+   "deprecated": false,
+   "line": 27794,
+   "parameters": "( input: CreateIssueFieldInput! )",
+   "returns": "CreateIssueFieldPayload",
+   "symbol": "Mutation.createIssueField"
+  },
+  {
+   "deprecated": false,
+   "line": 27804,
+   "parameters": "( input: CreateIssueFieldValueInput! )",
+   "returns": "CreateIssueFieldValuePayload",
+   "symbol": "Mutation.createIssueFieldValue"
+  },
+  {
+   "deprecated": false,
+   "line": 27814,
+   "parameters": "( input: CreateIssueTypeInput! )",
+   "returns": "CreateIssueTypePayload",
+   "symbol": "Mutation.createIssueType"
+  },
+  {
+   "deprecated": false,
+   "line": 27824,
+   "parameters": "( input: CreateLabelInput! )",
+   "returns": "CreateLabelPayload",
+   "symbol": "Mutation.createLabel"
+  },
+  {
+   "deprecated": false,
+   "line": 27834,
+   "parameters": "( input: CreateLinkedBranchInput! )",
+   "returns": "CreateLinkedBranchPayload",
+   "symbol": "Mutation.createLinkedBranch"
+  },
+  {
+   "deprecated": false,
+   "line": 27844,
+   "parameters": "( input: CreateMigrationSourceInput! )",
+   "returns": "CreateMigrationSourcePayload",
+   "symbol": "Mutation.createMigrationSource"
+  },
+  {
+   "deprecated": true,
+   "line": 27854,
+   "parameters": "( input: CreateProjectInput! )",
+   "returns": "CreateProjectPayload",
+   "symbol": "Mutation.createProject"
+  },
+  {
+   "deprecated": false,
+   "line": 27864,
+   "parameters": "( input: CreateProjectV2Input! )",
+   "returns": "CreateProjectV2Payload",
+   "symbol": "Mutation.createProjectV2"
+  },
+  {
+   "deprecated": false,
+   "line": 27874,
+   "parameters": "( input: CreateProjectV2FieldInput! )",
+   "returns": "CreateProjectV2FieldPayload",
+   "symbol": "Mutation.createProjectV2Field"
+  },
+  {
+   "deprecated": false,
+   "line": 27884,
+   "parameters": "( input: CreateProjectV2IssueFieldInput! )",
+   "returns": "CreateProjectV2IssueFieldPayload",
+   "symbol": "Mutation.createProjectV2IssueField"
+  },
+  {
+   "deprecated": false,
+   "line": 27894,
+   "parameters": "( input: CreateProjectV2StatusUpdateInput! )",
+   "returns": "CreateProjectV2StatusUpdatePayload",
+   "symbol": "Mutation.createProjectV2StatusUpdate"
+  },
+  {
+   "deprecated": false,
+   "line": 27904,
+   "parameters": "( input: CreateProjectV2ViewInput! )",
+   "returns": "CreateProjectV2ViewPayload",
+   "symbol": "Mutation.createProjectV2View"
+  },
+  {
+   "deprecated": false,
+   "line": 27914,
+   "parameters": "( input: CreatePullRequestInput! )",
+   "returns": "CreatePullRequestPayload",
+   "symbol": "Mutation.createPullRequest"
+  },
+  {
+   "deprecated": false,
+   "line": 27924,
+   "parameters": "( input: CreateRefInput! )",
+   "returns": "CreateRefPayload",
+   "symbol": "Mutation.createRef"
+  },
+  {
+   "deprecated": false,
+   "line": 27934,
+   "parameters": "( input: CreateRepositoryInput! )",
+   "returns": "CreateRepositoryPayload",
+   "symbol": "Mutation.createRepository"
+  },
+  {
+   "deprecated": false,
+   "line": 27944,
+   "parameters": "( input: CreateRepositoryCustomPropertyInput! )",
+   "returns": "CreateRepositoryCustomPropertyPayload",
+   "symbol": "Mutation.createRepositoryCustomProperty"
+  },
+  {
+   "deprecated": false,
+   "line": 27954,
+   "parameters": "( input: CreateRepositoryRulesetInput! )",
+   "returns": "CreateRepositoryRulesetPayload",
+   "symbol": "Mutation.createRepositoryRuleset"
+  },
+  {
+   "deprecated": false,
+   "line": 27964,
+   "parameters": "( input: CreateSponsorsListingInput! )",
+   "returns": "CreateSponsorsListingPayload",
+   "symbol": "Mutation.createSponsorsListing"
+  },
+  {
+   "deprecated": false,
+   "line": 27974,
+   "parameters": "( input: CreateSponsorsTierInput! )",
+   "returns": "CreateSponsorsTierPayload",
+   "symbol": "Mutation.createSponsorsTier"
+  },
+  {
+   "deprecated": false,
+   "line": 27984,
+   "parameters": "( input: CreateSponsorshipInput! )",
+   "returns": "CreateSponsorshipPayload",
+   "symbol": "Mutation.createSponsorship"
+  },
+  {
+   "deprecated": false,
+   "line": 27995,
+   "parameters": "( input: CreateSponsorshipsInput! )",
+   "returns": "CreateSponsorshipsPayload",
+   "symbol": "Mutation.createSponsorships"
+  },
+  {
+   "deprecated": false,
+   "line": 28005,
+   "parameters": "( input: CreateUserListInput! )",
+   "returns": "CreateUserListPayload",
+   "symbol": "Mutation.createUserList"
+  },
+  {
+   "deprecated": false,
+   "line": 28015,
+   "parameters": "( input: DeclineTopicSuggestionInput! )",
+   "returns": "DeclineTopicSuggestionPayload",
+   "symbol": "Mutation.declineTopicSuggestion"
+  },
+  {
+   "deprecated": false,
+   "line": 28025,
+   "parameters": "( input: DeleteBranchProtectionRuleInput! )",
+   "returns": "DeleteBranchProtectionRulePayload",
+   "symbol": "Mutation.deleteBranchProtectionRule"
+  },
+  {
+   "deprecated": false,
+   "line": 28035,
+   "parameters": "( input: DeleteDeploymentInput! )",
+   "returns": "DeleteDeploymentPayload",
+   "symbol": "Mutation.deleteDeployment"
+  },
+  {
+   "deprecated": false,
+   "line": 28045,
+   "parameters": "( input: DeleteDiscussionInput! )",
+   "returns": "DeleteDiscussionPayload",
+   "symbol": "Mutation.deleteDiscussion"
+  },
+  {
+   "deprecated": false,
+   "line": 28055,
+   "parameters": "( input: DeleteDiscussionCommentInput! )",
+   "returns": "DeleteDiscussionCommentPayload",
+   "symbol": "Mutation.deleteDiscussionComment"
+  },
+  {
+   "deprecated": false,
+   "line": 28065,
+   "parameters": "( input: DeleteEnvironmentInput! )",
+   "returns": "DeleteEnvironmentPayload",
+   "symbol": "Mutation.deleteEnvironment"
+  },
+  {
+   "deprecated": false,
+   "line": 28075,
+   "parameters": "( input: DeleteIpAllowListEntryInput! )",
+   "returns": "DeleteIpAllowListEntryPayload",
+   "symbol": "Mutation.deleteIpAllowListEntry"
+  },
+  {
+   "deprecated": false,
+   "line": 28085,
+   "parameters": "( input: DeleteIssueInput! )",
+   "returns": "DeleteIssuePayload",
+   "symbol": "Mutation.deleteIssue"
+  },
+  {
+   "deprecated": false,
+   "line": 28095,
+   "parameters": "( input: DeleteIssueCommentInput! )",
+   "returns": "DeleteIssueCommentPayload",
+   "symbol": "Mutation.deleteIssueComment"
+  },
+  {
+   "deprecated": false,
+   "line": 28105,
+   "parameters": "( input: DeleteIssueFieldInput! )",
+   "returns": "DeleteIssueFieldPayload",
+   "symbol": "Mutation.deleteIssueField"
+  },
+  {
+   "deprecated": false,
+   "line": 28115,
+   "parameters": "( input: DeleteIssueFieldValueInput! )",
+   "returns": "DeleteIssueFieldValuePayload",
+   "symbol": "Mutation.deleteIssueFieldValue"
+  },
+  {
+   "deprecated": false,
+   "line": 28125,
+   "parameters": "( input: DeleteIssueTypeInput! )",
+   "returns": "DeleteIssueTypePayload",
+   "symbol": "Mutation.deleteIssueType"
+  },
+  {
+   "deprecated": false,
+   "line": 28135,
+   "parameters": "( input: DeleteLabelInput! )",
+   "returns": "DeleteLabelPayload",
+   "symbol": "Mutation.deleteLabel"
+  },
+  {
+   "deprecated": false,
+   "line": 28145,
+   "parameters": "( input: DeleteLinkedBranchInput! )",
+   "returns": "DeleteLinkedBranchPayload",
+   "symbol": "Mutation.deleteLinkedBranch"
+  },
+  {
+   "deprecated": false,
+   "line": 28155,
+   "parameters": "( input: DeletePackageVersionInput! )",
+   "returns": "DeletePackageVersionPayload",
+   "symbol": "Mutation.deletePackageVersion"
+  },
+  {
+   "deprecated": true,
+   "line": 28165,
+   "parameters": "( input: DeleteProjectInput! )",
+   "returns": "DeleteProjectPayload",
+   "symbol": "Mutation.deleteProject"
+  },
+  {
+   "deprecated": true,
+   "line": 28175,
+   "parameters": "( input: DeleteProjectCardInput! )",
+   "returns": "DeleteProjectCardPayload",
+   "symbol": "Mutation.deleteProjectCard"
+  },
+  {
+   "deprecated": true,
+   "line": 28185,
+   "parameters": "( input: DeleteProjectColumnInput! )",
+   "returns": "DeleteProjectColumnPayload",
+   "symbol": "Mutation.deleteProjectColumn"
+  },
+  {
+   "deprecated": false,
+   "line": 28195,
+   "parameters": "( input: DeleteProjectV2Input! )",
+   "returns": "DeleteProjectV2Payload",
+   "symbol": "Mutation.deleteProjectV2"
+  },
+  {
+   "deprecated": false,
+   "line": 28205,
+   "parameters": "( input: DeleteProjectV2FieldInput! )",
+   "returns": "DeleteProjectV2FieldPayload",
+   "symbol": "Mutation.deleteProjectV2Field"
+  },
+  {
+   "deprecated": false,
+   "line": 28215,
+   "parameters": "( input: DeleteProjectV2ItemInput! )",
+   "returns": "DeleteProjectV2ItemPayload",
+   "symbol": "Mutation.deleteProjectV2Item"
+  },
+  {
+   "deprecated": false,
+   "line": 28225,
+   "parameters": "( input: DeleteProjectV2StatusUpdateInput! )",
+   "returns": "DeleteProjectV2StatusUpdatePayload",
+   "symbol": "Mutation.deleteProjectV2StatusUpdate"
+  },
+  {
+   "deprecated": false,
+   "line": 28235,
+   "parameters": "( input: DeleteProjectV2ViewInput! )",
+   "returns": "DeleteProjectV2ViewPayload",
+   "symbol": "Mutation.deleteProjectV2View"
+  },
+  {
+   "deprecated": false,
+   "line": 28245,
+   "parameters": "( input: DeleteProjectV2WorkflowInput! )",
+   "returns": "DeleteProjectV2WorkflowPayload",
+   "symbol": "Mutation.deleteProjectV2Workflow"
+  },
+  {
+   "deprecated": false,
+   "line": 28255,
+   "parameters": "( input: DeletePullRequestReviewInput! )",
+   "returns": "DeletePullRequestReviewPayload",
+   "symbol": "Mutation.deletePullRequestReview"
+  },
+  {
+   "deprecated": false,
+   "line": 28265,
+   "parameters": "( input: DeletePullRequestReviewCommentInput! )",
+   "returns": "DeletePullRequestReviewCommentPayload",
+   "symbol": "Mutation.deletePullRequestReviewComment"
+  },
+  {
+   "deprecated": false,
+   "line": 28275,
+   "parameters": "( input: DeleteRefInput! )",
+   "returns": "DeleteRefPayload",
+   "symbol": "Mutation.deleteRef"
+  },
+  {
+   "deprecated": false,
+   "line": 28285,
+   "parameters": "( input: DeleteRepositoryCustomPropertyInput! )",
+   "returns": "DeleteRepositoryCustomPropertyPayload",
+   "symbol": "Mutation.deleteRepositoryCustomProperty"
+  },
+  {
+   "deprecated": false,
+   "line": 28295,
+   "parameters": "( input: DeleteRepositoryRulesetInput! )",
+   "returns": "DeleteRepositoryRulesetPayload",
+   "symbol": "Mutation.deleteRepositoryRuleset"
+  },
+  {
+   "deprecated": false,
+   "line": 28305,
+   "parameters": "( input: DeleteUserListInput! )",
+   "returns": "DeleteUserListPayload",
+   "symbol": "Mutation.deleteUserList"
+  },
+  {
+   "deprecated": false,
+   "line": 28315,
+   "parameters": "( input: DeleteVerifiableDomainInput! )",
+   "returns": "DeleteVerifiableDomainPayload",
+   "symbol": "Mutation.deleteVerifiableDomain"
+  },
+  {
+   "deprecated": false,
+   "line": 28325,
+   "parameters": "( input: DequeuePullRequestInput! )",
+   "returns": "DequeuePullRequestPayload",
+   "symbol": "Mutation.dequeuePullRequest"
+  },
+  {
+   "deprecated": false,
+   "line": 28335,
+   "parameters": "( input: DisablePullRequestAutoMergeInput! )",
+   "returns": "DisablePullRequestAutoMergePayload",
+   "symbol": "Mutation.disablePullRequestAutoMerge"
+  },
+  {
+   "deprecated": false,
+   "line": 28345,
+   "parameters": "( input: DismissPullRequestReviewInput! )",
+   "returns": "DismissPullRequestReviewPayload",
+   "symbol": "Mutation.dismissPullRequestReview"
+  },
+  {
+   "deprecated": false,
+   "line": 28355,
+   "parameters": "( input: DismissRepositoryVulnerabilityAlertInput! )",
+   "returns": "DismissRepositoryVulnerabilityAlertPayload",
+   "symbol": "Mutation.dismissRepositoryVulnerabilityAlert"
+  },
+  {
+   "deprecated": false,
+   "line": 28365,
+   "parameters": "( input: EnablePullRequestAutoMergeInput! )",
+   "returns": "EnablePullRequestAutoMergePayload",
+   "symbol": "Mutation.enablePullRequestAutoMerge"
+  },
+  {
+   "deprecated": false,
+   "line": 28375,
+   "parameters": "( input: EnqueuePullRequestInput! )",
+   "returns": "EnqueuePullRequestPayload",
+   "symbol": "Mutation.enqueuePullRequest"
+  },
+  {
+   "deprecated": false,
+   "line": 28385,
+   "parameters": "( input: FollowOrganizationInput! )",
+   "returns": "FollowOrganizationPayload",
+   "symbol": "Mutation.followOrganization"
+  },
+  {
+   "deprecated": false,
+   "line": 28395,
+   "parameters": "( input: FollowUserInput! )",
+   "returns": "FollowUserPayload",
+   "symbol": "Mutation.followUser"
+  },
+  {
+   "deprecated": false,
+   "line": 28405,
+   "parameters": "( input: GrantEnterpriseOrganizationsMigratorRoleInput! )",
+   "returns": "GrantEnterpriseOrganizationsMigratorRolePayload",
+   "symbol": "Mutation.grantEnterpriseOrganizationsMigratorRole"
+  },
+  {
+   "deprecated": false,
+   "line": 28415,
+   "parameters": "( input: GrantMigratorRoleInput! )",
+   "returns": "GrantMigratorRolePayload",
+   "symbol": "Mutation.grantMigratorRole"
+  },
+  {
+   "deprecated": true,
+   "line": 28425,
+   "parameters": "( input: ImportProjectInput! )",
+   "returns": "ImportProjectPayload",
+   "symbol": "Mutation.importProject"
+  },
+  {
+   "deprecated": false,
+   "line": 28435,
+   "parameters": "( input: InviteEnterpriseAdminInput! )",
+   "returns": "InviteEnterpriseAdminPayload",
+   "symbol": "Mutation.inviteEnterpriseAdmin"
+  },
+  {
+   "deprecated": false,
+   "line": 28445,
+   "parameters": "( input: InviteEnterpriseMemberInput! )",
+   "returns": "InviteEnterpriseMemberPayload",
+   "symbol": "Mutation.inviteEnterpriseMember"
+  },
+  {
+   "deprecated": false,
+   "line": 28455,
+   "parameters": "( input: LinkProjectV2ToRepositoryInput! )",
+   "returns": "LinkProjectV2ToRepositoryPayload",
+   "symbol": "Mutation.linkProjectV2ToRepository"
+  },
+  {
+   "deprecated": false,
+   "line": 28465,
+   "parameters": "( input: LinkProjectV2ToTeamInput! )",
+   "returns": "LinkProjectV2ToTeamPayload",
+   "symbol": "Mutation.linkProjectV2ToTeam"
+  },
+  {
+   "deprecated": true,
+   "line": 28475,
+   "parameters": "( input: LinkRepositoryToProjectInput! )",
+   "returns": "LinkRepositoryToProjectPayload",
+   "symbol": "Mutation.linkRepositoryToProject"
+  },
+  {
+   "deprecated": false,
+   "line": 28485,
+   "parameters": "( input: LockLockableInput! )",
+   "returns": "LockLockablePayload",
+   "symbol": "Mutation.lockLockable"
+  },
+  {
+   "deprecated": false,
+   "line": 28495,
+   "parameters": "( input: MarkDiscussionCommentAsAnswerInput! )",
+   "returns": "MarkDiscussionCommentAsAnswerPayload",
+   "symbol": "Mutation.markDiscussionCommentAsAnswer"
+  },
+  {
+   "deprecated": false,
+   "line": 28505,
+   "parameters": "( input: MarkFileAsViewedInput! )",
+   "returns": "MarkFileAsViewedPayload",
+   "symbol": "Mutation.markFileAsViewed"
+  },
+  {
+   "deprecated": false,
+   "line": 28515,
+   "parameters": "( input: MarkProjectV2AsTemplateInput! )",
+   "returns": "MarkProjectV2AsTemplatePayload",
+   "symbol": "Mutation.markProjectV2AsTemplate"
+  },
+  {
+   "deprecated": false,
+   "line": 28525,
+   "parameters": "( input: MarkPullRequestReadyForReviewInput! )",
+   "returns": "MarkPullRequestReadyForReviewPayload",
+   "symbol": "Mutation.markPullRequestReadyForReview"
+  },
+  {
+   "deprecated": false,
+   "line": 28535,
+   "parameters": "( input: MergeBranchInput! )",
+   "returns": "MergeBranchPayload",
+   "symbol": "Mutation.mergeBranch"
+  },
+  {
+   "deprecated": false,
+   "line": 28550,
+   "parameters": "( input: MergePullRequestInput! )",
+   "returns": "MergePullRequestPayload",
+   "symbol": "Mutation.mergePullRequest"
+  },
+  {
+   "deprecated": false,
+   "line": 28560,
+   "parameters": "( input: MinimizeCommentInput! )",
+   "returns": "MinimizeCommentPayload",
+   "symbol": "Mutation.minimizeComment"
+  },
+  {
+   "deprecated": true,
+   "line": 28570,
+   "parameters": "( input: MoveProjectCardInput! )",
+   "returns": "MoveProjectCardPayload",
+   "symbol": "Mutation.moveProjectCard"
+  },
+  {
+   "deprecated": true,
+   "line": 28580,
+   "parameters": "( input: MoveProjectColumnInput! )",
+   "returns": "MoveProjectColumnPayload",
+   "symbol": "Mutation.moveProjectColumn"
+  },
+  {
+   "deprecated": false,
+   "line": 28590,
+   "parameters": "( input: PinEnvironmentInput! )",
+   "returns": "PinEnvironmentPayload",
+   "symbol": "Mutation.pinEnvironment"
+  },
+  {
+   "deprecated": false,
+   "line": 28600,
+   "parameters": "( input: PinIssueInput! )",
+   "returns": "PinIssuePayload",
+   "symbol": "Mutation.pinIssue"
+  },
+  {
+   "deprecated": false,
+   "line": 28610,
+   "parameters": "( input: PinIssueCommentInput! )",
+   "returns": "PinIssueCommentPayload",
+   "symbol": "Mutation.pinIssueComment"
+  },
+  {
+   "deprecated": false,
+   "line": 28620,
+   "parameters": "( input: PromoteRepositoryCustomPropertyInput! )",
+   "returns": "PromoteRepositoryCustomPropertyPayload",
+   "symbol": "Mutation.promoteRepositoryCustomProperty"
+  },
+  {
+   "deprecated": false,
+   "line": 28630,
+   "parameters": "( input: PublishSponsorsTierInput! )",
+   "returns": "PublishSponsorsTierPayload",
+   "symbol": "Mutation.publishSponsorsTier"
+  },
+  {
+   "deprecated": false,
+   "line": 28640,
+   "parameters": "( input: RegenerateEnterpriseIdentityProviderRecoveryCodesInput! )",
+   "returns": "RegenerateEnterpriseIdentityProviderRecoveryCodesPayload",
+   "symbol": "Mutation.regenerateEnterpriseIdentityProviderRecoveryCodes"
+  },
+  {
+   "deprecated": false,
+   "line": 28650,
+   "parameters": "( input: RegenerateVerifiableDomainTokenInput! )",
+   "returns": "RegenerateVerifiableDomainTokenPayload",
+   "symbol": "Mutation.regenerateVerifiableDomainToken"
+  },
+  {
+   "deprecated": false,
+   "line": 28660,
+   "parameters": "( input: RejectDeploymentsInput! )",
+   "returns": "RejectDeploymentsPayload",
+   "symbol": "Mutation.rejectDeployments"
+  },
+  {
+   "deprecated": false,
+   "line": 28670,
+   "parameters": "( input: RejectPendingIssueSuggestionsInput! )",
+   "returns": "RejectPendingIssueSuggestionsPayload",
+   "symbol": "Mutation.rejectPendingIssueSuggestions"
+  },
+  {
+   "deprecated": false,
+   "line": 28680,
+   "parameters": "( input: RemoveAssigneesFromAssignableInput! )",
+   "returns": "RemoveAssigneesFromAssignablePayload",
+   "symbol": "Mutation.removeAssigneesFromAssignable"
+  },
+  {
+   "deprecated": false,
+   "line": 28690,
+   "parameters": "( input: RemoveBlockedByInput! )",
+   "returns": "RemoveBlockedByPayload",
+   "symbol": "Mutation.removeBlockedBy"
+  },
+  {
+   "deprecated": false,
+   "line": 28702,
+   "parameters": "( input: RemoveCloseIssueReferencesInput! )",
+   "returns": "RemoveCloseIssueReferencesPayload",
+   "symbol": "Mutation.removeCloseIssueReferences"
+  },
+  {
+   "deprecated": false,
+   "line": 28712,
+   "parameters": "( input: RemoveEnterpriseAdminInput! )",
+   "returns": "RemoveEnterpriseAdminPayload",
+   "symbol": "Mutation.removeEnterpriseAdmin"
+  },
+  {
+   "deprecated": false,
+   "line": 28723,
+   "parameters": "( input: RemoveEnterpriseIdentityProviderInput! )",
+   "returns": "RemoveEnterpriseIdentityProviderPayload",
+   "symbol": "Mutation.removeEnterpriseIdentityProvider"
+  },
+  {
+   "deprecated": false,
+   "line": 28733,
+   "parameters": "( input: RemoveEnterpriseMemberInput! )",
+   "returns": "RemoveEnterpriseMemberPayload",
+   "symbol": "Mutation.removeEnterpriseMember"
+  },
+  {
+   "deprecated": false,
+   "line": 28743,
+   "parameters": "( input: RemoveEnterpriseOrganizationInput! )",
+   "returns": "RemoveEnterpriseOrganizationPayload",
+   "symbol": "Mutation.removeEnterpriseOrganization"
+  },
+  {
+   "deprecated": false,
+   "line": 28753,
+   "parameters": "( input: RemoveEnterpriseSupportEntitlementInput! )",
+   "returns": "RemoveEnterpriseSupportEntitlementPayload",
+   "symbol": "Mutation.removeEnterpriseSupportEntitlement"
+  },
+  {
+   "deprecated": false,
+   "line": 28763,
+   "parameters": "( input: RemoveLabelsFromLabelableInput! )",
+   "returns": "RemoveLabelsFromLabelablePayload",
+   "symbol": "Mutation.removeLabelsFromLabelable"
+  },
+  {
+   "deprecated": false,
+   "line": 28773,
+   "parameters": "( input: RemoveOutsideCollaboratorInput! )",
+   "returns": "RemoveOutsideCollaboratorPayload",
+   "symbol": "Mutation.removeOutsideCollaborator"
+  },
+  {
+   "deprecated": false,
+   "line": 28784,
+   "parameters": "( input: RemovePullRequestCreationCapBypassUsersInput! )",
+   "returns": "RemovePullRequestCreationCapBypassUsersPayload",
+   "symbol": "Mutation.removePullRequestCreationCapBypassUsers"
+  },
+  {
+   "deprecated": false,
+   "line": 28794,
+   "parameters": "( input: RemoveReactionInput! )",
+   "returns": "RemoveReactionPayload",
+   "symbol": "Mutation.removeReaction"
+  },
+  {
+   "deprecated": false,
+   "line": 28804,
+   "parameters": "( input: RemoveRelatesToInput! )",
+   "returns": "RemoveRelatesToPayload",
+   "symbol": "Mutation.removeRelatesTo"
+  },
+  {
+   "deprecated": false,
+   "line": 28814,
+   "parameters": "( input: RemoveStarInput! )",
+   "returns": "RemoveStarPayload",
+   "symbol": "Mutation.removeStar"
+  },
+  {
+   "deprecated": false,
+   "line": 28824,
+   "parameters": "( input: RemoveSubIssueInput! )",
+   "returns": "RemoveSubIssuePayload",
+   "symbol": "Mutation.removeSubIssue"
+  },
+  {
+   "deprecated": false,
+   "line": 28834,
+   "parameters": "( input: RemoveUpvoteInput! )",
+   "returns": "RemoveUpvotePayload",
+   "symbol": "Mutation.removeUpvote"
+  },
+  {
+   "deprecated": false,
+   "line": 28844,
+   "parameters": "( input: ReopenDiscussionInput! )",
+   "returns": "ReopenDiscussionPayload",
+   "symbol": "Mutation.reopenDiscussion"
+  },
+  {
+   "deprecated": false,
+   "line": 28854,
+   "parameters": "( input: ReopenIssueInput! )",
+   "returns": "ReopenIssuePayload",
+   "symbol": "Mutation.reopenIssue"
+  },
+  {
+   "deprecated": false,
+   "line": 28864,
+   "parameters": "( input: ReopenPullRequestInput! )",
+   "returns": "ReopenPullRequestPayload",
+   "symbol": "Mutation.reopenPullRequest"
+  },
+  {
+   "deprecated": false,
+   "line": 28874,
+   "parameters": "( input: ReorderEnvironmentInput! )",
+   "returns": "ReorderEnvironmentPayload",
+   "symbol": "Mutation.reorderEnvironment"
+  },
+  {
+   "deprecated": false,
+   "line": 28884,
+   "parameters": "( input: ReplaceActorsForAssignableInput! )",
+   "returns": "ReplaceActorsForAssignablePayload",
+   "symbol": "Mutation.replaceActorsForAssignable"
+  },
+  {
+   "deprecated": false,
+   "line": 28894,
+   "parameters": "( input: ReprioritizeSubIssueInput! )",
+   "returns": "ReprioritizeSubIssuePayload",
+   "symbol": "Mutation.reprioritizeSubIssue"
+  },
+  {
+   "deprecated": false,
+   "line": 28910,
+   "parameters": "( input: RequestCopilotCodeReviewInput! )",
+   "returns": "RequestCopilotCodeReviewPayload",
+   "symbol": "Mutation.requestCopilotCodeReview"
+  },
+  {
+   "deprecated": false,
+   "line": 28920,
+   "parameters": "( input: RequestReviewsInput! )",
+   "returns": "RequestReviewsPayload",
+   "symbol": "Mutation.requestReviews"
+  },
+  {
+   "deprecated": false,
+   "line": 28930,
+   "parameters": "( input: RequestReviewsByLoginInput! )",
+   "returns": "RequestReviewsByLoginPayload",
+   "symbol": "Mutation.requestReviewsByLogin"
+  },
+  {
+   "deprecated": false,
+   "line": 28940,
+   "parameters": "( input: RerequestCheckSuiteInput! )",
+   "returns": "RerequestCheckSuitePayload",
+   "symbol": "Mutation.rerequestCheckSuite"
+  },
+  {
+   "deprecated": false,
+   "line": 28950,
+   "parameters": "( input: RerequestReviewsInput! )",
+   "returns": "RerequestReviewsPayload",
+   "symbol": "Mutation.rerequestReviews"
+  },
+  {
+   "deprecated": false,
+   "line": 28960,
+   "parameters": "( input: ResolveReviewThreadInput! )",
+   "returns": "ResolveReviewThreadPayload",
+   "symbol": "Mutation.resolveReviewThread"
+  },
+  {
+   "deprecated": false,
+   "line": 28970,
+   "parameters": "( input: RetireSponsorsTierInput! )",
+   "returns": "RetireSponsorsTierPayload",
+   "symbol": "Mutation.retireSponsorsTier"
+  },
+  {
+   "deprecated": false,
+   "line": 28980,
+   "parameters": "( input: RevertPullRequestInput! )",
+   "returns": "RevertPullRequestPayload",
+   "symbol": "Mutation.revertPullRequest"
+  },
+  {
+   "deprecated": false,
+   "line": 28990,
+   "parameters": "( input: RevokeEnterpriseOrganizationsMigratorRoleInput! )",
+   "returns": "RevokeEnterpriseOrganizationsMigratorRolePayload",
+   "symbol": "Mutation.revokeEnterpriseOrganizationsMigratorRole"
+  },
+  {
+   "deprecated": false,
+   "line": 29000,
+   "parameters": "( input: RevokeMigratorRoleInput! )",
+   "returns": "RevokeMigratorRolePayload",
+   "symbol": "Mutation.revokeMigratorRole"
+  },
+  {
+   "deprecated": false,
+   "line": 29010,
+   "parameters": "( input: SetEnterpriseIdentityProviderInput! )",
+   "returns": "SetEnterpriseIdentityProviderPayload",
+   "symbol": "Mutation.setEnterpriseIdentityProvider"
+  },
+  {
+   "deprecated": false,
+   "line": 29020,
+   "parameters": "( input: SetIssueFieldValueInput! )",
+   "returns": "SetIssueFieldValuePayload",
+   "symbol": "Mutation.setIssueFieldValue"
+  },
+  {
+   "deprecated": false,
+   "line": 29032,
+   "parameters": "( input: SetIssueStatusInput! )",
+   "returns": "SetIssueStatusPayload",
+   "symbol": "Mutation.setIssueStatus"
+  },
+  {
+   "deprecated": false,
+   "line": 29042,
+   "parameters": "( input: SetOrganizationInteractionLimitInput! )",
+   "returns": "SetOrganizationInteractionLimitPayload",
+   "symbol": "Mutation.setOrganizationInteractionLimit"
+  },
+  {
+   "deprecated": false,
+   "line": 29052,
+   "parameters": "( input: SetRepositoryCustomPropertyValuesInput! )",
+   "returns": "SetRepositoryCustomPropertyValuesPayload",
+   "symbol": "Mutation.setRepositoryCustomPropertyValues"
+  },
+  {
+   "deprecated": false,
+   "line": 29062,
+   "parameters": "( input: SetRepositoryInteractionLimitInput! )",
+   "returns": "SetRepositoryInteractionLimitPayload",
+   "symbol": "Mutation.setRepositoryInteractionLimit"
+  },
+  {
+   "deprecated": false,
+   "line": 29072,
+   "parameters": "( input: SetUserInteractionLimitInput! )",
+   "returns": "SetUserInteractionLimitPayload",
+   "symbol": "Mutation.setUserInteractionLimit"
+  },
+  {
+   "deprecated": false,
+   "line": 29082,
+   "parameters": "( input: StartOrganizationMigrationInput! )",
+   "returns": "StartOrganizationMigrationPayload",
+   "symbol": "Mutation.startOrganizationMigration"
+  },
+  {
+   "deprecated": false,
+   "line": 29092,
+   "parameters": "( input: StartRepositoryMigrationInput! )",
+   "returns": "StartRepositoryMigrationPayload",
+   "symbol": "Mutation.startRepositoryMigration"
+  },
+  {
+   "deprecated": false,
+   "line": 29102,
+   "parameters": "( input: SubmitPullRequestReviewInput! )",
+   "returns": "SubmitPullRequestReviewPayload",
+   "symbol": "Mutation.submitPullRequestReview"
+  },
+  {
+   "deprecated": false,
+   "line": 29112,
+   "parameters": "( input: TransferEnterpriseOrganizationInput! )",
+   "returns": "TransferEnterpriseOrganizationPayload",
+   "symbol": "Mutation.transferEnterpriseOrganization"
+  },
+  {
+   "deprecated": false,
+   "line": 29122,
+   "parameters": "( input: TransferIssueInput! )",
+   "returns": "TransferIssuePayload",
+   "symbol": "Mutation.transferIssue"
+  },
+  {
+   "deprecated": false,
+   "line": 29132,
+   "parameters": "( input: UnarchiveProjectV2ItemInput! )",
+   "returns": "UnarchiveProjectV2ItemPayload",
+   "symbol": "Mutation.unarchiveProjectV2Item"
+  },
+  {
+   "deprecated": false,
+   "line": 29144,
+   "parameters": "( input: UnarchivePullRequestInput! )",
+   "returns": "UnarchivePullRequestPayload",
+   "symbol": "Mutation.unarchivePullRequest"
+  },
+  {
+   "deprecated": false,
+   "line": 29154,
+   "parameters": "( input: UnarchiveRepositoryInput! )",
+   "returns": "UnarchiveRepositoryPayload",
+   "symbol": "Mutation.unarchiveRepository"
+  },
+  {
+   "deprecated": false,
+   "line": 29164,
+   "parameters": "( input: UnfollowOrganizationInput! )",
+   "returns": "UnfollowOrganizationPayload",
+   "symbol": "Mutation.unfollowOrganization"
+  },
+  {
+   "deprecated": false,
+   "line": 29174,
+   "parameters": "( input: UnfollowUserInput! )",
+   "returns": "UnfollowUserPayload",
+   "symbol": "Mutation.unfollowUser"
+  },
+  {
+   "deprecated": false,
+   "line": 29184,
+   "parameters": "( input: UnlinkProjectV2FromRepositoryInput! )",
+   "returns": "UnlinkProjectV2FromRepositoryPayload",
+   "symbol": "Mutation.unlinkProjectV2FromRepository"
+  },
+  {
+   "deprecated": false,
+   "line": 29194,
+   "parameters": "( input: UnlinkProjectV2FromTeamInput! )",
+   "returns": "UnlinkProjectV2FromTeamPayload",
+   "symbol": "Mutation.unlinkProjectV2FromTeam"
+  },
+  {
+   "deprecated": true,
+   "line": 29204,
+   "parameters": "( input: UnlinkRepositoryFromProjectInput! )",
+   "returns": "UnlinkRepositoryFromProjectPayload",
+   "symbol": "Mutation.unlinkRepositoryFromProject"
+  },
+  {
+   "deprecated": false,
+   "line": 29214,
+   "parameters": "( input: UnlockLockableInput! )",
+   "returns": "UnlockLockablePayload",
+   "symbol": "Mutation.unlockLockable"
+  },
+  {
+   "deprecated": false,
+   "line": 29224,
+   "parameters": "( input: UnmarkDiscussionCommentAsAnswerInput! )",
+   "returns": "UnmarkDiscussionCommentAsAnswerPayload",
+   "symbol": "Mutation.unmarkDiscussionCommentAsAnswer"
+  },
+  {
+   "deprecated": false,
+   "line": 29234,
+   "parameters": "( input: UnmarkFileAsViewedInput! )",
+   "returns": "UnmarkFileAsViewedPayload",
+   "symbol": "Mutation.unmarkFileAsViewed"
+  },
+  {
+   "deprecated": false,
+   "line": 29244,
+   "parameters": "( input: UnmarkIssueAsDuplicateInput! )",
+   "returns": "UnmarkIssueAsDuplicatePayload",
+   "symbol": "Mutation.unmarkIssueAsDuplicate"
+  },
+  {
+   "deprecated": false,
+   "line": 29254,
+   "parameters": "( input: UnmarkProjectV2AsTemplateInput! )",
+   "returns": "UnmarkProjectV2AsTemplatePayload",
+   "symbol": "Mutation.unmarkProjectV2AsTemplate"
+  },
+  {
+   "deprecated": false,
+   "line": 29264,
+   "parameters": "( input: UnminimizeCommentInput! )",
+   "returns": "UnminimizeCommentPayload",
+   "symbol": "Mutation.unminimizeComment"
+  },
+  {
+   "deprecated": false,
+   "line": 29274,
+   "parameters": "( input: UnpinIssueInput! )",
+   "returns": "UnpinIssuePayload",
+   "symbol": "Mutation.unpinIssue"
+  },
+  {
+   "deprecated": false,
+   "line": 29284,
+   "parameters": "( input: UnpinIssueCommentInput! )",
+   "returns": "UnpinIssueCommentPayload",
+   "symbol": "Mutation.unpinIssueComment"
+  },
+  {
+   "deprecated": false,
+   "line": 29294,
+   "parameters": "( input: UnresolveReviewThreadInput! )",
+   "returns": "UnresolveReviewThreadPayload",
+   "symbol": "Mutation.unresolveReviewThread"
+  },
+  {
+   "deprecated": false,
+   "line": 29304,
+   "parameters": "( input: UpdateBranchProtectionRuleInput! )",
+   "returns": "UpdateBranchProtectionRulePayload",
+   "symbol": "Mutation.updateBranchProtectionRule"
+  },
+  {
+   "deprecated": false,
+   "line": 29314,
+   "parameters": "( input: UpdateCheckRunInput! )",
+   "returns": "UpdateCheckRunPayload",
+   "symbol": "Mutation.updateCheckRun"
+  },
+  {
+   "deprecated": false,
+   "line": 29324,
+   "parameters": "( input: UpdateCheckSuitePreferencesInput! )",
+   "returns": "UpdateCheckSuitePreferencesPayload",
+   "symbol": "Mutation.updateCheckSuitePreferences"
+  },
+  {
+   "deprecated": false,
+   "line": 29334,
+   "parameters": "( input: UpdateDiscussionInput! )",
+   "returns": "UpdateDiscussionPayload",
+   "symbol": "Mutation.updateDiscussion"
+  },
+  {
+   "deprecated": false,
+   "line": 29344,
+   "parameters": "( input: UpdateDiscussionCommentInput! )",
+   "returns": "UpdateDiscussionCommentPayload",
+   "symbol": "Mutation.updateDiscussionComment"
+  },
+  {
+   "deprecated": false,
+   "line": 29354,
+   "parameters": "( input: UpdateEnterpriseAdministratorRoleInput! )",
+   "returns": "UpdateEnterpriseAdministratorRolePayload",
+   "symbol": "Mutation.updateEnterpriseAdministratorRole"
+  },
+  {
+   "deprecated": false,
+   "line": 29364,
+   "parameters": "( input: UpdateEnterpriseAllowPrivateRepositoryForkingSettingInput! )",
+   "returns": "UpdateEnterpriseAllowPrivateRepositoryForkingSettingPayload",
+   "symbol": "Mutation.updateEnterpriseAllowPrivateRepositoryForkingSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29374,
+   "parameters": "( input: UpdateEnterpriseCopilotCodeReviewPolicyInput! )",
+   "returns": "UpdateEnterpriseCopilotCodeReviewPolicyPayload",
+   "symbol": "Mutation.updateEnterpriseCopilotCodeReviewPolicy"
+  },
+  {
+   "deprecated": false,
+   "line": 29384,
+   "parameters": "( input: UpdateEnterpriseDefaultRepositoryPermissionSettingInput! )",
+   "returns": "UpdateEnterpriseDefaultRepositoryPermissionSettingPayload",
+   "symbol": "Mutation.updateEnterpriseDefaultRepositoryPermissionSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29394,
+   "parameters": "( input: UpdateEnterpriseDeployKeySettingInput! )",
+   "returns": "UpdateEnterpriseDeployKeySettingPayload",
+   "symbol": "Mutation.updateEnterpriseDeployKeySetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29404,
+   "parameters": "( input: UpdateEnterpriseMembersCanChangeRepositoryVisibilitySettingInput! )",
+   "returns": "UpdateEnterpriseMembersCanChangeRepositoryVisibilitySettingPayload",
+   "symbol": "Mutation.updateEnterpriseMembersCanChangeRepositoryVisibilitySetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29414,
+   "parameters": "( input: UpdateEnterpriseMembersCanCreateRepositoriesSettingInput! )",
+   "returns": "UpdateEnterpriseMembersCanCreateRepositoriesSettingPayload",
+   "symbol": "Mutation.updateEnterpriseMembersCanCreateRepositoriesSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29424,
+   "parameters": "( input: UpdateEnterpriseMembersCanDeleteIssuesSettingInput! )",
+   "returns": "UpdateEnterpriseMembersCanDeleteIssuesSettingPayload",
+   "symbol": "Mutation.updateEnterpriseMembersCanDeleteIssuesSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29434,
+   "parameters": "( input: UpdateEnterpriseMembersCanDeleteRepositoriesSettingInput! )",
+   "returns": "UpdateEnterpriseMembersCanDeleteRepositoriesSettingPayload",
+   "symbol": "Mutation.updateEnterpriseMembersCanDeleteRepositoriesSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29444,
+   "parameters": "( input: UpdateEnterpriseMembersCanInviteCollaboratorsSettingInput! )",
+   "returns": "UpdateEnterpriseMembersCanInviteCollaboratorsSettingPayload",
+   "symbol": "Mutation.updateEnterpriseMembersCanInviteCollaboratorsSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29454,
+   "parameters": "( input: UpdateEnterpriseMembersCanMakePurchasesSettingInput! )",
+   "returns": "UpdateEnterpriseMembersCanMakePurchasesSettingPayload",
+   "symbol": "Mutation.updateEnterpriseMembersCanMakePurchasesSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29464,
+   "parameters": "( input: UpdateEnterpriseMembersCanUpdateProtectedBranchesSettingInput! )",
+   "returns": "UpdateEnterpriseMembersCanUpdateProtectedBranchesSettingPayload",
+   "symbol": "Mutation.updateEnterpriseMembersCanUpdateProtectedBranchesSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29474,
+   "parameters": "( input: UpdateEnterpriseMembersCanViewDependencyInsightsSettingInput! )",
+   "returns": "UpdateEnterpriseMembersCanViewDependencyInsightsSettingPayload",
+   "symbol": "Mutation.updateEnterpriseMembersCanViewDependencyInsightsSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29484,
+   "parameters": "( input: UpdateEnterpriseOrganizationProjectsSettingInput! )",
+   "returns": "UpdateEnterpriseOrganizationProjectsSettingPayload",
+   "symbol": "Mutation.updateEnterpriseOrganizationProjectsSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29494,
+   "parameters": "( input: UpdateEnterpriseOwnerOrganizationRoleInput! )",
+   "returns": "UpdateEnterpriseOwnerOrganizationRolePayload",
+   "symbol": "Mutation.updateEnterpriseOwnerOrganizationRole"
+  },
+  {
+   "deprecated": false,
+   "line": 29504,
+   "parameters": "( input: UpdateEnterpriseProfileInput! )",
+   "returns": "UpdateEnterpriseProfilePayload",
+   "symbol": "Mutation.updateEnterpriseProfile"
+  },
+  {
+   "deprecated": false,
+   "line": 29514,
+   "parameters": "( input: UpdateEnterpriseRepositoryProjectsSettingInput! )",
+   "returns": "UpdateEnterpriseRepositoryProjectsSettingPayload",
+   "symbol": "Mutation.updateEnterpriseRepositoryProjectsSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29524,
+   "parameters": "( input: UpdateEnterpriseTwoFactorAuthenticationDisallowedMethodsSettingInput! )",
+   "returns": "UpdateEnterpriseTwoFactorAuthenticationDisallowedMethodsSettingPayload",
+   "symbol": "Mutation.updateEnterpriseTwoFactorAuthenticationDisallowedMethodsSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29534,
+   "parameters": "( input: UpdateEnterpriseTwoFactorAuthenticationRequiredSettingInput! )",
+   "returns": "UpdateEnterpriseTwoFactorAuthenticationRequiredSettingPayload",
+   "symbol": "Mutation.updateEnterpriseTwoFactorAuthenticationRequiredSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29544,
+   "parameters": "( input: UpdateEnvironmentInput! )",
+   "returns": "UpdateEnvironmentPayload",
+   "symbol": "Mutation.updateEnvironment"
+  },
+  {
+   "deprecated": false,
+   "line": 29554,
+   "parameters": "( input: UpdateIpAllowListEnabledSettingInput! )",
+   "returns": "UpdateIpAllowListEnabledSettingPayload",
+   "symbol": "Mutation.updateIpAllowListEnabledSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29564,
+   "parameters": "( input: UpdateIpAllowListEntryInput! )",
+   "returns": "UpdateIpAllowListEntryPayload",
+   "symbol": "Mutation.updateIpAllowListEntry"
+  },
+  {
+   "deprecated": false,
+   "line": 29574,
+   "parameters": "( input: UpdateIpAllowListForInstalledAppsEnabledSettingInput! )",
+   "returns": "UpdateIpAllowListForInstalledAppsEnabledSettingPayload",
+   "symbol": "Mutation.updateIpAllowListForInstalledAppsEnabledSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29584,
+   "parameters": "( input: UpdateIpAllowListUserLevelEnforcementEnabledSettingInput! )",
+   "returns": "UpdateIpAllowListUserLevelEnforcementEnabledSettingPayload",
+   "symbol": "Mutation.updateIpAllowListUserLevelEnforcementEnabledSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29594,
+   "parameters": "( input: UpdateIssueInput! )",
+   "returns": "UpdateIssuePayload",
+   "symbol": "Mutation.updateIssue"
+  },
+  {
+   "deprecated": false,
+   "line": 29604,
+   "parameters": "( input: UpdateIssueCommentInput! )",
+   "returns": "UpdateIssueCommentPayload",
+   "symbol": "Mutation.updateIssueComment"
+  },
+  {
+   "deprecated": false,
+   "line": 29614,
+   "parameters": "( input: UpdateIssueFieldInput! )",
+   "returns": "UpdateIssueFieldPayload",
+   "symbol": "Mutation.updateIssueField"
+  },
+  {
+   "deprecated": false,
+   "line": 29624,
+   "parameters": "( input: UpdateIssueFieldValueInput! )",
+   "returns": "UpdateIssueFieldValuePayload",
+   "symbol": "Mutation.updateIssueFieldValue"
+  },
+  {
+   "deprecated": false,
+   "line": 29634,
+   "parameters": "( input: UpdateIssueIssueTypeInput! )",
+   "returns": "UpdateIssueIssueTypePayload",
+   "symbol": "Mutation.updateIssueIssueType"
+  },
+  {
+   "deprecated": false,
+   "line": 29644,
+   "parameters": "( input: UpdateIssueTypeInput! )",
+   "returns": "UpdateIssueTypePayload",
+   "symbol": "Mutation.updateIssueType"
+  },
+  {
+   "deprecated": false,
+   "line": 29654,
+   "parameters": "( input: UpdateLabelInput! )",
+   "returns": "UpdateLabelPayload",
+   "symbol": "Mutation.updateLabel"
+  },
+  {
+   "deprecated": false,
+   "line": 29664,
+   "parameters": "( input: UpdateNotificationRestrictionSettingInput! )",
+   "returns": "UpdateNotificationRestrictionSettingPayload",
+   "symbol": "Mutation.updateNotificationRestrictionSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29674,
+   "parameters": "( input: UpdateOrganizationAllowPrivateRepositoryForkingSettingInput! )",
+   "returns": "UpdateOrganizationAllowPrivateRepositoryForkingSettingPayload",
+   "symbol": "Mutation.updateOrganizationAllowPrivateRepositoryForkingSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29684,
+   "parameters": "( input: UpdateOrganizationCopilotCodeReviewPolicyInput! )",
+   "returns": "UpdateOrganizationCopilotCodeReviewPolicyPayload",
+   "symbol": "Mutation.updateOrganizationCopilotCodeReviewPolicy"
+  },
+  {
+   "deprecated": false,
+   "line": 29696,
+   "parameters": "( input: UpdateOrganizationCopilotCodeReviewRunnerConfigurationInput! )",
+   "returns": "UpdateOrganizationCopilotCodeReviewRunnerConfigurationPayload",
+   "symbol": "Mutation.updateOrganizationCopilotCodeReviewRunnerConfiguration"
+  },
+  {
+   "deprecated": false,
+   "line": 29706,
+   "parameters": "( input: UpdateOrganizationCopilotCodeReviewSettingsInput! )",
+   "returns": "UpdateOrganizationCopilotCodeReviewSettingsPayload",
+   "symbol": "Mutation.updateOrganizationCopilotCodeReviewSettings"
+  },
+  {
+   "deprecated": false,
+   "line": 29716,
+   "parameters": "( input: UpdateOrganizationWebCommitSignoffSettingInput! )",
+   "returns": "UpdateOrganizationWebCommitSignoffSettingPayload",
+   "symbol": "Mutation.updateOrganizationWebCommitSignoffSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29729,
+   "parameters": "( input: UpdatePatreonSponsorabilityInput! )",
+   "returns": "UpdatePatreonSponsorabilityPayload",
+   "symbol": "Mutation.updatePatreonSponsorability"
+  },
+  {
+   "deprecated": true,
+   "line": 29739,
+   "parameters": "( input: UpdateProjectInput! )",
+   "returns": "UpdateProjectPayload",
+   "symbol": "Mutation.updateProject"
+  },
+  {
+   "deprecated": true,
+   "line": 29749,
+   "parameters": "( input: UpdateProjectCardInput! )",
+   "returns": "UpdateProjectCardPayload",
+   "symbol": "Mutation.updateProjectCard"
+  },
+  {
+   "deprecated": true,
+   "line": 29759,
+   "parameters": "( input: UpdateProjectColumnInput! )",
+   "returns": "UpdateProjectColumnPayload",
+   "symbol": "Mutation.updateProjectColumn"
+  },
+  {
+   "deprecated": false,
+   "line": 29769,
+   "parameters": "( input: UpdateProjectV2Input! )",
+   "returns": "UpdateProjectV2Payload",
+   "symbol": "Mutation.updateProjectV2"
+  },
+  {
+   "deprecated": false,
+   "line": 29779,
+   "parameters": "( input: UpdateProjectV2CollaboratorsInput! )",
+   "returns": "UpdateProjectV2CollaboratorsPayload",
+   "symbol": "Mutation.updateProjectV2Collaborators"
+  },
+  {
+   "deprecated": false,
+   "line": 29789,
+   "parameters": "( input: UpdateProjectV2DraftIssueInput! )",
+   "returns": "UpdateProjectV2DraftIssuePayload",
+   "symbol": "Mutation.updateProjectV2DraftIssue"
+  },
+  {
+   "deprecated": false,
+   "line": 29799,
+   "parameters": "( input: UpdateProjectV2FieldInput! )",
+   "returns": "UpdateProjectV2FieldPayload",
+   "symbol": "Mutation.updateProjectV2Field"
+  },
+  {
+   "deprecated": false,
+   "line": 29810,
+   "parameters": "( input: UpdateProjectV2ItemFieldValueInput! )",
+   "returns": "UpdateProjectV2ItemFieldValuePayload",
+   "symbol": "Mutation.updateProjectV2ItemFieldValue"
+  },
+  {
+   "deprecated": false,
+   "line": 29820,
+   "parameters": "( input: UpdateProjectV2ItemPositionInput! )",
+   "returns": "UpdateProjectV2ItemPositionPayload",
+   "symbol": "Mutation.updateProjectV2ItemPosition"
+  },
+  {
+   "deprecated": false,
+   "line": 29830,
+   "parameters": "( input: UpdateProjectV2StatusUpdateInput! )",
+   "returns": "UpdateProjectV2StatusUpdatePayload",
+   "symbol": "Mutation.updateProjectV2StatusUpdate"
+  },
+  {
+   "deprecated": false,
+   "line": 29840,
+   "parameters": "( input: UpdateProjectV2ViewInput! )",
+   "returns": "UpdateProjectV2ViewPayload",
+   "symbol": "Mutation.updateProjectV2View"
+  },
+  {
+   "deprecated": false,
+   "line": 29850,
+   "parameters": "( input: UpdatePullRequestInput! )",
+   "returns": "UpdatePullRequestPayload",
+   "symbol": "Mutation.updatePullRequest"
+  },
+  {
+   "deprecated": false,
+   "line": 29860,
+   "parameters": "( input: UpdatePullRequestBranchInput! )",
+   "returns": "UpdatePullRequestBranchPayload",
+   "symbol": "Mutation.updatePullRequestBranch"
+  },
+  {
+   "deprecated": false,
+   "line": 29870,
+   "parameters": "( input: UpdatePullRequestReviewInput! )",
+   "returns": "UpdatePullRequestReviewPayload",
+   "symbol": "Mutation.updatePullRequestReview"
+  },
+  {
+   "deprecated": false,
+   "line": 29880,
+   "parameters": "( input: UpdatePullRequestReviewCommentInput! )",
+   "returns": "UpdatePullRequestReviewCommentPayload",
+   "symbol": "Mutation.updatePullRequestReviewComment"
+  },
+  {
+   "deprecated": false,
+   "line": 29890,
+   "parameters": "( input: UpdateRefInput! )",
+   "returns": "UpdateRefPayload",
+   "symbol": "Mutation.updateRef"
+  },
+  {
+   "deprecated": false,
+   "line": 29917,
+   "parameters": "( input: UpdateRefsInput! )",
+   "returns": "UpdateRefsPayload",
+   "symbol": "Mutation.updateRefs"
+  },
+  {
+   "deprecated": false,
+   "line": 29927,
+   "parameters": "( input: UpdateRepositoryInput! )",
+   "returns": "UpdateRepositoryPayload",
+   "symbol": "Mutation.updateRepository"
+  },
+  {
+   "deprecated": false,
+   "line": 29937,
+   "parameters": "( input: UpdateRepositoryCopilotCodeReviewSettingsInput! )",
+   "returns": "UpdateRepositoryCopilotCodeReviewSettingsPayload",
+   "symbol": "Mutation.updateRepositoryCopilotCodeReviewSettings"
+  },
+  {
+   "deprecated": false,
+   "line": 29947,
+   "parameters": "( input: UpdateRepositoryCustomPropertyInput! )",
+   "returns": "UpdateRepositoryCustomPropertyPayload",
+   "symbol": "Mutation.updateRepositoryCustomProperty"
+  },
+  {
+   "deprecated": false,
+   "line": 29957,
+   "parameters": "( input: UpdateRepositoryRulesetInput! )",
+   "returns": "UpdateRepositoryRulesetPayload",
+   "symbol": "Mutation.updateRepositoryRuleset"
+  },
+  {
+   "deprecated": false,
+   "line": 29967,
+   "parameters": "( input: UpdateRepositoryWebCommitSignoffSettingInput! )",
+   "returns": "UpdateRepositoryWebCommitSignoffSettingPayload",
+   "symbol": "Mutation.updateRepositoryWebCommitSignoffSetting"
+  },
+  {
+   "deprecated": false,
+   "line": 29977,
+   "parameters": "( input: UpdateSponsorshipPreferencesInput! )",
+   "returns": "UpdateSponsorshipPreferencesPayload",
+   "symbol": "Mutation.updateSponsorshipPreferences"
+  },
+  {
+   "deprecated": false,
+   "line": 29987,
+   "parameters": "( input: UpdateSubscriptionInput! )",
+   "returns": "UpdateSubscriptionPayload",
+   "symbol": "Mutation.updateSubscription"
+  },
+  {
+   "deprecated": false,
+   "line": 29997,
+   "parameters": "( input: UpdateTeamReviewAssignmentInput! )",
+   "returns": "UpdateTeamReviewAssignmentPayload",
+   "symbol": "Mutation.updateTeamReviewAssignment"
+  },
+  {
+   "deprecated": false,
+   "line": 30007,
+   "parameters": "( input: UpdateTeamsRepositoryInput! )",
+   "returns": "UpdateTeamsRepositoryPayload",
+   "symbol": "Mutation.updateTeamsRepository"
+  },
+  {
+   "deprecated": false,
+   "line": 30017,
+   "parameters": "( input: UpdateTopicsInput! )",
+   "returns": "UpdateTopicsPayload",
+   "symbol": "Mutation.updateTopics"
+  },
+  {
+   "deprecated": false,
+   "line": 30027,
+   "parameters": "( input: UpdateUserListInput! )",
+   "returns": "UpdateUserListPayload",
+   "symbol": "Mutation.updateUserList"
+  },
+  {
+   "deprecated": false,
+   "line": 30037,
+   "parameters": "( input: UpdateUserListsForItemInput! )",
+   "returns": "UpdateUserListsForItemPayload",
+   "symbol": "Mutation.updateUserListsForItem"
+  },
+  {
+   "deprecated": false,
+   "line": 30047,
+   "parameters": "( input: VerifyVerifiableDomainInput! )",
+   "returns": "VerifyVerifiableDomainPayload",
+   "symbol": "Mutation.verifyVerifiableDomain"
+  }
+ ],
+ "kind": "graphql",
+ "revision": "35101cbbe5e9d8aaf38d8436a0d2db11c8e93c9e",
+ "sha256": "50f341397d0141b476032a7d33f932a20f51cb65bdd3524e0f5b775a9d5b2bc7",
+ "url": "https://github.com/octokit/graphql-schema/blob/35101cbbe5e9d8aaf38d8436a0d2db11c8e93c9e/schema.graphql"
+}

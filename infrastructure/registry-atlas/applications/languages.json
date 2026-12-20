@@ -1,0 +1,749 @@
+[
+ {
+  "app": "openai",
+  "declarations": [
+   {
+    "deprecated": null,
+    "line": 17,
+    "signature": "retrieve(model: string, options?: RequestOptions): APIPromise<Model>",
+    "symbol": "Models.retrieve"
+   },
+   {
+    "deprecated": null,
+    "line": 31,
+    "signature": "list(options?: RequestOptions): PagePromise<ModelsPage, Model>",
+    "symbol": "Models.list"
+   },
+   {
+    "deprecated": null,
+    "line": 46,
+    "signature": "delete(model: string, options?: RequestOptions): APIPromise<ModelDeleted>",
+    "symbol": "Models.delete"
+   }
+  ],
+  "kind": "typescript",
+  "revision": "207eafa1d53c7e9e9be01c934f24f7d8bdddc9bf",
+  "sha256": "6d6352c3901a466f873f80ff56b839a403dd4aa37526e7245c81296fb19c78f7",
+  "url": "https://github.com/openai/openai-node/blob/207eafa1d53c7e9e9be01c934f24f7d8bdddc9bf/src/resources/models.ts"
+ },
+ {
+  "app": "openai",
+  "declarations": [
+   {
+    "deprecated": null,
+    "line": 43,
+    "signature": "func (r *ModelService) Get(ctx context.Context, model string, opts ...option.RequestOption) (res *Model, err error)",
+    "symbol": "ModelService.Get"
+   },
+   {
+    "deprecated": null,
+    "line": 57,
+    "signature": "func (r *ModelService) List(ctx context.Context, opts ...option.RequestOption) (res *pagination.Page[Model], err error)",
+    "symbol": "ModelService.List"
+   },
+   {
+    "deprecated": null,
+    "line": 77,
+    "signature": "func (r *ModelService) ListAutoPaging(ctx context.Context, opts ...option.RequestOption) *pagination.PageAutoPager[Model]",
+    "symbol": "ModelService.ListAutoPaging"
+   },
+   {
+    "deprecated": null,
+    "line": 83,
+    "signature": "func (r *ModelService) Delete(ctx context.Context, model string, opts ...option.RequestOption) (res *ModelDeleted, err error)",
+    "symbol": "ModelService.Delete"
+   }
+  ],
+  "kind": "go",
+  "revision": "4c44a8a62c321c2cb0d2fa6ed4197197fb774b5e",
+  "sha256": "aca3b7e6758017de715972e03a9c51d0b01e2f55d0a94181bd0d58f275d9493f",
+  "url": "https://github.com/openai/openai-go/blob/4c44a8a62c321c2cb0d2fa6ed4197197fb774b5e/model.go"
+ },
+ {
+  "app": "openai",
+  "declarations": [
+   {
+    "deprecated": null,
+    "line": 20,
+    "signature": "def retrieve(model, params = {})",
+    "symbol": "Models.retrieve"
+   },
+   {
+    "deprecated": null,
+    "line": 40,
+    "signature": "def list(params = {})",
+    "symbol": "Models.list"
+   },
+   {
+    "deprecated": null,
+    "line": 64,
+    "signature": "def delete(model, params = {})",
+    "symbol": "Models.delete"
+   }
+  ],
+  "kind": "ruby",
+  "revision": "0657ff6608e3b03b907683768f2f240a8365d63e",
+  "sha256": "a3e65e2ae91ac9b67eaec462f10663cd143ef7f057a851e3ec600ea32dff4a7b",
+  "url": "https://github.com/openai/openai-ruby/blob/0657ff6608e3b03b907683768f2f240a8365d63e/lib/openai/resources/models.rb"
+ },
+ {
+  "app": "cloudflare",
+  "declarations": [
+   {
+    "deprecated": null,
+    "line": 34,
+    "signature": "public function addZone(string $name, bool $jumpStart = false, string $accountId = ''): \\stdClass",
+    "symbol": "Zones.addZone"
+   },
+   {
+    "deprecated": null,
+    "line": 52,
+    "signature": "public function activationCheck(string $zoneID): bool",
+    "symbol": "Zones.activationCheck"
+   },
+   {
+    "deprecated": null,
+    "line": 64,
+    "signature": "public function pause(string $zoneID): bool",
+    "symbol": "Zones.pause"
+   },
+   {
+    "deprecated": null,
+    "line": 76,
+    "signature": "public function unpause(string $zoneID): bool",
+    "symbol": "Zones.unpause"
+   },
+   {
+    "deprecated": null,
+    "line": 134,
+    "signature": "public function getZoneID(string $name = ''): string",
+    "symbol": "Zones.getZoneID"
+   },
+   {
+    "deprecated": null,
+    "line": 154,
+    "signature": "public function getAnalyticsDashboard(string $zoneID, string $since = '-10080', string $until = '0', bool $continuous = true): \\stdClass",
+    "symbol": "Zones.getAnalyticsDashboard"
+   },
+   {
+    "deprecated": null,
+    "line": 170,
+    "signature": "public function changeDevelopmentMode(string $zoneID, bool $enable = false): bool",
+    "symbol": "Zones.changeDevelopmentMode"
+   },
+   {
+    "deprecated": null,
+    "line": 188,
+    "signature": "public function getCachingLevel(string $zoneID): string",
+    "symbol": "Zones.getCachingLevel"
+   },
+   {
+    "deprecated": null,
+    "line": 203,
+    "signature": "public function setCachingLevel(string $zoneID, string $level = 'aggressive'): bool",
+    "symbol": "Zones.setCachingLevel"
+   },
+   {
+    "deprecated": null,
+    "line": 223,
+    "signature": "public function cachePurgeEverything(string $zoneID, bool $includeEnvironments = false): bool",
+    "symbol": "Zones.cachePurgeEverything"
+   },
+   {
+    "deprecated": null,
+    "line": 246,
+    "signature": "public function cachePurge(string $zoneID, ?array $files = null, ?array $tags = null, ?array $hosts = null, bool $includeEnvironments = false): bool",
+    "symbol": "Zones.cachePurge"
+   },
+   {
+    "deprecated": null,
+    "line": 287,
+    "signature": "public function deleteZone(string $identifier): bool",
+    "symbol": "Zones.deleteZone"
+   }
+  ],
+  "kind": "php",
+  "revision": "e571eedcb7bb6fde417fdc1439dd78338c59e231",
+  "sha256": "be7e2c84aba18e77e19f1a4100e3574c59a9a62052a07a023e4e7a374338494c",
+  "url": "https://github.com/cloudflare/cloudflare-php/blob/e571eedcb7bb6fde417fdc1439dd78338c59e231/src/Endpoints/Zones.php"
+ },
+ {
+  "app": "github",
+  "declarations": [
+   {
+    "deprecated": null,
+    "line": 26,
+    "signature": "public function all($id = null)",
+    "symbol": "User.all"
+   },
+   {
+    "deprecated": null,
+    "line": 44,
+    "signature": "public function show($username)",
+    "symbol": "User.show"
+   },
+   {
+    "deprecated": null,
+    "line": 59,
+    "signature": "public function showById($id)",
+    "symbol": "User.showById"
+   },
+   {
+    "deprecated": null,
+    "line": 73,
+    "signature": "public function organizations($username)",
+    "symbol": "User.organizations"
+   },
+   {
+    "deprecated": null,
+    "line": 85,
+    "signature": "public function orgs()",
+    "symbol": "User.orgs"
+   },
+   {
+    "deprecated": null,
+    "line": 101,
+    "signature": "public function following($username, array $parameters = [], array $requestHeaders = [])",
+    "symbol": "User.following"
+   },
+   {
+    "deprecated": null,
+    "line": 117,
+    "signature": "public function followers($username, array $parameters = [], array $requestHeaders = [])",
+    "symbol": "User.followers"
+   },
+   {
+    "deprecated": null,
+    "line": 135,
+    "signature": "public function starred($username, $page = 1, $perPage = 30, $sort = 'created', $direction = 'desc')",
+    "symbol": "User.starred"
+   },
+   {
+    "deprecated": null,
+    "line": 154,
+    "signature": "public function subscriptions($username)",
+    "symbol": "User.subscriptions"
+   },
+   {
+    "deprecated": null,
+    "line": 173,
+    "signature": "public function repositories($username, $type = 'owner', $sort = 'full_name', $direction = 'asc', $visibility = 'all', $affiliation = 'owner,collaborator,organization_member')",
+    "symbol": "User.repositories"
+   },
+   {
+    "deprecated": null,
+    "line": 193,
+    "signature": "public function myRepositories(array $params = [])",
+    "symbol": "User.myRepositories"
+   },
+   {
+    "deprecated": null,
+    "line": 207,
+    "signature": "public function gists($username)",
+    "symbol": "User.gists"
+   },
+   {
+    "deprecated": null,
+    "line": 221,
+    "signature": "public function keys($username)",
+    "symbol": "User.keys"
+   },
+   {
+    "deprecated": null,
+    "line": 235,
+    "signature": "public function publicEvents($username)",
+    "symbol": "User.publicEvents"
+   },
+   {
+    "deprecated": null,
+    "line": 247,
+    "signature": "public function events(string $username)",
+    "symbol": "User.events"
+   }
+  ],
+  "kind": "php",
+  "revision": "8522824fbef18f18de419f600060923a3f4edcf1",
+  "sha256": "c4543dc487e5562c05e5c905a2c825d562c855f40c09b03fe9396d3d15a87ccf",
+  "url": "https://github.com/KnpLabs/php-github-api/blob/8522824fbef18f18de419f600060923a3f4edcf1/lib/Github/Api/User.php"
+ },
+ {
+  "app": "github",
+  "declarations": [
+   {
+    "deprecated": null,
+    "line": 60,
+    "signature": "public boolean equals(Object obj)",
+    "symbol": "GHUser.equals"
+   },
+   {
+    "deprecated": null,
+    "line": 74,
+    "signature": "public void follow() throws IOException",
+    "symbol": "GHUser.follow"
+   },
+   {
+    "deprecated": null,
+    "line": 83,
+    "signature": "public String getBio()",
+    "symbol": "GHUser.getBio"
+   },
+   {
+    "deprecated": null,
+    "line": 94,
+    "signature": "public GHPersonSet<GHUser> getFollowers() throws IOException",
+    "symbol": "GHUser.getFollowers"
+   },
+   {
+    "deprecated": null,
+    "line": 105,
+    "signature": "public GHPersonSet<GHUser> getFollows() throws IOException",
+    "symbol": "GHUser.getFollows"
+   },
+   {
+    "deprecated": null,
+    "line": 116,
+    "signature": "public List<GHKey> getKeys() throws IOException",
+    "symbol": "GHUser.getKeys"
+   },
+   {
+    "deprecated": null,
+    "line": 130,
+    "signature": "public Optional<String> getLdapDn() throws IOException",
+    "symbol": "GHUser.getLdapDn"
+   },
+   {
+    "deprecated": null,
+    "line": 142,
+    "signature": "public GHPersonSet<GHOrganization> getOrganizations() throws IOException",
+    "symbol": "GHUser.getOrganizations"
+   },
+   {
+    "deprecated": null,
+    "line": 163,
+    "signature": "public Instant getSuspendedAt() throws IOException",
+    "symbol": "GHUser.getSuspendedAt"
+   },
+   {
+    "deprecated": null,
+    "line": 174,
+    "signature": "public int hashCode()",
+    "symbol": "GHUser.hashCode"
+   },
+   {
+    "deprecated": null,
+    "line": 183,
+    "signature": "public boolean isHireable()",
+    "symbol": "GHUser.isHireable"
+   },
+   {
+    "deprecated": null,
+    "line": 194,
+    "signature": "public boolean isMemberOf(GHOrganization org)",
+    "symbol": "GHUser.isMemberOf"
+   },
+   {
+    "deprecated": null,
+    "line": 205,
+    "signature": "public boolean isMemberOf(GHTeam team)",
+    "symbol": "GHUser.isMemberOf"
+   },
+   {
+    "deprecated": null,
+    "line": 216,
+    "signature": "public boolean isPublicMemberOf(GHOrganization org)",
+    "symbol": "GHUser.isPublicMemberOf"
+   },
+   {
+    "deprecated": null,
+    "line": 227,
+    "signature": "public PagedIterable<GHEventInfo> listEvents() throws IOException",
+    "symbol": "GHUser.listEvents"
+   },
+   {
+    "deprecated": null,
+    "line": 238,
+    "signature": "public PagedIterable<GHUser> listFollowers()",
+    "symbol": "GHUser.listFollowers"
+   },
+   {
+    "deprecated": null,
+    "line": 247,
+    "signature": "public PagedIterable<GHUser> listFollows()",
+    "symbol": "GHUser.listFollows"
+   },
+   {
+    "deprecated": null,
+    "line": 256,
+    "signature": "public PagedIterable<GHGist> listGists()",
+    "symbol": "GHUser.listGists"
+   },
+   {
+    "deprecated": null,
+    "line": 269,
+    "signature": "public PagedIterable<GHProject> listProjects()",
+    "symbol": "GHUser.listProjects"
+   },
+   {
+    "deprecated": null,
+    "line": 278,
+    "signature": "public PagedIterable<GHRepository> listStarredRepositories()",
+    "symbol": "GHUser.listStarredRepositories"
+   },
+   {
+    "deprecated": null,
+    "line": 289,
+    "signature": "public PagedIterable<GHRepository> listSubscriptions()",
+    "symbol": "GHUser.listSubscriptions"
+   },
+   {
+    "deprecated": null,
+    "line": 299,
+    "signature": "public void unfollow() throws IOException",
+    "symbol": "GHUser.unfollow"
+   }
+  ],
+  "kind": "java",
+  "revision": "1e029e3946a4cae0af347355b0c097dd732490ea",
+  "sha256": "5b5795c9aa35a5120d378e29bd7b048e4cc41e8b4e28a344cbb2a4d8d42f576b",
+  "url": "https://github.com/hub4j/github-api/blob/1e029e3946a4cae0af347355b0c097dd732490ea/src/main/java/org/kohsuke/github/GHUser.java"
+ },
+ {
+  "app": "github",
+  "declarations": [
+   {
+    "deprecated": null,
+    "line": 59,
+    "signature": "public Task<User> Get(string login)",
+    "symbol": "UsersClient.Get"
+   },
+   {
+    "deprecated": null,
+    "line": 72,
+    "signature": "public Task<User> Current()",
+    "symbol": "UsersClient.Current"
+   },
+   {
+    "deprecated": null,
+    "line": 84,
+    "signature": "public Task<User> Update(UserUpdate user)",
+    "symbol": "UsersClient.Update"
+   }
+  ],
+  "kind": "csharp",
+  "revision": "7fa5b0fe4a18c9b981b21290c3ca9320b2d6415b",
+  "sha256": "275466a71b4d315fd174a26ba62d43527e48744e4e709ef2e50fe49fc1f849c7",
+  "url": "https://github.com/octokit/octokit.net/blob/7fa5b0fe4a18c9b981b21290c3ca9320b2d6415b/Octokit/Clients/UsersClient.cs"
+ },
+ {
+  "app": "github",
+  "declarations": [
+   {
+    "deprecated": null,
+    "line": 75,
+    "signature": "pub fn projects_v2(&self) -> crate::api::projects_v2::UserProjectsV2Handler<'octo>",
+    "symbol": "UserHandler.projects_v2"
+   },
+   {
+    "deprecated": null,
+    "line": 86,
+    "signature": "pub fn copilot_spaces(&self) -> crate::api::copilot_spaces::UserCopilotSpacesHandler<'octo>",
+    "symbol": "UserHandler.copilot_spaces"
+   },
+   {
+    "deprecated": null,
+    "line": 94,
+    "signature": "pub fn billing(&self) -> crate::api::billing::ScopedBillingHandler<'octo>",
+    "symbol": "UserHandler.billing"
+   },
+   {
+    "deprecated": null,
+    "line": 108,
+    "signature": "pub fn packages(&self) -> crate::api::packages::PackagesHandler<'octo>",
+    "symbol": "UserHandler.packages"
+   },
+   {
+    "deprecated": null,
+    "line": 133,
+    "signature": "pub async fn profile(&self) -> crate::Result<crate::models::UserProfile>",
+    "symbol": "UserHandler.profile"
+   },
+   {
+    "deprecated": null,
+    "line": 152,
+    "signature": "pub async fn installation(&self) -> crate::Result<crate::models::Installation>",
+    "symbol": "UserHandler.installation"
+   },
+   {
+    "deprecated": null,
+    "line": 173,
+    "signature": "pub fn followers(&self) -> ListUserFollowerBuilder<'_, '_>",
+    "symbol": "UserHandler.followers"
+   },
+   {
+    "deprecated": null,
+    "line": 193,
+    "signature": "pub fn following(&self) -> ListUserFollowingBuilder<'_, '_>",
+    "symbol": "UserHandler.following"
+   },
+   {
+    "deprecated": null,
+    "line": 213,
+    "signature": "pub fn repos(&self) -> ListUserReposBuilder<'_, '_>",
+    "symbol": "UserHandler.repos"
+   },
+   {
+    "deprecated": null,
+    "line": 233,
+    "signature": "pub fn list_orgs(&self) -> crate::api::current::ListUserOrgsBuilder<'octo>",
+    "symbol": "UserHandler.list_orgs"
+   },
+   {
+    "deprecated": null,
+    "line": 253,
+    "signature": "pub fn subscriptions(&self) -> ListUserSubscriptionsBuilder<'octo>",
+    "symbol": "UserHandler.subscriptions"
+   },
+   {
+    "deprecated": null,
+    "line": 273,
+    "signature": "pub fn starred(&self) -> ListReposStarredByUserBuilder<'octo>",
+    "symbol": "UserHandler.starred"
+   },
+   {
+    "deprecated": null,
+    "line": 293,
+    "signature": "pub fn events(&self) -> EventsBuilder<'octo>",
+    "symbol": "UserHandler.events"
+   },
+   {
+    "deprecated": null,
+    "line": 313,
+    "signature": "pub fn public_events(&self) -> EventsBuilder<'octo>",
+    "symbol": "UserHandler.public_events"
+   },
+   {
+    "deprecated": null,
+    "line": 333,
+    "signature": "pub fn received_events(&self) -> EventsBuilder<'octo>",
+    "symbol": "UserHandler.received_events"
+   },
+   {
+    "deprecated": null,
+    "line": 353,
+    "signature": "pub fn public_received_events(&self) -> EventsBuilder<'octo>",
+    "symbol": "UserHandler.public_received_events"
+   },
+   {
+    "deprecated": null,
+    "line": 373,
+    "signature": "pub fn org_events(&self, org: impl AsRef<str>) -> EventsBuilder<'octo>",
+    "symbol": "UserHandler.org_events"
+   },
+   {
+    "deprecated": null,
+    "line": 382,
+    "signature": "pub fn blocks(&self) -> BlockedUsersBuilder<'_, '_>",
+    "symbol": "UserHandler.blocks"
+   },
+   {
+    "deprecated": null,
+    "line": 401,
+    "signature": "pub async fn is_blocked(&self, username: &str) -> crate::Result<bool>",
+    "symbol": "UserHandler.is_blocked"
+   },
+   {
+    "deprecated": null,
+    "line": 421,
+    "signature": "pub async fn block_user(&self, username: &str) -> crate::Result<()>",
+    "symbol": "UserHandler.block_user"
+   },
+   {
+    "deprecated": null,
+    "line": 455,
+    "signature": "pub async fn unblock_user(&self, username: &str) -> crate::Result<()>",
+    "symbol": "UserHandler.unblock_user"
+   },
+   {
+    "deprecated": null,
+    "line": 498,
+    "signature": "pub fn emails(&self) -> UserEmailsOpsBuilder<'_, '_>",
+    "symbol": "UserHandler.emails"
+   },
+   {
+    "deprecated": null,
+    "line": 507,
+    "signature": "pub fn gpg_keys(&self) -> UserGpgKeysOpsBuilder<'_, '_>",
+    "symbol": "UserHandler.gpg_keys"
+   },
+   {
+    "deprecated": null,
+    "line": 532,
+    "signature": "pub fn list_user_gpg_keys(&self) -> ListUserGpgKeysBuilder<'_, '_>",
+    "symbol": "UserHandler.list_user_gpg_keys"
+   },
+   {
+    "deprecated": null,
+    "line": 540,
+    "signature": "pub fn git_ssh_keys(&self) -> UserGitSshKeysOpsBuilder<'_, '_>",
+    "symbol": "UserHandler.git_ssh_keys"
+   },
+   {
+    "deprecated": null,
+    "line": 548,
+    "signature": "pub fn social_accounts(&self) -> UserSocialAccountsOpsBuilder<'_, '_>",
+    "symbol": "UserHandler.social_accounts"
+   },
+   {
+    "deprecated": null,
+    "line": 557,
+    "signature": "pub fn ssh_signing_keys(&self) -> UserSshSigningKeysOpsBuilder<'_, '_>",
+    "symbol": "UserHandler.ssh_signing_keys"
+   },
+   {
+    "deprecated": null,
+    "line": 582,
+    "signature": "pub fn hovercard(&self) -> HovercardBuilder<'_, '_>",
+    "symbol": "UserHandler.hovercard"
+   },
+   {
+    "deprecated": null,
+    "line": 589,
+    "signature": "pub fn attestations(&self) -> UserAttestationsHandler<'octo, '_>",
+    "symbol": "UserHandler.attestations"
+   },
+   {
+    "deprecated": null,
+    "line": 596,
+    "signature": "pub async fn is_following(&self, target_user: impl AsRef<str>) -> crate::Result<bool>",
+    "symbol": "UserHandler.is_following"
+   },
+   {
+    "deprecated": null,
+    "line": 607,
+    "signature": "pub fn list_user_git_ssh_keys(&self) -> ListUserGitSshKeysBuilder<'_, '_>",
+    "symbol": "UserHandler.list_user_git_ssh_keys"
+   },
+   {
+    "deprecated": null,
+    "line": 612,
+    "signature": "pub fn list_user_social_accounts(&self) -> ListUserSocialAccountsBuilder<'_, '_>",
+    "symbol": "UserHandler.list_user_social_accounts"
+   },
+   {
+    "deprecated": null,
+    "line": 617,
+    "signature": "pub fn list_user_ssh_signing_keys(&self) -> ListUserSshSigningKeysBuilder<'_, '_>",
+    "symbol": "UserHandler.list_user_ssh_signing_keys"
+   },
+   {
+    "deprecated": null,
+    "line": 644,
+    "signature": "pub fn since(mut self, since: impl Into<UserId>) -> Self",
+    "symbol": "ListUsersBuilder.since"
+   },
+   {
+    "deprecated": null,
+    "line": 649,
+    "signature": "pub fn per_page(mut self, per_page: impl Into<u8>) -> Self",
+    "symbol": "ListUsersBuilder.per_page"
+   },
+   {
+    "deprecated": null,
+    "line": 654,
+    "signature": "pub async fn send(self) -> crate::Result<crate::Page<crate::models::Author>>",
+    "symbol": "ListUsersBuilder.send"
+   }
+  ],
+  "kind": "rust",
+  "revision": "024c9930527b4f881c9056aacf2c580f52cba6c3",
+  "sha256": "9ed2952b333d438b97956a80d4ebca11ae603e4d2b13ffc97313a17f09da1c24",
+  "url": "https://github.com/XAMPPRocky/octocrab/blob/024c9930527b4f881c9056aacf2c580f52cba6c3/src/api/users.rs"
+ },
+ {
+  "app": "github",
+  "declarations": [
+   {
+    "deprecated": null,
+    "line": 62,
+    "signature": "listRepos(options, cb)",
+    "symbol": "User.listRepos"
+   },
+   {
+    "deprecated": null,
+    "line": 80,
+    "signature": "listOrgs(cb)",
+    "symbol": "User.listOrgs"
+   },
+   {
+    "deprecated": null,
+    "line": 90,
+    "signature": "listFollowers(cb)",
+    "symbol": "User.listFollowers"
+   },
+   {
+    "deprecated": null,
+    "line": 100,
+    "signature": "listFollowing(cb)",
+    "symbol": "User.listFollowing"
+   },
+   {
+    "deprecated": null,
+    "line": 110,
+    "signature": "listGists(cb)",
+    "symbol": "User.listGists"
+   },
+   {
+    "deprecated": null,
+    "line": 121,
+    "signature": "listNotifications(options, cb)",
+    "symbol": "User.listNotifications"
+   },
+   {
+    "deprecated": null,
+    "line": 140,
+    "signature": "getProfile(cb)",
+    "symbol": "User.getProfile"
+   },
+   {
+    "deprecated": null,
+    "line": 150,
+    "signature": "listStarredRepos(cb)",
+    "symbol": "User.listStarredRepos"
+   },
+   {
+    "deprecated": null,
+    "line": 162,
+    "signature": "listStarredGists(options, cb)",
+    "symbol": "User.listStarredGists"
+   },
+   {
+    "deprecated": null,
+    "line": 178,
+    "signature": "getEmails(cb)",
+    "symbol": "User.getEmails"
+   },
+   {
+    "deprecated": null,
+    "line": 189,
+    "signature": "follow(username, cb)",
+    "symbol": "User.follow"
+   },
+   {
+    "deprecated": null,
+    "line": 200,
+    "signature": "unfollow(username, cb)",
+    "symbol": "User.unfollow"
+   },
+   {
+    "deprecated": null,
+    "line": 211,
+    "signature": "createRepo(options, cb)",
+    "symbol": "User.createRepo"
+   }
+  ],
+  "kind": "javascript",
+  "revision": "540813873309d1889aa50e0708f10baf90b08890",
+  "sha256": "425c2b1d3d45072a4c6971cb6d3e180d304561c00e0be485f9209b7938c72bda",
+  "url": "https://github.com/github-tools/github/blob/540813873309d1889aa50e0708f10baf90b08890/lib/User.js"
+ }
+]
