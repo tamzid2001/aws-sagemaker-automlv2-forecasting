@@ -15,7 +15,9 @@ register('rpc',rpc,'routes inspect encode decode')
 import sys
 sys.path.insert(0, str(providers.ROOT.parents[1] / 'applications' / 'mcp'))
 import scout_apps
-register('app',scout_apps,'search inspect check draft response provider')
+register('app',scout_apps,'search inspect check draft response provider symbols')
+import bindings
+register('binding',bindings,'search operations inspect draft guide categories documents_by_category')
 @server.tool()
 def available_contracts() -> dict:
     """Summarize observed release, archive, REST and RPC coverage."""

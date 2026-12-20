@@ -99,3 +99,28 @@ def provider(address: str, query: str = '', offset: int = 0, limit: int = 25) ->
     if row['index_status']=='observed':
         result['documents']=documents.search(address, query=query, offset=offset, limit=limit)
     return result
+
+
+@functools.lru_cache(maxsize=2)
+def module_rows(app):
+    import providers
+    frontier=providers.engine.frontier
+    out={}
+    for ref in frontier.manifest('evidence')['providers'][app]['symbol_shards']:
+        for source,path,lang,kind,name,line,visibility in frontier.read_shard(ref):
+            out.setdefault(source,[]).append(dict(path=path,language=lang,kind=kind,
+                                                   name=name,line=line,visibility=visibility))
+    return out
+
+
+def symbols(app: str, operation: str, query: str = '', offset: int = 0, limit: int = 25) -> dict:
+    """Search one module's static declarations by symbol, without loading any SDK."""
+    row=require(app,operation,'symbols')
+    rows=module_rows(app)[row['evidence']]
+    if len(rows)!=row['shape']['declarations']:
+        raise ValueError('module index mismatch')
+    if not 1 <= limit <= 100 or offset < 0:
+        raise ValueError('invalid page')
+    if query:
+        rows=[r for r in rows if query.casefold() in r['name'].casefold()]
+    return dict(total=len(rows),items=rows[offset:offset+limit],executed=False)

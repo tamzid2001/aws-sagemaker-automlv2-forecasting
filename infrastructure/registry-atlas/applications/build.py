@@ -13,6 +13,7 @@ F = ROOT.parent/'frontier/data'
 sys.path.insert(0, str(C))
 import api, documents, providers, releases, rpc
 from fixtures import witnesses
+import discovery
 
 BASE = 'https://github.com/tamzid2001/aws-sagemaker-automlv2-forecasting/blob/6c790080a140f7e2001a6833bfce30163be5feae/infrastructure/registry-atlas/'
 APPS = {
@@ -121,6 +122,7 @@ def frontier(records):
 
 
 def operations():
+    yield from discovery.collect()[1]
     for app, meta in sorted(api.INDEX.items()):
         for (method,path), op in sorted(api.package(app)[1].items()):
             yield app,'rest',method+' '+path,app,None,witnesses(app,op)
@@ -136,7 +138,8 @@ def build():
     records = list(queue())
     leads = list(frontier(records))
     write('candidates.jsonl',leads)
-    evidence = {}
+    discovery.extend(APPS)
+    evidence = discovery.collect()[0]
     for kind, root, entries in [('provider','integrations/data/',providers.engine.manifest()['providers']),
                                 ('release','integrations/contracts/data/',json.loads((C/'releases.json').read_text())['shards'])]:
         for bucket, ref in entries.items():
@@ -155,11 +158,13 @@ def build():
     refs = defaultdict(set)
     ops, fixtures = {}, {}
     for app,kind,symbol,ref,shape,examples in operations():
-        name = encode([app,kind,symbol,ref,shape and shape['line']])
+        name = encode([app,kind,symbol,ref,shape and shape.get('line')])
         oid = app+'-'+digest(name.encode())[:20]
         if oid in ops:
             raise ValueError(name)
         tools = ['inspect',*examples]
+        if kind=='module':
+            tools.append('symbols')
         if 'draft' in examples:
             tools.append('check')
         if examples:
@@ -206,10 +211,10 @@ def coverage(records, apps, leads):
                 item = lookup.get(address,{})
                 lead = candidates.get(address,{})
                 n = Counter(item.get('counts',{}))
-                api_count = n['rest']+n['grpc']+n['graphql']
-                sdk_count = sum(n.values()) - n['cli'] - api_count
+                api_count = n['rest']+n['grpc']+n['graphql']+n['route']
+                sdk_count = sum(n.values()) - n['cli'] - api_count - n['module']
                 result.append(dict(address=address,app=item.get('app',''),product='partial' if item else 'unresolved',
-                    sdk='partial' if sdk_count else 'unresolved',cli='partial' if n['cli'] else 'unresolved',
+                    sdk_modules=n['module'],sdk='partial' if sdk_count or n['module'] else 'unresolved',cli='partial' if n['cli'] else 'unresolved',
                     api='partial' if api_count else 'unresolved',mcp='partial' if item else 'unresolved',
                     products=int(bool(item)),sdk_declarations=sdk_count,cli_nodes=n['cli'],api_entries=api_count,
                     mcp_inspect=sum(n.values()),candidate=lead.get('key',''),docs=record['docs'],
@@ -220,6 +225,23 @@ def coverage(records, apps, leads):
     if [r['address'] for r in rows]!=[r['address'] for r in records]:
         raise ValueError('invalid checkpoint')
     write('addresses.jsonl.gz',records)
+    # Keep service-level measurements separate from Terraform binding tests.
+    with (ROOT/'bindings.csv').open() as f:
+        indexed={item['address']:item for item in csv.DictReader(f)}
+    if set(indexed)!={row['address'] for row in rows}:
+        raise ValueError('rebuild bindings before generating coverage')
+    for row in rows:
+        item=indexed[row['address']]
+        row.update(target_basis=item['target'], product_label=item['product'],
+                   provider_level=item['level'], configuration_drafts=item['drafts'])
+        row['initial_cohort']=row.pop('gap')
+        if item['target']=='readme':
+            row['product']='partial'
+        elif item['target']=='utility':
+            row['product']='not applicable'
+        row['gap']={'interface':'bounded-sources','readme':'interface-unverified',
+                    'related':'attribution-review','unresolved':'product-unresolved',
+                    'utility':'utility-only'}[item['target']]
     with (ROOT/'coverage.csv').open('w',newline='') as f:
         writer = csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator='\n')
         writer.writeheader()
@@ -242,7 +264,7 @@ def guides(apps, ops, evidence):
         for tool,num in tools.items():
             row = next(r for r in rows if tool in r['tools'])
             args = dict(app=app,operation=row['id'])
-            if tool != 'inspect':
+            if tool not in ('inspect','symbols'):
                 with gzip.open(ROOT/'fixtures.jsonl.gz') as f:
                     example = next(x for x in map(json.loads,f) if x['id']==row['id'])
                 args.update(dict(fixture=example['response']) if tool=='response' else example['draft'])

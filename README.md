@@ -126,7 +126,7 @@ All **261,144** archived resource and data-source drafts passed offline construc
 
 The [provider enumeration prompt](infrastructure/registry-atlas/integrations/contracts/ENUMERATE_PROVIDER_APPS.md) covers public product catalogs, SDK methods, CLI commands, API contracts and per-app MCP tools. It includes a checked queue for all 8,775 addresses and offline acceptance criteria.
 
-The [offline inventory](infrastructure/registry-atlas/applications/README.md) reconciles [8,775 addresses](infrastructure/registry-atlas/applications/coverage.csv) and links [18 applications](infrastructure/registry-atlas/applications/guides/README.md) to 13,243 searchable entries. [Coverage gaps](infrastructure/registry-atlas/applications/GAPS.md) remain for 8,757 unmapped addresses and for interfaces outside the pinned sources.
+The [offline inventory](infrastructure/registry-atlas/applications/README.md) reconciles [8,775 addresses](infrastructure/registry-atlas/applications/coverage.csv). [Provider bindings](infrastructure/registry-atlas/applications/BINDINGS.md) support inspection for 8,515 addresses and generated 261,144 tested configuration drafts. The [52 service guides](infrastructure/registry-atlas/applications/guides/README.md) include 34 discovery-only additions. [Product attribution](infrastructure/registry-atlas/applications/GAPS.md) remains unresolved for 5,415 addresses, with 785 more awaiting corroboration.
 
 ### Which catalog should I use?
 
