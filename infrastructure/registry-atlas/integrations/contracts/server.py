@@ -12,6 +12,10 @@ register('registry',releases,'search status initialize candidate')
 register('tofu',providers,'search provenance objects inspect template build documentation')
 register('rest',api,'routes operation definition draft check_response')
 register('rpc',rpc,'routes inspect encode decode')
+import sys
+sys.path.insert(0, str(providers.ROOT.parents[1] / 'applications' / 'mcp'))
+import scout_apps
+register('app',scout_apps,'search inspect check draft response provider')
 @server.tool()
 def available_contracts() -> dict:
     """Summarize observed release, archive, REST and RPC coverage."""

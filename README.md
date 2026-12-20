@@ -124,7 +124,9 @@ All **261,144** archived resource and data-source drafts passed offline construc
 
 ### Remaining work for Scout
 
-The [provider enumeration prompt](infrastructure/registry-atlas/integrations/contracts/ENUMERATE_PROVIDER_APPS.md) covers public product catalogs, SDK methods, CLI commands, API contracts and per-app MCP tools. It includes a checked queue for all 8,775 addresses and offline acceptance criteria. Application coverage remains open.
+The [provider enumeration prompt](infrastructure/registry-atlas/integrations/contracts/ENUMERATE_PROVIDER_APPS.md) covers public product catalogs, SDK methods, CLI commands, API contracts and per-app MCP tools. It includes a checked queue for all 8,775 addresses and offline acceptance criteria.
+
+The [offline inventory](infrastructure/registry-atlas/applications/README.md) reconciles [8,775 addresses](infrastructure/registry-atlas/applications/coverage.csv) and links [18 applications](infrastructure/registry-atlas/applications/guides/README.md) to 13,243 searchable entries. [Coverage gaps](infrastructure/registry-atlas/applications/GAPS.md) remain for 8,757 unmapped addresses and for interfaces outside the pinned sources.
 
 ### Which catalog should I use?
 

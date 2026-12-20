@@ -24,6 +24,8 @@ The original discovery list includes three malformed paths excluded from the val
 
 [The address ledger](review.csv) records a separate result for every address. [The review guide](REVIEW.md) explains version exceptions, source evidence and the offline checks. A row marked partial means specific fields were recovered from source or documentation. Only archived and prior machine exports count toward the 4,517.
 
+The [offline inventory](../../applications/README.md) reconciles [8,775 addresses](../../applications/coverage.csv) and links [18 applications](../../applications/guides/README.md) to 13,243 searchable entries. [Coverage gaps](../../applications/GAPS.md) remain for 8,757 unmapped addresses and for interfaces outside the pinned sources.
+
 Use the [provider enumeration prompt](ENUMERATE_PROVIDER_APPS.md) for the remaining app, SDK, CLI, API and MCP work. Its queue check covers every valid address, including those outside the review CSV.
 
 ## Start locally
