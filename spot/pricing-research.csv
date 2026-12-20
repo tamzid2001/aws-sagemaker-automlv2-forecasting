@@ -1,0 +1,505 @@
+family,query,results_found
+aci,"""ciscodevnet"" aci cloud l4 pricing cost official price per month",4
+acloud,"""avisi-cloud"" acloud nodepool pricing cost official price per month",5
+ad,site:microsoft.com ad pricing rates costs billing,4
+adaptive,"""adaptive-scale"" adaptive endpoint pricing cost official price per month",4
+adatage,"""adatage"" adatage database instance pricing cost official price per month",5
+aether,"""plane-shift"" aether node pool pricing cost official price per month",3
+agentzap,"""loopright"" agentzap org settings pricing cost official price per month",3
+ah,"""advancedhosting"" ah k8s cluster pricing cost official price per month",5
+aidial,"""epam"" aidial role pricing cost official price per month",9
+aiven,site:aiven.io aiven pricing rates costs billing,10
+akamai,"""akamai"" akamai datastream pricing cost official price per month",7
+alibabacloudstack,"""aliyun"" alibabacloudstack adb cluster pricing cost official price per month",6
+alicloud,site:alibabacloud.com alicloud pricing rates costs billing,4
+alkira,"""alkiranet"" alkira service checkpoint pricing cost official price per month",3
+altinity,"""gorgias-oss"" altinity clickhouse cluster pricing cost official price per month",3
+altinitycloud,"""altinity"" altinitycloud env aws pricing cost official price per month",8
+ankra,"""ankraio"" ankra managed cluster pricing cost official price per month",3
+anxcloud,"""anexia-it"" anxcloud kubernetes node pricing cost official price per month",6
+anypoint,"""mulesoft-anypoint"" anypoint amq pricing cost official price per month",7
+anyscale,"""anyscale"" anyscale compute config pricing cost official price per month",9
+apigw,"""rickfonggemini"" apigw volume pricing cost official price per month",3
+apisix,site:apisix.apache.org apisix pricing rates costs billing,5
+appgate-sdp,"""appgate"" appgate-sdp appliance pricing cost official price per month",7
+appgatesdp,"""appgate"" appgatesdp appliance pricing cost official price per month",7
+appstream,"""arnvid"" appstream fleet pricing cost official price per month",4
+apsarastack,"""apsara-stack"" apsarastack adb cluster pricing cost official price per month",5
+aptible,"""aptible"" aptible database pricing cost official price per month",9
+aquasec,"""aquasecurity"" aquasec acknowledge pricing cost official price per month",3
+arc,"""basekick-labs"" arc continuous query pricing cost official price per month",10
+arcane,"""hellscrimson"" arcane container pricing cost official price per month",4
+artesca,"""cmrh"" artesca bucket object pricing cost official price per month",2
+artie,"""artie-labs"" artie kafka cluster pricing cost official price per month",5
+arubacloud,"""arubacloud"" arubacloud backup pricing cost official price per month",6
+arvan,"""arvancloud"" arvan iaas tag pricing cost official price per month",9
+astra,"""datastax"" astra pcu group pricing cost official price per month",5
+astro,"""astronomer"" astro deployment pricing cost official price per month",7
+authentik,"""beryju"" authentik endpoints connector pricing cost official price per month",4
+avi,"""vmware"" avi analyticsprofile pricing cost official price per month",3
+aviatrix,"""aviatrixsystems"" aviatrix copilot fault pricing cost official price per month",4
+aws,site:aws.amazon.com aws pricing rates costs billing,7
+aws-4-49-0,"""figma"" aws-4-49-0 alb pricing cost official price per month",6
+aws-spot-instance,"""d2iq-dispatch"" aws-spot-instance spot instance pricing cost official price per month",5
+aws-test,"""bigeyelabs"" aws-test alb pricing cost official price per month",6
+awscc,site:aws.amazon.com awscc pricing rates costs billing,5
+awx,"""ilijamt"" awx instance pricing cost official price per month",5
+axiom,"""axiomhq"" axiom dataset pricing cost official price per month",7
+axwayapi,"""axway-techlab"" axwayapi config pricing cost official price per month",4
+azuredevops,"""microsoft"" azuredevops elastic pool pricing cost official price per month",7
+azureml,"""orobix"" azureml datastore pricing cost official price per month",5
+azureopenshift,"""rh-mobb"" azureopenshift redhatopenshift cluster pricing cost official price per month",4
+azurerm,site:azure.microsoft.com azurerm pricing rates costs billing,6
+azurestack,"""hashicorp"" azurestack lb nat pricing cost official price per month",4
+b1ddi,"""achernevskii"" b1ddi dns auth pricing cost official price per month",3
+baiducloud,site:cloud.baidu.com baiducloud pricing rates costs billing,4
+banyan,"""banyansecurity"" banyan service db pricing cost official price per month",5
+barracudawaf,"""ashish-aswal"" barracudawaf content rules pricing cost official price per month",4
+betternat,"""nowakeai"" betternat aws gateway pricing cost official price per month",3
+betterstack,"""betterstackhq"" betterstack collector pricing cost official price per month",4
+biganimal,"""enterprisedb"" biganimal analytics cluster pricing cost official price per month",8
+bigip,"""danzuckerberg"" bigip ltm profile pricing cost official price per month",3
+bind9,"""harutyundermenjyan"" bind9 record pricing cost official price per month",5
+bizflycloud,"""bizflycloud"" bizflycloud autoscaling group pricing cost official price per month",6
+bloxone,"""infobloxopen"" bloxone dns a pricing cost official price per month",7
+bootload,"""faastic"" bootload service pricing cost official price per month",3
+braintrust,"""braintrustdata"" braintrust project automation pricing cost official price per month",7
+buddy,"""buddy"" buddy sandbox pricing cost official price per month",8
+bytepluscc,"""byteplus-sdk"" bytepluscc alb load pricing cost official price per month",4
+castai,"""castai"" castai ai optimizer pricing cost official price per month",8
+catalog,"""jonwoodlief"" catalog compute vm pricing cost official price per month",5
+catalystcenter,"""ciscodevnet"" catalystcenter ap profile pricing cost official price per month",4
+ccx,"""severalnines"" ccx datastore pricing cost official price per month",10
+cdp,"""cloudera"" cdp datahub aws pricing cost official price per month",8
+celerdatabyoc,"""celerdata"" celerdatabyoc auto scaling pricing cost official price per month",4
+ceph,"""mlit-pro"" ceph pool pricing cost official price per month",3
+chalk,"""chalk-ai"" chalk cluster host pricing cost official price per month",5
+chaptarr,"""josh-archer"" chaptarr host config pricing cost official price per month",3
+checkpoint,"""checkpointsw"" checkpoint gaia scheduled pricing cost official price per month",4
+cherryservers,site:cherryservers.com cherryservers pricing rates costs billing,9
+ciscoise,"""ciscoise"" ciscoise sponsor portal pricing cost official price per month",4
+ciscomcd,"""ciscodevnet"" ciscomcd ftdv gateway pricing cost official price per month",4
+citrix,"""citrix"" citrix delivery group pricing cost official price per month",7
+citrixadc,"""citrix"" citrixadc cluster pricing cost official price per month",6
+civo,site:civo.com civo pricing rates costs billing,9
+clevercloud,"""clevercloud"" clevercloud pulsar pricing cost official price per month",4
+clickhouse,site:clickhouse.com clickhouse pricing rates costs billing,10
+clo,"""clo-ru"" clo compute instance pricing cost official price per month",6
+cloudautomator,"""cloudautomator"" cloudautomator job pricing cost official price per month",7
+cloudavenue,"""orange-cloudavenue"" cloudavenue s3 bucket pricing cost official price per month",5
+cloudeos,"""aristanetworks"" cloudeos router status pricing cost official price per month",5
+cloudflare,site:developers.cloudflare.com cloudflare pricing rates costs billing,9
+cloudkarafka,"""cloudkarafka"" cloudkarafka kafkaconfig pricing cost official price per month",10
+cloudpilotai,"""cloudpilot-ai"" cloudpilotai eks cluster pricing cost official price per month",8
+cloudrift,"""berops"" cloudrift virtual machine pricing cost official price per month",4
+cloudscale,"""cloudscale-ch"" cloudscale server pricing cost official price per month",8
+cloudsigma,site:cloudsigma.com cloudsigma pricing rates costs billing,9
+cloudsql,"""trevex"" cloudsql migration pricing cost official price per month",5
+cloudstack,"""cloudstack"" cloudstack disk offering pricing cost official price per month",5
+cloudtemple,"""cloud-temple"" cloudtemple public cloud pricing cost official price per month",7
+cm,"""control-monkey"" cm blueprint pricing cost official price per month",5
+cockroach,site:cockroachlabs.com cockroach pricing rates costs billing,2
+coderd,"""coder"" coderd ai group pricing cost official price per month",8
+comwork,"""amirghedira"" comwork instance pricing cost official price per month",2
+confluent,site:confluent.io confluent pricing rates costs billing,8
+consul,site:hashicorp.com consul pricing rates costs billing,6
+contrail,"""skilldus"" contrail service instance pricing cost official price per month",5
+coreweave,site:coreweave.com coreweave pricing rates costs billing,10
+couchbasecapella,"""couchbasecloud"" couchbasecapella hosted cluster pricing cost official price per month",4
+cpln,"""controlplane-com"" cpln mk8s pricing cost official price per month",3
+credible,"""credibledata"" credible connection pricing cost official price per month",4
+criblio,"""criblio"" criblio cribl lake pricing cost official price per month",2
+croccloud,"""c2devel"" croccloud ami pricing cost official price per month",5
+cruiser,"""ultraviolet-black"" cruiser envoy cluster pricing cost official price per month",3
+crusoe,site:support.crusoecloud.com crusoe pricing rates costs billing,3
+ctyun,site:ctyun.cn ctyun pricing rates costs billing,2
+ctyunoos,"""ctyun-oos-lab"" ctyunoos oos bucket pricing cost official price per month",3
+cubepath,"""cubepathinc"" cubepath cdn zone pricing cost official price per month",3
+cudo,site:cudocompute.com cudo pricing rates costs billing,4
+das,"""ringdas"" das delivery order pricing cost official price per month",4
+databricks,site:databricks.com databricks pricing rates costs billing,8
+datacrunch,"""linux-kdevops"" datacrunch instance pricing cost official price per month",5
+datadog,site:datadoghq.com datadog pricing rates costs billing,2
+datahub,"""datahub-project"" datahub volume assertion pricing cost official price per month",7
+dbt-cloud,"""gthesheep"" dbt-cloud cloud bigquery pricing cost official price per month",4
+dbtcloud,"""dbt-labs"" dbtcloud global connection pricing cost official price per month",7
+dcnm,"""ciscodevnet"" dcnm service node pricing cost official price per month",6
+delphix,"""delphix-integrations"" delphix oracle dsource pricing cost official price per month",8
+devzero,"""devzero-inc"" devzero node policy pricing cost official price per month",5
+digitalocean,site:docs.digitalocean.com digitalocean pricing rates costs billing,10
+dnacenter,"""cisco-en-programmability"" dnacenter pnp device pricing cost official price per month",4
+docker,site:docker.com docker pricing rates costs billing,9
+dodopayments,"""dodopayments"" dodopayments addon pricing cost official price per month",7
+doit,"""doitintl"" doit asset pricing cost official price per month",6
+dokploy,"""vanillauys"" dokploy application pricing cost official price per month",4
+doublecloud,"""doublecloud"" doublecloud kafka cluster pricing cost official price per month",9
+duplocloud,"""duplocloud"" duplocloud asg profile pricing cost official price per month",10
+dynatrace,"""dynatrace-oss"" dynatrace openpipeline v2 pricing cost official price per month",3
+e2e,"""e2eterraformprovider"" e2e scaler group pricing cost official price per month",3
+ec,site:elastic.co ec pricing rates costs billing,6
+eck,"""eschercloudai"" eck cluster pricing cost official price per month",6
+ecl,site:ntt.com ecl pricing rates costs billing,4
+edge,"""takos-inc"" edge container service pricing cost official price per month",3
+edgecenter,"""edge-center"" edgecenter dbaas cluster pricing cost official price per month",6
+eksctl,"""mumoshu"" eksctl nodegroup pricing cost official price per month",5
+elasticstack,"""elastic"" elasticstack elasticsearch component pricing cost official price per month",9
+env0,"""env0"" env0 environment pricing cost official price per month",9
+eon,"""eon-io"" eon backup policy pricing cost official price per month",5
+eoscloud,"""eoscloud"" eoscloud volume pricing cost official price per month",5
+equinix,site:docs.equinix.com equinix pricing rates costs billing,9
+eventstorecloud,"""eventstore"" eventstorecloud managed cluster pricing cost official price per month",4
+evroc,"""evroc-oss"" evroc kms key pricing cost official price per month",3
+excloud,"""excloud-dev"" excloud compute instance pricing cost official price per month",4
+exoscale,site:exoscale.com exoscale pricing rates costs billing,10
+f5os,"""f5networks"" f5os auth pricing cost official price per month",5
+fabric,"""microsoft"" fabric spark custom pricing cost official price per month",7
+fastly,site:fastly.com fastly pricing rates costs billing,9
+ffxf,"""ffxfnet"" ffxf load balancer pricing cost official price per month",3
+fhost,"""nicolasmassipfp"" fhost elasticsearch cluster pricing cost official price per month",5
+files,"""files-com"" files key lifecycle pricing cost official price per month",5
+fivetran,"""fivetran"" fivetran destination pricing cost official price per month",8
+flexibleengine,site:docs.prod-cloud-ocb.orange-business.com flexibleengine pricing rates costs billing,5
+fly,site:fly.io fly pricing rates costs billing,9
+fmc,"""ciscodevnet"" fmc group policy pricing cost official price per month",6
+fmgdevice,"""fortinetdev"" fmgdevice extendercontroller extender pricing cost official price per month",4
+fortiadc,"""fortinetdev"" fortiadc load balance pricing cost official price per month",7
+fortianalyzer,"""fortinetdev"" fortianalyzer system admin pricing cost official price per month",6
+fortimanager,"""fortinetdev"" fortimanager object extendercontroller pricing cost official price per month",5
+fortimanagerdvdb,"""poroping"" fortimanagerdvdb extendercontroller extender pricing cost official price per month",6
+fortios,"""fortinetdev"" fortios extendercontroller extender pricing cost official price per month",5
+fortiswitch,"""fortinetdev"" fortiswitch system dns pricing cost official price per month",5
+fpcloud,"""fogpipe"" fpcloud app pricing cost official price per month",5
+freeipa,site:freeipa.org freeipa pricing rates costs billing,9
+freeipa-2,"""romanbutsiy"" freeipa-2 dns record pricing cost official price per month",5
+g42cloud,"""g42cloud-terraform"" g42cloud as configuration pricing cost official price per month",3
+g42vbcloud,"""g42cloud-terraform"" g42vbcloud as configuration pricing cost official price per month",4
+galaxy,site:starburst.io galaxy pricing rates costs billing,4
+gamefabric,"""gamefabric"" gamefabric armada pricing cost official price per month",10
+garage,"""mathieuha"" garage bucket pricing cost official price per month",5
+gcore,"""g-core"" gcore ai cluster pricing cost official price per month",6
+gcorelabs,"""g-core"" gcorelabs faas function pricing cost official price per month",5
+genesyscloud,"""mypurecloud"" genesyscloud analytics dataretention pricing cost official price per month",5
+github-enterprise,"""vmvarela"" github-enterprise enterprise budget pricing cost official price per month",3
+gitlab,site:gitlab.com gitlab pricing rates costs billing,10
+google,site:cloud.google.com google pricing rates costs billing,9
+google-beta,site:cloud.google.com google-beta pricing rates costs billing,5
+gorillastack,"""gorillastack"" gorillastack rule pricing cost official price per month",4
+gpupaas,"""sharan-rafay"" gpupaas high speed pricing cost official price per month",2
+graalsystems,"""graalsystems"" graalsystems job pricing cost official price per month",5
+grafana,site:grafana.com grafana pricing rates costs billing,8
+gravity,"""beryju"" gravity dns record pricing cost official price per month",4
+gridscale,"""gridscale"" gridscale k8s pricing cost official price per month",9
+grixan482,"""grixan482"" grixan482 ami pricing cost official price per month",2
+gsi,"""verkada"" gsi global secondary pricing cost official price per month",8
+haproxy,"""sepehrimanian"" haproxy filter pricing cost official price per month",3
+harmonysase,"""x-guardian"" harmonysase standard gateway pricing cost official price per month",3
+harness,"""harness-io"" harness autostopping aws pricing cost official price per month",4
+harvester,"""futuretea"" harvester virtualmachine pricing cost official price per month",5
+hcs,"""huaweicloud"" hcs as configuration pricing cost official price per month",4
+hiveio,"""hive-io"" hiveio guest pool pricing cost official price per month",3
+homerun,"""orochibraru"" homerun bucket pricing cost official price per month",4
+hopsworksai,"""logicalclocks"" hopsworksai cluster pricing cost official price per month",5
+horsie,"""blossomstack"" horsie runtime vendor pricing cost official price per month",3
+hoststack,"""gethoststack"" hoststack database pricing cost official price per month",4
+hpe,"""hpe"" hpe morpheus cluster pricing cost official price per month",5
+hpegl,"""hpe"" hpegl caas cluster pricing cost official price per month",5
+hsdp,"""philips-software"" hsdp blr bucket pricing cost official price per month",5
+huaweicloud,site:support.huaweicloud.com huaweicloud pricing rates costs billing,8
+hyperping,"""hyperping"" hyperping log source pricing cost official price per month",9
+i3dnet,"""i3dnet"" i3dnet flexmetal server pricing cost official price per month",7
+iaas,"""hypervisor-io"" iaas autoscaling group pricing cost official price per month",3
+ibm,site:cloud.ibm.com ibm pricing rates costs billing,8
+ilert,"""ilert"" ilert call flow pricing cost official price per month",9
+imagefactory,"""nordcloud"" imagefactory template pricing cost official price per month",3
+imagetest,"""chainguard-dev"" imagetest tests pricing cost official price per month",6
+incapsula,"""imperva"" incapsula siem connection pricing cost official price per month",7
+infisical,"""infisical"" infisical app connection pricing cost official price per month",9
+influx,"""schubergphilis"" influx bucket pricing cost official price per month",4
+influxdb,"""komminarlabs"" influxdb bucket pricing cost official price per month",3
+influxdb-v2-onboarding,"""albeego"" influxdb-v2-onboarding setup pricing cost official price per month",4
+influxdb3,"""komminarlabs"" influxdb3 database pricing cost official price per month",4
+infomaniak,site:infomaniak.com infomaniak pricing rates costs billing,9
+instaclustr,"""instaclustr"" instaclustr cadence cluster pricing cost official price per month",8
+intersight,"""ciscodevnet"" intersight aaa retention pricing cost official price per month",3
+ionoscloud,site:cloud.ionos.com ionoscloud pricing rates costs billing,10
+ioriver,"""ioriver"" ioriver service pricing cost official price per month",4
+iosxe,"""ciscodevnet"" iosxe logging pricing cost official price per month",5
+iosxr,"""ciscodevnet"" iosxr aaa pricing cost official price per month",4
+ipv4google,"""wiardvanrij"" ipv4google app engine pricing cost official price per month",6
+iterative,"""iterative"" iterative cml runner pricing cost official price per month",7
+ixcloud,"""inventxag"" ixcloud data disk pricing cost official price per month",4
+jdcloud,"""hashicorp"" jdcloud disk pricing cost official price per month",9
+jellyfin,"""thephaseless"" jellyfin enhanced plugin pricing cost official price per month",4
+junos,"""jeremmfr"" junos bgp group pricing cost official price per month",4
+jupiter,"""lenovoxcloud"" jupiter Volume pricing cost official price per month",6
+kafkaconnect,"""b-social"" kafkaconnect connector pricing cost official price per month",5
+kaleido,"""kaleido-io"" kaleido platform runtime pricing cost official price per month",3
+kentik-synthetics,"""kentik"" kentik-synthetics test pricing cost official price per month",8
+kestra,"""kestra-io"" kestra namespace pricing cost official price per month",4
+keycloak,site:keycloak.org keycloak pricing rates costs billing,5
+kingsoftcloud,"""kscsdk"" kingsoftcloud eip pricing cost official price per month",3
+kion,"""kionsoftware"" kion app config pricing cost official price per month",4
+kkp,"""samualfageme"" kkp machine deployment pricing cost official price per month",4
+komodo,"""sebastianfs82"" komodo builder pricing cost official price per month",3
+kong-gateway,"""kong"" kong-gateway plugin ai pricing cost official price per month",7
+konnect,"""kong"" konnect cloud gateway pricing cost official price per month",7
+kopia,"""rfdrew"" kopia policy pricing cost official price per month",4
+kops,"""clayrisser"" kops cluster pricing cost official price per month",3
+kowabunga,"""kowabunga-cloud"" kowabunga project pricing cost official price per month",4
+koyeb,site:koyeb.com koyeb pricing rates costs billing,9
+ks3,"""wilac-pv"" ks3 ks3 bucket pricing cost official price per month",3
+ksyun,site:ksyun.com ksyun pricing rates costs billing,4
+kubeproxy,"""trajan0x"" kubeproxy horizontal pod pricing cost official price per month",4
+kubermatic,"""kubermatic"" kubermatic node deployment pricing cost official price per month",8
+kubernetes,site:kubernetes.io kubernetes pricing rates costs billing,7
+kupe,"""kupecloud"" kupe app environment pricing cost official price per month",4
+langfuse,"""aleph-alpha"" langfuse project pricing cost official price per month",6
+langsmith,"""langchain-ai"" langsmith deployment pricing cost official price per month",7
+laravel,"""laravel"" laravel cloud instance pricing cost official price per month",8
+laravelcloud,"""madewithlove"" laravelcloud instances pricing cost official price per month",3
+last9,"""last9"" last9 cold storage pricing cost official price per month",5
+latitudesh,"""latitudesh"" latitudesh object storage pricing cost official price per month",5
+launchdarkly,"""launchdarkly"" launchdarkly ai config pricing cost official price per month",6
+leanspace,"""leanspace"" leanspace activity definitions pricing cost official price per month",8
+lidarr,"""devopsarr"" lidarr quality definition pricing cost official price per month",4
+lightdash,"""ubie-oss"" lightdash project bigquery pricing cost official price per month",6
+linode,site:akamai.com linode pricing rates costs billing,9
+lmnr,"""lmnr-ai"" lmnr signal pricing cost official price per month",4
+logtail,"""betterstackhq"" logtail collector pricing cost official price per month",5
+logzio,"""logzio"" logzio archive logs pricing cost official price per month",8
+marqo,"""marqo-ai"" marqo index pricing cost official price per month",9
+mcloud,"""makrotan"" mcloud server pool pricing cost official price per month",3
+mcs,"""mailrucloudsolutions"" mcs db cluster pricing cost official price per month",4
+mechane,"""mechane-ai"" mechane cloudflare container pricing cost official price per month",4
+mengi,"""mengicloud"" mengi cluster pricing cost official price per month",4
+meraki,"""ciscodevnet"" meraki camera quality pricing cost official price per month",5
+meshstack,"""meshcloud"" meshstack platform pricing cost official price per month",8
+metakube,"""syseleven"" metakube node deployment pricing cost official price per month",8
+metal,"""metal-stack-cloud"" metal cluster pricing cost official price per month",2
+metalcloud,"""metalsoft-io"" metalcloud server instance pricing cost official price per month",5
+mgc,"""magalucloud"" mgc dbaas clusters pricing cost official price per month",4
+minio,site:min.io minio pricing rates costs billing,8
+momento,"""momentohq"" momento capacity pool pricing cost official price per month",4
+mongodbatlas,site:mongodb.com mongodbatlas pricing rates costs billing,9
+montecarlo,"""monte-carlo-data"" montecarlo generic collection pricing cost official price per month",7
+morpheus,"""gomorpheus"" morpheus aws instance pricing cost official price per month",6
+multy,"""multycloud"" multy kubernetes cluster pricing cost official price per month",5
+mysql,"""giphy"" mysql binlog retention pricing cost official price per month",5
+ncloud,site:ncloud.com ncloud pricing rates costs billing,4
+nebius,site:nebius.com nebius pricing rates costs billing,8
+neon,site:neon.com neon pricing rates costs billing,9
+netactuate,"""netactuate"" netactuate iam role pricing cost official price per month",10
+netapp-cloudmanager,"""netapp"" netapp-cloudmanager connector aws pricing cost official price per month",7
+netapp-gcp,"""netapp"" netapp-gcp storage pool pricing cost official price per month",6
+netapp-ontap,"""netapp"" netapp-ontap snapshot policy pricing cost official price per month",7
+netbird,"""netbirdio"" netbird agent network pricing cost official price per month",8
+netbox,"""noibit"" netbox virtual machine pricing cost official price per month",5
+netboxplugins,"""gluendo"" netboxplugins dns record pricing cost official price per month",3
+nextcloud,"""didaurel"" nextcloud external storage pricing cost official price per month",5
+nexus,"""datadrivers"" nexus repository maven pricing cost official price per month",7
+nirmata,"""nirmata"" nirmata cluster pricing cost official price per month",9
+nomad,site:hashicorp.com nomad pricing rates costs billing,4
+norkeel,"""norkeel"" norkeel node pool pricing cost official price per month",7
+nsxt,"""vmware"" nsxt lb fast pricing cost official price per month",7
+numspot,"""numspot"" numspot kubernetes nodepool pricing cost official price per month",8
+nutanix,site:nutanix.com nutanix pricing rates costs billing,6
+nxos,"""ciscodevnet"" nxos span pricing cost official price per month",4
+objsto,"""upcloudltd"" objsto bucket lifecycle pricing cost official price per month",6
+observe,"""observeinc"" observe source dataset pricing cost official price per month",4
+oci,site:oracle.com oci pricing rates costs billing,9
+ocm,site:docs.redhat.com ocm pricing rates costs billing,4
+ogc,"""ori-edge"" ogc application pricing cost official price per month",3
+okta,"""okta"" okta app saml pricing cost official price per month",7
+okzmcwyqfd,"""core928347562"" okzmcwyqfd s3 bucket pricing cost official price per month",0
+oneuptime,"""oneuptime"" oneuptime log drop pricing cost official price per month",8
+onfinality,"""onfinality-io"" onfinality node pricing cost official price per month",6
+oodle,"""oodle-ai"" oodle genai evaluator pricing cost official price per month",9
+opc,"""hashicorp"" opc compute storage pricing cost official price per month",10
+openobserve,"""openobserve"" openobserve fleet pricing cost official price per month",7
+openrouter,"""cloudopsworks"" openrouter observability destination pricing cost official price per month",6
+opensearch,"""ferlab-ste-justine"" opensearch ism policy pricing cost official price per month",3
+openstack,site:docs.openstack.org openstack pricing rates costs billing,6
+opentelekomcloud,site:open-telekom-cloud.com opentelekomcloud pricing rates costs billing,6
+openvicloud,"""openvicloud"" openvicloud function pricing cost official price per month",6
+opnsense,"""browningluke"" opnsense captiveportal zone pricing cost official price per month",3
+origincloud,"""origincloudhq"" origincloud compute instance pricing cost official price per month",4
+orq,"""orq-ai"" orq evaluator pricing cost official price per month",7
+osc,"""scalingo"" osc ami pricing cost official price per month",10
+outbound,"""suecodelabs"" outbound network pricing cost official price per month",4
+outlook,"""magodo"" outlook message rule pricing cost official price per month",3
+outscale,"""outscale-dev"" outscale image pricing cost official price per month",4
+ovh,site:us.ovhcloud.com ovh pricing rates costs billing,10
+panos,"""fpluchorg"" panos aws cloud pricing cost official price per month",5
+paperspace,"""paperspace"" paperspace autoscaling group pricing cost official price per month",9
+percona,"""percona-lab"" percona pmm pricing cost official price per month",6
+pf9,"""platform9"" pf9 cluster pricing cost official price per month",7
+pinecone,site:pinecone.io pinecone pricing rates costs billing,9
+pingaccess,"""iwarapter"" pingaccess site pricing cost official price per month",4
+pingfederate,"""iwarapter"" pingfederate application session pricing cost official price per month",4
+pingone,"""pingidentity"" pingone davinci flow pricing cost official price per month",4
+pipes,"""turbot"" pipes workspace pricing cost official price per month",10
+planetscale,site:planetscale.com planetscale pricing rates costs billing,9
+pnap,site:phoenixnap.com pnap pricing rates costs billing,4
+polaris,"""rubrikinc"" polaris aws archival pricing cost official price per month",6
+portainer,"""portainer"" portainer backup local pricing cost official price per month",8
+posthog,"""posthog"" posthog error tracking pricing cost official price per month",9
+power-platform,"""microsoft"" power-platform environment group pricing cost official price per month",6
+powerflex,"""dell"" powerflex volume pricing cost official price per month",6
+powermax,"""dell"" powermax snapshotpolicy pricing cost official price per month",5
+powerscale,"""dell"" powerscale filepool policy pricing cost official price per month",8
+powerstore,site:dell.com powerstore pricing rates costs billing,6
+previder,"""previder"" previder kubernetes cluster pricing cost official price per month",8
+prismacloud,"""paloaltonetworks"" prismacloud cloud account pricing cost official price per month",3
+prismacloudcompute,"""paloaltonetworks"" prismacloudcompute cloud account pricing cost official price per month",3
+profitbricks,"""ionos-cloud"" profitbricks k8s node pricing cost official price per month",7
+prosimo,"""prosimo-io"" prosimo managed firewall pricing cost official price per month",5
+proxmox,site:proxmox.com proxmox pricing rates costs billing,10
+pulp,"""andrzejjedrzejejwski"" pulp domain pricing cost official price per month",1
+pwpush,"""grulicht"" pwpush push pricing cost official price per month",5
+qdrant-cloud,"""qdrant"" qdrant-cloud accounts backup pricing cost official price per month",8
+qingcloud,"""hashdatainc"" qingcloud eip pricing cost official price per month",5
+qovery,"""qovery"" qovery application pricing cost official price per month",7
+r4,"""pixarv"" r4 ami pricing cost official price per month",5
+radarr,"""devopsarr"" radarr quality definition pricing cost official price per month",5
+radosgw,"""fitbeard"" radosgw s3 bucket pricing cost official price per month",3
+rafay,"""rafaysystems"" rafay aks cluster pricing cost official price per month",3
+railway,"""lachieh"" railway database pricing cost official price per month",3
+rancher2,site:ranchermanager.docs.rancher.com rancher2 pricing rates costs billing,5
+rarecloud,"""rarecloudio"" rarecloud kubernetes cluster pricing cost official price per month",6
+readarr,"""devopsarr"" readarr quality definition pricing cost official price per month",4
+redfish,"""dell"" redfish storage volume pricing cost official price per month",3
+rediscloud,site:redis.io rediscloud pricing rates costs billing,10
+render,site:render.com render pricing rates costs billing,7
+replicated,"""replicatedhq"" replicated cluster pricing cost official price per month",5
+restate,"""restatedev"" restate cloud byoc pricing cost official price per month",9
+rhcs,"""terraform-redhat"" rhcs cluster rosa pricing cost official price per month",3
+rhoas,"""redhat-developer"" rhoas kafka pricing cost official price per month",4
+ritt,"""pixarv"" ritt ami pricing cost official price per month",5
+rockitcloud,"""c2devel"" rockitcloud ami pricing cost official price per month",5
+rockset,"""rockset"" rockset autoscaling policy pricing cost official price per month",5
+routeros,site:mikrotik.com routeros pricing rates costs billing,10
+rpaas,"""tsuru"" rpaas autoscale pricing cost official price per month",4
+rubrik,"""rubrikinc"" rubrik aws archival pricing cost official price per month",5
+rudderstack,"""rudderlabs"" rudderstack retl connection pricing cost official price per month",6
+runpod,site:docs.runpod.io runpod pricing rates costs billing,10
+runr,"""brf-tech"" runr environment pricing cost official price per month",6
+rustfs,"""caberdo"" rustfs bucket lifecycle pricing cost official price per month",5
+sakuracloud,site:cloud.sakura.ad.jp sakuracloud pricing rates costs billing,3
+samsungcloudplatform,"""samsungsdscloud"" samsungcloudplatform backup pricing cost official price per month",6
+scaleway,site:scaleway.com scaleway pricing rates costs billing,9
+scality,"""cmrh"" scality bucket lifecycle pricing cost official price per month",2
+scylladbcloud,"""scylladb"" scylladbcloud cluster pricing cost official price per month",8
+sdwan,"""ciscodevnet"" sdwan cisco system pricing cost official price per month",4
+securecn,"""portshift"" securecn k8s cluster pricing cost official price per month",6
+selectel,site:selectel.ru selectel pricing rates costs billing,9
+sftpgo,"""drakkan"" sftpgo folder pricing cost official price per month",8
+shipa,"""shipa-corp"" shipa framework pricing cost official price per month",4
+sigma,"""sigmacomputing"" sigma organization settings pricing cost official price per month",6
+signoz,"""signoz"" signoz dashboard pricing cost official price per month",9
+singlestoredb,"""singlestore-labs"" singlestoredb cluster pricing cost official price per month",5
+skysql,"""mariadb-corporation"" skysql autonomous pricing cost official price per month",6
+skysql-beta,"""mariadb-corporation"" skysql-beta autonomous pricing cost official price per month",6
+smilecdr,"""zedwerks"" smilecdr smart outbound pricing cost official price per month",3
+snowflake,site:snowflake.com snowflake pricing rates costs billing,9
+solace,"""telus-agcg"" solace clientprofile pricing cost official price per month",3
+solacebroker,"""solaceproducts"" solacebroker broker pricing cost official price per month",4
+sonarr,"""devopsarr"" sonarr quality definition pricing cost official price per month",6
+sonatyperepo,"""sonatype-nexus-community"" sonatyperepo security service pricing cost official price per month",5
+spectrocloud,"""spectrocloud"" spectrocloud cluster aks pricing cost official price per month",4
+spinnaker,"""get-bridge"" spinnaker pipeline canary pricing cost official price per month",5
+spookyaws,"""fabianponce"" spookyaws alb pricing cost official price per month",8
+spot,"""rackerlabs"" spot cloudspace pricing cost official price per month",3
+spotinst,"""spotinst"" spotinst elastigroup aws pricing cost official price per month",6
+squidex,"""embracesbs"" squidex schema pricing cost official price per month",5
+sra,"""beyondtrust"" sra group policy pricing cost official price per month",10
+srl,"""srl-wim"" srl system aaa pricing cost official price per month",4
+sspanel,"""indexdoge"" sspanel node pricing cost official price per month",4
+sss,"""tv4"" sss ecs scaling pricing cost official price per month",4
+st-alicloud,"""myklst"" st-alicloud adb db pricing cost official price per month",3
+st-cdnetworks,"""myklst"" st-cdnetworks compression config pricing cost official price per month",6
+stackit,"""stackitcloud"" stackit dns zone pricing cost official price per month",4
+staysa,"""gattoufirabi"" staysa service pricing cost official price per month",0
+stripe,"""stripe"" stripe metronome package pricing cost official price per month",9
+sumologic,"""sumologic"" sumologic cse match pricing cost official price per month",3
+sumologic-cse,"""atlantis-eeveebank"" sumologic-cse match list pricing cost official price per month",7
+supabase,site:supabase.com supabase pricing rates costs billing,10
+superset,"""platacard"" superset report pricing cost official price per month",4
+symbiosis,"""symbiosis-cloud"" symbiosis node pool pricing cost official price per month",3
+synology,"""ironashram"" synology virtualization guest pricing cost official price per month",4
+taba,"""rafaelpontani"" taba queue pricing cost official price per month",5
+taikun,"""itera-io"" taikun backup policy pricing cost official price per month",4
+tama,"""upmaru"" tama class operation pricing cost official price per month",4
+tanzu-mission-control,"""vmware"" tanzu-mission-control akscluster pricing cost official price per month",7
+teams,"""terraprovider"" teams ip phone pricing cost official price per month",8
+technitium,"""ilijamt"" technitium settings cache pricing cost official price per month",4
+teleport,"""pzduniak"" teleport cluster audit pricing cost official price per month",5
+teleport-private,"""marcelobartsch"" teleport-private cluster networking pricing cost official price per month",4
+telnyx,"""edbo"" telnyx outbound voice pricing cost official price per month",2
+temporal,"""platacard"" temporal namespace pricing cost official price per month",5
+temporalcloud,site:temporal.io temporalcloud pricing rates costs billing,10
+tencentcloud,site:www-sg.tencentcloud.com tencentcloud pricing rates costs billing,10
+tessell,"""tessell-cloud"" tessell db service pricing cost official price per month",7
+testcroc,"""vamping111"" testcroc ami pricing cost official price per month",4
+thalassa,"""thalassa-cloud"" thalassa block volume pricing cost official price per month",9
+thousandeyes,"""thousandeyes"" thousandeyes dashboard pricing cost official price per month",8
+tidbcloud,site:pingcap.com tidbcloud pricing rates costs billing,10
+timeweb-cloud,"""timeweb-cloud"" timeweb-cloud k8s node pricing cost official price per month",9
+tmc,"""codaglobal"" tmc aws cluster pricing cost official price per month",4
+truenas,"""bmanojlovic"" truenas virt instance pricing cost official price per month",3
+tsb,"""tetratelabs"" tsb cluster pricing cost official price per month",4
+tsuru,"""tsuru"" tsuru app autoscale pricing cost official price per month",4
+twcc,"""rickfonggemini"" twcc volume pricing cost official price per month",3
+twilio,"""rjpearson94"" twilio messaging service pricing cost official price per month",4
+ucloud,site:m.ucloud.cn ucloud pricing rates costs billing,3
+udoma,"""udoma-co"" udoma appointment template pricing cost official price per month",3
+unifi,site:ui.com unifi pricing rates costs billing,5
+unionai,"""unionai"" unionai node groups pricing cost official price per month",7
+unrent,"""pilotaai"" unrent storage target pricing cost official price per month",5
+upcloud,site:upcloud.com upcloud pricing rates costs billing,10
+upstash,"""upstash"" upstash redis database pricing cost official price per month",8
+valtix,"""valtix-security"" valtix ftdv gateway pricing cost official price per month",4
+vantage,"""vantage-sh"" vantage billing rule pricing cost official price per month",7
+vastai,"""berops"" vastai instance pricing cost official price per month",3
+vastdata,"""vast-data"" vastdata de pipeline pricing cost official price per month",8
+vault,site:hashicorp.com vault pricing rates costs billing,9
+vayucloud,"""tatacommunicationsvayu"" vayucloud file storage pricing cost official price per month",4
+vcf,"""vmware"" vcf domain pricing cost official price per month",8
+vcfa,"""vmware"" vcfa vks cluster pricing cost official price per month",3
+velodb,"""velodb-dev"" velodb cluster pricing cost official price per month",4
+vercel,site:vercel.com vercel pricing rates costs billing,9
+verda,"""verda-cloud"" verda container pricing cost official price per month",7
+vergeio,"""verge-io"" vergeio network dns pricing cost official price per month",5
+vestack,"""volcengine"" vestack ecs instance pricing cost official price per month",4
+virtscale,"""virtscale"" virtscale instance pricing cost official price per month",4
+vkcs,site:land.vkcloud-static.ru vkcs pricing rates costs billing,5
+vmds,"""svc-bot-mds"" vmds cluster pricing cost official price per month",4
+vngcloud,"""vngcloud"" vngcloud vdb relational pricing cost official price per month",4
+voipms,"""vetal-ca-org"" voipms did pricing cost official price per month",1
+volcengine,site:registry.terraform.io volcengine pricing rates costs billing,6
+volcenginecc,"""volcengine"" volcenginecc alb load pricing cost official price per month",6
+volterra,"""volterraedge"" volterra aws tgw pricing cost official price per month",3
+vra,"""vmware"" vra flavor profile pricing cost official price per month",4
+vsphere,site:broadcom.com vsphere pricing rates costs billing,6
+vsphere-custom,"""camarrone"" vsphere-custom virtual machine pricing cost official price per month",4
+vsphere-custom-disks,"""camarrone"" vsphere-custom-disks virtual machine pricing cost official price per month",4
+vsphere-testing,"""kierenhamps"" vsphere-testing virtual machine pricing cost official price per month",1
+vthunder,"""hashicorp"" vthunder fw helper pricing cost official price per month",7
+vultr,site:docs.vultr.com vultr pricing rates costs billing,8
+waldur,"""waldur"" waldur openstack instance pricing cost official price per month",8
+wallarm,"""wallarm"" wallarm api discovery pricing cost official price per month",8
+warpgate,"""warp-tech"" warpgate target pricing cost official price per month",7
+wasabi,site:wasabi.com wasabi pricing rates costs billing,6
+whisparr,"""devopsarr"" whisparr quality definition pricing cost official price per month",2
+xray,"""jfrog"" xray repository config pricing cost official price per month",6
+yandex,site:yandex.cloud yandex pricing rates costs billing,5
+yba,"""yugabyte"" yba onprem node pricing cost official price per month",9
+ybm,site:yugabyte.com ybm pricing rates costs billing,5
+zcp,"""zsoftly"" zcp autoscale group pricing cost official price per month",9
+zedcloud,"""zededa"" zedcloud edgenode cluster pricing cost official price per month",8
+zenlayercloud,"""zenlayer"" zenlayercloud bmc instance pricing cost official price per month",8
+zerops,"""zeropsio"" zerops object storage pricing cost official price per month",4
+zeroray,"""zerorayhq"" zeroray application pricing cost official price per month",5
+zia,"""zscaler"" zia cloud application pricing cost official price per month",5
+zpa,"""zscaler"" zpa lss config pricing cost official price per month",6
+zstack,"""zstack-robot"" zstack cdp task pricing cost official price per month",4
+ztc,"""zscaler"" ztc provisioning url pricing cost official price per month",6

@@ -1,5 +1,7 @@
 # Custom Spot training and infrastructure cost review
 
+[Published pricing and savings scenarios](PRICING.md) covers 161 conditional price matches and 601 addresses requiring a quote. See [all 762 results](estimates.csv) or run `python -m spot.pricing hashicorp/aws`.
+
 [Offline cost optimizer](RIGHTSIZING.md) compares offers for 762 provider addresses and searches configuration values for 749. Run `python -m spot.rightsizing --job spot/workers.json` for a local example with fictional rates.
 
 [CI caching and secondary archive optimization](ALTERNATIVES.md) covers the remaining 13 addresses without changing security or retention settings.

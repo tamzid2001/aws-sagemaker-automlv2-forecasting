@@ -25,6 +25,9 @@ def lookup(key, group=None):
     controls = [r for r in fields() if r['address'] == address and
                 (not group or r['review'] == group)] if source else []
     result = dict(platform=platform, archive=source, controls=controls)
+    if source:
+        from .pricing import table
+        result['pricing'] = table('estimates.csv', 'address')[address].copy()
     if group is None:
         review = next((r for r in rows('reassessment.csv') if r['address'] == address), None)
         if review:
