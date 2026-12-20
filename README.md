@@ -1,145 +1,210 @@
-# SageMaker AutoML V2 Time-Series Forecasting
+# SageMaker AutoML V2 and Scout infrastructure tools
 
-Canvas-style probabilistic forecasting from Google Colab, a local Python environment, or an authorized AI agent. Train one managed AWS stacking ensemble per daily series. The Colab notebook automatically provisions a dedicated IAM execution role and private S3 bucket, exports forecasts and metrics, removes serving infrastructure, and offers a guarded full teardown. Batch inference is optional.
+Train a probabilistic forecast, run one of six other SageMaker AutoML V2 tasks, or inspect cloud provider contracts locally with Scout by Quantura. The forecasting pipeline produces dated quantiles and candidate metrics, then saves them in S3 for later retrieval. The infrastructure tools turn versioned registry data into searchable documentation, configuration drafts and API payloads.
 
-**Status:** reference implementation. The six algorithm identifiers and request structure follow the AWS API. Live AWS and Quantura integration testing is still required; do not interpret this project as a guarantee of identical Canvas output, profitable forecasts, or zero cloud charges.
+[Open forecasting in Colab](https://colab.research.google.com/github/tamzid2001/aws-sagemaker-automlv2-forecasting/blob/main/time_series/AWS-Time-Series-Forecasting-SageMaker-AutoMLV2.ipynb) · [Browse 95 platforms](infrastructure/README.md) · [Explore provider contracts](infrastructure/registry-atlas/integrations/contracts/README.md) · [Review coverage by address](infrastructure/registry-atlas/integrations/contracts/review.csv)
 
-## Architecture
+> [!IMPORTANT]
+> You can try both local examples below without credentials. SageMaker training and inference can incur charges. Publishing or transferring a forecast to Quantura requires separate authorization.
 
-```mermaid
-flowchart LR
-    A[Yahoo Finance or private CSV] --> B[Validate and prepare daily series]
-    B --> P[Create dedicated tagged IAM role + S3 bucket]
-    P --> C[Private S3 input]
-    C --> D[AutoML V2: six algorithms]
-    D --> E[Best stacking ensemble]
-    E --> F[Real-time endpoint]
-    E --> G[Optional Batch Transform]
-    F --> H[Validate and archive forecasts]
-    G --> H
-    H --> I[Optional Quantura MCP]
-    H --> J[Download and verify results ZIP]
-    J --> K[Explicit full teardown of run-owned resources]
-```
+## Choose a workflow
 
-| Capability | Implementation |
-|---|---|
-| Algorithm portfolio | CNN-QR, DeepAR+, Prophet, NPTS, ARIMA, ETS explicitly requested |
-| Objective | Average Weighted Quantile Loss |
-| Forecast distribution | p1, p10, p50, p90, p99 |
-| Inference | Endpoint by default; batch optional |
-| AWS provisioning (Colab) | STS identity, explicit us-east-1, per-run IAM role ARN and private tagged S3 bucket; no domain or profile required |
-| Recovery | Local manifest before mutations, S3 journal after bucket provisioning, explicit tag-validated teardown |
-| Storage | Private S3 archive, raw response, request, candidate/job metadata, normalized CSV |
-| Optional integration | Quantura import/analyze via authenticated MCP |
-| Agent interface | Python functions, CLI, AGENTS.md, reusable skill |
+| I want to… | Start here | What I get |
+|---|---|---|
+| Check a forecast before spending money | [Local forecast plan](#plan-a-forecast-locally) | Validated history, forecast dates, requested quantiles and training horizon |
+| Train a model and export results | [Seven AutoML V2 notebooks](#sagemaker-automl-v2-notebooks) | Task-specific results, candidate metrics and a downloadable bundle |
+| Check a provider before writing configuration | [Offline provider example](#inspect-a-provider-offline) | Release provenance, field requirements and a version-specific draft |
+| Connect an agent to provider tools | [Scout MCP server](#connect-scout-over-mcp) | 26 local tools for discovery, schema inspection, request drafting and protobuf messages |
+| Evaluate coverage or investigate missing data | [Registry coverage](#registry-coverage) | Separate counts for releases, exported schemas, partial evidence and unresolved addresses |
 
-## Colab quick start — only two required secrets
+## Local setup
 
-1. [Open the latest notebook in Colab](https://colab.research.google.com/github/tamzid2001/aws-sagemaker-automlv2-forecasting/blob/main/time_series/AWS-Time-Series-Forecasting-SageMaker-AutoMLV2.ipynb).
-2. In Colab Secrets, add **`AWS_ACCESS_KEY_ID`** and **`AWS_SECRET_ACCESS_KEY`** and enable notebook access for both. The notebook sets `REGION = 'us-east-1'`; it does not request an AWS region, execution-role ARN or S3 bucket secret. Ordinary IAM access keys require only these two secrets. Temporary STS credentials also need `AWS_SESSION_TOKEN` with `USE_TEMPORARY_AWS_CREDENTIALS = True`. `QUANTURA_API_KEY` is optional and used only if you explicitly import into Quantura.
-3. Run the setup and read-only authentication/inspection cells. The authenticated caller must have permission to create/tag/delete IAM roles, attach/detach policies, pass the role to SageMaker, create/tag/encrypt/delete S3 buckets and objects, and operate SageMaker jobs and inference resources. Admin access is sufficient in typical accounts, subject to SCPs, permission boundaries, quotas and regional restrictions; do not use AWS root keys. No permanent IAM user or extra access keys are created.
-4. Inspect costs and limits. Set `ALLOW_PAID_RUN = True` explicitly and run the paid pipeline cell. Each invocation uses fresh names, an account/region-restricted SageMaker service-role trust, the AWS-documented `AmazonSageMakerFullAccess` managed policy (broader than a single bucket), and a run-bucket inline policy. A Studio/Canvas domain, user profile and EFS volume are unnecessary for direct `CreateAutoMLJobV2` API forecasting and are intentionally not created. No pre-existing roles or buckets are adopted.
-5. Download the verified results ZIP using the final export cell. It contains predictions, raw results, candidate metrics, best-candidate metrics, request/response metadata, and a SHA-256 manifest. Retain it outside Colab before deleting the remote copy.
-6. In the separate teardown cell, confirm `RUN_FULL_TEARDOWN = True`, `ARCHIVE_DOWNLOADED = True`, and `TEARDOWN_CONFIRM = 'DELETE <printed run name>'`. The code checks STS account/region, exact resource names, ownership tags, active jobs, serving deletion, and bundle hashes before removing only the dedicated S3 bucket (including object versions and multipart uploads) and the execution role. Deletion is irreversible; AWS historical job records and shared CloudWatch logs remain. If a run fails, recover `LAST_RUN_STATE` or the saved journal and explicitly export partial results before allowing incomplete teardown. AWS permissions and eventual consistency can require manual review.
+The examples use Python 3.12 and a POSIX shell. Run them from the repository root. Install the dependencies for the workflow you want.
 
-**No live paid-run or teardown smoke test was executed by the notebook editor. Offline/mock tests do not guarantee success in your AWS account.**
-
-## Local CLI quick start (existing-role workflow)
-
-Use an authorized AWS account. Prefer short-lived credentials through IAM Identity Center, an assumed role, or a workload identity. Never use root access keys, expose credentials to an LLM, or commit them. Review the AWS price estimate and quotas before authorizing any paid operation. The default instance is AWS's recommended ml.m5.12xlarge; it is not a free-tier instance.
-
-[Open the notebook in Colab](https://colab.research.google.com/github/tamzid2001/aws-sagemaker-automlv2-forecasting/blob/main/time_series/AWS-Time-Series-Forecasting-SageMaker-AutoMLV2.ipynb).
-
-```bash
+~~~bash
 git clone https://github.com/tamzid2001/aws-sagemaker-automlv2-forecasting.git
 cd aws-sagemaker-automlv2-forecasting
 python -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
-python -m pytest -q
-python forecast.py plan --ticker AAPL --start 2020-01-01 --horizon 20
-python forecast.py inspect
-```
+~~~
 
-Plan downloads historical data but does not create AWS resources. Inspect is read-only. **The separate legacy `forecast.py` CLI still uses an existing execution role and existing/configured bucket workflow**, not the new notebook's dedicated provisioning and full teardown. Configure the local SDK credential chain, AWS region, and `SAGEMAKER_ROLE_ARN` if discovery is ambiguous; optionally `SAGEMAKER_BUCKET`. See the AWS IAM setup guide below. The six additional task notebooks now use the same dedicated self-provisioning and full-teardown pattern; see [additional tasks](docs/additional-jobs.md).
+### Plan a forecast locally
 
-## Forecasts
+This example creates a temporary CSV with 120 synthetic daily observations. The plan checks the data and prints the next seven dates without contacting AWS or a market data service.
 
-After the account owner approves the cost for a single run:
+~~~bash
+python -m pip install -r requirements.txt
+sample=$(mktemp)
+python - "$sample" <<'PY'
+import csv
+import sys
+from datetime import date, timedelta
 
-```bash
-python forecast.py run --ticker AAPL --start 2020-01-01 --horizon 20 --allow-paid
-# Alternate: add --mode batch
-```
+with open(sys.argv[1], "w", newline="") as file:
+    rows = csv.writer(file)
+    rows.writerow(["Item_Id", "Date", "Price"])
+    for day in range(120):
+        rows.writerow(["demo", date(2026, 1, 1) + timedelta(days=day), 100 + day % 7])
+PY
+python forecast.py plan --csv "$sample" --calendar "" --horizon 7 --quantiles 0.1 0.5 0.9
+~~~
 
-Use --csv your_data.csv --calendar "" for a non-market daily time series. CSV schema: Item_Id,Date,Price. One item, unique dates, numeric finite values, chronological ordering. Yahoo Finance Close is unadjusted; splits and other events may affect the series. END is exclusive. Confirm data licensing before redistributing.
+Expect 120 observations, an AWS horizon of 7 and dates from May 1 through May 7, 2026. A trained run with these quantiles would produce `Date,p10,p50,p90`. The plan itself produces no predictions.
 
-For exchange data the pipeline forward-fills non-session dates onto a calendar-day grid, then filters the AWS predictions to exchange sessions. AWS holiday features are omitted. This approximation is NOT native trading-session training; review it before comparing with Canvas. AWS limits the calendar horizon to 500 steps or one-quarter of the history, and up to five quantiles. Forecasts are uncertain; do not use them as a trading execution system.
+For a market series, `python forecast.py plan --ticker AAPL --start 2020-01-01 --horizon 20` downloads unadjusted closing prices from Yahoo Finance. The end date is exclusive. Review splits and data licensing before comparing or sharing results.
 
-## Recover and retrieve (legacy CLI)
+| Forecast setting | How the pipeline handles it |
+|---|---|
+| Input | One item per run, unique dates and finite numeric prices. Use `--calendar ""` for gap-free daily data. |
+| Exchange calendar | The default `XNYS` checks exchange sessions, forward-fills non-session dates for daily training and filters output back to sessions. A 20-session request can require more than 20 calendar steps. |
+| Horizon | The planner caps calendar steps at the smaller of 500 and one quarter of the daily history. |
+| Algorithms | The training request includes CNN-QR, DeepAR+, Prophet, NPTS, ARIMA and ETS. Inspect the returned best candidate to see the selected ensemble. |
+| Objective | Average Weighted Quantile Loss |
+| Quantiles | Defaults are p1, p10, p50, p90 and p99. Select one to five ascending probabilities in hundredths from 0.01 through 0.99. Changing them requires another training run. |
+| Output | `predictions.csv` contains the date and selected quantiles. The archive also stores raw responses, requests and candidate metrics. |
 
-The run prints its exact name, region and S3 bucket before submitting training. Record them outside Colab. S3 stores a state journal under quantura-archive/RUN/state.json. Use the same region and bucket; global flags precede subcommands.
+### Inspect a provider offline
 
-```bash
-python forecast.py --region us-east-1 status RUN
-python forecast.py --region us-east-1 fetch RUN
-python forecast.py --region us-east-1 cleanup RUN --confirm RUN
-python forecast.py --region us-east-1 purge RUN --confirm RUN
-```
+The following commands use versioned data included in the checkout. They do not install provider binaries, read cloud credentials or apply infrastructure.
 
-Cleanup attempts to stop active jobs on failure or explicit request, delete endpoints, wait for deletion, then remove model/configuration. A hard runtime shutdown cannot execute finally; recover via the journal or console. Purge only removes this run's working S3 prefix after a verified archive and cleanup; versioned buckets require manual review. Archived forecasts, CloudWatch logs, AWS job records, shared buckets, and IAM roles remain. S3 storage and logs may continue to cost money. Check the AWS console and billing independently.
+~~~bash
+contracts=infrastructure/registry-atlas/integrations/contracts
+python -m pip install -r "$contracts/requirements.txt"
+echo '{"address":"hashicorp/random"}' | python "$contracts/cli.py" registry_status
+echo '{"address":"hashicorp/random","kind":"resource","name":"random_id"}' | python "$contracts/cli.py" tofu_documentation
+echo '{"address":"hashicorp/random","kind":"resource","name":"random_id","inputs":{"byte_length":8}}' | python "$contracts/cli.py" tofu_build
+~~~
 
-## Quantura (optional)
+Check the returned registry, version and source digest. The draft uses the archived OpenTofu version, which can differ from the default registry pin. The result includes `executed: false`. Use `tofu_template` to discover required inputs before building a different resource.
 
-Set a private, rotated QUANTURA_API_KEY with the necessary CSV scopes. Never publish this value or raw private forecasts. After a successful archive run:
+### Connect Scout over MCP
 
-```bash
-python forecast.py quantura RUN
-```
+The [provider contracts server](infrastructure/registry-atlas/integrations/contracts/server.py) communicates over stdio. Copy the [MCP configuration example](infrastructure/registry-atlas/integrations/contracts/mcp-config.example.json) into your client and replace both paths with absolute paths to your virtual environment’s Python interpreter and the server. Keep the full repository checkout available.
 
-The adapter discovers tools at https://quantura.studio/mcp, uses a stable import request ID, and saves import/analysis JSON in the same S3 archive. Check the server's current schema and returned dataset ID. The live API has not been tested. No remote dataset-delete API is assumed; use the authorized UI and confirm the replacement before removing old forecasts.
+Start with `available_contracts` to see the installed snapshot. Use synthetic data because draft payloads can contain the values you supply.
 
-## Bring your own AI agent
+| Tool family | Typical sequence |
+|---|---|
+| Registry | Search with `registry_search`, inspect `registry_status`, then use `documents_search` or request a specific release with `registry_candidate`. |
+| OpenTofu | Find a type with `tofu_objects`, inspect it with `tofu_inspect`, then generate a draft with `tofu_build`. |
+| Partial evidence | Use `evidence_fields` and `evidence_inspect` to locate declarations. `evidence_check` checks synthetic inputs against one field group. |
+| REST | Find a route with `rest_routes`, inspect `rest_operation`, build a relative request with `rest_draft` and check a sample response with `rest_check_response`. |
+| gRPC | Discover methods with `rpc_routes`, inspect fields with `rpc_inspect`, encode a request or decode a response with `rpc_encode` and `rpc_decode`. |
 
-Codex, Claude Code, Cursor, or any agent with Python execution can read AGENTS.md and skills/sagemaker-automlv2/SKILL.md. The CLI provides a deterministic interface; no model provider credentials are required. Have the agent plan, inspect, show the estimated bill/instance/horizon, request approval for each paid run, capture the run identifier, verify the archive and cleanup, and return the CSV. Do not enable unrestricted unattended cloud spending. Keep real credentials in the environment or secret manager, not prompts. For production, add an independent watchdog, scoped roles, budget alerts, CloudTrail and artifact retention policy.
+Try a RunPod request draft and a Temporal protobuf message with the same local CLI.
 
-## References
+~~~bash
+contracts=infrastructure/registry-atlas/integrations/contracts
+echo '{"key":"runpod","method":"GET","path":"/pods","parameters":{"query:computeType":"GPU"}}' | python "$contracts/cli.py" rest_draft
+echo '{"key":"temporal","method":"/temporal.api.workflowservice.v1.WorkflowService/DescribeNamespace","values":{"namespace":"demo"}}' | python "$contracts/cli.py" rpc_encode
+~~~
 
-- [CreateAutoMLJobV2](https://docs.aws.amazon.com/boto3/latest/reference/services/sagemaker/client/create_auto_ml_job_v2.html)
-- [Supported forecasting algorithms](https://docs.aws.amazon.com/sagemaker/latest/dg/timeseries-forecasting-algorithms.html)
-- [Real-time forecasting](https://docs.aws.amazon.com/sagemaker/latest/dg/timeseries-forecasting-realtime.html)
-- [Batch forecasting](https://docs.aws.amazon.com/sagemaker/latest/dg/timeseries-forecasting-batch.html)
-- [AutoML V2 time-series API prerequisites](https://docs.aws.amazon.com/sagemaker/latest/dg/autopilot-create-experiment-timeseries-forecasting.html)
-- [SageMaker execution roles](https://docs.aws.amazon.com/sagemaker/latest/dg/sagemaker-roles.html)
-- [IAM access key security](https://docs.aws.amazon.com/IAM/latest/UserGuide/securing_access-keys.html)
-- [Quantura](https://quantura.studio/marketplace)
+The first example returns `/pods?computeType=GPU`. The second returns base64-encoded request bytes. Neither sends a network request. See the [API examples and serialization limits](infrastructure/registry-atlas/integrations/contracts/README.md#rest-contracts), including the Vultr operations blocked by unresolved references.
 
-Independent reference project; not affiliated with AWS. Public source is not a license grant; choose a license before redistribution.
+## Registry coverage
 
+The December 19, 2026 snapshot combines the Terraform and OpenTofu registries. It contains **8,778 discovered addresses**, of which 8,775 passed the address checks and three malformed paths were quarantined. An address can identify a fork, alias or software tool. It cannot establish the number of vendors or physical data centers.
 
-## Complete AutoML V2 suite
+| Evidence | Verified scope | Source |
+|---|---:|---|
+| Addresses with a release pin | 8,372 of 8,775 | [Release ledger](infrastructure/registry-atlas/integrations/contracts/releases.json) |
+| Addresses with an exported schema | 4,517 of 8,775 | [Schema coverage and overlap](infrastructure/registry-atlas/integrations/contracts/README.md#coverage-on-december-19-2026) |
+| Terraform documentation records | 354,834 | [Document categories](infrastructure/registry-atlas/integrations/contracts/documents.json) |
+| Offline drafts from 4,512 archived OpenTofu schemas | 159,486 resources and 101,658 data sources | [Validation results](infrastructure/registry-atlas/integrations/contracts/validation.json) |
+| REST method and path pairs | 8,942 across 12 specifications | [OpenAPI sources and digests](infrastructure/registry-atlas/integrations/contracts/api.json) |
+| gRPC methods | 3,311 across Temporal, Nebius and Yandex Cloud | [Protocol revisions](infrastructure/registry-atlas/integrations/contracts/rpc.json) |
 
-Seven task notebooks are available: [time-series forecasting](time_series/AWS-Time-Series-Forecasting-SageMaker-AutoMLV2.ipynb), [tabular regression](tabular/01-regression.ipynb), [binary classification](tabular/02-binary-classification.ipynb), [multiclass classification](tabular/03-multiclass-classification.ipynb), [image classification](image/04-image-classification.ipynb), [text classification](text/05-text-classification.ipynb), and [LLM fine-tuning](llm/06-llm-fine-tuning.ipynb). All six additional notebooks now embed the same self-provisioning shared implementation and are standalone: two required Colab secrets, explicit us-east-1, dedicated tagged IAM role and private encrypted S3 bucket, task-specific AWS metrics/outputs, verified download bundle, and guarded full teardown. No Studio domain or user profile is required for the direct AutoML V2 API. Model weights are not included in the results ZIP; full teardown removes them. Historical job records and shared CloudWatch logs remain; see [additional tasks](docs/additional-jobs.md) and [agent guidance](docs/additional-agents.md). Install the requirements before running tests. All cloud runs require explicit cost approval; live AWS inference validation remains outstanding.
+### What changed in the latest review
 
-### Configurable quantiles
+The [address-by-address audit](infrastructure/registry-atlas/integrations/contracts/review.csv) revisited all 4,369 addresses that previously lacked an export. It recovered **111 archived schemas**, including 110 prereleases. Of the remaining 4,258 addresses, **3,831** have partial Go or documentation field evidence and **427** have no usable field group. Partial declarations can describe helpers or nested blocks. They cannot establish a complete provider contract.
 
-Forecast defaults: 0.01, 0.10, 0.50, 0.90, 0.99. Edit QUANTILE_LEVELS in the notebook or pass decimal probabilities to forecast.py plan/run --quantiles 0.05 0.5 0.95. AWS accepts up to five unique ascending values from 0.01 through 0.99 in hundredth increments. Output CSV is Date followed by selected p-labels, no Item_Id; state and metrics archive the selected levels. A different selection requires a new training job. Do not mix independent forecasts into a single uncertainty distribution.
+The [release review](infrastructure/registry-atlas/integrations/contracts/REVIEW.md) recovered 14 stable versions carrying build metadata. Of the 403 addresses without stable pins, 399 offered only prereleases and four used abbreviated versions. Scout preserves the original version strings. Check package checksums before using a build-specific pin.
 
+All **261,144** archived resource and data-source drafts passed offline construction. For `operatorequals/universe` 0.1.2, the builder records the original filename-derived type and the required provider-name override. Review `required_environment` before any authorized use. This provider can execute scripts.
 
-## Multi-provider cloud infrastructure and agent toolkits
+### Which catalog should I use?
 
-Explore the [infrastructure catalog](infrastructure/README.md): 1,166 runnable per-service discovery/plan entry points across AWS (459), Google (338 Discovery APIs), Azure (156 ARM provider namespaces), OCI (174 exported client-service modules), and Snowflake (39 collection modules). Includes isolated five-provider Terraform sandbox recipes, official [toolkit and skill references](infrastructure/agent-toolkits/README.md), latest SageMaker schema-planning examples, and bounded Gemini agent evaluation. All defaults are offline; live reads require explicit confirmation. Never run paid or destructive cloud operations without account-owner approval. See [official sources](infrastructure/SOURCES.md) and the [coverage limitations](infrastructure/README.md).
+- **[Curated infrastructure](infrastructure/README.md)** provides SDK and service planning for AWS, Google Cloud, Azure, OCI and Snowflake. The [15-platform expansion](infrastructure/EXPANSION.md) and [75-platform expansion](infrastructure/EXPANSION_75.md) bring the curated catalog to 95 platforms. Together they provide 1,166 SDK service entry points, 21,780 Terraform object launchers and 2,890 service-family launchers. See the [MCP toolkit directory](infrastructure/next-tools/MCP_PROVIDERS.md) and [upstream skills](infrastructure/next-tools/UPSTREAM_SKILLS.md).
+- **[Registry Atlas](infrastructure/registry-atlas/README.md)** covers registry discovery, Pulumi packages, SDK and CLI evidence, and PeeringDB facility aggregates. [Frontier](infrastructure/registry-atlas/frontier/README.md) adds address reconciliation and source evidence.
+- **[Integration workspaces](infrastructure/registry-atlas/integrations/README.md)** provide per-address Python adapters and documentation. Use [provider contracts](infrastructure/registry-atlas/integrations/contracts/README.md) for the latest release review and offline builders. Earlier reports reflect their own snapshots and overlap with these totals.
 
+## SageMaker AutoML V2 notebooks
 
-## Expanded infrastructure catalog — 20 cloud platforms
+| Task | Notebook | Use it for |
+|---|---|---|
+| Time-series forecasting | [Forecasting](time_series/AWS-Time-Series-Forecasting-SageMaker-AutoMLV2.ipynb) | Dated quantiles for one daily series |
+| Tabular regression | [Regression](tabular/01-regression.ipynb) | A continuous numeric target |
+| Binary classification | [Binary](tabular/02-binary-classification.ipynb) | Two possible labels |
+| Multiclass classification | [Multiclass](tabular/03-multiclass-classification.ipynb) | One of several classes |
+| Image classification | [Image](image/04-image-classification.ipynb) | Labeled images |
+| Text classification | [Text](text/05-text-classification.ipynb) | Labeled documents |
+| LLM fine-tuning | [Instruction tuning](llm/06-llm-fine-tuning.ipynb) | Model-specific instruction examples |
 
-The [15-provider expansion](infrastructure/EXPANSION.md) adds 13,597 independently runnable Terraform object entry points, 1,126 service-family launchers, 6,342 additional REST API operation records, 546 indexed upstream skills, and 15 validated Terraform starters. See the [validation report](infrastructure/EXPANSION_VALIDATION.md). The original SDK-based five-provider catalog and forecasting notebooks remain available. No infrastructure is applied automatically.
+The forecasting CLI lives in [forecast.py](forecast.py). The other six notebooks embed the shared implementation in [automl.py](automl.py). Read the [additional task guide](docs/additional-jobs.md) for dataset formats, training-only runs, model compatibility and inference options.
 
-## Expanded infrastructure catalog — 95 cloud and data-infrastructure platforms
+### Run in Colab
 
-The [75-platform extension](infrastructure/EXPANSION_75.md) adds 8,183 Terraform object entry points, 1,764 naming-family launchers, 2,552 REST operation records, 199 inspected upstream skills, and 75 individually validated starter templates. [Validation details](infrastructure/EXPANSION_75_VALIDATION.md). Together with the existing 20 platforms, this yields 95 catalog entries; providers include IaaS, GPU cloud, managed data, edge, application hosting and private cloud software. These are not 95 independent physical data-center operators or an exact market-share rank. The previous catalogs and forecasting notebooks remain unchanged.
+1. [Open the forecasting notebook](https://colab.research.google.com/github/tamzid2001/aws-sagemaker-automlv2-forecasting/blob/main/time_series/AWS-Time-Series-Forecasting-SageMaker-AutoMLV2.ipynb). In Colab Secrets, grant the notebook access to `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`. For temporary credentials, add `AWS_SESSION_TOKEN` and set `USE_TEMPORARY_AWS_CREDENTIALS = True`. Avoid root keys and keep secrets out of prompts and source files.
+2. Run setup and read-only inspection. Verify the account, region (default `us-east-1`), data, quotas, instance and estimated cost. The caller needs permission to manage the dedicated role and bucket, pass the role and operate SageMaker. The notebook attaches `AmazonSageMakerFullAccess`, which grants broader access than the run bucket alone.
+3. After approval for the specific run, set `ALLOW_PAID_RUN = True`. The notebook creates a uniquely named, tagged execution role and a private encrypted S3 bucket. It uses the direct AutoML V2 API without creating a Studio domain or user profile.
+4. Save the run name, region and bucket outside Colab. Download and verify the results ZIP before teardown. Keep a separate copy of any model artifacts you need. The results bundle does not preserve model weights.
+5. For full teardown, set `RUN_FULL_TEARDOWN = True`, `ARCHIVE_DOWNLOADED = True` and `TEARDOWN_CONFIRM = 'DELETE <printed run name>'` in the separate teardown cell. Review the ownership and archive checks. Deleting the dedicated bucket and role is irreversible. Historical job records and shared CloudWatch logs remain.
 
-## Registry-wide discovery for Scout by Quantura
+If the runtime stops, recover the saved journal or `LAST_RUN_STATE` and inspect the actual AWS resources before retrying. A disconnected notebook cannot guarantee cleanup.
 
-Explore the [Infrastructure Registry Atlas](infrastructure/registry-atlas/README.md) for public registry metadata, physical interconnection facility counts, SDK/CLI/API evidence for the latest 75 platforms, and a read-only MCP server with provider-scoped configurations. [Validation details](infrastructure/registry-atlas/VALIDATION.md). No cloud provisioning occurs automatically.
+### Run and recover from the local CLI
+
+The CLI uses the Boto3 credential chain and an existing execution role. Set `SAGEMAKER_ROLE_ARN` when role discovery is ambiguous. Set `SAGEMAKER_BUCKET` to select a bucket or use the account and region default. The CLI can create the bucket if absent. Its cleanup commands leave the role and bucket in place.
+
+~~~bash
+python forecast.py --region us-east-1 inspect
+~~~
+
+The following command **starts a paid run**. The default endpoint instance is `ml.m5.12xlarge`. Use `--mode batch` for Batch Transform. Confirm the cost and scope before submitting either mode.
+
+~~~bash
+python forecast.py --region us-east-1 run --ticker AAPL --start 2020-01-01 --horizon 20 --allow-paid
+~~~
+
+The CLI saves its journal at `s3://BUCKET/quantura-archive/RUN/state.json`. Replace `BUCKET` and `RUN` below with the recorded values. Check status before submitting another job.
+
+~~~bash
+python forecast.py --region us-east-1 --bucket BUCKET status RUN
+python forecast.py --region us-east-1 --bucket BUCKET fetch RUN
+~~~
+
+| Command | Effect |
+|---|---|
+| `python forecast.py --region us-east-1 --bucket BUCKET cleanup RUN --confirm RUN` | Attempts to stop active work and remove run-owned serving resources. Verify deletion in AWS. |
+| `python forecast.py --region us-east-1 --bucket BUCKET purge RUN --confirm RUN` | Removes the working S3 prefix after cleanup and archive checks. The archive remains. Review versioned buckets separately. |
+
+Storage and logging charges may continue. Check the account’s resources and billing after cleanup.
+
+### Optional Quantura import
+
+The local Scout server runs offline. The forecasting adapter connects to [Quantura MCP](https://quantura.studio/mcp) and transfers `predictions.csv`. Only enable it for an authorized dataset. Supply `QUANTURA_API_KEY` privately and use `UPLOAD_QUANTURA = True` in the forecasting notebook or the following CLI command after a successful archive.
+
+~~~bash
+python forecast.py --region us-east-1 --bucket BUCKET quantura RUN
+~~~
+
+The adapter uses the run name as the import request ID and saves the response in S3. Check the returned dataset ID and visibility before sharing. If the ID is missing, inspect the saved response before retrying to avoid a duplicate import.
+
+## Verification and agent guidance
+
+With both dependency sets installed, run these checks from the repository root.
+
+~~~bash
+python -m pytest -q tests
+contracts=infrastructure/registry-atlas/integrations/contracts
+python "$contracts/test_contracts.py" -v
+python "$contracts/test_review.py" -v
+~~~
+
+The [validation script](infrastructure/registry-atlas/integrations/contracts/validate.py) rebuilds the archived drafts and rewrites `validation.json`. The [live testing guide](infrastructure/registry-atlas/LIVE_TESTING.md) describes separate approval gates. Offline checks cannot establish account permissions, live API compatibility, successful model training or identical SageMaker Canvas results. Forecasts carry uncertainty and should not trigger automated trades.
+
+Agents should read [AGENTS.md](AGENTS.md), the [forecasting skill](skills/sagemaker-automlv2/SKILL.md) and the [additional task guidance](docs/additional-agents.md). Keep the run ID, confirm the archive and verify cleanup before reporting success.
+
+**AWS references** · [CreateAutoMLJobV2](https://docs.aws.amazon.com/boto3/latest/reference/services/sagemaker/client/create_auto_ml_job_v2.html) · [Forecasting algorithms](https://docs.aws.amazon.com/sagemaker/latest/dg/timeseries-forecasting-algorithms.html) · [Real-time inference](https://docs.aws.amazon.com/sagemaker/latest/dg/timeseries-forecasting-realtime.html) · [Batch inference](https://docs.aws.amazon.com/sagemaker/latest/dg/timeseries-forecasting-batch.html) · [Execution roles](https://docs.aws.amazon.com/sagemaker/latest/dg/sagemaker-roles.html)
+
+Independent reference project with no AWS affiliation. Public access alone does not grant redistribution rights.
