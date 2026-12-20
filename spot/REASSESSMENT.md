@@ -1,5 +1,7 @@
 # Configuration review of the 102 price-only provider addresses
 
+[CI caching and secondary archive optimization](ALTERNATIVES.md) covers the remaining 13 addresses without changing security or retention settings.
+
 The [decision table](reassessment.csv) covers every original address, including forks. The review identified 89 additional writable settings. Forty-eight have workload models and 41 use measured costs for each alternative. Thirteen addresses retain price comparison only. See the [full test inventory](offline-coverage.csv).
 
 ## Try two decisions
@@ -38,7 +40,7 @@ Each recipe uses values including the current setting, plus typical and stress o
 | sms_segments | 2 | See sms.json. Split routes into groups with the same original and resulting segment counts and price. Include carrier fees and measure both cases. |
 | energy | 1 | Provide profiles mapping approved AP power profile names to measured average watts per device. Supply devices, hours, usd_per_kwh and fixed_usd. Use the same scheduled period and device population. Require equivalent wireless coverage. |
 
-## Why 13 remain price-only
+## Why 13 retain their existing provider settings
 
 * Six Active Directory addresses expose event-log sizing controls. Changing retention or overwrite behavior can lose evidence without reducing provisioned disk costs.
 * Aqua, Sumo Logic CSE, Cisco FMC and Cisco ISE have settings that can affect scanning, detection, logging or endpoint profiling. The review found no independent cost reduction to justify those changes.

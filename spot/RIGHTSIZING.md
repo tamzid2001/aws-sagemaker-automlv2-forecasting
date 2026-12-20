@@ -1,5 +1,7 @@
 # Optimize a provider configuration or contract offline
 
+[CI caching and secondary archive optimization](ALTERNATIVES.md) covers the remaining 13 addresses without changing security or retention settings.
+
 [Review of the 102 previously price-only addresses](REASSESSMENT.md) includes 89 new configuration settings and explains the 13 exclusions.
 
 Use [coverage by address](offline-coverage.csv) to see which paths the tests exercised. Run from the repository root with Python 3.12. No provider plugins, credentials or network connections are needed. Keep real quotes and sanitized usage data outside the checkout.
@@ -8,7 +10,7 @@ Use [coverage by address](offline-coverage.csv) to see which paths the tests exe
 |---|---:|---|
 | Compare offers over typical and stressed usage | 762 addresses | Every archived address and version accepts a synthetic cheaper plan and rejects a more expensive switch. |
 | Search resource settings | 749 addresses | 17,998 typed paths support a test-and-replace patch on synthetic inputs. |
-| Offer comparison only | 13 addresses | All indexed settings for these addresses were excluded. |
+| External controls | 13 addresses | CI caching and secondary archiving leave provider resources unchanged. |
 | Protected or ambiguous paths | 1,904 paths across the catalog | The optimizer rejects configuration changes to these paths. |
 
 The price engine is shared. Vendor-specific inputs come from the [compiled target catalog](targets.json.gz), your quotes and your approved configuration domain. A registry address can be a fork or a provider for self-hosted software. There may be no paid plan. Omit such a contract when no bill exists. Coverage does not imply 762 pricing feeds or native API integrations.

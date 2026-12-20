@@ -29,6 +29,9 @@ def lookup(key, group=None):
         review = next((r for r in rows('reassessment.csv') if r['address'] == address), None)
         if review:
             result['reassessment'] = review
+            if not review['resource']:
+                from .alternatives import profile
+                result['external_cost_controls'] = profile(address, review['version'])
     return result
 
 

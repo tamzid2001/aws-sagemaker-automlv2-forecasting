@@ -1,0 +1,20 @@
+{
+  "address": "hashicorp/ad", "version": "0.5.0",
+  "tool": "terraform", "platform": "linux_amd64", "worker": "isolated-01",
+  "typical": {
+    "runs": 40, "cold_runs": 2, "cold_seconds": 80, "warm_seconds": 55,
+    "hourly": 0.6, "download_bytes": 100000000, "transfer_usd_per_gb": 0,
+    "cache_gb_days": 3, "usd_per_gb_day": 0.001, "overhead_usd": 0.02,
+    "quantum_seconds": 60
+  },
+  "stress": {
+    "runs": 40, "cold_runs": 10, "cold_seconds": 80, "warm_seconds": 60,
+    "hourly": 0.6, "download_bytes": 100000000, "transfer_usd_per_gb": 0,
+    "cache_gb_days": 3, "usd_per_gb_day": 0.001, "overhead_usd": 0.04,
+    "quantum_seconds": 60
+  },
+  "policy": {
+    "trusted_runner": true, "exclusive_worker": true, "lock_reviewed": true,
+    "checksums_enforced": true, "platform_verified": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "address": "hashicorp/ad", "version": "0.5.0",
+  "current": "standard", "days": 90, "typical_reads": 1, "stress_reads": 10,
+  "processing_usd": {"0": 0.000001, "1": 0.000002, "6": 0.000003, "9": 0.000005},
+  "tiers": {
+    "standard": {
+      "minimum_bytes": 0, "minimum_days": 0, "gb_day_usd": 0.0008,
+      "write_usd": 0.000005, "read_usd": 0.0000004, "read_gb_usd": 0,
+      "equivalent_protection": true, "access_seconds": 1, "restore_bytes_per_second": 10000000
+    },
+    "infrequent": {
+      "minimum_bytes": 131072, "minimum_days": 30, "gb_day_usd": 0.0004,
+      "write_usd": 0.00001, "read_usd": 0.000001, "read_gb_usd": 0.01,
+      "equivalent_protection": true, "access_seconds": 3, "restore_bytes_per_second": 5000000
+    }
+  },
+  "policy": {
+    "closed_secondary_copy": true, "same_access_and_retention": true,
+    "originals_preserved": true, "secure_staging": true, "restore_tested": true,
+    "full_cohort_reads": true, "rates_verified": true, "max_bundle_bytes": 100000000,
+    "max_restore_seconds": 60, "min_savings_usd": 0
+  }
+}

@@ -1,0 +1,14 @@
+address,version,synthetic_bytes,zip_bytes,deflate_level,restore_check,already_compressed,modeled_cache_usd_saved,modeled_stress_usd_saved
+aquasecurity/aquasec,0.16.0,662890,193538,6,pass,unchanged,0.357,0.257
+atlantis-eeveebank/sumologic-cse,0.6.1,662890,193538,6,pass,unchanged,0.357,0.257
+axway-techlab/axwayapi,0.1.4,662890,193538,6,pass,unchanged,0.357,0.257
+ciscodevnet/fmc,2.8.0,662890,193538,6,pass,unchanged,0.357,0.257
+ciscoise/ciscoise,0.2.0,662890,193538,6,pass,unchanged,0.357,0.257
+hanneshayashi/ad,0.5.4,662890,193538,6,pass,unchanged,0.357,0.257
+hashicorp/ad,0.5.0,662890,193538,6,pass,unchanged,0.357,0.257
+marcelobartsch/teleport-private,13.0.2,662890,193538,6,pass,unchanged,0.357,0.257
+ncecere/ad,0.1.2,662890,193538,6,pass,unchanged,0.357,0.257
+opentofu/ad,0.5.0,662890,193538,6,pass,unchanged,0.357,0.257
+phish32786/ad,0.5.14,662890,193538,6,pass,unchanged,0.357,0.257
+tidalf/ad,0.4.19,662890,193538,6,pass,unchanged,0.357,0.257
+zscaler/zpa,4.4.20,662890,193538,6,pass,unchanged,0.357,0.257
